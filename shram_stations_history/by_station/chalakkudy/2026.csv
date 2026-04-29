@@ -1,0 +1,1376 @@
+logged_at_ist,state,district,station,Ta_C,RH_pct,zone_light,zone_hard
+2026-01-21 03:34:30,Kerala,Thrissur,Chalakkudy,,66.0,,
+2026-01-21 03:39:30,Kerala,Thrissur,Chalakkudy,23.0,68.0,Zone 3,Zone 4
+2026-01-21 04:34:10,Kerala,Thrissur,Chalakkudy,,68.0,,
+2026-01-21 04:39:01,Kerala,Thrissur,Chalakkudy,,68.0,,
+2026-01-21 08:10:40,Kerala,Thrissur,Chalakkudy,21.6,,,
+2026-01-21 09:08:28,Kerala,Thrissur,Chalakkudy,24.7,33.0,Zone 3,Zone 4
+2026-01-21 09:50:12,Kerala,Thrissur,Chalakkudy,24.7,,,
+2026-01-21 09:56:03,Kerala,Thrissur,Chalakkudy,24.7,,,
+2026-01-21 10:39:37,Kerala,Thrissur,Chalakkudy,28.5,13.0,Zone 4,Zone 4
+2026-01-21 10:44:59,Kerala,Thrissur,Chalakkudy,28.5,13.0,Zone 4,Zone 4
+2026-01-21 11:35:32,Kerala,Thrissur,Chalakkudy,,13.0,,
+2026-01-21 12:39:37,Kerala,Thrissur,Chalakkudy,30.3,6.0,Zone 4,Zone 4
+2026-01-21 12:44:48,Kerala,Thrissur,Chalakkudy,30.3,6.0,Zone 4,Zone 4
+2026-01-21 13:35:03,Kerala,Thrissur,Chalakkudy,,6.0,,
+2026-01-21 14:38:36,Kerala,Thrissur,Chalakkudy,31.9,6.0,Zone 4,Zone 4
+2026-01-21 14:45:04,Kerala,Thrissur,Chalakkudy,31.9,,,
+2026-01-21 15:41:30,Kerala,Thrissur,Chalakkudy,32.0,6.0,Zone 4,Zone 4
+2026-01-21 16:35:49,Kerala,Thrissur,Chalakkudy,,6.0,,
+2026-01-21 16:40:44,Kerala,Thrissur,Chalakkudy,30.7,14.0,Zone 4,Zone 4
+2026-01-21 17:35:20,Kerala,Thrissur,Chalakkudy,,14.0,,
+2026-01-21 17:45:32,Kerala,Thrissur,Chalakkudy,29.6,18.0,Zone 4,Zone 4
+2026-01-21 19:39:21,Kerala,Thrissur,Chalakkudy,27.2,35.0,Zone 4,Zone 4
+2026-01-21 19:45:39,Kerala,Thrissur,Chalakkudy,27.2,,,
+2026-01-21 22:52:55,Kerala,Thrissur,Chalakkudy,24.1,59.0,Zone 3,Zone 4
+2026-01-21 22:59:29,Kerala,Thrissur,Chalakkudy,24.1,59.0,Zone 3,Zone 4
+2026-01-21 23:43:45,Kerala,Thrissur,Chalakkudy,23.3,59.0,Zone 3,Zone 4
+2026-01-21 23:50:07,Kerala,Thrissur,Chalakkudy,23.3,59.0,Zone 3,Zone 4
+2026-01-22 01:37:18,Kerala,Thrissur,Chalakkudy,22.2,55.0,Zone 3,Zone 4
+2026-01-22 01:43:44,Kerala,Thrissur,Chalakkudy,22.2,,,
+2026-01-22 02:37:50,Kerala,Thrissur,Chalakkudy,21.8,54.0,Zone 3,Zone 4
+2026-01-22 02:43:36,Kerala,Thrissur,Chalakkudy,21.8,54.0,Zone 3,Zone 4
+2026-01-22 03:35:38,Kerala,Thrissur,Chalakkudy,,54.0,,
+2026-01-22 03:40:28,Kerala,Thrissur,Chalakkudy,,54.0,,
+2026-01-22 08:13:53,Kerala,Thrissur,Chalakkudy,19.9,60.0,Zone 3,Zone 4
+2026-01-22 08:21:39,Kerala,Thrissur,Chalakkudy,19.9,60.0,Zone 3,Zone 4
+2026-01-22 09:03:32,Kerala,Thrissur,Chalakkudy,22.2,41.0,Zone 3,Zone 4
+2026-01-22 09:09:51,Kerala,Thrissur,Chalakkudy,22.2,41.0,Zone 3,Zone 4
+2026-01-22 10:40:02,Kerala,Thrissur,Chalakkudy,27.2,18.0,Zone 4,Zone 4
+2026-01-22 10:45:26,Kerala,Thrissur,Chalakkudy,27.2,,,
+2026-01-22 11:43:29,Kerala,Thrissur,Chalakkudy,29.7,7.0,Zone 4,Zone 4
+2026-01-22 12:38:31,Kerala,Thrissur,Chalakkudy,31.4,6.0,Zone 4,Zone 4
+2026-01-22 12:44:22,Kerala,Thrissur,Chalakkudy,31.4,6.0,Zone 4,Zone 4
+2026-01-22 13:34:52,Kerala,Thrissur,Chalakkudy,,6.0,,
+2026-01-22 14:39:04,Kerala,Thrissur,Chalakkudy,32.6,,,
+2026-01-22 14:45:07,Kerala,Thrissur,Chalakkudy,32.6,,,
+2026-01-22 15:42:04,Kerala,Thrissur,Chalakkudy,32.8,,,
+2026-01-22 16:41:08,Kerala,Thrissur,Chalakkudy,31.8,8.0,Zone 4,Zone 4
+2026-01-22 17:35:22,Kerala,Thrissur,Chalakkudy,,8.0,,
+2026-01-22 18:48:50,Kerala,Thrissur,Chalakkudy,29.1,,,
+2026-01-22 18:54:01,Kerala,Thrissur,Chalakkudy,29.1,,,
+2026-01-22 19:40:03,Kerala,Thrissur,Chalakkudy,26.7,26.0,Zone 4,Zone 4
+2026-01-22 20:38:12,Kerala,Thrissur,Chalakkudy,25.6,33.0,Zone 3,Zone 4
+2026-01-22 20:43:51,Kerala,Thrissur,Chalakkudy,25.6,33.0,Zone 3,Zone 4
+2026-01-22 21:37:02,Kerala,Thrissur,Chalakkudy,,33.0,,
+2026-01-22 22:38:56,Kerala,Thrissur,Chalakkudy,24.3,46.0,Zone 3,Zone 4
+2026-01-22 22:43:38,Kerala,Thrissur,Chalakkudy,24.3,,,
+2026-01-23 00:38:15,Kerala,Thrissur,Chalakkudy,23.2,38.0,Zone 3,Zone 4
+2026-01-23 00:42:02,Kerala,Thrissur,Chalakkudy,23.2,,,
+2026-01-23 01:40:32,Kerala,Thrissur,Chalakkudy,22.6,38.0,Zone 3,Zone 4
+2026-01-23 02:35:20,Kerala,Thrissur,Chalakkudy,,38.0,,
+2026-01-23 02:40:03,Kerala,Thrissur,Chalakkudy,,38.0,,
+2026-01-23 07:02:38,Kerala,Thrissur,Chalakkudy,20.2,44.0,Zone 3,Zone 4
+2026-01-23 07:08:03,Kerala,Thrissur,Chalakkudy,20.2,44.0,Zone 3,Zone 4
+2026-01-23 09:02:46,Kerala,Thrissur,Chalakkudy,23.6,29.0,Zone 3,Zone 4
+2026-01-23 09:07:57,Kerala,Thrissur,Chalakkudy,23.6,29.0,Zone 3,Zone 4
+2026-01-23 11:43:02,Kerala,Thrissur,Chalakkudy,29.9,10.0,Zone 4,Zone 4
+2026-01-23 12:37:38,Kerala,Thrissur,Chalakkudy,31.6,,,
+2026-01-23 12:42:24,Kerala,Thrissur,Chalakkudy,31.6,,,
+2026-01-23 13:41:53,Kerala,Thrissur,Chalakkudy,32.0,,,
+2026-01-23 15:34:41,Kerala,Thrissur,Chalakkudy,33.4,,,
+2026-01-23 15:40:25,Kerala,Thrissur,Chalakkudy,33.4,,,
+2026-01-23 16:35:32,Kerala,Thrissur,Chalakkudy,31.5,9.0,Zone 4,Zone 4
+2026-01-23 16:39:46,Kerala,Thrissur,Chalakkudy,31.5,9.0,Zone 4,Zone 4
+2026-01-23 17:45:31,Kerala,Thrissur,Chalakkudy,29.5,15.0,Zone 4,Zone 4
+2026-01-23 20:35:52,Kerala,Thrissur,Chalakkudy,26.1,37.0,Zone 4,Zone 4
+2026-01-23 20:41:36,Kerala,Thrissur,Chalakkudy,26.1,,,
+2026-01-23 21:35:42,Kerala,Thrissur,Chalakkudy,25.2,41.0,Zone 3,Zone 4
+2026-01-23 21:41:54,Kerala,Thrissur,Chalakkudy,25.2,,,
+2026-01-23 22:37:30,Kerala,Thrissur,Chalakkudy,24.7,44.0,Zone 3,Zone 4
+2026-01-23 22:42:32,Kerala,Thrissur,Chalakkudy,24.7,,,
+2026-01-23 23:35:04,Kerala,Thrissur,Chalakkudy,23.7,52.0,Zone 3,Zone 4
+2026-01-23 23:42:45,Kerala,Thrissur,Chalakkudy,23.7,,,
+2026-01-24 09:01:37,Kerala,Thrissur,Chalakkudy,23.6,39.0,Zone 3,Zone 4
+2026-01-24 09:06:56,Kerala,Thrissur,Chalakkudy,23.6,39.0,Zone 3,Zone 4
+2026-01-24 09:44:59,Kerala,Thrissur,Chalakkudy,23.6,,,
+2026-01-24 14:33:59,Kerala,Thrissur,Chalakkudy,33.0,,,
+2026-01-24 14:38:51,Kerala,Thrissur,Chalakkudy,33.0,,,
+2026-01-24 15:34:14,Kerala,Thrissur,Chalakkudy,33.5,7.0,Zone 4,Zone 4
+2026-01-24 15:38:46,Kerala,Thrissur,Chalakkudy,33.5,7.0,Zone 4,Zone 4
+2026-01-24 17:42:45,Kerala,Thrissur,Chalakkudy,29.9,21.0,Zone 4,Zone 4
+2026-01-24 21:34:17,Kerala,Thrissur,Chalakkudy,27.0,38.0,Zone 4,Zone 4
+2026-01-24 21:44:13,Kerala,Thrissur,Chalakkudy,27.0,,,
+2026-01-24 22:38:03,Kerala,Thrissur,Chalakkudy,25.9,48.0,Zone 4,Zone 4
+2026-01-24 23:34:48,Kerala,Thrissur,Chalakkudy,,48.0,,
+2026-01-25 00:33:57,Kerala,Thrissur,Chalakkudy,25.6,49.0,Zone 4,Zone 4
+2026-01-25 00:37:40,Kerala,Thrissur,Chalakkudy,25.6,49.0,Zone 4,Zone 4
+2026-01-25 02:34:22,Kerala,Thrissur,Chalakkudy,25.1,46.0,Zone 3,Zone 4
+2026-01-25 02:38:10,Kerala,Thrissur,Chalakkudy,25.1,46.0,Zone 3,Zone 4
+2026-01-25 03:34:23,Kerala,Thrissur,Chalakkudy,24.9,44.0,Zone 3,Zone 4
+2026-01-25 03:38:41,Kerala,Thrissur,Chalakkudy,24.9,44.0,Zone 3,Zone 4
+2026-01-25 04:34:20,Kerala,Thrissur,Chalakkudy,24.4,49.0,Zone 3,Zone 4
+2026-01-25 04:38:30,Kerala,Thrissur,Chalakkudy,24.4,49.0,Zone 3,Zone 4
+2026-01-25 09:06:32,Kerala,Thrissur,Chalakkudy,26.2,38.0,Zone 4,Zone 4
+2026-01-25 09:11:47,Kerala,Thrissur,Chalakkudy,26.2,38.0,Zone 4,Zone 4
+2026-01-25 11:42:25,Kerala,Thrissur,Chalakkudy,31.1,14.0,Zone 4,Zone 4
+2026-01-25 12:35:31,Kerala,Thrissur,Chalakkudy,,14.0,,
+2026-01-25 12:40:18,Kerala,Thrissur,Chalakkudy,32.2,12.0,Zone 4,Zone 4
+2026-01-25 13:34:25,Kerala,Thrissur,Chalakkudy,,12.0,,
+2026-01-25 13:41:00,Kerala,Thrissur,Chalakkudy,32.1,12.0,Zone 4,Zone 4
+2026-01-25 14:34:18,Kerala,Thrissur,Chalakkudy,,12.0,,
+2026-01-25 14:39:23,Kerala,Thrissur,Chalakkudy,,12.0,,
+2026-01-25 15:34:17,Kerala,Thrissur,Chalakkudy,33.9,10.0,Zone 4,Zone 4
+2026-01-25 15:38:51,Kerala,Thrissur,Chalakkudy,33.9,10.0,Zone 4,Zone 4
+2026-01-25 16:37:50,Kerala,Thrissur,Chalakkudy,32.2,16.0,Zone 4,Zone 4
+2026-01-25 17:35:08,Kerala,Thrissur,Chalakkudy,,16.0,,
+2026-01-25 22:34:10,Kerala,Thrissur,Chalakkudy,26.9,45.0,Zone 4,Zone 4
+2026-01-25 22:38:00,Kerala,Thrissur,Chalakkudy,26.9,45.0,Zone 4,Zone 4
+2026-01-25 23:41:43,Kerala,Thrissur,Chalakkudy,26.4,40.0,Zone 4,Zone 4
+2026-01-26 00:34:02,Kerala,Thrissur,Chalakkudy,26.2,40.0,Zone 4,Zone 4
+2026-01-26 00:37:40,Kerala,Thrissur,Chalakkudy,26.0,42.0,Zone 4,Zone 4
+2026-01-26 01:34:37,Kerala,Thrissur,Chalakkudy,25.7,42.0,Zone 4,Zone 4
+2026-01-26 01:39:52,Kerala,Thrissur,Chalakkudy,25.9,41.0,Zone 4,Zone 4
+2026-01-26 02:34:16,Kerala,Thrissur,Chalakkudy,26.1,41.0,Zone 4,Zone 4
+2026-01-26 02:38:16,Kerala,Thrissur,Chalakkudy,26.0,41.0,Zone 4,Zone 4
+2026-01-26 03:34:12,Kerala,Thrissur,Chalakkudy,25.5,47.0,Zone 4,Zone 4
+2026-01-26 03:38:49,Kerala,Thrissur,Chalakkudy,25.4,47.0,Zone 4,Zone 4
+2026-01-26 04:34:21,Kerala,Thrissur,Chalakkudy,25.1,50.0,Zone 3,Zone 4
+2026-01-26 04:38:25,Kerala,Thrissur,Chalakkudy,25.1,46.0,Zone 3,Zone 4
+2026-01-26 07:03:05,Kerala,Thrissur,Chalakkudy,24.0,56.0,Zone 3,Zone 4
+2026-01-26 07:09:20,Kerala,Thrissur,Chalakkudy,24.0,58.0,Zone 3,Zone 4
+2026-01-26 08:26:58,Kerala,Thrissur,Chalakkudy,25.4,52.0,Zone 4,Zone 4
+2026-01-26 09:08:22,Kerala,Thrissur,Chalakkudy,27.4,36.0,Zone 4,Zone 4
+2026-01-26 09:14:29,Kerala,Thrissur,Chalakkudy,27.4,36.0,Zone 4,Zone 4
+2026-01-26 09:56:39,Kerala,Thrissur,Chalakkudy,29.1,25.0,Zone 4,Zone 4
+2026-01-26 10:02:15,Kerala,Thrissur,Chalakkudy,29.1,25.0,Zone 4,Zone 4
+2026-01-26 10:43:15,Kerala,Thrissur,Chalakkudy,30.8,19.0,Zone 4,Zone 4
+2026-01-26 10:47:49,Kerala,Thrissur,Chalakkudy,30.8,19.0,Zone 4,Zone 4
+2026-01-26 11:36:08,Kerala,Thrissur,Chalakkudy,31.6,16.0,Zone 4,Zone 4
+2026-01-26 11:45:19,Kerala,Thrissur,Chalakkudy,31.8,16.0,Zone 4,Zone 4
+2026-01-26 12:39:21,Kerala,Thrissur,Chalakkudy,31.5,16.0,Zone 4,Zone 4
+2026-01-26 12:45:13,Kerala,Thrissur,Chalakkudy,31.5,16.0,Zone 4,Zone 4
+2026-01-26 13:34:37,Kerala,Thrissur,Chalakkudy,32.5,14.0,Zone 4,Zone 4
+2026-01-26 13:43:10,Kerala,Thrissur,Chalakkudy,31.8,16.0,Zone 4,Zone 4
+2026-01-26 14:39:22,Kerala,Thrissur,Chalakkudy,33.0,11.0,Zone 4,Zone 4
+2026-01-26 14:46:06,Kerala,Thrissur,Chalakkudy,33.0,11.0,Zone 4,Zone 4
+2026-01-26 15:36:17,Kerala,Thrissur,Chalakkudy,33.3,10.0,Zone 4,Zone 4
+2026-01-26 15:41:15,Kerala,Thrissur,Chalakkudy,33.3,10.0,Zone 4,Zone 4
+2026-01-26 16:35:12,Kerala,Thrissur,Chalakkudy,32.5,11.0,Zone 4,Zone 4
+2026-01-26 16:39:48,Kerala,Thrissur,Chalakkudy,32.0,11.0,Zone 4,Zone 4
+2026-01-26 17:35:21,Kerala,Thrissur,Chalakkudy,31.8,12.0,Zone 4,Zone 4
+2026-01-26 17:46:09,Kerala,Thrissur,Chalakkudy,31.8,12.0,Zone 4,Zone 4
+2026-01-26 18:48:20,Kerala,Thrissur,Chalakkudy,29.9,18.0,Zone 4,Zone 4
+2026-01-26 18:53:36,Kerala,Thrissur,Chalakkudy,29.7,19.0,Zone 4,Zone 4
+2026-01-26 19:38:06,Kerala,Thrissur,Chalakkudy,28.5,33.0,Zone 4,Zone 4
+2026-01-26 19:43:57,Kerala,Thrissur,Chalakkudy,28.5,33.0,Zone 4,Zone 4
+2026-01-26 20:37:05,Kerala,Thrissur,Chalakkudy,27.8,35.0,Zone 4,Zone 4
+2026-01-26 20:42:30,Kerala,Thrissur,Chalakkudy,27.8,35.0,Zone 4,Zone 4
+2026-01-26 21:36:21,Kerala,Thrissur,Chalakkudy,27.2,31.0,Zone 4,Zone 4
+2026-01-26 21:43:15,Kerala,Thrissur,Chalakkudy,27.2,31.0,Zone 4,Zone 4
+2026-01-26 22:38:49,Kerala,Thrissur,Chalakkudy,26.7,34.0,Zone 4,Zone 4
+2026-01-26 22:44:10,Kerala,Thrissur,Chalakkudy,26.7,34.0,Zone 4,Zone 4
+2026-01-27 00:34:20,Kerala,Thrissur,Chalakkudy,25.6,39.0,Zone 3,Zone 4
+2026-01-27 00:36:14,Kerala,Thrissur,Chalakkudy,25.6,39.0,Zone 3,Zone 4
+2026-01-27 02:24:36,Kerala,Thrissur,Chalakkudy,25.1,44.0,Zone 3,Zone 4
+2026-01-27 02:25:20,Kerala,Thrissur,Chalakkudy,25.1,44.0,Zone 3,Zone 4
+2026-01-27 03:17:48,Kerala,Thrissur,Chalakkudy,24.8,47.0,Zone 3,Zone 4
+2026-01-27 03:19:54,Kerala,Thrissur,Chalakkudy,24.8,47.0,Zone 3,Zone 4
+2026-01-27 04:22:01,Kerala,Thrissur,Chalakkudy,23.8,58.0,Zone 3,Zone 4
+2026-01-27 05:13:01,Kerala,Thrissur,Chalakkudy,23.8,,,
+2026-01-27 11:23:41,Kerala,Thrissur,Chalakkudy,31.3,10.0,Zone 4,Zone 4
+2026-01-27 11:25:03,Kerala,Thrissur,Chalakkudy,31.3,10.0,Zone 4,Zone 4
+2026-01-27 14:33:16,Kerala,Thrissur,Chalakkudy,34.6,,,
+2026-01-27 14:35:07,Kerala,Thrissur,Chalakkudy,34.6,,,
+2026-01-27 19:30:25,Kerala,Thrissur,Chalakkudy,29.2,28.0,Zone 4,Zone 4
+2026-01-27 19:31:59,Kerala,Thrissur,Chalakkudy,,28.0,,
+2026-01-27 20:34:38,Kerala,Thrissur,Chalakkudy,,42.0,,
+2026-01-27 21:26:29,Kerala,Thrissur,Chalakkudy,26.9,54.0,Zone 4,Zone 4
+2026-01-28 03:08:35,Kerala,Thrissur,Chalakkudy,25.7,47.0,Zone 4,Zone 4
+2026-01-28 03:10:36,Kerala,Thrissur,Chalakkudy,25.7,47.0,Zone 4,Zone 4
+2026-01-28 05:11:46,Kerala,Thrissur,Chalakkudy,24.0,48.0,Zone 3,Zone 4
+2026-01-28 05:15:03,Kerala,Thrissur,Chalakkudy,24.0,48.0,Zone 3,Zone 4
+2026-01-28 09:36:33,Kerala,Thrissur,Chalakkudy,,36.0,,
+2026-01-28 12:33:49,Kerala,Thrissur,Chalakkudy,,10.0,,
+2026-01-28 12:35:12,Kerala,Thrissur,Chalakkudy,,10.0,,
+2026-01-28 14:34:33,Kerala,Thrissur,Chalakkudy,33.8,,,
+2026-01-28 14:36:07,Kerala,Thrissur,Chalakkudy,33.8,,,
+2026-01-28 17:14:33,Kerala,Thrissur,Chalakkudy,32.0,16.0,Zone 4,Zone 4
+2026-01-28 17:17:59,Kerala,Thrissur,Chalakkudy,32.0,16.0,Zone 4,Zone 4
+2026-01-28 19:30:15,Kerala,Thrissur,Chalakkudy,28.9,33.0,Zone 4,Zone 4
+2026-01-28 19:31:49,Kerala,Thrissur,Chalakkudy,,33.0,,
+2026-01-28 23:30:59,Kerala,Thrissur,Chalakkudy,26.0,54.0,Zone 4,Zone 4
+2026-01-29 04:28:40,Kerala,Thrissur,Chalakkudy,25.0,53.0,Zone 3,Zone 4
+2026-01-29 04:30:07,Kerala,Thrissur,Chalakkudy,25.0,53.0,Zone 3,Zone 4
+2026-01-29 05:21:59,Kerala,Thrissur,Chalakkudy,24.4,60.0,Zone 3,Zone 4
+2026-01-29 05:23:54,Kerala,Thrissur,Chalakkudy,24.4,60.0,Zone 3,Zone 4
+2026-01-29 17:27:37,Kerala,Thrissur,Chalakkudy,31.9,11.0,Zone 4,Zone 4
+2026-01-29 17:28:41,Kerala,Thrissur,Chalakkudy,31.9,11.0,Zone 4,Zone 4
+2026-01-29 22:35:37,Kerala,Thrissur,Chalakkudy,25.6,51.0,Zone 4,Zone 4
+2026-01-29 22:37:59,Kerala,Thrissur,Chalakkudy,25.6,51.0,Zone 4,Zone 4
+2026-02-08 14:57:51,Kerala,Thrissur,Chalakkudy,34.5,,,
+2026-02-08 15:10:27,Kerala,Thrissur,Chalakkudy,34.5,,,
+2026-02-08 18:11:47,Kerala,Thrissur,Chalakkudy,30.8,13.0,Zone 4,Zone 4
+2026-02-08 18:40:32,Kerala,Thrissur,Chalakkudy,28.9,25.0,Zone 4,Zone 4
+2026-02-08 19:12:34,Kerala,Thrissur,Chalakkudy,28.9,25.0,Zone 4,Zone 4
+2026-02-08 19:32:59,Kerala,Thrissur,Chalakkudy,,25.0,,
+2026-02-08 22:53:50,Kerala,Thrissur,Chalakkudy,26.3,41.0,Zone 4,Zone 4
+2026-02-08 23:07:15,Kerala,Thrissur,Chalakkudy,26.3,41.0,Zone 4,Zone 4
+2026-02-09 00:02:01,Kerala,Thrissur,Chalakkudy,25.6,46.0,Zone 4,Zone 4
+2026-02-09 00:22:10,Kerala,Thrissur,Chalakkudy,25.6,46.0,Zone 4,Zone 4
+2026-02-09 02:53:50,Kerala,Thrissur,Chalakkudy,24.9,,,
+2026-02-09 03:07:27,Kerala,Thrissur,Chalakkudy,24.9,,,
+2026-02-09 03:48:29,Kerala,Thrissur,Chalakkudy,24.6,,,
+2026-02-09 03:53:38,Kerala,Thrissur,Chalakkudy,24.6,,,
+2026-02-09 04:09:49,Kerala,Thrissur,Chalakkudy,24.6,,,
+2026-02-09 08:45:09,Kerala,Thrissur,Chalakkudy,23.9,,,
+2026-02-09 09:55:27,Kerala,Thrissur,Chalakkudy,27.3,24.0,Zone 4,Zone 4
+2026-02-09 12:15:34,Kerala,Thrissur,Chalakkudy,30.8,8.0,Zone 4,Zone 4
+2026-02-09 15:29:27,Kerala,Thrissur,Chalakkudy,32.7,6.0,Zone 4,Zone 4
+2026-02-09 17:23:27,Kerala,Thrissur,Chalakkudy,31.5,12.0,Zone 4,Zone 4
+2026-02-09 20:18:58,Kerala,Thrissur,Chalakkudy,27.0,44.0,Zone 4,Zone 4
+2026-02-09 20:34:17,Kerala,Thrissur,Chalakkudy,27.0,44.0,Zone 4,Zone 4
+2026-02-09 21:23:05,Kerala,Thrissur,Chalakkudy,27.1,44.0,Zone 4,Zone 4
+2026-02-09 21:38:09,Kerala,Thrissur,Chalakkudy,27.1,44.0,Zone 4,Zone 4
+2026-02-09 23:00:31,Kerala,Thrissur,Chalakkudy,26.5,,,
+2026-02-10 01:18:19,Kerala,Thrissur,Chalakkudy,25.1,64.0,Zone 4,Zone 4
+2026-02-10 01:32:15,Kerala,Thrissur,Chalakkudy,25.1,64.0,Zone 4,Zone 4
+2026-02-10 03:07:00,Kerala,Thrissur,Chalakkudy,24.7,69.0,Zone 4,Zone 5
+2026-02-10 03:21:43,Kerala,Thrissur,Chalakkudy,24.7,69.0,Zone 4,Zone 5
+2026-02-10 08:53:16,Kerala,Thrissur,Chalakkudy,24.7,41.0,Zone 3,Zone 4
+2026-02-10 12:15:48,Kerala,Thrissur,Chalakkudy,31.4,,,
+2026-02-10 12:30:31,Kerala,Thrissur,Chalakkudy,31.4,,,
+2026-02-10 13:32:34,Kerala,Thrissur,Chalakkudy,32.1,,,
+2026-02-10 13:33:44,Kerala,Thrissur,Chalakkudy,32.1,,,
+2026-02-10 14:39:29,Kerala,Thrissur,Chalakkudy,33.4,,,
+2026-02-10 16:03:12,Kerala,Thrissur,Chalakkudy,34.6,,,
+2026-02-10 16:26:54,Kerala,Thrissur,Chalakkudy,34.6,,,
+2026-02-10 17:02:55,Kerala,Thrissur,Chalakkudy,34.2,,,
+2026-02-10 17:21:02,Kerala,Thrissur,Chalakkudy,34.2,,,
+2026-02-10 18:35:49,Kerala,Thrissur,Chalakkudy,29.1,22.0,Zone 4,Zone 4
+2026-02-10 19:33:48,Kerala,Thrissur,Chalakkudy,,26.0,,
+2026-02-10 20:25:54,Kerala,Thrissur,Chalakkudy,27.0,38.0,Zone 4,Zone 4
+2026-02-10 20:46:09,Kerala,Thrissur,Chalakkudy,26.7,40.0,Zone 4,Zone 4
+2026-02-10 21:34:37,Kerala,Thrissur,Chalakkudy,,40.0,,
+2026-02-10 22:11:47,Kerala,Thrissur,Chalakkudy,25.8,50.0,Zone 4,Zone 4
+2026-02-10 23:29:09,Kerala,Thrissur,Chalakkudy,25.4,53.0,Zone 4,Zone 4
+2026-02-10 23:38:56,Kerala,Thrissur,Chalakkudy,25.4,53.0,Zone 4,Zone 4
+2026-02-11 00:47:32,Kerala,Thrissur,Chalakkudy,25.2,,,
+2026-02-11 01:11:26,Kerala,Thrissur,Chalakkudy,24.9,55.0,Zone 3,Zone 4
+2026-02-11 03:09:43,Kerala,Thrissur,Chalakkudy,24.3,53.0,Zone 3,Zone 4
+2026-02-11 03:25:07,Kerala,Thrissur,Chalakkudy,24.3,53.0,Zone 3,Zone 4
+2026-02-11 04:07:01,Kerala,Thrissur,Chalakkudy,23.9,44.0,Zone 3,Zone 4
+2026-02-11 04:24:57,Kerala,Thrissur,Chalakkudy,23.9,44.0,Zone 3,Zone 4
+2026-02-11 05:05:32,Kerala,Thrissur,Chalakkudy,23.5,38.0,Zone 3,Zone 4
+2026-02-11 05:20:28,Kerala,Thrissur,Chalakkudy,23.5,38.0,Zone 3,Zone 4
+2026-02-11 07:32:03,Kerala,Thrissur,Chalakkudy,22.7,36.0,Zone 3,Zone 4
+2026-02-11 08:50:39,Kerala,Thrissur,Chalakkudy,24.5,,,
+2026-02-11 13:24:07,Kerala,Thrissur,Chalakkudy,32.6,,,
+2026-02-11 13:30:10,Kerala,Thrissur,Chalakkudy,32.6,,,
+2026-02-11 18:32:06,Kerala,Thrissur,Chalakkudy,30.9,10.0,Zone 4,Zone 4
+2026-02-11 20:20:06,Kerala,Thrissur,Chalakkudy,28.1,25.0,Zone 4,Zone 4
+2026-02-11 20:36:06,Kerala,Thrissur,Chalakkudy,,25.0,,
+2026-02-11 21:28:36,Kerala,Thrissur,Chalakkudy,27.0,32.0,Zone 4,Zone 4
+2026-02-11 22:37:57,Kerala,Thrissur,Chalakkudy,26.4,31.0,Zone 4,Zone 4
+2026-02-11 23:35:15,Kerala,Thrissur,Chalakkudy,25.8,32.0,Zone 3,Zone 4
+2026-02-12 01:26:46,Kerala,Thrissur,Chalakkudy,23.7,41.0,Zone 3,Zone 4
+2026-02-12 01:34:48,Kerala,Thrissur,Chalakkudy,23.7,41.0,Zone 3,Zone 4
+2026-02-12 03:01:14,Kerala,Thrissur,Chalakkudy,23.1,35.0,Zone 3,Zone 4
+2026-02-12 03:12:26,Kerala,Thrissur,Chalakkudy,23.1,35.0,Zone 3,Zone 4
+2026-02-12 03:56:44,Kerala,Thrissur,Chalakkudy,22.2,37.0,Zone 3,Zone 4
+2026-02-12 04:11:33,Kerala,Thrissur,Chalakkudy,22.2,37.0,Zone 3,Zone 4
+2026-02-12 04:59:03,Kerala,Thrissur,Chalakkudy,21.8,37.0,Zone 3,Zone 4
+2026-02-12 05:12:26,Kerala,Thrissur,Chalakkudy,21.8,37.0,Zone 3,Zone 4
+2026-02-12 07:25:06,Kerala,Thrissur,Chalakkudy,20.5,56.0,Zone 3,Zone 4
+2026-02-12 08:46:33,Kerala,Thrissur,Chalakkudy,23.4,,,
+2026-02-12 13:19:55,Kerala,Thrissur,Chalakkudy,30.9,,,
+2026-02-12 13:28:12,Kerala,Thrissur,Chalakkudy,30.9,,,
+2026-02-12 16:12:04,Kerala,Thrissur,Chalakkudy,33.9,,,
+2026-02-12 16:29:28,Kerala,Thrissur,Chalakkudy,33.9,,,
+2026-02-12 17:07:31,Kerala,Thrissur,Chalakkudy,33.3,,,
+2026-02-12 17:20:13,Kerala,Thrissur,Chalakkudy,33.3,,,
+2026-02-12 19:11:01,Kerala,Thrissur,Chalakkudy,28.6,13.0,Zone 4,Zone 4
+2026-02-12 19:44:25,Kerala,Thrissur,Chalakkudy,27.2,21.0,Zone 4,Zone 4
+2026-02-12 20:29:42,Kerala,Thrissur,Chalakkudy,27.2,21.0,Zone 4,Zone 4
+2026-02-12 23:25:45,Kerala,Thrissur,Chalakkudy,24.8,38.0,Zone 3,Zone 4
+2026-02-13 01:23:58,Kerala,Thrissur,Chalakkudy,24.9,38.0,Zone 3,Zone 4
+2026-02-13 03:00:20,Kerala,Thrissur,Chalakkudy,23.7,46.0,Zone 3,Zone 4
+2026-02-13 03:15:08,Kerala,Thrissur,Chalakkudy,23.7,46.0,Zone 3,Zone 4
+2026-02-13 03:59:25,Kerala,Thrissur,Chalakkudy,23.0,56.0,Zone 3,Zone 4
+2026-02-13 04:15:39,Kerala,Thrissur,Chalakkudy,23.0,56.0,Zone 3,Zone 4
+2026-02-13 04:55:51,Kerala,Thrissur,Chalakkudy,22.8,60.0,Zone 3,Zone 4
+2026-02-13 05:09:49,Kerala,Thrissur,Chalakkudy,22.8,60.0,Zone 3,Zone 4
+2026-02-13 07:27:30,Kerala,Thrissur,Chalakkudy,22.2,55.0,Zone 3,Zone 4
+2026-02-13 08:46:52,Kerala,Thrissur,Chalakkudy,24.3,,,
+2026-02-13 10:41:13,Kerala,Thrissur,Chalakkudy,29.9,11.0,Zone 4,Zone 4
+2026-02-13 12:08:04,Kerala,Thrissur,Chalakkudy,32.6,,,
+2026-02-13 13:26:18,Kerala,Thrissur,Chalakkudy,34.2,,,
+2026-02-13 16:59:32,Kerala,Thrissur,Chalakkudy,33.8,,,
+2026-02-13 17:09:50,Kerala,Thrissur,Chalakkudy,33.8,,,
+2026-02-13 18:52:10,Kerala,Thrissur,Chalakkudy,29.6,19.0,Zone 4,Zone 4
+2026-02-13 19:31:04,Kerala,Thrissur,Chalakkudy,29.6,19.0,Zone 4,Zone 4
+2026-02-13 20:23:26,Kerala,Thrissur,Chalakkudy,28.4,26.0,Zone 4,Zone 4
+2026-02-14 01:10:59,Kerala,Thrissur,Chalakkudy,25.7,55.0,Zone 4,Zone 4
+2026-02-14 01:33:14,Kerala,Thrissur,Chalakkudy,25.7,55.0,Zone 4,Zone 4
+2026-02-14 03:02:00,Kerala,Thrissur,Chalakkudy,25.2,59.0,Zone 4,Zone 4
+2026-02-14 03:18:22,Kerala,Thrissur,Chalakkudy,25.2,59.0,Zone 4,Zone 4
+2026-02-14 03:59:43,Kerala,Thrissur,Chalakkudy,24.7,62.0,Zone 3,Zone 4
+2026-02-14 04:14:50,Kerala,Thrissur,Chalakkudy,24.7,62.0,Zone 3,Zone 4
+2026-02-14 04:58:18,Kerala,Thrissur,Chalakkudy,24.3,63.0,Zone 3,Zone 4
+2026-02-14 05:10:05,Kerala,Thrissur,Chalakkudy,24.3,63.0,Zone 3,Zone 4
+2026-02-14 07:17:30,Kerala,Thrissur,Chalakkudy,23.7,64.0,Zone 3,Zone 4
+2026-02-14 12:10:15,Kerala,Thrissur,Chalakkudy,31.9,,,
+2026-02-14 13:11:11,Kerala,Thrissur,Chalakkudy,34.0,,,
+2026-02-14 13:58:03,Kerala,Thrissur,Chalakkudy,34.0,,,
+2026-02-14 18:10:26,Kerala,Thrissur,Chalakkudy,30.1,22.0,Zone 4,Zone 4
+2026-02-14 18:39:32,Kerala,Thrissur,Chalakkudy,30.1,22.0,Zone 4,Zone 4
+2026-02-14 19:53:51,Kerala,Thrissur,Chalakkudy,28.1,30.0,Zone 4,Zone 4
+2026-02-14 20:08:45,Kerala,Thrissur,Chalakkudy,28.1,30.0,Zone 4,Zone 4
+2026-02-14 22:13:14,Kerala,Thrissur,Chalakkudy,27.4,52.0,Zone 4,Zone 4
+2026-02-14 22:53:23,Kerala,Thrissur,Chalakkudy,26.9,61.0,Zone 4,Zone 5
+2026-02-14 23:05:21,Kerala,Thrissur,Chalakkudy,26.9,61.0,Zone 4,Zone 5
+2026-02-14 23:24:46,Kerala,Thrissur,Chalakkudy,26.9,61.0,Zone 4,Zone 5
+2026-02-15 01:21:17,Kerala,Thrissur,Chalakkudy,25.7,59.0,Zone 4,Zone 4
+2026-02-15 01:52:09,Kerala,Thrissur,Chalakkudy,25.7,,,
+2026-02-15 02:51:15,Kerala,Thrissur,Chalakkudy,25.0,68.0,Zone 4,Zone 5
+2026-02-15 03:04:44,Kerala,Thrissur,Chalakkudy,25.0,68.0,Zone 4,Zone 5
+2026-02-15 03:23:39,Kerala,Thrissur,Chalakkudy,25.0,68.0,Zone 4,Zone 5
+2026-02-15 03:50:04,Kerala,Thrissur,Chalakkudy,24.7,70.0,Zone 4,Zone 5
+2026-02-15 04:06:17,Kerala,Thrissur,Chalakkudy,24.7,70.0,Zone 4,Zone 5
+2026-02-15 04:50:58,Kerala,Thrissur,Chalakkudy,24.2,74.0,Zone 3,Zone 5
+2026-02-15 05:04:43,Kerala,Thrissur,Chalakkudy,24.2,74.0,Zone 3,Zone 5
+2026-02-15 05:24:07,Kerala,Thrissur,Chalakkudy,24.2,74.0,Zone 3,Zone 5
+2026-02-15 07:26:59,Kerala,Thrissur,Chalakkudy,23.3,72.0,Zone 3,Zone 4
+2026-02-15 08:47:53,Kerala,Thrissur,Chalakkudy,25.2,,,
+2026-02-15 10:40:38,Kerala,Thrissur,Chalakkudy,30.8,,,
+2026-02-15 11:24:28,Kerala,Thrissur,Chalakkudy,32.2,,,
+2026-02-15 11:59:25,Kerala,Thrissur,Chalakkudy,32.2,,,
+2026-02-15 12:17:18,Kerala,Thrissur,Chalakkudy,33.4,,,
+2026-02-15 12:54:20,Kerala,Thrissur,Chalakkudy,33.4,,,
+2026-02-15 14:59:11,Kerala,Thrissur,Chalakkudy,35.6,,,
+2026-02-15 15:12:06,Kerala,Thrissur,Chalakkudy,35.6,,,
+2026-02-15 15:52:42,Kerala,Thrissur,Chalakkudy,35.9,,,
+2026-02-15 16:09:23,Kerala,Thrissur,Chalakkudy,35.9,,,
+2026-02-15 16:50:17,Kerala,Thrissur,Chalakkudy,35.2,,,
+2026-02-15 17:02:25,Kerala,Thrissur,Chalakkudy,35.2,,,
+2026-02-15 17:20:46,Kerala,Thrissur,Chalakkudy,35.2,,,
+2026-02-15 18:12:24,Kerala,Thrissur,Chalakkudy,31.1,10.0,Zone 4,Zone 4
+2026-02-15 18:41:31,Kerala,Thrissur,Chalakkudy,29.8,14.0,Zone 4,Zone 4
+2026-02-15 19:12:54,Kerala,Thrissur,Chalakkudy,29.8,14.0,Zone 4,Zone 4
+2026-02-15 19:33:11,Kerala,Thrissur,Chalakkudy,,14.0,,
+2026-02-15 20:52:01,Kerala,Thrissur,Chalakkudy,27.7,44.0,Zone 4,Zone 4
+2026-02-15 21:05:29,Kerala,Thrissur,Chalakkudy,27.7,44.0,Zone 4,Zone 4
+2026-02-15 21:24:35,Kerala,Thrissur,Chalakkudy,27.7,44.0,Zone 4,Zone 4
+2026-02-16 00:21:26,Kerala,Thrissur,Chalakkudy,26.4,55.0,Zone 4,Zone 4
+2026-02-16 00:52:49,Kerala,Thrissur,Chalakkudy,26.4,,,
+2026-02-16 01:22:18,Kerala,Thrissur,Chalakkudy,25.9,54.0,Zone 4,Zone 4
+2026-02-16 01:52:27,Kerala,Thrissur,Chalakkudy,25.9,,,
+2026-02-16 02:51:35,Kerala,Thrissur,Chalakkudy,25.5,56.0,Zone 4,Zone 4
+2026-02-16 03:04:55,Kerala,Thrissur,Chalakkudy,25.5,56.0,Zone 4,Zone 4
+2026-02-16 03:24:20,Kerala,Thrissur,Chalakkudy,25.5,56.0,Zone 4,Zone 4
+2026-02-16 03:50:44,Kerala,Thrissur,Chalakkudy,25.3,57.0,Zone 4,Zone 4
+2026-02-16 04:06:53,Kerala,Thrissur,Chalakkudy,25.3,57.0,Zone 4,Zone 4
+2026-02-16 08:26:33,Kerala,Thrissur,Chalakkudy,26.2,19.0,Zone 3,Zone 4
+2026-02-16 09:53:55,Kerala,Thrissur,Chalakkudy,28.7,,,
+2026-02-16 12:13:47,Kerala,Thrissur,Chalakkudy,32.4,,,
+2026-02-16 13:22:10,Kerala,Thrissur,Chalakkudy,33.6,,,
+2026-02-16 13:29:31,Kerala,Thrissur,Chalakkudy,33.6,,,
+2026-02-16 14:13:04,Kerala,Thrissur,Chalakkudy,34.7,,,
+2026-02-16 18:26:18,Kerala,Thrissur,Chalakkudy,30.9,13.0,Zone 4,Zone 4
+2026-02-16 20:42:15,Kerala,Thrissur,Chalakkudy,27.2,43.0,Zone 4,Zone 4
+2026-02-16 21:08:17,Kerala,Thrissur,Chalakkudy,27.2,43.0,Zone 4,Zone 4
+2026-02-16 21:39:29,Kerala,Thrissur,Chalakkudy,,43.0,,
+2026-02-16 23:35:30,Kerala,Thrissur,Chalakkudy,26.4,48.0,Zone 4,Zone 4
+2026-02-17 00:08:36,Kerala,Thrissur,Chalakkudy,26.4,,,
+2026-02-17 01:09:45,Kerala,Thrissur,Chalakkudy,26.0,51.0,Zone 4,Zone 4
+2026-02-17 01:57:13,Kerala,Thrissur,Chalakkudy,26.0,,,
+2026-02-17 02:56:19,Kerala,Thrissur,Chalakkudy,25.3,56.0,Zone 4,Zone 4
+2026-02-17 03:09:05,Kerala,Thrissur,Chalakkudy,25.3,56.0,Zone 4,Zone 4
+2026-02-17 03:54:54,Kerala,Thrissur,Chalakkudy,24.6,60.0,Zone 3,Zone 4
+2026-02-17 04:10:59,Kerala,Thrissur,Chalakkudy,24.6,60.0,Zone 3,Zone 4
+2026-02-17 04:56:30,Kerala,Thrissur,Chalakkudy,24.3,57.0,Zone 3,Zone 4
+2026-02-17 05:09:39,Kerala,Thrissur,Chalakkudy,24.3,57.0,Zone 3,Zone 4
+2026-02-17 07:21:23,Kerala,Thrissur,Chalakkudy,23.3,49.0,Zone 3,Zone 4
+2026-02-17 10:31:34,Kerala,Thrissur,Chalakkudy,29.6,,,
+2026-02-17 11:26:17,Kerala,Thrissur,Chalakkudy,31.4,,,
+2026-02-17 11:34:32,Kerala,Thrissur,Chalakkudy,31.4,,,
+2026-02-17 12:26:31,Kerala,Thrissur,Chalakkudy,32.7,,,
+2026-02-17 12:44:04,Kerala,Thrissur,Chalakkudy,32.7,,,
+2026-02-17 15:58:33,Kerala,Thrissur,Chalakkudy,34.4,,,
+2026-02-17 16:12:12,Kerala,Thrissur,Chalakkudy,34.4,,,
+2026-02-17 20:28:42,Kerala,Thrissur,Chalakkudy,27.4,27.0,Zone 4,Zone 4
+2026-02-17 21:20:08,Kerala,Thrissur,Chalakkudy,26.7,32.0,Zone 4,Zone 4
+2026-02-17 21:32:44,Kerala,Thrissur,Chalakkudy,26.7,32.0,Zone 4,Zone 4
+2026-02-18 00:01:38,Kerala,Thrissur,Chalakkudy,25.7,,,
+2026-02-18 01:15:03,Kerala,Thrissur,Chalakkudy,25.3,43.0,Zone 3,Zone 4
+2026-02-18 01:33:01,Kerala,Thrissur,Chalakkudy,25.3,43.0,Zone 3,Zone 4
+2026-02-18 03:02:40,Kerala,Thrissur,Chalakkudy,25.3,41.0,Zone 3,Zone 4
+2026-02-18 03:15:08,Kerala,Thrissur,Chalakkudy,25.3,41.0,Zone 3,Zone 4
+2026-02-18 03:57:42,Kerala,Thrissur,Chalakkudy,25.4,40.0,Zone 3,Zone 4
+2026-02-18 04:14:56,Kerala,Thrissur,Chalakkudy,25.4,40.0,Zone 3,Zone 4
+2026-02-18 04:56:05,Kerala,Thrissur,Chalakkudy,25.4,35.0,Zone 3,Zone 4
+2026-02-18 05:09:44,Kerala,Thrissur,Chalakkudy,25.4,35.0,Zone 3,Zone 4
+2026-02-18 08:25:53,Kerala,Thrissur,Chalakkudy,26.7,26.0,Zone 4,Zone 4
+2026-02-18 11:28:47,Kerala,Thrissur,Chalakkudy,31.9,6.0,Zone 4,Zone 4
+2026-02-18 11:40:47,Kerala,Thrissur,Chalakkudy,31.9,6.0,Zone 4,Zone 4
+2026-02-18 13:38:48,Kerala,Thrissur,Chalakkudy,33.7,,,
+2026-02-18 15:56:27,Kerala,Thrissur,Chalakkudy,33.7,,,
+2026-02-18 16:11:19,Kerala,Thrissur,Chalakkudy,33.7,,,
+2026-02-18 18:27:29,Kerala,Thrissur,Chalakkudy,30.1,20.0,Zone 4,Zone 4
+2026-02-18 19:08:44,Kerala,Thrissur,Chalakkudy,29.1,30.0,Zone 4,Zone 4
+2026-02-18 19:37:52,Kerala,Thrissur,Chalakkudy,28.1,41.0,Zone 4,Zone 4
+2026-02-18 20:27:20,Kerala,Thrissur,Chalakkudy,28.1,41.0,Zone 4,Zone 4
+2026-02-18 22:29:58,Kerala,Thrissur,Chalakkudy,27.2,48.0,Zone 4,Zone 4
+2026-02-18 22:45:58,Kerala,Thrissur,Chalakkudy,27.0,49.0,Zone 4,Zone 4
+2026-02-18 23:25:29,Kerala,Thrissur,Chalakkudy,27.0,49.0,Zone 4,Zone 4
+2026-02-18 23:39:38,Kerala,Thrissur,Chalakkudy,26.4,54.0,Zone 4,Zone 4
+2026-02-19 00:20:12,Kerala,Thrissur,Chalakkudy,26.4,54.0,Zone 4,Zone 4
+2026-02-19 01:15:21,Kerala,Thrissur,Chalakkudy,25.5,63.0,Zone 4,Zone 4
+2026-02-19 01:36:35,Kerala,Thrissur,Chalakkudy,25.5,63.0,Zone 4,Zone 4
+2026-02-19 02:38:35,Kerala,Thrissur,Chalakkudy,25.4,64.0,Zone 4,Zone 5
+2026-02-19 03:30:59,Kerala,Thrissur,Chalakkudy,25.1,65.0,Zone 4,Zone 4
+2026-02-19 03:59:39,Kerala,Thrissur,Chalakkudy,25.1,,,
+2026-02-19 08:24:58,Kerala,Thrissur,Chalakkudy,23.6,52.0,Zone 3,Zone 4
+2026-02-19 10:32:17,Kerala,Thrissur,Chalakkudy,30.4,9.0,Zone 4,Zone 4
+2026-02-19 11:27:17,Kerala,Thrissur,Chalakkudy,32.1,,,
+2026-02-19 11:39:20,Kerala,Thrissur,Chalakkudy,32.1,,,
+2026-02-19 13:04:44,Kerala,Thrissur,Chalakkudy,34.0,,,
+2026-02-19 13:25:12,Kerala,Thrissur,Chalakkudy,34.0,,,
+2026-02-19 16:09:53,Kerala,Thrissur,Chalakkudy,35.3,,,
+2026-02-19 16:54:52,Kerala,Thrissur,Chalakkudy,34.0,,,
+2026-02-19 17:06:40,Kerala,Thrissur,Chalakkudy,34.0,,,
+2026-02-19 18:28:18,Kerala,Thrissur,Chalakkudy,30.8,11.0,Zone 4,Zone 4
+2026-02-19 19:10:35,Kerala,Thrissur,Chalakkudy,29.3,24.0,Zone 4,Zone 4
+2026-02-19 19:40:28,Kerala,Thrissur,Chalakkudy,29.3,24.0,Zone 4,Zone 4
+2026-02-19 20:29:40,Kerala,Thrissur,Chalakkudy,28.4,32.0,Zone 4,Zone 4
+2026-02-19 22:18:10,Kerala,Thrissur,Chalakkudy,27.9,40.0,Zone 4,Zone 4
+2026-02-19 22:36:16,Kerala,Thrissur,Chalakkudy,,40.0,,
+2026-02-20 00:56:23,Kerala,Thrissur,Chalakkudy,26.3,48.0,Zone 4,Zone 4
+2026-02-20 01:07:48,Kerala,Thrissur,Chalakkudy,26.2,48.0,Zone 4,Zone 4
+2026-02-20 01:31:40,Kerala,Thrissur,Chalakkudy,26.1,49.0,Zone 4,Zone 4
+2026-02-20 01:59:11,Kerala,Thrissur,Chalakkudy,25.7,52.0,Zone 4,Zone 4
+2026-02-20 02:15:35,Kerala,Thrissur,Chalakkudy,25.6,54.0,Zone 4,Zone 4
+2026-02-20 02:59:28,Kerala,Thrissur,Chalakkudy,25.4,59.0,Zone 4,Zone 4
+2026-02-20 03:13:31,Kerala,Thrissur,Chalakkudy,25.3,59.0,Zone 4,Zone 4
+2026-02-20 03:58:37,Kerala,Thrissur,Chalakkudy,25.0,56.0,Zone 3,Zone 4
+2026-02-20 04:13:54,Kerala,Thrissur,Chalakkudy,24.8,58.0,Zone 3,Zone 4
+2026-02-20 04:57:05,Kerala,Thrissur,Chalakkudy,24.7,57.0,Zone 3,Zone 4
+2026-02-20 05:10:34,Kerala,Thrissur,Chalakkudy,24.6,57.0,Zone 3,Zone 4
+2026-02-20 07:19:55,Kerala,Thrissur,Chalakkudy,23.9,57.0,Zone 3,Zone 4
+2026-02-20 08:20:03,Kerala,Thrissur,Chalakkudy,25.1,44.0,Zone 3,Zone 4
+2026-02-20 09:43:02,Kerala,Thrissur,Chalakkudy,29.9,7.0,Zone 4,Zone 4
+2026-02-20 10:25:36,Kerala,Thrissur,Chalakkudy,31.5,,,
+2026-02-20 11:21:59,Kerala,Thrissur,Chalakkudy,33.2,,,
+2026-02-20 11:33:01,Kerala,Thrissur,Chalakkudy,33.6,,,
+2026-02-20 12:22:38,Kerala,Thrissur,Chalakkudy,34.5,,,
+2026-02-20 12:40:44,Kerala,Thrissur,Chalakkudy,34.5,,,
+2026-02-20 13:15:48,Kerala,Thrissur,Chalakkudy,35.4,,,
+2026-02-20 13:35:41,Kerala,Thrissur,Chalakkudy,35.4,,,
+2026-02-20 14:07:20,Kerala,Thrissur,Chalakkudy,36.1,,,
+2026-02-20 14:27:28,Kerala,Thrissur,Chalakkudy,34.8,,,
+2026-02-20 15:07:42,Kerala,Thrissur,Chalakkudy,34.8,,,
+2026-02-20 15:24:16,Kerala,Thrissur,Chalakkudy,34.8,,,
+2026-02-20 16:04:33,Kerala,Thrissur,Chalakkudy,34.5,,,
+2026-02-20 16:22:02,Kerala,Thrissur,Chalakkudy,34.5,,,
+2026-02-20 17:00:05,Kerala,Thrissur,Chalakkudy,33.9,,,
+2026-02-20 17:10:45,Kerala,Thrissur,Chalakkudy,33.9,,,
+2026-02-20 18:22:21,Kerala,Thrissur,Chalakkudy,30.9,18.0,Zone 4,Zone 4
+2026-02-20 18:50:20,Kerala,Thrissur,Chalakkudy,30.3,25.0,Zone 4,Zone 4
+2026-02-20 19:29:25,Kerala,Thrissur,Chalakkudy,29.1,37.0,Zone 4,Zone 4
+2026-02-20 19:54:18,Kerala,Thrissur,Chalakkudy,28.9,38.0,Zone 4,Zone 4
+2026-02-20 20:15:07,Kerala,Thrissur,Chalakkudy,28.7,42.0,Zone 4,Zone 4
+2026-02-20 20:41:27,Kerala,Thrissur,Chalakkudy,28.8,44.0,Zone 4,Zone 4
+2026-02-20 21:05:30,Kerala,Thrissur,Chalakkudy,28.6,45.0,Zone 4,Zone 4
+2026-02-20 21:36:06,Kerala,Thrissur,Chalakkudy,28.5,45.0,Zone 4,Zone 4
+2026-02-20 22:04:24,Kerala,Thrissur,Chalakkudy,28.5,46.0,Zone 4,Zone 4
+2026-02-20 22:26:56,Kerala,Thrissur,Chalakkudy,28.4,47.0,Zone 4,Zone 4
+2026-02-20 23:05:19,Kerala,Thrissur,Chalakkudy,28.2,49.0,Zone 4,Zone 4
+2026-02-20 23:19:34,Kerala,Thrissur,Chalakkudy,28.2,49.0,Zone 4,Zone 4
+2026-02-21 00:32:00,Kerala,Thrissur,Chalakkudy,28.1,50.0,Zone 4,Zone 4
+2026-02-21 01:05:31,Kerala,Thrissur,Chalakkudy,28.1,51.0,Zone 4,Zone 5
+2026-02-21 01:11:48,Kerala,Thrissur,Chalakkudy,28.0,51.0,Zone 4,Zone 5
+2026-02-21 01:57:58,Kerala,Thrissur,Chalakkudy,27.8,53.0,Zone 4,Zone 5
+2026-02-21 02:14:48,Kerala,Thrissur,Chalakkudy,27.6,55.0,Zone 4,Zone 5
+2026-02-21 02:51:34,Kerala,Thrissur,Chalakkudy,27.3,56.0,Zone 4,Zone 5
+2026-02-21 03:05:44,Kerala,Thrissur,Chalakkudy,27.3,57.0,Zone 4,Zone 5
+2026-02-21 03:25:17,Kerala,Thrissur,Chalakkudy,27.3,57.0,Zone 4,Zone 5
+2026-02-21 03:52:23,Kerala,Thrissur,Chalakkudy,27.2,56.0,Zone 4,Zone 5
+2026-02-21 04:09:16,Kerala,Thrissur,Chalakkudy,27.2,49.0,Zone 4,Zone 4
+2026-02-21 04:56:05,Kerala,Thrissur,Chalakkudy,26.6,57.0,Zone 4,Zone 4
+2026-02-21 05:08:12,Kerala,Thrissur,Chalakkudy,26.3,59.0,Zone 4,Zone 5
+2026-02-21 07:15:02,Kerala,Thrissur,Chalakkudy,25.6,57.0,Zone 4,Zone 4
+2026-02-21 08:14:09,Kerala,Thrissur,Chalakkudy,26.3,54.0,Zone 4,Zone 4
+2026-02-21 09:34:56,Kerala,Thrissur,Chalakkudy,29.4,24.0,Zone 4,Zone 4
+2026-02-21 10:14:46,Kerala,Thrissur,Chalakkudy,31.2,11.0,Zone 4,Zone 4
+2026-02-21 11:09:40,Kerala,Thrissur,Chalakkudy,33.1,,,
+2026-02-21 11:22:14,Kerala,Thrissur,Chalakkudy,33.2,,,
+2026-02-21 12:07:44,Kerala,Thrissur,Chalakkudy,33.6,,,
+2026-02-21 12:27:08,Kerala,Thrissur,Chalakkudy,33.5,,,
+2026-02-21 13:00:39,Kerala,Thrissur,Chalakkudy,33.8,,,
+2026-02-21 13:10:21,Kerala,Thrissur,Chalakkudy,35.5,,,
+2026-02-21 13:56:37,Kerala,Thrissur,Chalakkudy,35.1,,,
+2026-02-21 14:13:34,Kerala,Thrissur,Chalakkudy,34.5,,,
+2026-02-21 14:57:08,Kerala,Thrissur,Chalakkudy,34.5,,,
+2026-02-21 15:10:17,Kerala,Thrissur,Chalakkudy,34.1,6.0,Zone 4,Zone 4
+2026-02-21 15:52:31,Kerala,Thrissur,Chalakkudy,32.7,11.0,Zone 4,Zone 4
+2026-02-21 16:07:50,Kerala,Thrissur,Chalakkudy,32.6,11.0,Zone 4,Zone 4
+2026-02-21 16:50:05,Kerala,Thrissur,Chalakkudy,31.9,15.0,Zone 4,Zone 4
+2026-02-21 17:01:59,Kerala,Thrissur,Chalakkudy,31.8,16.0,Zone 4,Zone 4
+2026-02-21 17:20:04,Kerala,Thrissur,Chalakkudy,31.4,19.0,Zone 4,Zone 4
+2026-02-21 18:09:40,Kerala,Thrissur,Chalakkudy,29.7,30.0,Zone 4,Zone 4
+2026-02-21 18:38:32,Kerala,Thrissur,Chalakkudy,29.1,35.0,Zone 4,Zone 4
+2026-02-21 19:10:29,Kerala,Thrissur,Chalakkudy,28.8,40.0,Zone 4,Zone 4
+2026-02-21 19:31:31,Kerala,Thrissur,Chalakkudy,28.7,42.0,Zone 4,Zone 4
+2026-02-21 19:53:28,Kerala,Thrissur,Chalakkudy,28.4,45.0,Zone 4,Zone 4
+2026-02-21 20:07:20,Kerala,Thrissur,Chalakkudy,28.4,46.0,Zone 4,Zone 4
+2026-02-21 20:51:54,Kerala,Thrissur,Chalakkudy,28.4,48.0,Zone 4,Zone 4
+2026-02-21 21:06:02,Kerala,Thrissur,Chalakkudy,28.3,50.0,Zone 4,Zone 5
+2026-02-21 21:54:36,Kerala,Thrissur,Chalakkudy,28.4,50.0,Zone 4,Zone 5
+2026-02-21 22:12:18,Kerala,Thrissur,Chalakkudy,24.4,89.0,Zone 4,Zone 5
+2026-02-21 22:52:23,Kerala,Thrissur,Chalakkudy,22.6,100.0,Zone 3,Zone 5
+2026-02-21 23:05:50,Kerala,Thrissur,Chalakkudy,23.0,100.0,Zone 3,Zone 5
+2026-02-21 23:25:30,Kerala,Thrissur,Chalakkudy,22.6,99.0,Zone 3,Zone 5
+2026-02-22 00:00:11,Kerala,Thrissur,Chalakkudy,22.8,99.0,Zone 3,Zone 5
+2026-02-22 00:20:57,Kerala,Thrissur,Chalakkudy,23.1,99.0,Zone 3,Zone 5
+2026-02-22 00:51:46,Kerala,Thrissur,Chalakkudy,23.1,,,
+2026-02-22 05:23:35,Kerala,Thrissur,Chalakkudy,23.3,99.0,Zone 3,Zone 5
+2026-02-22 07:22:41,Kerala,Thrissur,Chalakkudy,23.6,99.0,Zone 4,Zone 5
+2026-02-22 09:44:50,Kerala,Thrissur,Chalakkudy,24.7,,,
+2026-02-22 10:28:06,Kerala,Thrissur,Chalakkudy,29.1,37.0,Zone 4,Zone 4
+2026-02-22 11:30:25,Kerala,Thrissur,Chalakkudy,31.4,23.0,Zone 4,Zone 4
+2026-02-22 12:12:45,Kerala,Thrissur,Chalakkudy,31.4,,,
+2026-02-22 13:58:35,Kerala,Thrissur,Chalakkudy,32.7,19.0,Zone 4,Zone 4
+2026-02-22 14:15:53,Kerala,Thrissur,Chalakkudy,32.7,19.0,Zone 4,Zone 4
+2026-02-22 14:57:58,Kerala,Thrissur,Chalakkudy,33.2,17.0,Zone 4,Zone 4
+2026-02-22 15:11:24,Kerala,Thrissur,Chalakkudy,33.2,17.0,Zone 4,Zone 4
+2026-02-22 18:40:37,Kerala,Thrissur,Chalakkudy,28.8,38.0,Zone 4,Zone 4
+2026-02-22 19:11:45,Kerala,Thrissur,Chalakkudy,28.8,38.0,Zone 4,Zone 4
+2026-02-22 19:31:44,Kerala,Thrissur,Chalakkudy,,38.0,,
+2026-02-22 21:06:19,Kerala,Thrissur,Chalakkudy,27.7,52.0,Zone 4,Zone 4
+2026-02-23 00:00:52,Kerala,Thrissur,Chalakkudy,26.9,68.0,Zone 4,Zone 5
+2026-02-23 00:21:11,Kerala,Thrissur,Chalakkudy,26.9,68.0,Zone 4,Zone 5
+2026-02-23 01:22:01,Kerala,Thrissur,Chalakkudy,26.4,76.0,Zone 4,Zone 5
+2026-02-23 01:52:55,Kerala,Thrissur,Chalakkudy,26.4,,,
+2026-02-23 04:07:26,Kerala,Thrissur,Chalakkudy,25.7,86.0,Zone 4,Zone 5
+2026-02-23 08:26:59,Kerala,Thrissur,Chalakkudy,25.8,100.0,Zone 4,Zone 5
+2026-02-23 09:52:46,Kerala,Thrissur,Chalakkudy,27.6,,,
+2026-02-23 10:38:10,Kerala,Thrissur,Chalakkudy,29.4,41.0,Zone 4,Zone 4
+2026-02-23 12:14:22,Kerala,Thrissur,Chalakkudy,32.3,19.0,Zone 4,Zone 4
+2026-02-23 14:14:55,Kerala,Thrissur,Chalakkudy,33.1,13.0,Zone 4,Zone 4
+2026-02-23 14:32:41,Kerala,Thrissur,Chalakkudy,,13.0,,
+2026-02-23 15:22:33,Kerala,Thrissur,Chalakkudy,33.5,16.0,Zone 4,Zone 4
+2026-02-23 15:37:21,Kerala,Thrissur,Chalakkudy,,16.0,,
+2026-02-23 16:16:54,Kerala,Thrissur,Chalakkudy,32.6,16.0,Zone 4,Zone 4
+2026-02-23 16:54:29,Kerala,Thrissur,Chalakkudy,32.6,,,
+2026-02-24 00:07:56,Kerala,Thrissur,Chalakkudy,25.4,55.0,Zone 4,Zone 4
+2026-02-24 00:42:35,Kerala,Thrissur,Chalakkudy,25.4,,,
+2026-02-24 01:31:47,Kerala,Thrissur,Chalakkudy,25.1,61.0,Zone 4,Zone 4
+2026-02-24 03:11:52,Kerala,Thrissur,Chalakkudy,25.0,69.0,Zone 4,Zone 5
+2026-02-24 03:27:12,Kerala,Thrissur,Chalakkudy,25.0,69.0,Zone 4,Zone 5
+2026-02-24 05:02:56,Kerala,Thrissur,Chalakkudy,24.8,71.0,Zone 4,Zone 5
+2026-02-24 05:11:56,Kerala,Thrissur,Chalakkudy,24.8,71.0,Zone 4,Zone 5
+2026-02-24 09:46:33,Kerala,Thrissur,Chalakkudy,28.0,,,
+2026-02-24 15:02:34,Kerala,Thrissur,Chalakkudy,33.4,,,
+2026-02-24 17:35:15,Kerala,Thrissur,Chalakkudy,32.2,18.0,Zone 4,Zone 4
+2026-02-24 18:28:38,Kerala,Thrissur,Chalakkudy,30.3,26.0,Zone 4,Zone 4
+2026-02-24 19:12:22,Kerala,Thrissur,Chalakkudy,30.3,,,
+2026-02-24 19:43:15,Kerala,Thrissur,Chalakkudy,29.3,,,
+2026-02-24 23:07:41,Kerala,Thrissur,Chalakkudy,24.3,47.0,Zone 3,Zone 4
+2026-02-25 01:19:35,Kerala,Thrissur,Chalakkudy,25.2,48.0,Zone 3,Zone 4
+2026-02-25 01:31:26,Kerala,Thrissur,Chalakkudy,25.2,48.0,Zone 3,Zone 4
+2026-02-25 03:01:43,Kerala,Thrissur,Chalakkudy,24.5,54.0,Zone 3,Zone 4
+2026-02-25 03:17:44,Kerala,Thrissur,Chalakkudy,24.5,54.0,Zone 3,Zone 4
+2026-02-25 04:58:57,Kerala,Thrissur,Chalakkudy,24.5,54.0,Zone 3,Zone 4
+2026-02-25 05:11:56,Kerala,Thrissur,Chalakkudy,24.5,54.0,Zone 3,Zone 4
+2026-02-25 09:49:03,Kerala,Thrissur,Chalakkudy,25.2,,,
+2026-02-25 11:29:19,Kerala,Thrissur,Chalakkudy,30.2,25.0,Zone 4,Zone 4
+2026-02-25 11:41:43,Kerala,Thrissur,Chalakkudy,31.1,21.0,Zone 4,Zone 4
+2026-02-25 12:38:57,Kerala,Thrissur,Chalakkudy,31.6,19.0,Zone 4,Zone 4
+2026-02-25 13:06:40,Kerala,Thrissur,Chalakkudy,31.6,19.0,Zone 4,Zone 4
+2026-02-25 16:36:47,Kerala,Thrissur,Chalakkudy,,11.0,,
+2026-02-25 17:08:55,Kerala,Thrissur,Chalakkudy,32.5,11.0,Zone 4,Zone 4
+2026-02-25 17:21:33,Kerala,Thrissur,Chalakkudy,32.5,11.0,Zone 4,Zone 4
+2026-02-25 18:27:47,Kerala,Thrissur,Chalakkudy,30.9,17.0,Zone 4,Zone 4
+2026-03-10 02:01:01,Kerala,Thrissur,Chalakkudy,26.5,74.0,Zone 4,Zone 5
+2026-03-10 02:17:29,Kerala,Thrissur,Chalakkudy,26.5,74.0,Zone 4,Zone 5
+2026-03-10 04:55:44,Kerala,Thrissur,Chalakkudy,25.9,87.0,Zone 4,Zone 5
+2026-03-10 05:08:16,Kerala,Thrissur,Chalakkudy,25.9,87.0,Zone 4,Zone 5
+2026-03-10 07:16:01,Kerala,Thrissur,Chalakkudy,24.8,79.0,Zone 4,Zone 5
+2026-03-10 09:37:41,Kerala,Thrissur,Chalakkudy,29.1,,,
+2026-03-10 10:21:11,Kerala,Thrissur,Chalakkudy,29.1,,,
+2026-03-10 12:14:02,Kerala,Thrissur,Chalakkudy,33.5,,,
+2026-03-10 13:09:42,Kerala,Thrissur,Chalakkudy,34.5,,,
+2026-03-10 13:22:04,Kerala,Thrissur,Chalakkudy,34.5,,,
+2026-03-10 20:30:55,Kerala,Thrissur,Chalakkudy,28.3,17.0,Zone 4,Zone 4
+2026-03-10 21:09:12,Kerala,Thrissur,Chalakkudy,28.2,21.0,Zone 4,Zone 4
+2026-03-10 21:36:36,Kerala,Thrissur,Chalakkudy,28.2,21.0,Zone 4,Zone 4
+2026-03-10 22:34:50,Kerala,Thrissur,Chalakkudy,,26.0,,
+2026-03-10 23:14:11,Kerala,Thrissur,Chalakkudy,27.1,31.0,Zone 4,Zone 4
+2026-03-10 23:28:48,Kerala,Thrissur,Chalakkudy,27.1,31.0,Zone 4,Zone 4
+2026-03-11 00:13:33,Kerala,Thrissur,Chalakkudy,27.0,33.0,Zone 4,Zone 4
+2026-03-11 00:33:52,Kerala,Thrissur,Chalakkudy,26.7,34.0,Zone 4,Zone 4
+2026-03-11 01:06:53,Kerala,Thrissur,Chalakkudy,26.4,39.0,Zone 4,Zone 4
+2026-03-11 01:19:22,Kerala,Thrissur,Chalakkudy,26.4,39.0,Zone 4,Zone 4
+2026-03-11 02:00:41,Kerala,Thrissur,Chalakkudy,26.0,42.0,Zone 4,Zone 4
+2026-03-11 02:16:29,Kerala,Thrissur,Chalakkudy,25.9,41.0,Zone 4,Zone 4
+2026-03-11 02:57:20,Kerala,Thrissur,Chalakkudy,25.6,43.0,Zone 4,Zone 4
+2026-03-11 03:08:53,Kerala,Thrissur,Chalakkudy,25.6,43.0,Zone 4,Zone 4
+2026-03-11 03:56:05,Kerala,Thrissur,Chalakkudy,25.4,45.0,Zone 3,Zone 4
+2026-03-11 04:10:37,Kerala,Thrissur,Chalakkudy,25.3,46.0,Zone 3,Zone 4
+2026-03-11 04:55:16,Kerala,Thrissur,Chalakkudy,25.1,45.0,Zone 3,Zone 4
+2026-03-11 05:08:09,Kerala,Thrissur,Chalakkudy,25.1,39.0,Zone 3,Zone 4
+2026-03-11 07:15:53,Kerala,Thrissur,Chalakkudy,24.6,53.0,Zone 3,Zone 4
+2026-03-11 08:16:34,Kerala,Thrissur,Chalakkudy,26.4,32.0,Zone 4,Zone 4
+2026-03-11 09:38:10,Kerala,Thrissur,Chalakkudy,30.4,8.0,Zone 4,Zone 4
+2026-03-11 10:22:26,Kerala,Thrissur,Chalakkudy,32.2,,,
+2026-03-11 11:16:43,Kerala,Thrissur,Chalakkudy,32.9,,,
+2026-03-11 11:29:24,Kerala,Thrissur,Chalakkudy,33.3,,,
+2026-03-11 12:18:10,Kerala,Thrissur,Chalakkudy,33.8,,,
+2026-03-11 13:12:26,Kerala,Thrissur,Chalakkudy,33.6,,,
+2026-03-11 13:34:31,Kerala,Thrissur,Chalakkudy,33.7,,,
+2026-03-11 14:07:23,Kerala,Thrissur,Chalakkudy,34.4,,,
+2026-03-11 14:28:45,Kerala,Thrissur,Chalakkudy,34.1,,,
+2026-03-11 15:09:49,Kerala,Thrissur,Chalakkudy,34.3,,,
+2026-03-11 15:26:59,Kerala,Thrissur,Chalakkudy,34.0,,,
+2026-03-11 16:06:54,Kerala,Thrissur,Chalakkudy,33.6,,,
+2026-03-11 16:25:55,Kerala,Thrissur,Chalakkudy,33.0,,,
+2026-03-11 17:01:22,Kerala,Thrissur,Chalakkudy,32.3,7.0,Zone 4,Zone 4
+2026-03-11 17:12:30,Kerala,Thrissur,Chalakkudy,31.8,8.0,Zone 4,Zone 4
+2026-03-11 18:24:41,Kerala,Thrissur,Chalakkudy,30.4,12.0,Zone 4,Zone 4
+2026-03-11 18:53:44,Kerala,Thrissur,Chalakkudy,29.2,20.0,Zone 4,Zone 4
+2026-03-11 19:35:41,Kerala,Thrissur,Chalakkudy,28.7,24.0,Zone 4,Zone 4
+2026-03-11 20:00:30,Kerala,Thrissur,Chalakkudy,28.3,30.0,Zone 4,Zone 4
+2026-03-11 20:57:17,Kerala,Thrissur,Chalakkudy,27.9,37.0,Zone 4,Zone 4
+2026-03-11 21:14:45,Kerala,Thrissur,Chalakkudy,27.8,38.0,Zone 4,Zone 4
+2026-03-11 22:01:03,Kerala,Thrissur,Chalakkudy,27.8,39.0,Zone 4,Zone 4
+2026-03-11 22:18:01,Kerala,Thrissur,Chalakkudy,27.6,41.0,Zone 4,Zone 4
+2026-03-11 23:00:58,Kerala,Thrissur,Chalakkudy,27.4,43.0,Zone 4,Zone 4
+2026-03-11 23:16:53,Kerala,Thrissur,Chalakkudy,27.2,45.0,Zone 4,Zone 4
+2026-03-12 00:00:45,Kerala,Thrissur,Chalakkudy,27.0,50.0,Zone 4,Zone 4
+2026-03-12 00:21:06,Kerala,Thrissur,Chalakkudy,26.9,51.0,Zone 4,Zone 4
+2026-03-12 00:58:11,Kerala,Thrissur,Chalakkudy,26.9,,,
+2026-03-12 03:13:41,Kerala,Thrissur,Chalakkudy,26.1,61.0,Zone 4,Zone 5
+2026-03-12 03:54:52,Kerala,Thrissur,Chalakkudy,26.1,,,
+2026-03-12 04:53:12,Kerala,Thrissur,Chalakkudy,25.4,64.0,Zone 4,Zone 5
+2026-03-12 05:07:29,Kerala,Thrissur,Chalakkudy,25.4,64.0,Zone 4,Zone 5
+2026-03-12 11:19:15,Kerala,Thrissur,Chalakkudy,32.3,7.0,Zone 4,Zone 4
+2026-03-12 11:31:11,Kerala,Thrissur,Chalakkudy,32.3,7.0,Zone 4,Zone 4
+2026-03-12 13:34:50,Kerala,Thrissur,Chalakkudy,35.0,,,
+2026-03-12 14:09:16,Kerala,Thrissur,Chalakkudy,35.0,,,
+2026-03-12 16:24:56,Kerala,Thrissur,Chalakkudy,33.0,8.0,Zone 4,Zone 4
+2026-03-12 17:00:26,Kerala,Thrissur,Chalakkudy,33.0,,,
+2026-03-12 17:09:45,Kerala,Thrissur,Chalakkudy,32.2,10.0,Zone 4,Zone 4
+2026-03-12 20:00:57,Kerala,Thrissur,Chalakkudy,28.8,25.0,Zone 4,Zone 4
+2026-03-12 21:05:03,Kerala,Thrissur,Chalakkudy,28.2,31.0,Zone 4,Zone 4
+2026-03-12 21:26:50,Kerala,Thrissur,Chalakkudy,28.2,31.0,Zone 4,Zone 4
+2026-03-12 23:19:47,Kerala,Thrissur,Chalakkudy,27.3,46.0,Zone 4,Zone 4
+2026-03-12 23:28:18,Kerala,Thrissur,Chalakkudy,27.3,46.0,Zone 4,Zone 4
+2026-03-13 00:20:55,Kerala,Thrissur,Chalakkudy,27.2,46.0,Zone 4,Zone 4
+2026-03-13 00:37:19,Kerala,Thrissur,Chalakkudy,26.8,47.0,Zone 4,Zone 4
+2026-03-13 01:11:42,Kerala,Thrissur,Chalakkudy,26.6,49.0,Zone 4,Zone 4
+2026-03-13 01:33:07,Kerala,Thrissur,Chalakkudy,26.5,50.0,Zone 4,Zone 4
+2026-03-13 02:01:52,Kerala,Thrissur,Chalakkudy,26.5,,,
+2026-03-13 03:53:03,Kerala,Thrissur,Chalakkudy,25.6,67.0,Zone 4,Zone 5
+2026-03-13 04:08:15,Kerala,Thrissur,Chalakkudy,25.6,67.0,Zone 4,Zone 5
+2026-03-13 04:56:08,Kerala,Thrissur,Chalakkudy,25.4,,,
+2026-03-13 05:09:02,Kerala,Thrissur,Chalakkudy,25.4,,,
+2026-03-13 08:19:15,Kerala,Thrissur,Chalakkudy,26.2,53.0,Zone 4,Zone 4
+2026-03-13 09:40:42,Kerala,Thrissur,Chalakkudy,29.0,33.0,Zone 4,Zone 4
+2026-03-13 12:38:53,Kerala,Thrissur,Chalakkudy,33.4,,,
+2026-03-13 13:13:47,Kerala,Thrissur,Chalakkudy,33.4,,,
+2026-03-13 14:26:49,Kerala,Thrissur,Chalakkudy,33.8,6.0,Zone 4,Zone 4
+2026-03-13 15:07:08,Kerala,Thrissur,Chalakkudy,33.8,,,
+2026-03-13 16:04:16,Kerala,Thrissur,Chalakkudy,32.7,7.0,Zone 4,Zone 4
+2026-03-13 16:22:21,Kerala,Thrissur,Chalakkudy,32.7,7.0,Zone 4,Zone 4
+2026-03-13 19:29:40,Kerala,Thrissur,Chalakkudy,29.8,25.0,Zone 4,Zone 4
+2026-03-13 19:56:27,Kerala,Thrissur,Chalakkudy,29.4,29.0,Zone 4,Zone 4
+2026-03-13 20:19:12,Kerala,Thrissur,Chalakkudy,29.4,29.0,Zone 4,Zone 4
+2026-03-13 20:55:47,Kerala,Thrissur,Chalakkudy,29.1,34.0,Zone 4,Zone 4
+2026-03-13 21:37:05,Kerala,Thrissur,Chalakkudy,28.5,40.0,Zone 4,Zone 4
+2026-03-13 22:07:19,Kerala,Thrissur,Chalakkudy,28.3,42.0,Zone 4,Zone 4
+2026-03-13 22:40:20,Kerala,Thrissur,Chalakkudy,28.3,42.0,Zone 4,Zone 4
+2026-03-13 23:34:00,Kerala,Thrissur,Chalakkudy,27.7,46.0,Zone 4,Zone 4
+2026-03-14 00:07:48,Kerala,Thrissur,Chalakkudy,27.7,,,
+2026-03-14 00:29:57,Kerala,Thrissur,Chalakkudy,27.7,48.0,Zone 4,Zone 4
+2026-03-14 01:00:00,Kerala,Thrissur,Chalakkudy,27.3,53.0,Zone 4,Zone 4
+2026-03-14 01:10:51,Kerala,Thrissur,Chalakkudy,27.2,53.0,Zone 4,Zone 4
+2026-03-14 02:02:17,Kerala,Thrissur,Chalakkudy,27.1,55.0,Zone 4,Zone 4
+2026-03-14 02:20:54,Kerala,Thrissur,Chalakkudy,27.0,56.0,Zone 4,Zone 5
+2026-03-14 03:00:31,Kerala,Thrissur,Chalakkudy,26.6,62.0,Zone 4,Zone 5
+2026-03-14 03:14:38,Kerala,Thrissur,Chalakkudy,26.6,63.0,Zone 4,Zone 5
+2026-03-14 03:56:11,Kerala,Thrissur,Chalakkudy,26.7,62.0,Zone 4,Zone 5
+2026-03-14 04:09:17,Kerala,Thrissur,Chalakkudy,26.8,62.0,Zone 4,Zone 5
+2026-03-14 04:56:04,Kerala,Thrissur,Chalakkudy,26.7,63.0,Zone 4,Zone 5
+2026-03-14 05:09:06,Kerala,Thrissur,Chalakkudy,26.8,62.0,Zone 4,Zone 5
+2026-03-14 07:17:48,Kerala,Thrissur,Chalakkudy,26.2,71.0,Zone 4,Zone 5
+2026-03-14 08:18:01,Kerala,Thrissur,Chalakkudy,26.7,60.0,Zone 4,Zone 5
+2026-03-14 09:38:57,Kerala,Thrissur,Chalakkudy,29.5,31.0,Zone 4,Zone 4
+2026-03-14 10:21:13,Kerala,Thrissur,Chalakkudy,30.9,21.0,Zone 4,Zone 4
+2026-03-14 11:13:36,Kerala,Thrissur,Chalakkudy,31.8,12.0,Zone 4,Zone 4
+2026-03-14 11:26:47,Kerala,Thrissur,Chalakkudy,32.6,9.0,Zone 4,Zone 4
+2026-03-14 12:11:43,Kerala,Thrissur,Chalakkudy,32.9,,,
+2026-03-14 12:33:27,Kerala,Thrissur,Chalakkudy,33.3,6.0,Zone 4,Zone 4
+2026-03-14 13:03:54,Kerala,Thrissur,Chalakkudy,34.9,,,
+2026-03-14 13:14:26,Kerala,Thrissur,Chalakkudy,34.0,,,
+2026-03-14 14:02:04,Kerala,Thrissur,Chalakkudy,32.6,11.0,Zone 4,Zone 4
+2026-03-14 15:00:35,Kerala,Thrissur,Chalakkudy,32.8,8.0,Zone 4,Zone 4
+2026-03-14 15:16:18,Kerala,Thrissur,Chalakkudy,33.2,9.0,Zone 4,Zone 4
+2026-03-14 15:55:53,Kerala,Thrissur,Chalakkudy,32.5,10.0,Zone 4,Zone 4
+2026-03-14 16:11:09,Kerala,Thrissur,Chalakkudy,31.2,16.0,Zone 4,Zone 4
+2026-03-14 16:51:56,Kerala,Thrissur,Chalakkudy,31.4,14.0,Zone 4,Zone 4
+2026-03-14 17:05:00,Kerala,Thrissur,Chalakkudy,31.3,14.0,Zone 4,Zone 4
+2026-03-14 17:23:53,Kerala,Thrissur,Chalakkudy,31.1,15.0,Zone 4,Zone 4
+2026-03-14 18:13:32,Kerala,Thrissur,Chalakkudy,30.1,20.0,Zone 4,Zone 4
+2026-03-14 18:43:16,Kerala,Thrissur,Chalakkudy,29.4,25.0,Zone 4,Zone 4
+2026-03-14 19:13:54,Kerala,Thrissur,Chalakkudy,29.1,28.0,Zone 4,Zone 4
+2026-03-14 19:33:47,Kerala,Thrissur,Chalakkudy,29.0,29.0,Zone 4,Zone 4
+2026-03-14 19:56:14,Kerala,Thrissur,Chalakkudy,25.4,85.0,Zone 4,Zone 5
+2026-03-14 20:12:41,Kerala,Thrissur,Chalakkudy,24.2,89.0,Zone 4,Zone 5
+2026-03-14 20:55:03,Kerala,Thrissur,Chalakkudy,24.2,100.0,Zone 4,Zone 5
+2026-03-14 21:08:28,Kerala,Thrissur,Chalakkudy,24.1,100.0,Zone 4,Zone 5
+2026-03-14 21:57:57,Kerala,Thrissur,Chalakkudy,23.4,100.0,Zone 3,Zone 5
+2026-03-14 22:15:09,Kerala,Thrissur,Chalakkudy,23.4,100.0,Zone 3,Zone 5
+2026-03-14 22:54:45,Kerala,Thrissur,Chalakkudy,23.3,100.0,Zone 3,Zone 5
+2026-03-14 23:08:20,Kerala,Thrissur,Chalakkudy,23.2,100.0,Zone 3,Zone 5
+2026-03-15 00:04:04,Kerala,Thrissur,Chalakkudy,23.3,100.0,Zone 3,Zone 5
+2026-03-15 00:24:25,Kerala,Thrissur,Chalakkudy,23.5,100.0,Zone 3,Zone 5
+2026-03-15 00:55:30,Kerala,Thrissur,Chalakkudy,23.5,,,
+2026-03-15 03:26:18,Kerala,Thrissur,Chalakkudy,24.5,93.0,Zone 4,Zone 5
+2026-03-15 03:52:53,Kerala,Thrissur,Chalakkudy,24.5,93.0,Zone 4,Zone 5
+2026-03-15 04:08:52,Kerala,Thrissur,Chalakkudy,24.5,93.0,Zone 4,Zone 5
+2026-03-15 07:33:15,Kerala,Thrissur,Chalakkudy,24.1,100.0,Zone 4,Zone 5
+2026-03-15 14:03:42,Kerala,Thrissur,Chalakkudy,31.8,14.0,Zone 4,Zone 4
+2026-03-15 14:22:49,Kerala,Thrissur,Chalakkudy,31.8,14.0,Zone 4,Zone 4
+2026-03-15 15:16:57,Kerala,Thrissur,Chalakkudy,32.6,12.0,Zone 4,Zone 4
+2026-03-15 15:56:31,Kerala,Thrissur,Chalakkudy,32.6,,,
+2026-03-15 17:24:49,Kerala,Thrissur,Chalakkudy,31.2,18.0,Zone 4,Zone 4
+2026-03-15 22:55:39,Kerala,Thrissur,Chalakkudy,27.5,,,
+2026-03-15 23:09:47,Kerala,Thrissur,Chalakkudy,27.5,,,
+2026-03-16 00:05:01,Kerala,Thrissur,Chalakkudy,27.0,65.0,Zone 4,Zone 5
+2026-03-16 00:26:11,Kerala,Thrissur,Chalakkudy,27.0,65.0,Zone 4,Zone 5
+2026-03-16 02:11:35,Kerala,Thrissur,Chalakkudy,26.4,72.0,Zone 4,Zone 5
+2026-03-16 02:55:33,Kerala,Thrissur,Chalakkudy,26.4,,,
+2026-03-16 04:10:00,Kerala,Thrissur,Chalakkudy,26.2,72.0,Zone 4,Zone 5
+2026-03-16 04:57:34,Kerala,Thrissur,Chalakkudy,26.0,74.0,Zone 4,Zone 5
+2026-03-16 05:10:06,Kerala,Thrissur,Chalakkudy,26.0,74.0,Zone 4,Zone 5
+2026-03-16 12:26:27,Kerala,Thrissur,Chalakkudy,33.2,6.0,Zone 4,Zone 4
+2026-03-16 12:42:45,Kerala,Thrissur,Chalakkudy,33.2,,,
+2026-03-16 14:23:51,Kerala,Thrissur,Chalakkudy,33.6,6.0,Zone 4,Zone 4
+2026-03-16 16:37:22,Kerala,Thrissur,Chalakkudy,32.1,11.0,Zone 4,Zone 4
+2026-03-16 17:14:24,Kerala,Thrissur,Chalakkudy,31.4,14.0,Zone 4,Zone 4
+2026-03-16 17:38:26,Kerala,Thrissur,Chalakkudy,31.4,14.0,Zone 4,Zone 4
+2026-03-16 20:45:48,Kerala,Thrissur,Chalakkudy,28.5,37.0,Zone 4,Zone 4
+2026-03-16 21:34:59,Kerala,Thrissur,Chalakkudy,,37.0,,
+2026-03-16 22:11:37,Kerala,Thrissur,Chalakkudy,28.5,38.0,Zone 4,Zone 4
+2026-03-16 23:28:53,Kerala,Thrissur,Chalakkudy,27.3,55.0,Zone 4,Zone 5
+2026-03-16 23:36:27,Kerala,Thrissur,Chalakkudy,27.3,55.0,Zone 4,Zone 5
+2026-03-17 01:33:05,Kerala,Thrissur,Chalakkudy,27.1,63.0,Zone 4,Zone 5
+2026-03-17 02:06:56,Kerala,Thrissur,Chalakkudy,26.9,66.0,Zone 4,Zone 5
+2026-03-17 02:23:56,Kerala,Thrissur,Chalakkudy,26.9,66.0,Zone 4,Zone 5
+2026-03-17 04:00:17,Kerala,Thrissur,Chalakkudy,26.3,74.0,Zone 4,Zone 5
+2026-03-17 04:17:14,Kerala,Thrissur,Chalakkudy,26.3,74.0,Zone 4,Zone 5
+2026-03-17 04:59:42,Kerala,Thrissur,Chalakkudy,26.1,76.0,Zone 4,Zone 5
+2026-03-17 05:11:01,Kerala,Thrissur,Chalakkudy,26.1,76.0,Zone 4,Zone 5
+2026-03-17 08:22:10,Kerala,Thrissur,Chalakkudy,26.4,68.0,Zone 4,Zone 5
+2026-03-17 09:47:07,Kerala,Thrissur,Chalakkudy,29.7,31.0,Zone 4,Zone 4
+2026-03-17 10:32:10,Kerala,Thrissur,Chalakkudy,30.9,21.0,Zone 4,Zone 4
+2026-03-17 12:36:04,Kerala,Thrissur,Chalakkudy,32.9,11.0,Zone 4,Zone 4
+2026-03-17 14:20:44,Kerala,Thrissur,Chalakkudy,33.5,8.0,Zone 4,Zone 4
+2026-03-17 14:34:19,Kerala,Thrissur,Chalakkudy,33.5,8.0,Zone 4,Zone 4
+2026-03-17 23:28:08,Kerala,Thrissur,Chalakkudy,27.2,52.0,Zone 4,Zone 4
+2026-03-17 23:35:27,Kerala,Thrissur,Chalakkudy,27.2,52.0,Zone 4,Zone 4
+2026-03-18 01:26:33,Kerala,Thrissur,Chalakkudy,26.8,57.0,Zone 4,Zone 5
+2026-03-18 01:36:06,Kerala,Thrissur,Chalakkudy,26.8,57.0,Zone 4,Zone 5
+2026-03-18 02:11:00,Kerala,Thrissur,Chalakkudy,26.4,63.0,Zone 4,Zone 5
+2026-03-18 02:25:28,Kerala,Thrissur,Chalakkudy,26.4,63.0,Zone 4,Zone 5
+2026-03-18 03:21:09,Kerala,Thrissur,Chalakkudy,26.2,66.0,Zone 4,Zone 5
+2026-03-18 04:00:43,Kerala,Thrissur,Chalakkudy,26.1,69.0,Zone 4,Zone 5
+2026-03-18 04:17:28,Kerala,Thrissur,Chalakkudy,26.1,69.0,Zone 4,Zone 5
+2026-03-18 08:45:57,Kerala,Thrissur,Chalakkudy,26.7,,,
+2026-03-18 09:54:10,Kerala,Thrissur,Chalakkudy,29.5,26.0,Zone 4,Zone 4
+2026-03-18 10:46:12,Kerala,Thrissur,Chalakkudy,28.1,42.0,Zone 4,Zone 4
+2026-03-18 11:32:31,Kerala,Thrissur,Chalakkudy,,42.0,,
+2026-03-18 15:37:34,Kerala,Thrissur,Chalakkudy,33.0,6.0,Zone 4,Zone 4
+2026-03-18 18:34:15,Kerala,Thrissur,Chalakkudy,30.5,14.0,Zone 4,Zone 4
+2026-03-18 19:33:40,Kerala,Thrissur,Chalakkudy,28.5,31.0,Zone 4,Zone 4
+2026-03-18 20:31:01,Kerala,Thrissur,Chalakkudy,28.1,38.0,Zone 4,Zone 4
+2026-03-18 20:50:45,Kerala,Thrissur,Chalakkudy,28.1,,,
+2026-03-18 21:43:01,Kerala,Thrissur,Chalakkudy,27.7,44.0,Zone 4,Zone 4
+2026-03-18 22:11:20,Kerala,Thrissur,Chalakkudy,27.7,44.0,Zone 4,Zone 4
+2026-03-19 00:39:27,Kerala,Thrissur,Chalakkudy,26.9,38.0,Zone 4,Zone 4
+2026-03-19 04:12:55,Kerala,Thrissur,Chalakkudy,24.1,98.0,Zone 4,Zone 5
+2026-03-19 04:59:06,Kerala,Thrissur,Chalakkudy,24.0,100.0,Zone 4,Zone 5
+2026-03-19 05:10:06,Kerala,Thrissur,Chalakkudy,24.0,100.0,Zone 4,Zone 5
+2026-03-19 09:54:30,Kerala,Thrissur,Chalakkudy,29.4,24.0,Zone 4,Zone 4
+2026-03-19 11:27:15,Kerala,Thrissur,Chalakkudy,31.8,8.0,Zone 4,Zone 4
+2026-03-19 13:16:06,Kerala,Thrissur,Chalakkudy,33.8,,,
+2026-03-19 13:24:54,Kerala,Thrissur,Chalakkudy,33.8,,,
+2026-03-19 17:16:14,Kerala,Thrissur,Chalakkudy,31.7,8.0,Zone 4,Zone 4
+2026-03-19 19:09:55,Kerala,Thrissur,Chalakkudy,28.7,26.0,Zone 4,Zone 4
+2026-03-19 19:39:31,Kerala,Thrissur,Chalakkudy,28.7,26.0,Zone 4,Zone 4
+2026-03-20 02:04:43,Kerala,Thrissur,Chalakkudy,25.5,61.0,Zone 4,Zone 4
+2026-03-20 02:24:01,Kerala,Thrissur,Chalakkudy,25.5,61.0,Zone 4,Zone 4
+2026-03-20 07:21:50,Kerala,Thrissur,Chalakkudy,24.2,69.0,Zone 3,Zone 4
+2026-03-20 08:21:12,Kerala,Thrissur,Chalakkudy,25.3,53.0,Zone 4,Zone 4
+2026-03-20 09:42:47,Kerala,Thrissur,Chalakkudy,29.9,15.0,Zone 4,Zone 4
+2026-03-20 10:27:19,Kerala,Thrissur,Chalakkudy,30.7,7.0,Zone 4,Zone 4
+2026-03-20 11:20:30,Kerala,Thrissur,Chalakkudy,31.4,7.0,Zone 4,Zone 4
+2026-03-20 11:32:32,Kerala,Thrissur,Chalakkudy,32.6,,,
+2026-03-20 12:39:57,Kerala,Thrissur,Chalakkudy,34.2,,,
+2026-03-20 13:14:24,Kerala,Thrissur,Chalakkudy,34.0,,,
+2026-03-20 13:35:03,Kerala,Thrissur,Chalakkudy,34.0,,,
+2026-03-20 14:07:43,Kerala,Thrissur,Chalakkudy,34.6,,,
+2026-03-20 14:28:08,Kerala,Thrissur,Chalakkudy,34.6,,,
+2026-03-20 15:08:42,Kerala,Thrissur,Chalakkudy,35.3,,,
+2026-03-20 15:26:33,Kerala,Thrissur,Chalakkudy,35.3,,,
+2026-03-20 16:06:16,Kerala,Thrissur,Chalakkudy,34.5,,,
+2026-03-20 16:23:12,Kerala,Thrissur,Chalakkudy,34.5,,,
+2026-03-20 17:00:22,Kerala,Thrissur,Chalakkudy,33.3,,,
+2026-03-20 17:12:03,Kerala,Thrissur,Chalakkudy,33.3,,,
+2026-03-20 21:09:22,Kerala,Thrissur,Chalakkudy,27.3,31.0,Zone 4,Zone 4
+2026-03-20 21:40:48,Kerala,Thrissur,Chalakkudy,27.3,31.0,Zone 4,Zone 4
+2026-03-20 22:10:26,Kerala,Thrissur,Chalakkudy,27.1,33.0,Zone 4,Zone 4
+2026-03-20 22:52:48,Kerala,Thrissur,Chalakkudy,26.8,38.0,Zone 4,Zone 4
+2026-03-20 23:35:00,Kerala,Thrissur,Chalakkudy,26.8,38.0,Zone 4,Zone 4
+2026-03-21 00:13:59,Kerala,Thrissur,Chalakkudy,26.4,42.0,Zone 4,Zone 4
+2026-03-21 00:36:14,Kerala,Thrissur,Chalakkudy,26.4,42.0,Zone 4,Zone 4
+2026-03-21 04:11:00,Kerala,Thrissur,Chalakkudy,24.5,56.0,Zone 3,Zone 4
+2026-03-21 04:56:52,Kerala,Thrissur,Chalakkudy,24.5,,,
+2026-03-21 07:16:01,Kerala,Thrissur,Chalakkudy,23.8,60.0,Zone 3,Zone 4
+2026-03-21 10:16:07,Kerala,Thrissur,Chalakkudy,30.9,6.0,Zone 4,Zone 4
+2026-03-21 12:09:17,Kerala,Thrissur,Chalakkudy,33.5,,,
+2026-03-21 12:30:02,Kerala,Thrissur,Chalakkudy,33.5,,,
+2026-03-21 13:02:13,Kerala,Thrissur,Chalakkudy,34.5,,,
+2026-03-21 13:10:49,Kerala,Thrissur,Chalakkudy,34.5,,,
+2026-03-21 13:59:56,Kerala,Thrissur,Chalakkudy,34.5,,,
+2026-03-21 14:18:19,Kerala,Thrissur,Chalakkudy,34.2,,,
+2026-03-21 14:59:59,Kerala,Thrissur,Chalakkudy,33.8,,,
+2026-03-21 15:12:44,Kerala,Thrissur,Chalakkudy,33.8,,,
+2026-03-21 15:54:06,Kerala,Thrissur,Chalakkudy,33.9,,,
+2026-03-21 16:10:33,Kerala,Thrissur,Chalakkudy,33.5,,,
+2026-03-21 16:51:38,Kerala,Thrissur,Chalakkudy,33.5,,,
+2026-03-21 17:03:38,Kerala,Thrissur,Chalakkudy,32.6,,,
+2026-03-21 17:22:09,Kerala,Thrissur,Chalakkudy,32.6,,,
+2026-03-21 18:12:03,Kerala,Thrissur,Chalakkudy,31.5,,,
+2026-03-21 18:40:21,Kerala,Thrissur,Chalakkudy,29.8,12.0,Zone 4,Zone 4
+2026-03-21 19:11:21,Kerala,Thrissur,Chalakkudy,29.8,12.0,Zone 4,Zone 4
+2026-03-21 19:31:40,Kerala,Thrissur,Chalakkudy,29.8,12.0,Zone 4,Zone 4
+2026-03-21 20:53:27,Kerala,Thrissur,Chalakkudy,28.2,23.0,Zone 4,Zone 4
+2026-03-21 21:06:42,Kerala,Thrissur,Chalakkudy,28.2,23.0,Zone 4,Zone 4
+2026-03-21 21:25:13,Kerala,Thrissur,Chalakkudy,28.2,23.0,Zone 4,Zone 4
+2026-03-21 22:12:50,Kerala,Thrissur,Chalakkudy,27.4,30.0,Zone 4,Zone 4
+2026-03-21 22:53:53,Kerala,Thrissur,Chalakkudy,27.2,33.0,Zone 4,Zone 4
+2026-03-21 23:06:34,Kerala,Thrissur,Chalakkudy,27.2,33.0,Zone 4,Zone 4
+2026-03-21 23:26:36,Kerala,Thrissur,Chalakkudy,27.2,33.0,Zone 4,Zone 4
+2026-03-22 04:07:45,Kerala,Thrissur,Chalakkudy,25.6,48.0,Zone 4,Zone 4
+2026-03-22 04:52:41,Kerala,Thrissur,Chalakkudy,25.3,48.0,Zone 3,Zone 4
+2026-03-22 05:06:07,Kerala,Thrissur,Chalakkudy,25.3,48.0,Zone 3,Zone 4
+2026-03-22 05:25:51,Kerala,Thrissur,Chalakkudy,25.3,48.0,Zone 3,Zone 4
+2026-03-22 09:49:30,Kerala,Thrissur,Chalakkudy,29.0,,,
+2026-03-22 10:41:00,Kerala,Thrissur,Chalakkudy,32.1,,,
+2026-03-22 11:22:34,Kerala,Thrissur,Chalakkudy,32.1,,,
+2026-03-22 12:00:03,Kerala,Thrissur,Chalakkudy,34.3,,,
+2026-03-22 12:16:53,Kerala,Thrissur,Chalakkudy,34.3,,,
+2026-03-22 14:01:54,Kerala,Thrissur,Chalakkudy,35.0,,,
+2026-03-22 14:20:13,Kerala,Thrissur,Chalakkudy,35.0,,,
+2026-03-22 15:55:21,Kerala,Thrissur,Chalakkudy,34.4,,,
+2026-03-22 16:10:42,Kerala,Thrissur,Chalakkudy,34.4,,,
+2026-03-22 16:51:59,Kerala,Thrissur,Chalakkudy,33.7,,,
+2026-03-22 17:04:20,Kerala,Thrissur,Chalakkudy,32.9,,,
+2026-03-22 17:23:02,Kerala,Thrissur,Chalakkudy,32.3,,,
+2026-03-22 18:14:10,Kerala,Thrissur,Chalakkudy,32.3,,,
+2026-03-22 18:43:03,Kerala,Thrissur,Chalakkudy,30.1,9.0,Zone 4,Zone 4
+2026-03-22 19:13:04,Kerala,Thrissur,Chalakkudy,30.1,9.0,Zone 4,Zone 4
+2026-03-22 19:33:14,Kerala,Thrissur,Chalakkudy,,9.0,,
+2026-03-22 20:53:52,Kerala,Thrissur,Chalakkudy,28.2,23.0,Zone 4,Zone 4
+2026-03-22 21:06:49,Kerala,Thrissur,Chalakkudy,28.2,23.0,Zone 4,Zone 4
+2026-03-22 21:25:58,Kerala,Thrissur,Chalakkudy,28.2,23.0,Zone 4,Zone 4
+2026-03-22 22:13:16,Kerala,Thrissur,Chalakkudy,28.1,28.0,Zone 4,Zone 4
+2026-03-22 22:53:16,Kerala,Thrissur,Chalakkudy,28.1,,,
+2026-03-22 23:26:48,Kerala,Thrissur,Chalakkudy,28.1,30.0,Zone 4,Zone 4
+2026-03-23 00:03:13,Kerala,Thrissur,Chalakkudy,28.1,,,
+2026-03-23 00:53:54,Kerala,Thrissur,Chalakkudy,27.2,36.0,Zone 4,Zone 4
+2026-03-23 01:06:19,Kerala,Thrissur,Chalakkudy,27.2,36.0,Zone 4,Zone 4
+2026-03-23 01:23:08,Kerala,Thrissur,Chalakkudy,26.8,36.0,Zone 4,Zone 4
+2026-03-23 01:53:53,Kerala,Thrissur,Chalakkudy,26.5,43.0,Zone 4,Zone 4
+2026-03-23 02:10:50,Kerala,Thrissur,Chalakkudy,26.6,41.0,Zone 4,Zone 4
+2026-03-23 02:54:14,Kerala,Thrissur,Chalakkudy,26.5,41.0,Zone 4,Zone 4
+2026-03-23 03:06:37,Kerala,Thrissur,Chalakkudy,26.5,43.0,Zone 4,Zone 4
+2026-03-23 03:26:42,Kerala,Thrissur,Chalakkudy,26.3,44.0,Zone 4,Zone 4
+2026-03-23 03:53:12,Kerala,Thrissur,Chalakkudy,26.0,47.0,Zone 4,Zone 4
+2026-03-23 04:08:34,Kerala,Thrissur,Chalakkudy,26.1,47.0,Zone 4,Zone 4
+2026-03-23 04:55:30,Kerala,Thrissur,Chalakkudy,25.7,49.0,Zone 4,Zone 4
+2026-03-23 05:09:16,Kerala,Thrissur,Chalakkudy,25.8,49.0,Zone 4,Zone 4
+2026-03-23 07:28:26,Kerala,Thrissur,Chalakkudy,25.8,47.0,Zone 4,Zone 4
+2026-03-23 08:49:55,Kerala,Thrissur,Chalakkudy,27.7,,,
+2026-03-23 10:00:22,Kerala,Thrissur,Chalakkudy,30.8,12.0,Zone 4,Zone 4
+2026-03-23 10:53:45,Kerala,Thrissur,Chalakkudy,32.4,,,
+2026-03-23 11:39:59,Kerala,Thrissur,Chalakkudy,33.8,,,
+2026-03-23 12:21:08,Kerala,Thrissur,Chalakkudy,33.7,,,
+2026-03-23 13:31:57,Kerala,Thrissur,Chalakkudy,34.7,,,
+2026-03-23 13:37:53,Kerala,Thrissur,Chalakkudy,34.5,,,
+2026-03-23 14:41:12,Kerala,Thrissur,Chalakkudy,33.9,,,
+2026-03-23 15:11:56,Kerala,Thrissur,Chalakkudy,33.5,,,
+2026-03-23 16:21:54,Kerala,Thrissur,Chalakkudy,33.8,,,
+2026-03-23 16:35:46,Kerala,Thrissur,Chalakkudy,33.8,,,
+2026-03-23 17:13:20,Kerala,Thrissur,Chalakkudy,32.4,7.0,Zone 4,Zone 4
+2026-03-23 17:23:54,Kerala,Thrissur,Chalakkudy,32.4,6.0,Zone 4,Zone 4
+2026-03-23 18:30:57,Kerala,Thrissur,Chalakkudy,30.6,16.0,Zone 4,Zone 4
+2026-03-23 19:13:47,Kerala,Thrissur,Chalakkudy,29.8,20.0,Zone 4,Zone 4
+2026-03-23 19:49:36,Kerala,Thrissur,Chalakkudy,29.4,24.0,Zone 4,Zone 4
+2026-03-23 20:39:22,Kerala,Thrissur,Chalakkudy,28.6,30.0,Zone 4,
+2026-03-23 21:23:25,Kerala,Thrissur,Chalakkudy,28.4,33.0,Zone 4,Zone 4
+2026-03-23 22:02:57,Kerala,Thrissur,Chalakkudy,28.3,42.0,Zone 4,Zone 4
+2026-03-23 22:29:22,Kerala,Thrissur,Chalakkudy,27.9,50.0,Zone 4,Zone 4
+2026-03-23 23:00:19,Kerala,Thrissur,Chalakkudy,27.6,53.0,Zone 4,Zone 4
+2026-03-23 23:23:53,Kerala,Thrissur,Chalakkudy,27.4,53.0,Zone 4,Zone 4
+2026-03-23 23:59:07,Kerala,Thrissur,Chalakkudy,27.3,53.0,Zone 4,Zone 4
+2026-03-24 00:20:24,Kerala,Thrissur,Chalakkudy,27.3,53.0,Zone 4,Zone 4
+2026-03-24 03:19:32,Kerala,Thrissur,Chalakkudy,26.6,62.0,Zone 4,Zone 5
+2026-03-24 04:00:08,Kerala,Thrissur,Chalakkudy,26.6,,,
+2026-03-24 08:22:53,Kerala,Thrissur,Chalakkudy,27.1,53.0,Zone 4,Zone 4
+2026-03-24 10:33:44,Kerala,Thrissur,Chalakkudy,31.7,,,
+2026-03-24 11:28:53,Kerala,Thrissur,Chalakkudy,32.7,,,
+2026-03-24 11:40:31,Kerala,Thrissur,Chalakkudy,32.7,,,
+2026-03-24 12:37:39,Kerala,Thrissur,Chalakkudy,34.4,,,
+2026-03-24 14:35:07,Kerala,Thrissur,Chalakkudy,34.5,,,
+2026-03-24 17:38:18,Kerala,Thrissur,Chalakkudy,32.3,9.0,Zone 4,Zone 4
+2026-03-24 18:35:31,Kerala,Thrissur,Chalakkudy,30.4,18.0,Zone 4,Zone 4
+2026-03-24 20:43:41,Kerala,Thrissur,Chalakkudy,28.5,35.0,Zone 4,Zone 4
+2026-03-24 21:35:18,Kerala,Thrissur,Chalakkudy,28.4,37.0,Zone 4,Zone 4
+2026-03-25 00:29:51,Kerala,Thrissur,Chalakkudy,27.9,44.0,Zone 4,Zone 4
+2026-03-25 00:49:49,Kerala,Thrissur,Chalakkudy,27.9,,,
+2026-03-25 03:20:13,Kerala,Thrissur,Chalakkudy,26.7,61.0,Zone 4,Zone 5
+2026-03-25 03:58:09,Kerala,Thrissur,Chalakkudy,26.7,,,
+2026-03-25 05:12:23,Kerala,Thrissur,Chalakkudy,26.2,65.0,Zone 4,Zone 5
+2026-03-25 09:50:14,Kerala,Thrissur,Chalakkudy,30.6,14.0,Zone 4,Zone 4
+2026-03-25 10:35:00,Kerala,Thrissur,Chalakkudy,31.8,12.0,Zone 4,Zone 4
+2026-03-25 11:29:51,Kerala,Thrissur,Chalakkudy,33.1,,,
+2026-03-25 11:42:41,Kerala,Thrissur,Chalakkudy,33.1,,,
+2026-03-25 13:08:43,Kerala,Thrissur,Chalakkudy,35.1,,,
+2026-03-25 14:16:01,Kerala,Thrissur,Chalakkudy,33.8,,,
+2026-03-25 14:34:44,Kerala,Thrissur,Chalakkudy,33.8,,,
+2026-03-25 15:23:08,Kerala,Thrissur,Chalakkudy,34.1,,,
+2026-03-25 15:35:56,Kerala,Thrissur,Chalakkudy,34.1,,,
+2026-03-25 16:16:06,Kerala,Thrissur,Chalakkudy,34.1,,,
+2026-03-25 21:39:19,Kerala,Thrissur,Chalakkudy,28.5,42.0,Zone 4,Zone 4
+2026-03-25 22:15:41,Kerala,Thrissur,Chalakkudy,28.1,47.0,Zone 4,Zone 4
+2026-03-25 23:27:20,Kerala,Thrissur,Chalakkudy,27.9,48.0,Zone 4,Zone 4
+2026-03-25 23:36:07,Kerala,Thrissur,Chalakkudy,27.9,48.0,Zone 4,Zone 4
+2026-03-26 00:23:54,Kerala,Thrissur,Chalakkudy,27.8,47.0,Zone 4,Zone 4
+2026-03-26 00:41:08,Kerala,Thrissur,Chalakkudy,27.8,47.0,Zone 4,Zone 4
+2026-03-26 02:06:37,Kerala,Thrissur,Chalakkudy,27.4,50.0,Zone 4,Zone 4
+2026-03-26 02:25:03,Kerala,Thrissur,Chalakkudy,27.4,50.0,Zone 4,Zone 4
+2026-03-26 05:02:45,Kerala,Thrissur,Chalakkudy,26.4,66.0,Zone 4,Zone 5
+2026-03-26 05:17:22,Kerala,Thrissur,Chalakkudy,26.4,66.0,Zone 4,Zone 5
+2026-03-26 07:32:33,Kerala,Thrissur,Chalakkudy,,70.0,,
+2026-03-26 13:38:47,Kerala,Thrissur,Chalakkudy,35.5,,,
+2026-03-26 15:10:06,Kerala,Thrissur,Chalakkudy,34.7,,,
+2026-03-26 17:19:23,Kerala,Thrissur,Chalakkudy,32.6,12.0,Zone 4,Zone 4
+2026-03-26 17:41:51,Kerala,Thrissur,Chalakkudy,32.6,,,
+2026-03-26 18:37:59,Kerala,Thrissur,Chalakkudy,30.7,20.0,Zone 4,Zone 4
+2026-03-26 19:38:55,Kerala,Thrissur,Chalakkudy,29.7,31.0,Zone 4,Zone 4
+2026-03-26 20:32:08,Kerala,Thrissur,Chalakkudy,29.5,33.0,Zone 4,Zone 4
+2026-03-26 21:24:37,Kerala,Thrissur,Chalakkudy,28.8,42.0,Zone 4,Zone 4
+2026-03-27 00:08:11,Kerala,Thrissur,Chalakkudy,28.1,54.0,Zone 4,Zone 5
+2026-03-27 03:11:54,Kerala,Thrissur,Chalakkudy,27.2,64.0,Zone 4,Zone 5
+2026-03-27 03:57:29,Kerala,Thrissur,Chalakkudy,27.2,,,
+2026-03-27 05:13:40,Kerala,Thrissur,Chalakkudy,26.6,71.0,Zone 4,Zone 5
+2026-03-27 10:36:40,Kerala,Thrissur,Chalakkudy,32.0,13.0,Zone 4,Zone 4
+2026-03-27 10:57:12,Kerala,Thrissur,Chalakkudy,32.0,,,
+2026-03-27 16:14:51,Kerala,Thrissur,Chalakkudy,33.0,8.0,Zone 4,Zone 4
+2026-03-27 16:34:07,Kerala,Thrissur,Chalakkudy,,8.0,,
+2026-03-27 17:10:45,Kerala,Thrissur,Chalakkudy,31.4,18.0,Zone 4,Zone 4
+2026-03-27 17:23:20,Kerala,Thrissur,Chalakkudy,31.4,18.0,Zone 4,Zone 4
+2026-03-27 18:29:51,Kerala,Thrissur,Chalakkudy,30.3,23.0,Zone 4,Zone 4
+2026-03-27 18:58:21,Kerala,Thrissur,Chalakkudy,30.3,,,
+2026-03-27 19:45:14,Kerala,Thrissur,Chalakkudy,29.6,,,
+2026-03-27 20:03:59,Kerala,Thrissur,Chalakkudy,29.3,33.0,Zone 4,Zone 4
+2026-03-27 23:18:25,Kerala,Thrissur,Chalakkudy,28.5,45.0,Zone 4,Zone 4
+2026-03-28 00:02:52,Kerala,Thrissur,Chalakkudy,28.4,46.0,Zone 4,Zone 4
+2026-03-28 00:23:02,Kerala,Thrissur,Chalakkudy,28.4,46.0,Zone 4,Zone 4
+2026-03-28 00:56:31,Kerala,Thrissur,Chalakkudy,28.0,54.0,Zone 4,Zone 5
+2026-03-28 01:11:36,Kerala,Thrissur,Chalakkudy,28.0,54.0,Zone 4,Zone 5
+2026-03-28 01:33:50,Kerala,Thrissur,Chalakkudy,28.0,54.0,Zone 4,Zone 5
+2026-03-28 02:06:24,Kerala,Thrissur,Chalakkudy,27.8,54.0,Zone 4,Zone 5
+2026-03-28 02:24:01,Kerala,Thrissur,Chalakkudy,27.6,62.0,Zone 4,Zone 5
+2026-03-28 03:01:55,Kerala,Thrissur,Chalakkudy,27.5,63.0,Zone 4,Zone 5
+2026-03-28 03:19:48,Kerala,Thrissur,Chalakkudy,27.5,61.0,Zone 4,Zone 5
+2026-03-28 03:59:59,Kerala,Thrissur,Chalakkudy,27.7,58.0,Zone 4,Zone 5
+2026-03-28 04:18:01,Kerala,Thrissur,Chalakkudy,27.5,58.0,Zone 4,Zone 5
+2026-03-28 05:00:45,Kerala,Thrissur,Chalakkudy,27.4,61.0,Zone 4,Zone 5
+2026-03-28 05:13:12,Kerala,Thrissur,Chalakkudy,27.3,60.0,Zone 4,Zone 5
+2026-03-28 07:24:31,Kerala,Thrissur,Chalakkudy,27.5,35.0,Zone 4,Zone 4
+2026-03-28 08:26:19,Kerala,Thrissur,Chalakkudy,27.9,36.0,Zone 4,Zone 4
+2026-03-28 09:49:29,Kerala,Thrissur,Chalakkudy,29.8,26.0,Zone 4,Zone 4
+2026-03-28 10:33:30,Kerala,Thrissur,Chalakkudy,,26.0,,
+2026-03-28 12:26:15,Kerala,Thrissur,Chalakkudy,31.2,19.0,Zone 4,Zone 4
+2026-03-28 13:01:35,Kerala,Thrissur,Chalakkudy,31.2,,,
+2026-03-28 13:14:15,Kerala,Thrissur,Chalakkudy,31.2,,,
+2026-03-28 14:06:40,Kerala,Thrissur,Chalakkudy,33.1,12.0,Zone 4,Zone 4
+2026-03-28 14:26:29,Kerala,Thrissur,Chalakkudy,33.1,12.0,Zone 4,Zone 4
+2026-03-28 16:56:47,Kerala,Thrissur,Chalakkudy,31.8,15.0,Zone 4,Zone 4
+2026-03-28 17:08:35,Kerala,Thrissur,Chalakkudy,31.8,15.0,Zone 4,Zone 4
+2026-03-28 18:18:32,Kerala,Thrissur,Chalakkudy,31.0,21.0,Zone 4,Zone 4
+2026-03-28 19:20:03,Kerala,Thrissur,Chalakkudy,29.7,32.0,Zone 4,Zone 4
+2026-03-28 19:37:25,Kerala,Thrissur,Chalakkudy,29.7,32.0,Zone 4,Zone 4
+2026-03-28 20:00:33,Kerala,Thrissur,Chalakkudy,29.7,,,
+2026-03-28 20:32:22,Kerala,Thrissur,Chalakkudy,29.4,34.0,Zone 4,Zone 4
+2026-03-28 20:59:12,Kerala,Thrissur,Chalakkudy,29.4,,,
+2026-03-28 21:12:05,Kerala,Thrissur,Chalakkudy,29.4,,,
+2026-03-28 22:00:44,Kerala,Thrissur,Chalakkudy,25.6,,,
+2026-03-29 00:07:07,Kerala,Thrissur,Chalakkudy,24.0,75.0,Zone 3,Zone 5
+2026-03-29 00:27:45,Kerala,Thrissur,Chalakkudy,24.0,75.0,Zone 3,Zone 5
+2026-03-29 01:09:47,Kerala,Thrissur,Chalakkudy,24.3,58.0,Zone 3,Zone 4
+2026-03-29 01:57:21,Kerala,Thrissur,Chalakkudy,24.3,,,
+2026-03-29 04:12:07,Kerala,Thrissur,Chalakkudy,24.8,58.0,Zone 3,Zone 4
+2026-03-29 12:16:32,Kerala,Thrissur,Chalakkudy,34.0,,,
+2026-03-29 12:30:45,Kerala,Thrissur,Chalakkudy,34.0,,,
+2026-03-29 13:25:50,Kerala,Thrissur,Chalakkudy,34.0,,,
+2026-03-29 13:28:17,Kerala,Thrissur,Chalakkudy,34.0,8.0,Zone 4,Zone 4
+2026-03-29 14:07:38,Kerala,Thrissur,Chalakkudy,34.0,,,
+2026-03-29 16:00:52,Kerala,Thrissur,Chalakkudy,33.6,8.0,Zone 4,Zone 4
+2026-03-29 16:19:24,Kerala,Thrissur,Chalakkudy,33.6,8.0,Zone 4,Zone 4
+2026-03-29 16:57:12,Kerala,Thrissur,Chalakkudy,32.6,11.0,Zone 4,Zone 4
+2026-03-29 17:09:33,Kerala,Thrissur,Chalakkudy,32.6,11.0,Zone 4,Zone 4
+2026-03-29 19:38:37,Kerala,Thrissur,Chalakkudy,27.9,12.0,Zone 4,Zone 4
+2026-03-29 20:02:43,Kerala,Thrissur,Chalakkudy,27.9,12.0,Zone 4,Zone 4
+2026-03-29 20:34:28,Kerala,Thrissur,Chalakkudy,27.9,11.0,Zone 4,Zone 4
+2026-03-29 20:59:43,Kerala,Thrissur,Chalakkudy,27.9,,,
+2026-03-29 22:19:24,Kerala,Thrissur,Chalakkudy,26.4,25.0,Zone 4,Zone 4
+2026-03-29 22:58:30,Kerala,Thrissur,Chalakkudy,26.4,,,
+2026-03-30 01:01:31,Kerala,Thrissur,Chalakkudy,26.8,32.0,Zone 4,Zone 4
+2026-03-30 01:11:13,Kerala,Thrissur,Chalakkudy,26.8,32.0,Zone 4,Zone 4
+2026-03-30 01:59:16,Kerala,Thrissur,Chalakkudy,26.6,38.0,Zone 4,Zone 4
+2026-03-30 02:17:40,Kerala,Thrissur,Chalakkudy,26.6,38.0,Zone 4,Zone 4
+2026-03-30 03:59:06,Kerala,Thrissur,Chalakkudy,26.0,51.0,Zone 4,Zone 4
+2026-03-30 04:15:03,Kerala,Thrissur,Chalakkudy,26.0,51.0,Zone 4,Zone 4
+2026-03-30 05:00:12,Kerala,Thrissur,Chalakkudy,25.7,57.0,Zone 4,Zone 4
+2026-03-30 05:14:42,Kerala,Thrissur,Chalakkudy,25.6,59.0,Zone 4,Zone 4
+2026-03-30 07:38:20,Kerala,Thrissur,Chalakkudy,25.4,66.0,Zone 4,Zone 5
+2026-03-30 13:28:56,Kerala,Thrissur,Chalakkudy,34.8,,,
+2026-03-30 16:19:01,Kerala,Thrissur,Chalakkudy,32.8,6.0,Zone 4,Zone 4
+2026-03-30 16:30:49,Kerala,Thrissur,Chalakkudy,32.8,6.0,Zone 4,Zone 4
+2026-03-30 17:28:16,Kerala,Thrissur,Chalakkudy,27.2,19.0,Zone 4,Zone 4
+2026-03-30 17:33:58,Kerala,Thrissur,Chalakkudy,27.2,19.0,Zone 4,Zone 4
+2026-03-30 18:45:25,Kerala,Thrissur,Chalakkudy,27.1,19.0,Zone 4,Zone 4
+2026-03-30 19:30:10,Kerala,Thrissur,Chalakkudy,27.1,19.0,Zone 4,Zone 4
+2026-03-30 20:32:50,Kerala,Thrissur,Chalakkudy,26.4,29.0,Zone 4,Zone 4
+2026-03-30 20:47:25,Kerala,Thrissur,Chalakkudy,26.4,,,
+2026-03-30 22:07:33,Kerala,Thrissur,Chalakkudy,25.7,42.0,Zone 4,Zone 4
+2026-03-30 22:24:21,Kerala,Thrissur,Chalakkudy,25.7,42.0,Zone 4,Zone 4
+2026-03-31 01:26:21,Kerala,Thrissur,Chalakkudy,25.1,54.0,Zone 3,Zone 4
+2026-03-31 02:13:18,Kerala,Thrissur,Chalakkudy,24.7,55.0,Zone 3,Zone 4
+2026-03-31 02:29:13,Kerala,Thrissur,Chalakkudy,24.7,55.0,Zone 3,Zone 4
+2026-03-31 03:10:24,Kerala,Thrissur,Chalakkudy,24.5,57.0,Zone 3,Zone 4
+2026-03-31 03:24:57,Kerala,Thrissur,Chalakkudy,24.4,55.0,Zone 3,Zone 4
+2026-03-31 04:04:00,Kerala,Thrissur,Chalakkudy,24.4,,,
+2026-03-31 05:03:43,Kerala,Thrissur,Chalakkudy,24.2,57.0,Zone 3,Zone 4
+2026-03-31 05:18:56,Kerala,Thrissur,Chalakkudy,24.2,57.0,Zone 3,Zone 4
+2026-03-31 07:34:24,Kerala,Thrissur,Chalakkudy,24.0,59.0,Zone 3,Zone 4
+2026-03-31 10:38:02,Kerala,Thrissur,Chalakkudy,,17.0,,
+2026-03-31 12:23:42,Kerala,Thrissur,Chalakkudy,35.3,,,
+2026-03-31 12:39:25,Kerala,Thrissur,Chalakkudy,35.3,,,
+2026-03-31 13:46:08,Kerala,Thrissur,Chalakkudy,35.7,,,
+2026-03-31 14:25:54,Kerala,Thrissur,Chalakkudy,34.5,,,
+2026-03-31 15:15:28,Kerala,Thrissur,Chalakkudy,34.5,,,
+2026-03-31 16:37:19,Kerala,Thrissur,Chalakkudy,32.5,6.0,Zone 4,Zone 4
+2026-03-31 17:16:26,Kerala,Thrissur,Chalakkudy,32.5,6.0,Zone 4,Zone 4
+2026-03-31 17:30:22,Kerala,Thrissur,Chalakkudy,32.2,10.0,Zone 4,Zone 4
+2026-03-31 20:31:03,Kerala,Thrissur,Chalakkudy,29.8,29.0,Zone 4,Zone 4
+2026-03-31 21:41:25,Kerala,Thrissur,Chalakkudy,29.1,38.0,Zone 4,Zone 4
+2026-03-31 23:25:37,Kerala,Thrissur,Chalakkudy,28.5,48.0,Zone 4,Zone 4
+2026-03-31 23:33:27,Kerala,Thrissur,Chalakkudy,28.5,48.0,Zone 4,Zone 4
+2026-04-01 00:28:57,Kerala,Thrissur,Chalakkudy,28.0,47.0,Zone 4,Zone 4
+2026-04-01 00:47:44,Kerala,Thrissur,Chalakkudy,27.8,49.0,Zone 4,Zone 4
+2026-04-01 01:27:07,Kerala,Thrissur,Chalakkudy,27.3,49.0,Zone 4,Zone 4
+2026-04-01 01:38:56,Kerala,Thrissur,Chalakkudy,27.3,51.0,Zone 4,Zone 4
+2026-04-01 02:11:24,Kerala,Thrissur,Chalakkudy,27.2,55.0,Zone 4,Zone 4
+2026-04-01 02:38:27,Kerala,Thrissur,Chalakkudy,27.2,56.0,Zone 4,Zone 5
+2026-04-01 03:07:22,Kerala,Thrissur,Chalakkudy,27.1,57.0,Zone 4,Zone 5
+2026-04-01 03:37:41,Kerala,Thrissur,Chalakkudy,27.0,58.0,Zone 4,Zone 5
+2026-04-01 04:02:41,Kerala,Thrissur,Chalakkudy,26.8,60.0,Zone 4,Zone 5
+2026-04-01 04:21:43,Kerala,Thrissur,Chalakkudy,26.7,61.0,Zone 4,Zone 5
+2026-04-01 05:03:00,Kerala,Thrissur,Chalakkudy,26.5,63.0,Zone 4,Zone 5
+2026-04-01 05:15:16,Kerala,Thrissur,Chalakkudy,26.5,63.0,Zone 4,Zone 5
+2026-04-01 07:42:41,Kerala,Thrissur,Chalakkudy,27.0,61.0,Zone 4,Zone 5
+2026-04-01 09:08:46,Kerala,Thrissur,Chalakkudy,29.7,32.0,Zone 4,Zone 4
+2026-04-01 10:53:17,Kerala,Thrissur,Chalakkudy,32.7,10.0,Zone 4,Zone 4
+2026-04-01 11:33:27,Kerala,Thrissur,Chalakkudy,33.1,,,
+2026-04-02 12:23:41,Kerala,Thrissur,Chalakkudy,33.8,,,
+2026-04-02 13:44:01,Kerala,Thrissur,Chalakkudy,35.0,,,
+2026-04-02 15:10:34,Kerala,Thrissur,Chalakkudy,33.7,,,
+2026-04-02 17:26:42,Kerala,Thrissur,Chalakkudy,32.5,6.0,Zone 4,Zone 4
+2026-04-02 19:20:32,Kerala,Thrissur,Chalakkudy,30.2,17.0,Zone 4,Zone 4
+2026-04-02 20:41:25,Kerala,Thrissur,Chalakkudy,29.0,29.0,Zone 4,Zone 4
+2026-04-02 21:30:05,Kerala,Thrissur,Chalakkudy,28.6,33.0,Zone 4,Zone 4
+2026-04-02 22:04:49,Kerala,Thrissur,Chalakkudy,28.6,,,
+2026-04-02 22:31:05,Kerala,Thrissur,Chalakkudy,28.3,36.0,Zone 4,Zone 4
+2026-04-02 22:59:47,Kerala,Thrissur,Chalakkudy,28.3,,,
+2026-04-03 00:24:38,Kerala,Thrissur,Chalakkudy,27.8,40.0,Zone 4,Zone 4
+2026-04-03 03:21:14,Kerala,Thrissur,Chalakkudy,26.5,44.0,Zone 4,Zone 4
+2026-04-03 03:59:42,Kerala,Thrissur,Chalakkudy,26.4,44.0,Zone 4,Zone 4
+2026-04-03 04:15:34,Kerala,Thrissur,Chalakkudy,26.4,44.0,Zone 4,Zone 4
+2026-04-03 05:03:41,Kerala,Thrissur,Chalakkudy,26.4,42.0,Zone 4,Zone 4
+2026-04-03 05:17:45,Kerala,Thrissur,Chalakkudy,26.4,42.0,Zone 4,Zone 4
+2026-04-03 11:42:25,Kerala,Thrissur,Chalakkudy,32.6,,,
+2026-04-03 13:38:21,Kerala,Thrissur,Chalakkudy,34.2,,,
+2026-04-03 16:55:14,Kerala,Thrissur,Chalakkudy,32.5,8.0,Zone 4,Zone 4
+2026-04-03 17:06:56,Kerala,Thrissur,Chalakkudy,32.5,8.0,Zone 4,Zone 4
+2026-04-03 17:35:02,Kerala,Thrissur,Chalakkudy,32.5,8.0,Zone 4,Zone 4
+2026-04-03 18:28:27,Kerala,Thrissur,Chalakkudy,30.9,15.0,Zone 4,Zone 4
+2026-04-03 19:08:15,Kerala,Thrissur,Chalakkudy,30.9,,,
+2026-04-03 20:28:19,Kerala,Thrissur,Chalakkudy,29.9,21.0,Zone 4,Zone 4
+2026-04-03 21:08:36,Kerala,Thrissur,Chalakkudy,29.3,22.0,Zone 4,Zone 4
+2026-04-03 21:20:36,Kerala,Thrissur,Chalakkudy,29.3,22.0,Zone 4,Zone 4
+2026-04-03 22:08:26,Kerala,Thrissur,Chalakkudy,28.2,22.0,Zone 4,Zone 4
+2026-04-03 22:25:50,Kerala,Thrissur,Chalakkudy,28.2,22.0,Zone 4,Zone 4
+2026-04-03 23:19:12,Kerala,Thrissur,Chalakkudy,27.3,23.0,Zone 4,Zone 4
+2026-04-04 00:13:43,Kerala,Thrissur,Chalakkudy,27.2,25.0,Zone 4,Zone 4
+2026-04-04 00:33:21,Kerala,Thrissur,Chalakkudy,,25.0,,
+2026-04-04 03:17:08,Kerala,Thrissur,Chalakkudy,26.4,39.0,Zone 4,Zone 4
+2026-04-04 05:16:08,Kerala,Thrissur,Chalakkudy,26.3,45.0,Zone 4,Zone 4
+2026-04-04 09:47:07,Kerala,Thrissur,Chalakkudy,29.2,23.0,Zone 4,Zone 4
+2026-04-04 10:31:48,Kerala,Thrissur,Chalakkudy,,23.0,,
+2026-04-04 12:28:08,Kerala,Thrissur,Chalakkudy,32.0,10.0,Zone 4,Zone 4
+2026-04-04 12:46:27,Kerala,Thrissur,Chalakkudy,32.0,,,
+2026-04-04 14:08:55,Kerala,Thrissur,Chalakkudy,32.5,8.0,Zone 4,Zone 4
+2026-04-04 14:27:38,Kerala,Thrissur,Chalakkudy,32.5,8.0,Zone 4,Zone 4
+2026-04-04 16:57:38,Kerala,Thrissur,Chalakkudy,31.4,12.0,Zone 4,Zone 4
+2026-04-04 17:09:28,Kerala,Thrissur,Chalakkudy,31.4,12.0,Zone 4,Zone 4
+2026-04-04 18:18:26,Kerala,Thrissur,Chalakkudy,30.2,15.0,Zone 4,Zone 4
+2026-04-04 18:48:09,Kerala,Thrissur,Chalakkudy,29.9,,,
+2026-04-04 20:33:24,Kerala,Thrissur,Chalakkudy,28.1,41.0,Zone 4,Zone 4
+2026-04-04 20:59:21,Kerala,Thrissur,Chalakkudy,27.9,43.0,Zone 4,Zone 4
+2026-04-04 21:14:47,Kerala,Thrissur,Chalakkudy,27.9,43.0,Zone 4,Zone 4
+2026-04-04 22:21:01,Kerala,Thrissur,Chalakkudy,27.5,48.0,Zone 4,Zone 4
+2026-04-04 22:58:16,Kerala,Thrissur,Chalakkudy,27.5,,,
+2026-04-05 01:00:05,Kerala,Thrissur,Chalakkudy,27.0,52.0,Zone 4,Zone 4
+2026-04-05 01:10:39,Kerala,Thrissur,Chalakkudy,27.0,52.0,Zone 4,Zone 4
+2026-04-05 04:12:49,Kerala,Thrissur,Chalakkudy,26.2,64.0,Zone 4,Zone 5
+2026-04-05 04:59:42,Kerala,Thrissur,Chalakkudy,26.1,67.0,Zone 4,Zone 5
+2026-04-05 05:11:54,Kerala,Thrissur,Chalakkudy,26.1,67.0,Zone 4,Zone 5
+2026-04-05 07:37:48,Kerala,Thrissur,Chalakkudy,26.6,63.0,Zone 4,Zone 5
+2026-04-05 10:40:30,Kerala,Thrissur,Chalakkudy,31.8,,,
+2026-04-05 10:59:22,Kerala,Thrissur,Chalakkudy,31.8,,,
+2026-04-05 12:17:57,Kerala,Thrissur,Chalakkudy,31.8,12.0,Zone 4,Zone 4
+2026-04-05 12:32:48,Kerala,Thrissur,Chalakkudy,31.8,12.0,Zone 4,Zone 4
+2026-04-05 16:58:54,Kerala,Thrissur,Chalakkudy,32.8,,,
+2026-04-05 17:10:59,Kerala,Thrissur,Chalakkudy,32.8,,,
+2026-04-05 18:22:47,Kerala,Thrissur,Chalakkudy,30.2,18.0,Zone 4,Zone 4
+2026-04-05 18:49:36,Kerala,Thrissur,Chalakkudy,30.2,,,
+2026-04-05 20:04:07,Kerala,Thrissur,Chalakkudy,29.0,31.0,Zone 4,Zone 4
+2026-04-05 20:35:58,Kerala,Thrissur,Chalakkudy,29.0,31.0,Zone 4,Zone 4
+2026-04-05 21:01:00,Kerala,Thrissur,Chalakkudy,28.5,35.0,Zone 4,Zone 4
+2026-04-05 21:18:17,Kerala,Thrissur,Chalakkudy,28.4,37.0,Zone 4,Zone 4
+2026-04-05 22:04:41,Kerala,Thrissur,Chalakkudy,28.4,39.0,Zone 4,Zone 4
+2026-04-05 22:21:19,Kerala,Thrissur,Chalakkudy,28.4,39.0,Zone 4,Zone 4
+2026-04-05 23:13:51,Kerala,Thrissur,Chalakkudy,28.0,46.0,Zone 4,Zone 4
+2026-04-06 00:10:46,Kerala,Thrissur,Chalakkudy,27.9,48.0,Zone 4,Zone 4
+2026-04-06 00:31:20,Kerala,Thrissur,Chalakkudy,,48.0,,
+2026-04-06 03:13:34,Kerala,Thrissur,Chalakkudy,26.9,64.0,Zone 4,Zone 5
+2026-04-06 03:59:02,Kerala,Thrissur,Chalakkudy,26.5,66.0,Zone 4,Zone 5
+2026-04-06 04:15:49,Kerala,Thrissur,Chalakkudy,26.5,66.0,Zone 4,Zone 5
+2026-04-06 10:52:44,Kerala,Thrissur,Chalakkudy,31.4,,,
+2026-04-06 11:21:19,Kerala,Thrissur,Chalakkudy,32.2,10.0,Zone 4,Zone 4
+2026-04-06 12:56:38,Kerala,Thrissur,Chalakkudy,34.5,,,
+2026-04-06 13:29:47,Kerala,Thrissur,Chalakkudy,34.5,,,
+2026-04-06 14:52:03,Kerala,Thrissur,Chalakkudy,34.1,,,
+2026-04-06 16:24:45,Kerala,Thrissur,Chalakkudy,32.9,,,
+2026-04-06 17:16:54,Kerala,Thrissur,Chalakkudy,32.3,8.0,Zone 4,Zone 4
+2026-04-06 17:27:55,Kerala,Thrissur,Chalakkudy,32.3,8.0,Zone 4,Zone 4
+2026-04-06 19:12:56,Kerala,Thrissur,Chalakkudy,29.4,22.0,Zone 4,Zone 4
+2026-04-06 20:15:42,Kerala,Thrissur,Chalakkudy,28.6,32.0,Zone 4,Zone 4
+2026-04-06 20:32:17,Kerala,Thrissur,Chalakkudy,28.6,32.0,Zone 4,Zone 4
+2026-04-06 21:15:15,Kerala,Thrissur,Chalakkudy,28.2,36.0,Zone 4,Zone 4
+2026-04-06 21:30:32,Kerala,Thrissur,Chalakkudy,28.2,36.0,Zone 4,Zone 4
+2026-04-06 22:32:56,Kerala,Thrissur,Chalakkudy,28.0,40.0,Zone 4,Zone 4
+2026-04-06 23:13:21,Kerala,Thrissur,Chalakkudy,28.0,,,
+2026-04-07 00:26:26,Kerala,Thrissur,Chalakkudy,27.2,50.0,Zone 4,Zone 4
+2026-04-07 00:46:20,Kerala,Thrissur,Chalakkudy,27.2,51.0,Zone 4,Zone 4
+2026-04-07 01:23:42,Kerala,Thrissur,Chalakkudy,27.0,54.0,Zone 4,Zone 4
+2026-04-07 01:38:41,Kerala,Thrissur,Chalakkudy,26.9,56.0,Zone 4,Zone 5
+2026-04-07 02:06:39,Kerala,Thrissur,Chalakkudy,26.9,56.0,Zone 4,Zone 5
+2026-04-07 02:39:58,Kerala,Thrissur,Chalakkudy,26.5,59.0,Zone 4,Zone 5
+2026-04-07 03:06:37,Kerala,Thrissur,Chalakkudy,26.4,60.0,Zone 4,Zone 5
+2026-04-07 03:34:26,Kerala,Thrissur,Chalakkudy,26.3,64.0,Zone 4,Zone 5
+2026-04-07 04:04:41,Kerala,Thrissur,Chalakkudy,26.1,66.0,Zone 4,Zone 5
+2026-04-07 04:24:26,Kerala,Thrissur,Chalakkudy,26.1,67.0,Zone 4,Zone 5
+2026-04-07 05:03:54,Kerala,Thrissur,Chalakkudy,25.9,70.0,Zone 4,Zone 5
+2026-04-07 05:20:46,Kerala,Thrissur,Chalakkudy,25.8,70.0,Zone 4,Zone 5
+2026-04-07 07:35:19,Kerala,Thrissur,Chalakkudy,26.0,67.0,Zone 4,Zone 5
+2026-04-07 08:56:43,Kerala,Thrissur,Chalakkudy,29.1,24.0,Zone 4,Zone 4
+2026-04-07 10:38:06,Kerala,Thrissur,Chalakkudy,31.7,7.0,Zone 4,Zone 4
+2026-04-07 11:00:18,Kerala,Thrissur,Chalakkudy,32.1,,,
+2026-04-07 12:27:50,Kerala,Thrissur,Chalakkudy,33.4,,,
+2026-04-07 12:43:09,Kerala,Thrissur,Chalakkudy,34.0,,,
+2026-04-07 13:49:44,Kerala,Thrissur,Chalakkudy,33.5,,,
+2026-04-07 14:29:45,Kerala,Thrissur,Chalakkudy,33.0,,,
+2026-04-07 15:19:01,Kerala,Thrissur,Chalakkudy,32.6,,,
+2026-04-07 15:41:31,Kerala,Thrissur,Chalakkudy,32.2,,,
+2026-04-07 16:41:50,Kerala,Thrissur,Chalakkudy,31.7,6.0,Zone 4,Zone 4
+2026-04-07 17:24:23,Kerala,Thrissur,Chalakkudy,30.9,11.0,Zone 4,Zone 4
+2026-04-07 17:42:10,Kerala,Thrissur,Chalakkudy,30.3,13.0,Zone 4,Zone 4
+2026-04-07 18:43:46,Kerala,Thrissur,Chalakkudy,29.0,20.0,Zone 4,Zone 4
+2026-04-07 19:42:15,Kerala,Thrissur,Chalakkudy,28.1,27.0,Zone 4,Zone 4
+2026-04-07 20:36:23,Kerala,Thrissur,Chalakkudy,27.8,31.0,Zone 4,Zone 4
+2026-04-07 21:29:55,Kerala,Thrissur,Chalakkudy,27.7,33.0,Zone 4,Zone 4
+2026-04-07 22:25:46,Kerala,Thrissur,Chalakkudy,27.6,36.0,Zone 4,Zone 4
+2026-04-07 22:44:30,Kerala,Thrissur,Chalakkudy,27.2,40.0,Zone 4,Zone 4
+2026-04-07 23:28:13,Kerala,Thrissur,Chalakkudy,27.0,44.0,Zone 4,Zone 4
+2026-04-08 00:04:29,Kerala,Thrissur,Chalakkudy,26.7,49.0,Zone 4,Zone 4
+2026-04-08 00:33:17,Kerala,Thrissur,Chalakkudy,26.5,50.0,Zone 4,Zone 4
+2026-04-16 14:47:21,Kerala,Thrissur,Chalakkudy,34.9,,,
+2026-04-16 15:31:46,Kerala,Thrissur,Chalakkudy,34.5,,,
+2026-04-16 21:51:46,Kerala,Thrissur,Chalakkudy,28.3,66.0,Zone 4,Zone 5
+2026-04-16 22:18:59,Kerala,Thrissur,Chalakkudy,28.3,66.0,Zone 4,Zone 5
+2026-04-17 01:19:30,Kerala,Thrissur,Chalakkudy,27.5,72.0,Zone 4,Zone 5
+2026-04-17 02:26:58,Kerala,Thrissur,Chalakkudy,27.3,75.0,Zone 4,Zone 5
+2026-04-17 02:32:33,Kerala,Thrissur,Chalakkudy,27.3,75.0,Zone 4,Zone 5
+2026-04-17 03:12:38,Kerala,Thrissur,Chalakkudy,27.2,80.0,Zone 4,Zone 5
+2026-04-17 03:26:34,Kerala,Thrissur,Chalakkudy,27.1,81.0,Zone 4,Zone 5
+2026-04-17 04:08:22,Kerala,Thrissur,Chalakkudy,26.9,86.0,Zone 4,Zone 5
+2026-04-17 04:27:33,Kerala,Thrissur,Chalakkudy,26.8,88.0,Zone 4,Zone 5
+2026-04-17 05:10:34,Kerala,Thrissur,Chalakkudy,26.7,89.0,Zone 4,Zone 5
+2026-04-17 05:25:17,Kerala,Thrissur,Chalakkudy,26.7,87.0,Zone 4,Zone 5
+2026-04-17 07:42:50,Kerala,Thrissur,Chalakkudy,27.4,72.0,Zone 4,Zone 5
+2026-04-17 09:08:59,Kerala,Thrissur,Chalakkudy,30.2,35.0,Zone 4,Zone 4
+2026-04-17 10:56:53,Kerala,Thrissur,Chalakkudy,33.2,10.0,Zone 4,Zone 4
+2026-04-17 11:42:19,Kerala,Thrissur,Chalakkudy,33.6,7.0,Zone 4,Zone 4
+2026-04-17 12:59:18,Kerala,Thrissur,Chalakkudy,34.2,8.0,Zone 4,Zone 4
+2026-04-17 13:47:05,Kerala,Thrissur,Chalakkudy,34.3,10.0,Zone 4,Zone 4
+2026-04-17 14:45:52,Kerala,Thrissur,Chalakkudy,34.2,9.0,Zone 4,Zone 4
+2026-04-17 15:29:08,Kerala,Thrissur,Chalakkudy,34.3,9.0,Zone 4,Zone 4
+2026-04-17 16:23:55,Kerala,Thrissur,Chalakkudy,34.3,9.0,Zone 4,Zone 4
+2026-04-17 16:39:12,Kerala,Thrissur,Chalakkudy,33.4,13.0,Zone 4,Zone 4
+2026-04-17 17:21:26,Kerala,Thrissur,Chalakkudy,32.8,14.0,Zone 4,Zone 4
+2026-04-17 18:10:46,Kerala,Thrissur,Chalakkudy,31.2,27.0,Zone 4,Zone 4
+2026-04-17 18:43:17,Kerala,Thrissur,Chalakkudy,30.6,31.0,Zone 4,Zone 4
+2026-04-17 19:55:23,Kerala,Thrissur,Chalakkudy,30.0,36.0,Zone 4,Zone 4
+2026-04-17 20:24:35,Kerala,Thrissur,Chalakkudy,29.8,40.0,Zone 4,Zone 4
+2026-04-17 21:11:56,Kerala,Thrissur,Chalakkudy,29.5,45.0,Zone 4,Zone 5
+2026-04-17 21:29:20,Kerala,Thrissur,Chalakkudy,29.4,46.0,Zone 4,Zone 5
+2026-04-17 22:27:22,Kerala,Thrissur,Chalakkudy,29.2,48.0,Zone 4,Zone 5
+2026-04-17 22:35:26,Kerala,Thrissur,Chalakkudy,29.2,48.0,Zone 4,Zone 5
+2026-04-17 23:19:15,Kerala,Thrissur,Chalakkudy,29.1,50.0,Zone 4,Zone 5
+2026-04-17 23:31:04,Kerala,Thrissur,Chalakkudy,29.1,51.0,Zone 4,Zone 5
+2026-04-18 00:27:40,Kerala,Thrissur,Chalakkudy,29.1,51.0,Zone 4,Zone 5
+2026-04-18 00:47:12,Kerala,Thrissur,Chalakkudy,29.1,,,
+2026-04-18 03:08:55,Kerala,Thrissur,Chalakkudy,28.1,61.0,Zone 4,Zone 5
+2026-04-18 03:40:50,Kerala,Thrissur,Chalakkudy,28.1,,,
+2026-04-18 04:42:40,Kerala,Thrissur,Chalakkudy,27.8,63.0,Zone 4,Zone 5
+2026-04-18 05:08:09,Kerala,Thrissur,Chalakkudy,27.8,63.0,Zone 4,Zone 5
+2026-04-18 07:33:33,Kerala,Thrissur,Chalakkudy,,71.0,,
+2026-04-18 09:10:42,Kerala,Thrissur,Chalakkudy,30.2,34.0,Zone 4,Zone 4
+2026-04-18 10:35:47,Kerala,Thrissur,Chalakkudy,33.0,7.0,Zone 4,Zone 4
+2026-04-18 12:54:42,Kerala,Thrissur,Chalakkudy,35.3,,,
+2026-04-18 13:41:35,Kerala,Thrissur,Chalakkudy,35.2,,,
+2026-04-18 14:15:17,Kerala,Thrissur,Chalakkudy,35.2,,,
+2026-04-18 15:43:12,Kerala,Thrissur,Chalakkudy,34.3,,,
+2026-04-18 16:08:53,Kerala,Thrissur,Chalakkudy,34.3,,,
+2026-04-18 16:42:52,Kerala,Thrissur,Chalakkudy,33.5,9.0,Zone 4,Zone 4
+2026-04-18 17:03:58,Kerala,Thrissur,Chalakkudy,33.5,9.0,Zone 4,Zone 4
+2026-04-18 17:33:08,Kerala,Thrissur,Chalakkudy,,9.0,,
+2026-04-18 20:42:15,Kerala,Thrissur,Chalakkudy,29.5,40.0,Zone 4,Zone 4
+2026-04-18 21:06:37,Kerala,Thrissur,Chalakkudy,29.5,40.0,Zone 4,Zone 4
+2026-04-18 21:37:07,Kerala,Thrissur,Chalakkudy,,40.0,,
+2026-04-19 00:14:15,Kerala,Thrissur,Chalakkudy,29.1,,,
+2026-04-19 00:36:25,Kerala,Thrissur,Chalakkudy,28.8,53.0,Zone 4,Zone 5
+2026-04-19 01:10:29,Kerala,Thrissur,Chalakkudy,28.6,57.0,Zone 4,Zone 5
+2026-04-19 01:21:46,Kerala,Thrissur,Chalakkudy,28.6,57.0,Zone 4,Zone 5
+2026-04-19 02:04:40,Kerala,Thrissur,Chalakkudy,28.5,57.0,Zone 4,Zone 5
+2026-04-19 02:21:16,Kerala,Thrissur,Chalakkudy,28.6,57.0,Zone 4,Zone 5
+2026-04-19 03:03:02,Kerala,Thrissur,Chalakkudy,28.5,59.0,Zone 4,Zone 5
+2026-04-19 03:18:59,Kerala,Thrissur,Chalakkudy,28.4,59.0,Zone 4,Zone 5
+2026-04-19 04:02:37,Kerala,Thrissur,Chalakkudy,28.1,62.0,Zone 4,Zone 5
+2026-04-19 04:20:48,Kerala,Thrissur,Chalakkudy,28.1,62.0,Zone 4,Zone 5
+2026-04-19 05:03:16,Kerala,Thrissur,Chalakkudy,27.9,65.0,Zone 4,Zone 5
+2026-04-19 05:19:05,Kerala,Thrissur,Chalakkudy,27.8,67.0,Zone 4,Zone 5
+2026-04-19 07:54:26,Kerala,Thrissur,Chalakkudy,29.0,53.0,Zone 4,Zone 5
+2026-04-19 09:16:40,Kerala,Thrissur,Chalakkudy,30.9,28.0,Zone 4,Zone 4
+2026-04-19 10:57:34,Kerala,Thrissur,Chalakkudy,32.7,9.0,Zone 4,Zone 4
+2026-04-19 11:37:24,Kerala,Thrissur,Chalakkudy,34.7,,,
+2026-04-19 12:46:40,Kerala,Thrissur,Chalakkudy,33.6,8.0,Zone 4,Zone 4
+2026-04-19 13:16:06,Kerala,Thrissur,Chalakkudy,34.0,7.0,Zone 4,Zone 4
+2026-04-19 14:22:15,Kerala,Thrissur,Chalakkudy,33.5,6.0,Zone 4,Zone 4
+2026-04-19 14:35:27,Kerala,Thrissur,Chalakkudy,33.5,6.0,Zone 4,Zone 4
+2026-04-19 15:15:17,Kerala,Thrissur,Chalakkudy,34.8,,,
+2026-04-19 15:30:41,Kerala,Thrissur,Chalakkudy,35.2,,,
+2026-04-19 16:08:17,Kerala,Thrissur,Chalakkudy,33.9,,,
+2026-04-19 16:26:07,Kerala,Thrissur,Chalakkudy,33.6,6.0,Zone 4,Zone 4
+2026-04-19 17:04:56,Kerala,Thrissur,Chalakkudy,32.6,12.0,Zone 4,Zone 4
+2026-04-19 17:17:54,Kerala,Thrissur,Chalakkudy,32.1,14.0,Zone 4,Zone 4
+2026-04-19 18:26:45,Kerala,Thrissur,Chalakkudy,28.5,8.0,Zone 4,Zone 4
+2026-04-19 18:53:50,Kerala,Thrissur,Chalakkudy,27.7,8.0,Zone 4,Zone 4
+2026-04-19 19:30:50,Kerala,Thrissur,Chalakkudy,27.4,13.0,Zone 4,Zone 4
+2026-04-19 19:54:03,Kerala,Thrissur,Chalakkudy,27.4,12.0,Zone 4,Zone 4
+2026-04-19 20:16:57,Kerala,Thrissur,Chalakkudy,27.4,13.0,Zone 4,Zone 4
+2026-04-19 20:42:18,Kerala,Thrissur,Chalakkudy,27.5,16.0,Zone 4,Zone 4
+2026-04-19 21:07:01,Kerala,Thrissur,Chalakkudy,27.2,22.0,Zone 4,Zone 4
+2026-04-19 21:37:04,Kerala,Thrissur,Chalakkudy,26.8,20.0,Zone 4,Zone 4
+2026-04-19 22:08:00,Kerala,Thrissur,Chalakkudy,26.9,14.0,Zone 4,Zone 4
+2026-04-19 22:28:25,Kerala,Thrissur,Chalakkudy,27.2,14.0,Zone 4,Zone 4
+2026-04-19 23:05:11,Kerala,Thrissur,Chalakkudy,27.0,16.0,Zone 4,Zone 4
+2026-04-19 23:20:03,Kerala,Thrissur,Chalakkudy,27.0,18.0,Zone 4,Zone 4
+2026-04-20 00:14:59,Kerala,Thrissur,Chalakkudy,27.0,21.0,Zone 4,Zone 4
+2026-04-20 00:36:16,Kerala,Thrissur,Chalakkudy,27.0,21.0,Zone 4,Zone 4
+2026-04-20 03:19:41,Kerala,Thrissur,Chalakkudy,26.8,38.0,Zone 4,Zone 4
+2026-04-20 05:04:23,Kerala,Thrissur,Chalakkudy,26.7,49.0,Zone 4,Zone 4
+2026-04-20 05:21:17,Kerala,Thrissur,Chalakkudy,26.7,49.0,Zone 4,Zone 4
+2026-04-20 14:09:18,Kerala,Thrissur,Chalakkudy,34.0,,,
+2026-04-20 16:16:31,Kerala,Thrissur,Chalakkudy,34.5,,,
+2026-04-20 16:28:13,Kerala,Thrissur,Chalakkudy,34.5,,,
+2026-04-20 19:53:52,Kerala,Thrissur,Chalakkudy,29.7,,,
+2026-04-20 21:27:05,Kerala,Thrissur,Chalakkudy,28.4,14.0,Zone 4,Zone 4
+2026-04-20 22:48:49,Kerala,Thrissur,Chalakkudy,27.6,,,
+2026-04-21 11:42:38,Kerala,Thrissur,Chalakkudy,34.5,,,
+2026-04-21 13:16:01,Kerala,Thrissur,Chalakkudy,35.1,,,
+2026-04-21 15:36:43,Kerala,Thrissur,Chalakkudy,34.1,,,
+2026-04-21 16:35:17,Kerala,Thrissur,Chalakkudy,33.6,,,
+2026-04-21 20:42:31,Kerala,Thrissur,Chalakkudy,27.0,17.0,Zone 4,Zone 4
+2026-04-22 03:13:47,Kerala,Thrissur,Chalakkudy,26.2,39.0,Zone 4,Zone 4
+2026-04-22 03:55:25,Kerala,Thrissur,Chalakkudy,26.2,,,
+2026-04-22 07:41:24,Kerala,Thrissur,Chalakkudy,26.0,,,
+2026-04-22 11:39:34,Kerala,Thrissur,Chalakkudy,33.8,,,
+2026-04-22 13:50:10,Kerala,Thrissur,Chalakkudy,35.7,,,
+2026-04-22 14:48:49,Kerala,Thrissur,Chalakkudy,35.2,,,
+2026-04-22 16:51:52,Kerala,Thrissur,Chalakkudy,,8.0,,
+2026-04-22 20:24:36,Kerala,Thrissur,Chalakkudy,29.9,34.0,Zone 4,Zone 4
+2026-04-22 20:41:20,Kerala,Thrissur,Chalakkudy,29.9,,,
+2026-04-22 21:49:20,Kerala,Thrissur,Chalakkudy,29.8,,,
+2026-04-22 22:27:14,Kerala,Thrissur,Chalakkudy,29.5,37.0,Zone 4,Zone 4
+2026-04-23 00:15:54,Kerala,Thrissur,Chalakkudy,29.0,47.0,Zone 4,Zone 5
+2026-04-23 00:51:27,Kerala,Thrissur,Chalakkudy,28.9,49.0,Zone 4,Zone 5
+2026-04-23 01:45:06,Kerala,Thrissur,Chalakkudy,28.4,53.0,Zone 4,Zone 5
+2026-04-23 02:23:39,Kerala,Thrissur,Chalakkudy,28.2,59.0,Zone 4,Zone 5
+2026-04-23 03:01:46,Kerala,Thrissur,Chalakkudy,28.2,57.0,Zone 4,Zone 5
+2026-04-23 03:19:40,Kerala,Thrissur,Chalakkudy,28.1,55.0,Zone 4,Zone 5
+2026-04-23 03:57:55,Kerala,Thrissur,Chalakkudy,27.9,57.0,Zone 4,Zone 5
+2026-04-23 04:15:32,Kerala,Thrissur,Chalakkudy,27.8,58.0,Zone 4,Zone 5
+2026-04-23 05:00:44,Kerala,Thrissur,Chalakkudy,27.5,62.0,Zone 4,Zone 5
+2026-04-23 05:14:46,Kerala,Thrissur,Chalakkudy,27.5,63.0,Zone 4,Zone 5
+2026-04-23 06:42:48,Kerala,Thrissur,Chalakkudy,26.9,68.0,Zone 4,Zone 5
+2026-04-23 07:45:45,Kerala,Thrissur,Chalakkudy,28.1,47.0,Zone 4,Zone 4
+2026-04-23 10:09:37,Kerala,Thrissur,Chalakkudy,33.1,8.0,Zone 4,Zone 4
+2026-04-23 12:37:14,Kerala,Thrissur,Chalakkudy,36.3,,,
+2026-04-23 13:17:58,Kerala,Thrissur,Chalakkudy,35.4,,,
+2026-04-23 14:33:27,Kerala,Thrissur,Chalakkudy,35.4,,,
+2026-04-23 14:56:24,Kerala,Thrissur,Chalakkudy,35.7,,,
+2026-04-23 16:14:06,Kerala,Thrissur,Chalakkudy,34.2,,,
+2026-04-23 16:37:33,Kerala,Thrissur,Chalakkudy,33.2,9.0,Zone 4,Zone 4
+2026-04-23 17:37:44,Kerala,Thrissur,Chalakkudy,32.4,14.0,Zone 4,Zone 4
+2026-04-23 18:52:26,Kerala,Thrissur,Chalakkudy,30.9,25.0,Zone 4,Zone 4
+2026-04-23 19:40:01,Kerala,Thrissur,Chalakkudy,30.4,30.0,Zone 4,Zone 4
+2026-04-23 21:21:34,Kerala,Thrissur,Chalakkudy,29.8,38.0,Zone 4,Zone 4
+2026-04-23 21:51:22,Kerala,Thrissur,Chalakkudy,29.8,38.0,Zone 4,Zone 4
+2026-04-23 22:48:50,Kerala,Thrissur,Chalakkudy,29.6,39.0,Zone 4,Zone 4
+2026-04-23 23:27:19,Kerala,Thrissur,Chalakkudy,29.4,39.0,Zone 4,Zone 4
+2026-04-24 00:35:55,Kerala,Thrissur,Chalakkudy,29.1,43.0,Zone 4,Zone 4
+2026-04-24 00:59:13,Kerala,Thrissur,Chalakkudy,29.1,,,
+2026-04-24 04:59:24,Kerala,Thrissur,Chalakkudy,28.1,55.0,Zone 4,Zone 5
+2026-04-24 05:13:23,Kerala,Thrissur,Chalakkudy,28.1,56.0,Zone 4,Zone 5
+2026-04-24 07:46:13,Kerala,Thrissur,Chalakkudy,29.0,45.0,Zone 4,Zone 4
+2026-04-24 09:32:31,Kerala,Thrissur,Chalakkudy,32.0,15.0,Zone 4,Zone 4
+2026-04-24 11:04:05,Kerala,Thrissur,Chalakkudy,33.5,7.0,Zone 4,Zone 4
+2026-04-24 11:50:40,Kerala,Thrissur,Chalakkudy,35.4,,,
+2026-04-24 13:29:30,Kerala,Thrissur,Chalakkudy,35.5,,,
+2026-04-24 14:06:09,Kerala,Thrissur,Chalakkudy,35.5,,,
+2026-04-24 15:18:08,Kerala,Thrissur,Chalakkudy,35.0,,,
+2026-04-24 15:42:32,Kerala,Thrissur,Chalakkudy,35.0,,,
+2026-04-24 17:14:39,Kerala,Thrissur,Chalakkudy,31.6,20.0,Zone 4,Zone 4
+2026-04-24 19:33:59,Kerala,Thrissur,Chalakkudy,29.8,28.0,Zone 4,Zone 4
+2026-04-24 22:24:03,Kerala,Thrissur,Chalakkudy,29.0,51.0,Zone 4,Zone 5
+2026-04-24 23:19:21,Kerala,Thrissur,Chalakkudy,28.4,56.0,Zone 4,Zone 5
+2026-04-24 23:41:37,Kerala,Thrissur,Chalakkudy,28.4,,,
+2026-04-25 01:05:42,Kerala,Thrissur,Chalakkudy,27.8,65.0,Zone 4,Zone 5
+2026-04-25 01:22:01,Kerala,Thrissur,Chalakkudy,27.7,67.0,Zone 4,Zone 5

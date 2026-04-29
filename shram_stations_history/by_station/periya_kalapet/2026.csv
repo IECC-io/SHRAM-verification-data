@@ -1,0 +1,235 @@
+logged_at_ist,state,district,station,Ta_C,RH_pct,zone_light,zone_hard
+2026-01-21 08:10:40,Puducherry,Puducherry,Periya Kalapet,19.2,,,
+2026-01-21 08:17:18,Puducherry,Puducherry,Periya Kalapet,19.2,,,
+2026-01-22 08:13:53,Puducherry,Puducherry,Periya Kalapet,19.4,92.0,Zone 3,Zone 4
+2026-01-22 08:21:39,Puducherry,Puducherry,Periya Kalapet,19.4,92.0,Zone 3,Zone 4
+2026-01-23 08:10:25,Puducherry,Puducherry,Periya Kalapet,19.2,92.0,Zone 3,Zone 4
+2026-01-23 08:18:21,Puducherry,Puducherry,Periya Kalapet,19.2,92.0,Zone 3,Zone 4
+2026-01-23 15:34:41,Puducherry,Puducherry,Periya Kalapet,26.3,76.0,Zone 4,Zone 5
+2026-01-23 15:40:25,Puducherry,Puducherry,Periya Kalapet,26.3,76.0,Zone 4,Zone 5
+2026-01-24 15:38:46,Puducherry,Puducherry,Periya Kalapet,22.9,100.0,Zone 3,Zone 5
+2026-02-08 09:00:13,Puducherry,Puducherry,Periya Kalapet,20.8,,,
+2026-02-09 08:45:09,Puducherry,Puducherry,Periya Kalapet,20.3,,,
+2026-02-15 15:12:06,Puducherry,Puducherry,Periya Kalapet,27.5,72.0,Zone 4,Zone 5
+2026-02-16 08:26:33,Puducherry,Puducherry,Periya Kalapet,20.7,,,
+2026-02-17 17:07:46,Puducherry,Puducherry,Periya Kalapet,27.0,63.0,Zone 4,Zone 5
+2026-02-17 17:33:20,Puducherry,Puducherry,Periya Kalapet,27.0,63.0,Zone 4,Zone 5
+2026-02-18 16:11:19,Puducherry,Puducherry,Periya Kalapet,26.8,69.0,Zone 4,Zone 5
+2026-02-18 16:54:56,Puducherry,Puducherry,Periya Kalapet,26.6,70.0,Zone 4,Zone 5
+2026-02-18 17:06:40,Puducherry,Puducherry,Periya Kalapet,26.6,70.0,Zone 4,Zone 5
+2026-02-18 17:33:28,Puducherry,Puducherry,Periya Kalapet,,70.0,,
+2026-02-19 09:48:48,Puducherry,Puducherry,Periya Kalapet,25.6,,,
+2026-02-19 13:04:44,Puducherry,Puducherry,Periya Kalapet,28.0,,,
+2026-02-19 16:54:52,Puducherry,Puducherry,Periya Kalapet,27.6,,,
+2026-02-19 17:06:40,Puducherry,Puducherry,Periya Kalapet,27.6,,,
+2026-02-20 12:22:38,Puducherry,Puducherry,Periya Kalapet,30.0,60.0,Zone 4,Zone 5
+2026-02-20 12:40:44,Puducherry,Puducherry,Periya Kalapet,30.0,60.0,Zone 4,Zone 5
+2026-02-20 14:27:28,Puducherry,Puducherry,Periya Kalapet,29.8,60.0,Zone 4,Zone 5
+2026-02-20 15:07:42,Puducherry,Puducherry,Periya Kalapet,29.8,,,
+2026-02-21 09:34:56,Puducherry,Puducherry,Periya Kalapet,26.4,86.0,Zone 4,Zone 5
+2026-02-21 10:14:46,Puducherry,Puducherry,Periya Kalapet,27.7,81.0,Zone 4,Zone 5
+2026-02-21 11:09:40,Puducherry,Puducherry,Periya Kalapet,27.7,79.0,Zone 4,Zone 5
+2026-02-21 11:22:14,Puducherry,Puducherry,Periya Kalapet,27.7,79.0,Zone 4,Zone 5
+2026-02-21 17:01:59,Puducherry,Puducherry,Periya Kalapet,28.1,80.0,Zone 4,Zone 5
+2026-02-21 17:20:04,Puducherry,Puducherry,Periya Kalapet,28.1,80.0,Zone 4,Zone 5
+2026-02-22 08:26:48,Puducherry,Puducherry,Periya Kalapet,24.0,100.0,Zone 4,Zone 5
+2026-02-22 12:31:30,Puducherry,Puducherry,Periya Kalapet,30.9,64.0,Zone 4,Zone 5
+2026-02-22 15:51:54,Puducherry,Puducherry,Periya Kalapet,29.6,76.0,Zone 4,Zone 5
+2026-02-22 16:07:35,Puducherry,Puducherry,Periya Kalapet,29.6,76.0,Zone 4,Zone 5
+2026-02-23 13:23:03,Puducherry,Puducherry,Periya Kalapet,29.1,74.0,Zone 4,Zone 5
+2026-02-23 13:30:54,Puducherry,Puducherry,Periya Kalapet,29.1,74.0,Zone 4,Zone 5
+2026-02-23 14:14:55,Puducherry,Puducherry,Periya Kalapet,29.0,70.0,Zone 4,Zone 5
+2026-02-23 14:32:41,Puducherry,Puducherry,Periya Kalapet,,70.0,,
+2026-02-23 15:22:33,Puducherry,Puducherry,Periya Kalapet,29.6,71.0,Zone 4,Zone 5
+2026-02-23 15:37:21,Puducherry,Puducherry,Periya Kalapet,29.6,71.0,Zone 4,Zone 5
+2026-02-23 17:08:32,Puducherry,Puducherry,Periya Kalapet,27.1,85.0,Zone 4,Zone 5
+2026-02-23 17:33:56,Puducherry,Puducherry,Periya Kalapet,27.1,85.0,Zone 4,Zone 5
+2026-02-24 11:27:08,Puducherry,Puducherry,Periya Kalapet,29.9,63.0,Zone 4,Zone 5
+2026-02-24 11:37:20,Puducherry,Puducherry,Periya Kalapet,29.9,63.0,Zone 4,Zone 5
+2026-02-24 16:55:41,Puducherry,Puducherry,Periya Kalapet,28.5,,,
+2026-02-24 17:08:36,Puducherry,Puducherry,Periya Kalapet,28.5,,,
+2026-02-25 08:25:06,Puducherry,Puducherry,Periya Kalapet,23.8,98.0,Zone 4,Zone 5
+2026-02-26 13:21:50,Puducherry,Puducherry,Periya Kalapet,28.1,70.0,Zone 4,Zone 5
+2026-02-26 13:39:02,Puducherry,Puducherry,Periya Kalapet,28.1,70.0,Zone 4,Zone 5
+2026-02-26 15:15:25,Puducherry,Puducherry,Periya Kalapet,28.7,68.0,Zone 4,Zone 5
+2026-02-26 15:57:39,Puducherry,Puducherry,Periya Kalapet,28.7,,,
+2026-02-28 18:34:40,Puducherry,Puducherry,Periya Kalapet,26.2,87.0,Zone 4,Zone 5
+2026-02-28 19:04:58,Puducherry,Puducherry,Periya Kalapet,25.9,86.0,Zone 4,Zone 5
+2026-02-28 19:15:59,Puducherry,Puducherry,Periya Kalapet,25.9,86.0,Zone 4,Zone 5
+2026-03-01 09:57:12,Puducherry,Puducherry,Periya Kalapet,26.5,,,
+2026-03-01 10:39:32,Puducherry,Puducherry,Periya Kalapet,29.7,65.0,Zone 4,Zone 5
+2026-03-01 11:19:45,Puducherry,Puducherry,Periya Kalapet,29.7,65.0,Zone 4,Zone 5
+2026-03-01 11:39:49,Puducherry,Puducherry,Periya Kalapet,,65.0,,
+2026-03-01 19:07:34,Puducherry,Puducherry,Periya Kalapet,25.7,86.0,Zone 4,Zone 5
+2026-03-01 19:28:34,Puducherry,Puducherry,Periya Kalapet,25.7,86.0,Zone 4,Zone 5
+2026-03-02 15:14:45,Puducherry,Puducherry,Periya Kalapet,28.7,67.0,Zone 4,Zone 5
+2026-03-02 15:33:02,Puducherry,Puducherry,Periya Kalapet,,67.0,,
+2026-03-03 08:24:15,Puducherry,Puducherry,Periya Kalapet,22.4,97.0,Zone 3,Zone 5
+2026-03-03 13:11:15,Puducherry,Puducherry,Periya Kalapet,28.2,71.0,Zone 4,Zone 5
+2026-03-03 13:34:21,Puducherry,Puducherry,Periya Kalapet,28.2,71.0,Zone 4,Zone 5
+2026-03-03 16:05:53,Puducherry,Puducherry,Periya Kalapet,28.4,69.0,Zone 4,Zone 5
+2026-03-03 16:25:17,Puducherry,Puducherry,Periya Kalapet,28.4,69.0,Zone 4,Zone 5
+2026-03-03 17:12:14,Puducherry,Puducherry,Periya Kalapet,28.3,65.0,Zone 4,Zone 5
+2026-03-03 18:49:50,Puducherry,Puducherry,Periya Kalapet,25.9,77.0,Zone 4,Zone 5
+2026-03-03 19:28:39,Puducherry,Puducherry,Periya Kalapet,25.9,77.0,Zone 4,Zone 5
+2026-03-04 09:37:21,Puducherry,Puducherry,Periya Kalapet,,88.0,,
+2026-03-05 09:40:27,Puducherry,Puducherry,Periya Kalapet,26.4,87.0,Zone 4,Zone 5
+2026-03-05 10:23:50,Puducherry,Puducherry,Periya Kalapet,27.2,87.0,Zone 4,Zone 5
+2026-03-06 08:20:10,Puducherry,Puducherry,Periya Kalapet,23.8,94.0,Zone 4,Zone 5
+2026-03-06 11:13:14,Puducherry,Puducherry,Periya Kalapet,31.0,58.0,Zone 4,Zone 5
+2026-03-06 11:26:02,Puducherry,Puducherry,Periya Kalapet,31.0,58.0,Zone 4,Zone 5
+2026-03-06 19:39:21,Puducherry,Puducherry,Periya Kalapet,,86.0,,
+2026-03-07 10:08:40,Puducherry,Puducherry,Periya Kalapet,28.1,82.0,Zone 4,Zone 5
+2026-03-07 10:32:02,Puducherry,Puducherry,Periya Kalapet,28.1,82.0,Zone 4,Zone 5
+2026-03-07 13:08:10,Puducherry,Puducherry,Periya Kalapet,29.3,79.0,Zone 4,Zone 5
+2026-03-07 13:57:44,Puducherry,Puducherry,Periya Kalapet,29.3,,,
+2026-03-07 16:06:26,Puducherry,Puducherry,Periya Kalapet,29.1,74.0,Zone 4,Zone 5
+2026-03-07 16:24:42,Puducherry,Puducherry,Periya Kalapet,29.1,74.0,Zone 4,Zone 5
+2026-03-08 12:09:11,Puducherry,Puducherry,Periya Kalapet,29.1,74.0,Zone 4,Zone 5
+2026-03-08 12:27:59,Puducherry,Puducherry,Periya Kalapet,29.1,74.0,Zone 4,Zone 5
+2026-03-08 14:57:13,Puducherry,Puducherry,Periya Kalapet,29.9,,,
+2026-03-08 15:10:20,Puducherry,Puducherry,Periya Kalapet,29.9,,,
+2026-03-08 17:18:33,Puducherry,Puducherry,Periya Kalapet,27.9,77.0,Zone 4,Zone 5
+2026-03-08 18:11:47,Puducherry,Puducherry,Periya Kalapet,27.2,,,
+2026-03-09 14:10:55,Puducherry,Puducherry,Periya Kalapet,28.6,67.0,Zone 4,Zone 5
+2026-03-09 14:59:37,Puducherry,Puducherry,Periya Kalapet,28.8,66.0,Zone 4,Zone 5
+2026-03-09 15:16:20,Puducherry,Puducherry,Periya Kalapet,28.8,66.0,Zone 4,Zone 5
+2026-03-09 16:42:36,Puducherry,Puducherry,Periya Kalapet,28.8,,,
+2026-03-10 08:16:46,Puducherry,Puducherry,Periya Kalapet,23.1,93.0,Zone 3,Zone 5
+2026-03-10 12:14:02,Puducherry,Puducherry,Periya Kalapet,30.0,62.0,Zone 4,Zone 5
+2026-03-10 12:34:39,Puducherry,Puducherry,Periya Kalapet,,62.0,,
+2026-03-10 14:08:09,Puducherry,Puducherry,Periya Kalapet,29.9,65.0,Zone 4,Zone 5
+2026-03-10 14:28:01,Puducherry,Puducherry,Periya Kalapet,29.9,65.0,Zone 4,Zone 5
+2026-03-10 15:11:10,Puducherry,Puducherry,Periya Kalapet,30.1,62.0,Zone 4,Zone 5
+2026-03-10 15:27:24,Puducherry,Puducherry,Periya Kalapet,30.1,62.0,Zone 4,Zone 5
+2026-03-11 12:18:10,Puducherry,Puducherry,Periya Kalapet,30.1,62.0,Zone 4,Zone 5
+2026-03-11 13:12:26,Puducherry,Puducherry,Periya Kalapet,30.2,62.0,Zone 4,Zone 5
+2026-03-11 13:34:31,Puducherry,Puducherry,Periya Kalapet,30.2,62.0,Zone 4,Zone 5
+2026-03-12 09:42:27,Puducherry,Puducherry,Periya Kalapet,27.6,,,
+2026-03-12 15:27:56,Puducherry,Puducherry,Periya Kalapet,29.4,73.0,Zone 4,Zone 5
+2026-03-12 16:06:49,Puducherry,Puducherry,Periya Kalapet,29.4,,,
+2026-03-13 18:22:56,Puducherry,Puducherry,Periya Kalapet,27.2,77.0,Zone 4,Zone 5
+2026-03-13 18:51:44,Puducherry,Puducherry,Periya Kalapet,26.7,,,
+2026-03-14 08:18:01,Puducherry,Puducherry,Periya Kalapet,23.8,100.0,Zone 4,Zone 5
+2026-03-14 09:38:57,Puducherry,Puducherry,Periya Kalapet,,86.0,,
+2026-03-15 15:56:31,Puducherry,Puducherry,Periya Kalapet,29.6,,,
+2026-03-15 16:12:54,Puducherry,Puducherry,Periya Kalapet,29.6,,,
+2026-03-15 19:35:29,Puducherry,Puducherry,Periya Kalapet,,84.0,,
+2026-03-16 13:43:58,Puducherry,Puducherry,Periya Kalapet,30.2,70.0,Zone 4,Zone 5
+2026-03-16 14:23:51,Puducherry,Puducherry,Periya Kalapet,29.6,71.0,Zone 4,Zone 5
+2026-03-17 08:22:10,Puducherry,Puducherry,Periya Kalapet,26.4,87.0,Zone 4,Zone 5
+2026-03-17 13:09:00,Puducherry,Puducherry,Periya Kalapet,30.4,66.0,Zone 4,Zone 5
+2026-03-18 14:14:24,Puducherry,Puducherry,Periya Kalapet,30.1,63.0,Zone 4,Zone 5
+2026-03-18 14:33:33,Puducherry,Puducherry,Periya Kalapet,,63.0,,
+2026-03-18 17:38:52,Puducherry,Puducherry,Periya Kalapet,27.9,78.0,Zone 4,Zone 5
+2026-03-18 18:34:15,Puducherry,Puducherry,Periya Kalapet,27.8,79.0,Zone 4,Zone 5
+2026-03-19 07:27:36,Puducherry,Puducherry,Periya Kalapet,20.3,100.0,Zone 3,Zone 5
+2026-03-19 13:16:06,Puducherry,Puducherry,Periya Kalapet,28.7,71.0,Zone 4,Zone 5
+2026-03-19 13:24:54,Puducherry,Puducherry,Periya Kalapet,28.7,71.0,Zone 4,Zone 5
+2026-03-20 01:15:04,Puducherry,Puducherry,Periya Kalapet,26.0,,,
+2026-03-20 11:20:30,Puducherry,Puducherry,Periya Kalapet,31.1,66.0,Zone 4,Zone 5
+2026-03-20 11:32:32,Puducherry,Puducherry,Periya Kalapet,31.1,66.0,Zone 4,Zone 5
+2026-03-21 17:03:38,Puducherry,Puducherry,Periya Kalapet,28.9,78.0,Zone 4,Zone 5
+2026-03-21 17:22:09,Puducherry,Puducherry,Periya Kalapet,28.9,78.0,Zone 4,Zone 5
+2026-03-21 18:12:03,Puducherry,Puducherry,Periya Kalapet,27.8,78.0,Zone 4,Zone 5
+2026-03-21 18:40:21,Puducherry,Puducherry,Periya Kalapet,27.8,78.0,Zone 4,Zone 5
+2026-03-22 08:47:53,Puducherry,Puducherry,Periya Kalapet,26.8,,,
+2026-03-22 12:00:03,Puducherry,Puducherry,Periya Kalapet,29.9,69.0,Zone 4,Zone 5
+2026-03-22 12:16:53,Puducherry,Puducherry,Periya Kalapet,29.9,69.0,Zone 4,Zone 5
+2026-03-22 14:01:54,Puducherry,Puducherry,Periya Kalapet,29.7,,,
+2026-03-22 15:55:21,Puducherry,Puducherry,Periya Kalapet,30.3,65.0,Zone 4,Zone 5
+2026-03-22 16:10:42,Puducherry,Puducherry,Periya Kalapet,30.3,65.0,Zone 4,Zone 5
+2026-03-23 10:00:22,Puducherry,Puducherry,Periya Kalapet,29.3,71.0,Zone 4,Zone 5
+2026-03-23 11:39:59,Puducherry,Puducherry,Periya Kalapet,29.5,67.0,Zone 4,Zone 5
+2026-03-24 12:37:39,Puducherry,Puducherry,Periya Kalapet,29.3,65.0,Zone 4,Zone 5
+2026-03-24 13:09:37,Puducherry,Puducherry,Periya Kalapet,29.8,65.0,Zone 4,Zone 5
+2026-03-24 16:20:30,Puducherry,Puducherry,Periya Kalapet,29.5,65.0,Zone 4,Zone 5
+2026-03-24 16:38:02,Puducherry,Puducherry,Periya Kalapet,29.5,65.0,Zone 4,Zone 5
+2026-03-25 08:27:45,Puducherry,Puducherry,Periya Kalapet,25.5,87.0,Zone 4,Zone 5
+2026-03-25 11:29:51,Puducherry,Puducherry,Periya Kalapet,29.9,66.0,Zone 4,Zone 5
+2026-03-25 11:42:41,Puducherry,Puducherry,Periya Kalapet,29.9,,,
+2026-03-25 12:39:12,Puducherry,Puducherry,Periya Kalapet,30.6,63.0,Zone 4,Zone 5
+2026-03-25 13:08:43,Puducherry,Puducherry,Periya Kalapet,30.6,,,
+2026-03-25 14:16:01,Puducherry,Puducherry,Periya Kalapet,30.3,66.0,Zone 4,Zone 5
+2026-03-25 14:34:44,Puducherry,Puducherry,Periya Kalapet,30.3,66.0,Zone 4,Zone 5
+2026-03-26 01:15:48,Puducherry,Puducherry,Periya Kalapet,26.1,,,
+2026-03-26 15:10:06,Puducherry,Puducherry,Periya Kalapet,29.9,66.0,Zone 4,Zone 5
+2026-03-26 15:29:29,Puducherry,Puducherry,Periya Kalapet,29.9,66.0,Zone 4,Zone 5
+2026-03-27 07:33:27,Puducherry,Puducherry,Periya Kalapet,22.7,99.0,Zone 3,Zone 5
+2026-03-27 08:56:34,Puducherry,Puducherry,Periya Kalapet,26.6,,,
+2026-03-27 16:14:51,Puducherry,Puducherry,Periya Kalapet,29.1,70.0,Zone 4,Zone 5
+2026-03-27 16:34:07,Puducherry,Puducherry,Periya Kalapet,29.1,70.0,Zone 4,Zone 5
+2026-03-27 18:29:51,Puducherry,Puducherry,Periya Kalapet,27.6,74.0,Zone 4,Zone 5
+2026-03-28 08:26:19,Puducherry,Puducherry,Periya Kalapet,24.8,89.0,Zone 4,Zone 5
+2026-03-28 19:20:03,Puducherry,Puducherry,Periya Kalapet,27.4,84.0,Zone 4,Zone 5
+2026-03-28 19:37:25,Puducherry,Puducherry,Periya Kalapet,,84.0,,
+2026-03-29 09:01:27,Puducherry,Puducherry,Periya Kalapet,27.8,,,
+2026-03-29 10:40:10,Puducherry,Puducherry,Periya Kalapet,29.9,78.0,Zone 4,Zone 5
+2026-03-29 10:57:34,Puducherry,Puducherry,Periya Kalapet,30.2,,,
+2026-03-29 12:30:45,Puducherry,Puducherry,Periya Kalapet,30.7,75.0,Zone 4,Zone 5
+2026-03-29 18:47:49,Puducherry,Puducherry,Periya Kalapet,27.9,,,
+2026-03-30 09:04:17,Puducherry,Puducherry,Periya Kalapet,28.1,86.0,Zone 4,Zone 5
+2026-03-30 14:39:25,Puducherry,Puducherry,Periya Kalapet,30.9,68.0,Zone 4,Zone 5
+2026-03-30 14:56:14,Puducherry,Puducherry,Periya Kalapet,30.9,,,
+2026-03-31 12:39:25,Puducherry,Puducherry,Periya Kalapet,30.6,70.0,Zone 4,Zone 5
+2026-03-31 15:35:23,Puducherry,Puducherry,Periya Kalapet,,70.0,,
+2026-04-02 12:23:41,Puducherry,Puducherry,Periya Kalapet,30.5,56.0,Zone 4,Zone 5
+2026-04-03 15:54:35,Puducherry,Puducherry,Periya Kalapet,30.3,72.0,Zone 4,Zone 5
+2026-04-03 16:11:22,Puducherry,Puducherry,Periya Kalapet,30.3,72.0,Zone 4,Zone 5
+2026-04-04 19:22:25,Puducherry,Puducherry,Periya Kalapet,28.1,88.0,Zone 4,Zone 5
+2026-04-04 19:38:51,Puducherry,Puducherry,Periya Kalapet,,88.0,,
+2026-04-05 07:37:48,Puducherry,Puducherry,Periya Kalapet,25.4,88.0,Zone 4,Zone 5
+2026-04-05 09:04:04,Puducherry,Puducherry,Periya Kalapet,29.1,73.0,Zone 4,Zone 5
+2026-04-05 14:28:09,Puducherry,Puducherry,Periya Kalapet,32.1,72.0,Zone 4,Zone 5
+2026-04-05 15:07:27,Puducherry,Puducherry,Periya Kalapet,32.1,,,
+2026-04-05 18:22:47,Puducherry,Puducherry,Periya Kalapet,28.8,92.0,Zone 4,Zone 5
+2026-04-05 18:49:36,Puducherry,Puducherry,Periya Kalapet,28.8,,,
+2026-04-06 09:06:23,Puducherry,Puducherry,Periya Kalapet,27.0,,,
+2026-04-06 10:52:44,Puducherry,Puducherry,Periya Kalapet,29.1,,,
+2026-04-06 12:56:38,Puducherry,Puducherry,Periya Kalapet,32.0,,,
+2026-04-06 13:29:47,Puducherry,Puducherry,Periya Kalapet,31.0,73.0,Zone 4,Zone 5
+2026-04-06 14:52:03,Puducherry,Puducherry,Periya Kalapet,,73.0,,
+2026-04-07 12:43:09,Puducherry,Puducherry,Periya Kalapet,30.3,79.0,Zone 4,Zone 5
+2026-04-07 17:24:23,Puducherry,Puducherry,Periya Kalapet,29.7,83.0,Zone 4,Zone 5
+2026-04-07 17:42:10,Puducherry,Puducherry,Periya Kalapet,29.7,,,
+2026-04-07 19:42:15,Puducherry,Puducherry,Periya Kalapet,28.5,,,
+2026-04-08 01:12:34,Puducherry,Puducherry,Periya Kalapet,27.2,,,
+2026-04-08 18:45:51,Puducherry,Puducherry,Periya Kalapet,29.1,,,
+2026-04-09 11:52:24,Puducherry,Puducherry,Periya Kalapet,32.2,,,
+2026-04-10 10:54:28,Puducherry,Puducherry,Periya Kalapet,32.3,72.0,Zone 4,Zone 5
+2026-04-10 11:38:01,Puducherry,Puducherry,Periya Kalapet,32.3,72.0,Zone 4,Zone 5
+2026-04-10 14:36:37,Puducherry,Puducherry,Periya Kalapet,31.9,76.0,Zone 5,Zone 5
+2026-04-10 14:53:40,Puducherry,Puducherry,Periya Kalapet,31.9,,,
+2026-04-10 16:23:18,Puducherry,Puducherry,Periya Kalapet,30.8,79.0,Zone 4,Zone 5
+2026-04-10 17:40:40,Puducherry,Puducherry,Periya Kalapet,29.6,,,
+2026-04-10 19:29:59,Puducherry,Puducherry,Periya Kalapet,28.5,90.0,Zone 4,Zone 5
+2026-04-11 09:54:49,Puducherry,Puducherry,Periya Kalapet,29.6,,,
+2026-04-11 12:12:16,Puducherry,Puducherry,Periya Kalapet,31.9,64.0,Zone 4,Zone 5
+2026-04-11 12:36:45,Puducherry,Puducherry,Periya Kalapet,31.9,64.0,Zone 4,Zone 5
+2026-04-12 01:13:24,Puducherry,Puducherry,Periya Kalapet,27.7,,,
+2026-04-13 07:55:31,Puducherry,Puducherry,Periya Kalapet,26.1,,,
+2026-04-13 11:09:55,Puducherry,Puducherry,Periya Kalapet,31.6,,,
+2026-04-13 15:28:22,Puducherry,Puducherry,Periya Kalapet,31.9,66.0,Zone 4,Zone 5
+2026-04-13 16:48:00,Puducherry,Puducherry,Periya Kalapet,30.3,73.0,Zone 4,Zone 5
+2026-04-13 17:25:55,Puducherry,Puducherry,Periya Kalapet,30.3,73.0,Zone 4,Zone 5
+2026-04-13 18:50:56,Puducherry,Puducherry,Periya Kalapet,28.2,83.0,Zone 4,Zone 5
+2026-04-13 19:35:51,Puducherry,Puducherry,Periya Kalapet,,83.0,,
+2026-04-14 12:57:35,Puducherry,Puducherry,Periya Kalapet,32.3,,,
+2026-04-14 13:45:17,Puducherry,Puducherry,Periya Kalapet,32.0,,,
+2026-04-14 16:32:56,Puducherry,Puducherry,Periya Kalapet,,69.0,,
+2026-04-14 18:14:28,Puducherry,Puducherry,Periya Kalapet,29.7,80.0,Zone 4,Zone 5
+2026-04-15 04:13:47,Puducherry,Puducherry,Periya Kalapet,27.4,90.0,Zone 4,Zone 5
+2026-04-15 04:29:16,Puducherry,Puducherry,Periya Kalapet,27.4,90.0,Zone 4,Zone 5
+2026-04-15 13:33:51,Puducherry,Puducherry,Periya Kalapet,32.6,70.0,Zone 4,Zone 5
+2026-04-15 18:50:40,Puducherry,Puducherry,Periya Kalapet,29.0,,,
+2026-04-16 09:12:16,Puducherry,Puducherry,Periya Kalapet,29.8,,,
+2026-04-16 10:59:47,Puducherry,Puducherry,Periya Kalapet,31.6,,,
+2026-04-17 09:08:59,Puducherry,Puducherry,Periya Kalapet,30.9,78.0,Zone 4,Zone 5
+2026-04-18 13:41:35,Puducherry,Puducherry,Periya Kalapet,32.0,,,
+2026-04-18 15:00:05,Puducherry,Puducherry,Periya Kalapet,30.2,71.0,Zone 4,Zone 5
+2026-04-18 15:15:26,Puducherry,Puducherry,Periya Kalapet,30.2,71.0,Zone 4,Zone 5
+2026-04-18 15:43:12,Puducherry,Puducherry,Periya Kalapet,30.2,,,
+2026-04-19 07:54:26,Puducherry,Puducherry,Periya Kalapet,27.0,89.0,Zone 4,Zone 5
+2026-04-19 09:16:40,Puducherry,Puducherry,Periya Kalapet,30.6,75.0,Zone 4,Zone 5
+2026-04-21 10:56:16,Puducherry,Puducherry,Periya Kalapet,33.3,57.0,Zone 4,Zone 5
+2026-04-23 10:09:37,Puducherry,Puducherry,Periya Kalapet,32.0,,,

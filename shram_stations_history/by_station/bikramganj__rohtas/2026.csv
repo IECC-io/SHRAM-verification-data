@@ -1,0 +1,75 @@
+logged_at_ist,state,district,station,Ta_C,RH_pct,zone_light,zone_hard
+2026-04-22 10:54:36,Bihar,Rohtas,Bikramganj,39.8,,,
+2026-04-22 11:39:34,Bihar,Rohtas,Bikramganj,37.8,,,
+2026-04-22 12:59:40,Bihar,Rohtas,Bikramganj,38.0,,,
+2026-04-22 13:50:10,Bihar,Rohtas,Bikramganj,38.0,,,
+2026-04-22 14:48:49,Bihar,Rohtas,Bikramganj,38.1,,,
+2026-04-22 15:36:55,Bihar,Rohtas,Bikramganj,37.9,,,
+2026-04-22 16:33:54,Bihar,Rohtas,Bikramganj,37.3,,,
+2026-04-22 16:51:52,Bihar,Rohtas,Bikramganj,37.1,,,
+2026-04-22 18:13:58,Bihar,Rohtas,Bikramganj,35.4,,,
+2026-04-22 18:51:36,Bihar,Rohtas,Bikramganj,33.7,,,
+2026-04-22 20:24:36,Bihar,Rohtas,Bikramganj,28.3,15.0,Zone 4,Zone 4
+2026-04-22 20:41:20,Bihar,Rohtas,Bikramganj,30.2,8.0,Zone 4,Zone 4
+2026-04-22 21:49:20,Bihar,Rohtas,Bikramganj,28.9,11.0,Zone 4,Zone 4
+2026-04-22 22:27:14,Bihar,Rohtas,Bikramganj,27.7,14.0,Zone 4,Zone 4
+2026-04-22 23:07:53,Bihar,Rohtas,Bikramganj,27.7,12.0,Zone 4,Zone 4
+2026-04-22 23:30:24,Bihar,Rohtas,Bikramganj,27.1,14.0,Zone 4,Zone 4
+2026-04-23 00:15:54,Bihar,Rohtas,Bikramganj,25.3,24.0,Zone 3,Zone 4
+2026-04-23 00:51:27,Bihar,Rohtas,Bikramganj,26.7,18.0,Zone 4,Zone 4
+2026-04-23 01:45:06,Bihar,Rohtas,Bikramganj,26.2,18.0,Zone 3,Zone 4
+2026-04-23 02:23:39,Bihar,Rohtas,Bikramganj,26.8,14.0,Zone 4,Zone 4
+2026-04-23 03:01:46,Bihar,Rohtas,Bikramganj,26.5,15.0,Zone 3,Zone 4
+2026-04-23 03:19:40,Bihar,Rohtas,Bikramganj,25.7,18.0,Zone 3,Zone 4
+2026-04-23 03:57:55,Bihar,Rohtas,Bikramganj,25.7,17.0,Zone 3,Zone 4
+2026-04-23 04:15:32,Bihar,Rohtas,Bikramganj,25.7,16.0,Zone 3,Zone 4
+2026-04-23 05:00:44,Bihar,Rohtas,Bikramganj,25.4,16.0,Zone 3,Zone 4
+2026-04-23 05:14:46,Bihar,Rohtas,Bikramganj,25.8,16.0,Zone 3,Zone 4
+2026-04-23 06:42:48,Bihar,Rohtas,Bikramganj,24.3,27.0,Zone 3,Zone 4
+2026-04-23 07:45:45,Bihar,Rohtas,Bikramganj,29.0,12.0,Zone 4,Zone 4
+2026-04-23 10:09:37,Bihar,Rohtas,Bikramganj,36.6,,,
+2026-04-23 12:37:14,Bihar,Rohtas,Bikramganj,38.4,,,
+2026-04-23 13:17:58,Bihar,Rohtas,Bikramganj,38.3,,,
+2026-04-23 14:33:27,Bihar,Rohtas,Bikramganj,38.1,,,
+2026-04-23 14:56:24,Bihar,Rohtas,Bikramganj,38.4,,,
+2026-04-23 16:14:06,Bihar,Rohtas,Bikramganj,37.8,,,
+2026-04-23 16:37:33,Bihar,Rohtas,Bikramganj,37.4,,,
+2026-04-23 17:37:44,Bihar,Rohtas,Bikramganj,36.4,,,
+2026-04-23 18:52:26,Bihar,Rohtas,Bikramganj,32.1,,,
+2026-04-23 19:40:01,Bihar,Rohtas,Bikramganj,29.7,11.0,Zone 4,Zone 4
+2026-04-23 21:21:34,Bihar,Rohtas,Bikramganj,28.5,15.0,Zone 4,Zone 4
+2026-04-23 21:51:22,Bihar,Rohtas,Bikramganj,27.8,14.0,Zone 4,Zone 4
+2026-04-23 22:48:50,Bihar,Rohtas,Bikramganj,26.0,20.0,Zone 3,Zone 4
+2026-04-23 23:27:19,Bihar,Rohtas,Bikramganj,25.7,20.0,Zone 3,Zone 4
+2026-04-24 00:35:55,Bihar,Rohtas,Bikramganj,27.3,13.0,Zone 4,Zone 4
+2026-04-24 00:59:13,Bihar,Rohtas,Bikramganj,26.7,16.0,Zone 3,Zone 4
+2026-04-24 02:06:08,Bihar,Rohtas,Bikramganj,24.2,24.0,Zone 3,Zone 4
+2026-04-24 02:20:45,Bihar,Rohtas,Bikramganj,24.6,26.0,Zone 3,Zone 4
+2026-04-24 02:58:47,Bihar,Rohtas,Bikramganj,24.5,34.0,Zone 3,Zone 4
+2026-04-24 03:14:10,Bihar,Rohtas,Bikramganj,25.3,37.0,Zone 3,Zone 4
+2026-04-24 03:43:38,Bihar,Rohtas,Bikramganj,25.8,45.0,Zone 4,Zone 4
+2026-04-24 04:12:47,Bihar,Rohtas,Bikramganj,24.4,42.0,Zone 3,Zone 4
+2026-04-24 04:59:24,Bihar,Rohtas,Bikramganj,24.5,41.0,Zone 3,Zone 4
+2026-04-24 05:13:23,Bihar,Rohtas,Bikramganj,23.8,49.0,Zone 3,Zone 4
+2026-04-24 07:46:13,Bihar,Rohtas,Bikramganj,28.2,54.0,Zone 4,Zone 5
+2026-04-24 09:32:31,Bihar,Rohtas,Bikramganj,34.1,13.0,Zone 4,Zone 4
+2026-04-24 11:04:05,Bihar,Rohtas,Bikramganj,37.9,,,
+2026-04-24 11:50:40,Bihar,Rohtas,Bikramganj,38.5,,,
+2026-04-24 13:29:30,Bihar,Rohtas,Bikramganj,39.0,,,
+2026-04-24 14:06:09,Bihar,Rohtas,Bikramganj,39.2,,,
+2026-04-24 15:18:08,Bihar,Rohtas,Bikramganj,38.8,,,
+2026-04-24 15:42:32,Bihar,Rohtas,Bikramganj,38.8,,,
+2026-04-24 16:36:07,Bihar,Rohtas,Bikramganj,38.2,,,
+2026-04-24 17:14:39,Bihar,Rohtas,Bikramganj,37.6,,,
+2026-04-24 18:47:56,Bihar,Rohtas,Bikramganj,34.5,,,
+2026-04-24 19:33:59,Bihar,Rohtas,Bikramganj,30.9,,,
+2026-04-24 20:37:39,Bihar,Rohtas,Bikramganj,28.1,10.0,Zone 4,Zone 4
+2026-04-24 20:49:34,Bihar,Rohtas,Bikramganj,28.1,10.0,Zone 4,Zone 4
+2026-04-24 22:06:51,Bihar,Rohtas,Bikramganj,26.5,15.0,Zone 3,Zone 4
+2026-04-24 22:24:03,Bihar,Rohtas,Bikramganj,27.8,14.0,Zone 4,Zone 4
+2026-04-24 23:05:55,Bihar,Rohtas,Bikramganj,26.3,20.0,Zone 3,Zone 4
+2026-04-24 23:19:21,Bihar,Rohtas,Bikramganj,26.3,20.0,Zone 3,Zone 4
+2026-04-24 23:41:37,Bihar,Rohtas,Bikramganj,26.3,20.0,Zone 3,Zone 4
+2026-04-25 00:16:07,Bihar,Rohtas,Bikramganj,27.0,18.0,Zone 4,Zone 4
+2026-04-25 01:05:42,Bihar,Rohtas,Bikramganj,26.6,23.0,Zone 4,Zone 4
+2026-04-25 01:22:01,Bihar,Rohtas,Bikramganj,25.4,26.0,Zone 3,Zone 4

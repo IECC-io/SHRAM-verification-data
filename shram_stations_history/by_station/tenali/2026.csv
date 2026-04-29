@@ -1,0 +1,433 @@
+logged_at_ist,state,district,station,Ta_C,RH_pct,zone_light,zone_hard
+2026-02-20 23:05:19,Arunachal Pradesh,Upper Siang,Tenali,8.9,65.0,Zone 2,Zone 3
+2026-02-20 23:19:34,Arunachal Pradesh,Upper Siang,Tenali,8.9,65.0,Zone 2,Zone 3
+2026-02-21 00:32:00,Arunachal Pradesh,Upper Siang,Tenali,,64.0,,
+2026-02-21 01:05:31,Arunachal Pradesh,Upper Siang,Tenali,9.1,62.0,Zone 2,Zone 3
+2026-02-21 01:11:48,Arunachal Pradesh,Upper Siang,Tenali,9.1,62.0,Zone 2,Zone 3
+2026-02-21 01:57:58,Arunachal Pradesh,Upper Siang,Tenali,8.2,69.0,Zone 2,Zone 3
+2026-02-21 02:14:48,Arunachal Pradesh,Upper Siang,Tenali,8.2,69.0,Zone 2,Zone 3
+2026-02-21 03:25:17,Arunachal Pradesh,Upper Siang,Tenali,7.9,68.0,Zone 2,Zone 3
+2026-02-21 03:52:23,Arunachal Pradesh,Upper Siang,Tenali,7.9,68.0,Zone 2,Zone 3
+2026-02-21 04:09:16,Arunachal Pradesh,Upper Siang,Tenali,7.9,68.0,Zone 2,Zone 3
+2026-02-21 07:15:02,Arunachal Pradesh,Upper Siang,Tenali,8.0,67.0,Zone 2,Zone 3
+2026-02-21 08:14:09,Arunachal Pradesh,Upper Siang,Tenali,10.0,62.0,Zone 2,Zone 3
+2026-02-21 09:34:56,Arunachal Pradesh,Upper Siang,Tenali,,59.0,,
+2026-02-21 10:14:46,Arunachal Pradesh,Upper Siang,Tenali,14.8,47.0,Zone 2,Zone 4
+2026-02-21 11:22:14,Arunachal Pradesh,Upper Siang,Tenali,14.6,48.0,Zone 2,Zone 4
+2026-02-21 12:27:08,Arunachal Pradesh,Upper Siang,Tenali,15.5,52.0,Zone 2,Zone 4
+2026-02-21 13:10:21,Arunachal Pradesh,Upper Siang,Tenali,17.6,39.0,Zone 3,Zone 4
+2026-02-21 14:13:34,Arunachal Pradesh,Upper Siang,Tenali,16.9,42.0,Zone 3,Zone 4
+2026-02-24 19:12:22,Arunachal Pradesh,Upper Siang,Tenali,7.9,84.0,Zone 2,Zone 3
+2026-02-24 22:32:56,Arunachal Pradesh,Upper Siang,Tenali,,93.0,,
+2026-02-25 00:27:36,Arunachal Pradesh,Upper Siang,Tenali,6.7,92.0,Zone 2,Zone 3
+2026-02-25 02:01:38,Arunachal Pradesh,Upper Siang,Tenali,5.3,100.0,Zone 2,Zone 3
+2026-02-25 02:20:00,Arunachal Pradesh,Upper Siang,Tenali,5.3,100.0,Zone 2,Zone 3
+2026-02-25 03:01:43,Arunachal Pradesh,Upper Siang,Tenali,5.3,99.0,Zone 2,Zone 3
+2026-02-25 03:17:44,Arunachal Pradesh,Upper Siang,Tenali,5.3,99.0,Zone 2,Zone 3
+2026-02-25 04:00:07,Arunachal Pradesh,Upper Siang,Tenali,5.3,85.0,Zone 2,Zone 3
+2026-02-25 04:15:46,Arunachal Pradesh,Upper Siang,Tenali,5.3,85.0,Zone 2,Zone 3
+2026-02-25 05:11:56,Arunachal Pradesh,Upper Siang,Tenali,5.3,79.0,Zone 2,Zone 3
+2026-02-25 07:23:44,Arunachal Pradesh,Upper Siang,Tenali,5.3,81.0,Zone 2,Zone 3
+2026-02-25 10:32:40,Arunachal Pradesh,Upper Siang,Tenali,,67.0,,
+2026-02-25 11:29:19,Arunachal Pradesh,Upper Siang,Tenali,13.5,59.0,Zone 2,Zone 4
+2026-02-25 12:38:57,Arunachal Pradesh,Upper Siang,Tenali,,55.0,,
+2026-02-25 13:06:40,Arunachal Pradesh,Upper Siang,Tenali,12.7,49.0,Zone 2,Zone 4
+2026-02-25 14:13:58,Arunachal Pradesh,Upper Siang,Tenali,7.1,82.0,Zone 2,Zone 3
+2026-02-25 14:32:19,Arunachal Pradesh,Upper Siang,Tenali,,82.0,,
+2026-02-25 15:22:06,Arunachal Pradesh,Upper Siang,Tenali,10.2,61.0,Zone 2,Zone 3
+2026-02-25 15:35:32,Arunachal Pradesh,Upper Siang,Tenali,,61.0,,
+2026-02-25 16:36:47,Arunachal Pradesh,Upper Siang,Tenali,,75.0,,
+2026-02-25 17:21:33,Arunachal Pradesh,Upper Siang,Tenali,7.6,75.0,Zone 2,Zone 3
+2026-02-25 19:41:01,Arunachal Pradesh,Upper Siang,Tenali,,72.0,,
+2026-02-25 20:32:44,Arunachal Pradesh,Upper Siang,Tenali,,68.0,,
+2026-02-26 10:29:38,Arunachal Pradesh,Upper Siang,Tenali,8.3,85.0,Zone 2,Zone 3
+2026-02-26 11:36:23,Arunachal Pradesh,Upper Siang,Tenali,,72.0,,
+2026-02-26 12:27:04,Arunachal Pradesh,Upper Siang,Tenali,11.9,72.0,Zone 2,Zone 4
+2026-02-26 13:05:07,Arunachal Pradesh,Upper Siang,Tenali,10.9,75.0,Zone 2,Zone 3
+2026-02-26 13:21:50,Arunachal Pradesh,Upper Siang,Tenali,10.9,75.0,Zone 2,Zone 3
+2026-02-26 13:39:02,Arunachal Pradesh,Upper Siang,Tenali,,75.0,,
+2026-02-26 14:12:24,Arunachal Pradesh,Upper Siang,Tenali,9.1,83.0,Zone 2,Zone 3
+2026-02-26 15:57:39,Arunachal Pradesh,Upper Siang,Tenali,8.4,90.0,Zone 2,Zone 3
+2026-02-26 16:12:19,Arunachal Pradesh,Upper Siang,Tenali,8.4,90.0,Zone 2,Zone 3
+2026-02-26 17:35:18,Arunachal Pradesh,Upper Siang,Tenali,,90.0,,
+2026-02-26 18:28:50,Arunachal Pradesh,Upper Siang,Tenali,6.7,99.0,Zone 2,Zone 3
+2026-02-26 19:11:58,Arunachal Pradesh,Upper Siang,Tenali,6.6,96.0,Zone 2,Zone 3
+2026-02-26 19:42:06,Arunachal Pradesh,Upper Siang,Tenali,6.6,94.0,Zone 2,Zone 3
+2026-02-26 20:28:14,Arunachal Pradesh,Upper Siang,Tenali,6.6,94.0,Zone 2,Zone 3
+2026-02-27 00:18:50,Arunachal Pradesh,Upper Siang,Tenali,,95.0,,
+2026-02-27 02:03:50,Arunachal Pradesh,Upper Siang,Tenali,6.0,93.0,Zone 2,Zone 3
+2026-02-27 02:23:38,Arunachal Pradesh,Upper Siang,Tenali,6.0,93.0,Zone 2,Zone 3
+2026-02-27 09:41:06,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-02-27 10:23:47,Arunachal Pradesh,Upper Siang,Tenali,5.3,100.0,Zone 2,Zone 3
+2026-02-27 11:20:01,Arunachal Pradesh,Upper Siang,Tenali,6.1,100.0,Zone 2,Zone 3
+2026-02-27 11:31:20,Arunachal Pradesh,Upper Siang,Tenali,6.1,100.0,Zone 2,Zone 3
+2026-02-27 12:19:05,Arunachal Pradesh,Upper Siang,Tenali,7.1,95.0,Zone 2,Zone 3
+2026-02-27 12:37:42,Arunachal Pradesh,Upper Siang,Tenali,,95.0,,
+2026-02-27 13:34:59,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-02-27 14:07:42,Arunachal Pradesh,Upper Siang,Tenali,6.2,100.0,Zone 2,Zone 3
+2026-02-27 14:27:53,Arunachal Pradesh,Upper Siang,Tenali,6.2,100.0,Zone 2,Zone 3
+2026-02-27 15:07:39,Arunachal Pradesh,Upper Siang,Tenali,6.2,99.0,Zone 2,Zone 3
+2026-02-27 15:26:03,Arunachal Pradesh,Upper Siang,Tenali,6.2,99.0,Zone 2,Zone 3
+2026-02-27 16:04:32,Arunachal Pradesh,Upper Siang,Tenali,6.0,100.0,Zone 2,Zone 3
+2026-02-27 16:23:37,Arunachal Pradesh,Upper Siang,Tenali,6.0,100.0,Zone 2,Zone 3
+2026-02-27 18:22:56,Arunachal Pradesh,Upper Siang,Tenali,5.1,100.0,Zone 2,Zone 3
+2026-02-27 20:41:06,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-02-28 02:56:54,Arunachal Pradesh,Upper Siang,Tenali,4.1,100.0,Zone 2,Zone 3
+2026-02-28 03:09:15,Arunachal Pradesh,Upper Siang,Tenali,4.1,100.0,Zone 2,Zone 3
+2026-02-28 05:05:12,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-02-28 05:24:23,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-02-28 09:22:17,Arunachal Pradesh,Upper Siang,Tenali,5.6,94.0,Zone 2,Zone 3
+2026-02-28 10:23:29,Arunachal Pradesh,Upper Siang,Tenali,5.4,95.0,Zone 2,Zone 3
+2026-02-28 10:40:22,Arunachal Pradesh,Upper Siang,Tenali,,95.0,,
+2026-02-28 11:01:50,Arunachal Pradesh,Upper Siang,Tenali,5.4,100.0,Zone 2,Zone 3
+2026-02-28 11:28:49,Arunachal Pradesh,Upper Siang,Tenali,5.4,100.0,Zone 2,Zone 3
+2026-02-28 12:24:11,Arunachal Pradesh,Upper Siang,Tenali,4.7,,,
+2026-02-28 13:55:20,Arunachal Pradesh,Upper Siang,Tenali,4.9,99.0,Zone 2,Zone 3
+2026-02-28 14:11:27,Arunachal Pradesh,Upper Siang,Tenali,4.9,99.0,Zone 2,Zone 3
+2026-02-28 16:05:50,Arunachal Pradesh,Upper Siang,Tenali,4.4,100.0,Zone 2,Zone 3
+2026-02-28 16:24:02,Arunachal Pradesh,Upper Siang,Tenali,4.4,100.0,Zone 2,Zone 3
+2026-02-28 16:47:25,Arunachal Pradesh,Upper Siang,Tenali,4.2,100.0,Zone 2,Zone 3
+2026-02-28 16:58:47,Arunachal Pradesh,Upper Siang,Tenali,4.2,100.0,Zone 2,Zone 3
+2026-02-28 17:16:20,Arunachal Pradesh,Upper Siang,Tenali,4.2,100.0,Zone 2,Zone 3
+2026-02-28 18:34:40,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-02-28 21:03:16,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-02-28 21:20:36,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-02-28 21:52:48,Arunachal Pradesh,Upper Siang,Tenali,3.7,100.0,Zone 2,Zone 3
+2026-02-28 22:08:33,Arunachal Pradesh,Upper Siang,Tenali,3.7,100.0,Zone 2,Zone 3
+2026-02-28 22:48:28,Arunachal Pradesh,Upper Siang,Tenali,3.8,100.0,Zone 2,Zone 3
+2026-02-28 23:01:04,Arunachal Pradesh,Upper Siang,Tenali,3.8,100.0,Zone 2,Zone 3
+2026-02-28 23:18:48,Arunachal Pradesh,Upper Siang,Tenali,3.8,100.0,Zone 2,Zone 3
+2026-03-01 04:23:02,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-03-01 11:19:45,Arunachal Pradesh,Upper Siang,Tenali,7.9,94.0,Zone 2,Zone 3
+2026-03-01 11:39:49,Arunachal Pradesh,Upper Siang,Tenali,,94.0,,
+2026-03-01 12:42:15,Arunachal Pradesh,Upper Siang,Tenali,9.3,90.0,Zone 2,Zone 3
+2026-03-01 13:01:44,Arunachal Pradesh,Upper Siang,Tenali,9.3,90.0,Zone 2,Zone 3
+2026-03-01 13:24:26,Arunachal Pradesh,Upper Siang,Tenali,9.3,90.0,Zone 2,Zone 3
+2026-03-01 14:13:31,Arunachal Pradesh,Upper Siang,Tenali,9.7,90.0,Zone 2,Zone 3
+2026-03-01 14:57:15,Arunachal Pradesh,Upper Siang,Tenali,8.9,89.0,Zone 2,Zone 3
+2026-03-01 15:10:01,Arunachal Pradesh,Upper Siang,Tenali,8.9,89.0,Zone 2,Zone 3
+2026-03-01 17:00:10,Arunachal Pradesh,Upper Siang,Tenali,6.5,100.0,Zone 2,Zone 3
+2026-03-01 17:17:31,Arunachal Pradesh,Upper Siang,Tenali,6.5,100.0,Zone 2,Zone 3
+2026-03-01 18:38:13,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-03-01 19:07:34,Arunachal Pradesh,Upper Siang,Tenali,5.5,100.0,Zone 2,Zone 3
+2026-03-01 19:28:34,Arunachal Pradesh,Upper Siang,Tenali,5.5,100.0,Zone 2,Zone 3
+2026-03-01 20:25:03,Arunachal Pradesh,Upper Siang,Tenali,5.5,100.0,Zone 2,Zone 3
+2026-03-01 23:21:49,Arunachal Pradesh,Upper Siang,Tenali,5.5,100.0,Zone 2,Zone 3
+2026-03-01 23:59:07,Arunachal Pradesh,Upper Siang,Tenali,5.5,100.0,Zone 2,Zone 3
+2026-03-02 00:19:30,Arunachal Pradesh,Upper Siang,Tenali,5.5,100.0,Zone 2,Zone 3
+2026-03-02 01:18:18,Arunachal Pradesh,Upper Siang,Tenali,5.3,100.0,Zone 2,Zone 3
+2026-03-02 04:25:29,Arunachal Pradesh,Upper Siang,Tenali,5.0,100.0,Zone 2,Zone 3
+2026-03-02 10:26:47,Arunachal Pradesh,Upper Siang,Tenali,6.6,100.0,Zone 2,Zone 3
+2026-03-02 11:21:20,Arunachal Pradesh,Upper Siang,Tenali,8.4,94.0,Zone 2,Zone 3
+2026-03-02 11:31:40,Arunachal Pradesh,Upper Siang,Tenali,,94.0,,
+2026-03-02 12:24:09,Arunachal Pradesh,Upper Siang,Tenali,7.1,100.0,Zone 2,Zone 3
+2026-03-02 12:42:08,Arunachal Pradesh,Upper Siang,Tenali,8.1,96.0,Zone 2,Zone 3
+2026-03-02 13:17:54,Arunachal Pradesh,Upper Siang,Tenali,8.1,96.0,Zone 2,Zone 3
+2026-03-02 13:34:40,Arunachal Pradesh,Upper Siang,Tenali,,96.0,,
+2026-03-02 14:11:10,Arunachal Pradesh,Upper Siang,Tenali,8.3,97.0,Zone 2,Zone 3
+2026-03-02 14:30:37,Arunachal Pradesh,Upper Siang,Tenali,8.3,97.0,Zone 2,Zone 3
+2026-03-02 15:14:45,Arunachal Pradesh,Upper Siang,Tenali,6.9,100.0,Zone 2,Zone 3
+2026-03-02 15:33:02,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-03-02 16:27:49,Arunachal Pradesh,Upper Siang,Tenali,6.8,100.0,Zone 2,Zone 3
+2026-03-02 18:22:49,Arunachal Pradesh,Upper Siang,Tenali,6.3,100.0,Zone 2,Zone 3
+2026-03-02 21:09:50,Arunachal Pradesh,Upper Siang,Tenali,5.8,100.0,Zone 2,Zone 3
+2026-03-02 21:36:35,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-03-02 22:11:39,Arunachal Pradesh,Upper Siang,Tenali,5.7,100.0,Zone 2,Zone 3
+2026-03-02 23:12:35,Arunachal Pradesh,Upper Siang,Tenali,5.4,100.0,Zone 2,Zone 3
+2026-03-02 23:37:45,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-03-03 02:04:25,Arunachal Pradesh,Upper Siang,Tenali,5.0,99.0,Zone 2,Zone 3
+2026-03-03 02:19:54,Arunachal Pradesh,Upper Siang,Tenali,5.0,99.0,Zone 2,Zone 3
+2026-03-03 03:54:49,Arunachal Pradesh,Upper Siang,Tenali,5.1,97.0,Zone 2,Zone 3
+2026-03-03 04:09:07,Arunachal Pradesh,Upper Siang,Tenali,5.1,97.0,Zone 2,Zone 3
+2026-03-03 07:23:29,Arunachal Pradesh,Upper Siang,Tenali,5.1,96.0,Zone 2,Zone 3
+2026-03-03 08:24:15,Arunachal Pradesh,Upper Siang,Tenali,10.2,73.0,Zone 2,Zone 3
+2026-03-03 09:43:01,Arunachal Pradesh,Upper Siang,Tenali,10.3,81.0,Zone 2,Zone 3
+2026-03-03 10:25:33,Arunachal Pradesh,Upper Siang,Tenali,10.3,81.0,Zone 2,Zone 3
+2026-03-03 11:29:14,Arunachal Pradesh,Upper Siang,Tenali,12.6,67.0,Zone 2,Zone 4
+2026-03-03 12:16:04,Arunachal Pradesh,Upper Siang,Tenali,15.1,55.0,Zone 2,Zone 4
+2026-03-03 12:36:25,Arunachal Pradesh,Upper Siang,Tenali,,55.0,,
+2026-03-03 13:11:15,Arunachal Pradesh,Upper Siang,Tenali,16.2,56.0,Zone 3,Zone 4
+2026-03-03 13:34:21,Arunachal Pradesh,Upper Siang,Tenali,,56.0,,
+2026-03-03 14:07:29,Arunachal Pradesh,Upper Siang,Tenali,16.7,66.0,Zone 3,Zone 4
+2026-03-03 14:27:58,Arunachal Pradesh,Upper Siang,Tenali,16.7,66.0,Zone 3,Zone 4
+2026-03-03 15:08:39,Arunachal Pradesh,Upper Siang,Tenali,14.0,69.0,Zone 2,Zone 4
+2026-03-03 15:27:18,Arunachal Pradesh,Upper Siang,Tenali,14.0,69.0,Zone 2,Zone 4
+2026-03-03 16:05:53,Arunachal Pradesh,Upper Siang,Tenali,11.7,74.0,Zone 2,Zone 4
+2026-03-03 16:25:17,Arunachal Pradesh,Upper Siang,Tenali,11.7,74.0,Zone 2,Zone 4
+2026-03-03 17:12:14,Arunachal Pradesh,Upper Siang,Tenali,11.6,77.0,Zone 2,Zone 4
+2026-03-03 18:21:02,Arunachal Pradesh,Upper Siang,Tenali,9.9,78.0,Zone 2,Zone 3
+2026-03-03 18:49:50,Arunachal Pradesh,Upper Siang,Tenali,9.3,83.0,Zone 2,Zone 3
+2026-03-03 19:28:39,Arunachal Pradesh,Upper Siang,Tenali,9.3,83.0,Zone 2,Zone 3
+2026-03-03 19:55:47,Arunachal Pradesh,Upper Siang,Tenali,8.6,86.0,Zone 2,Zone 3
+2026-03-03 20:16:29,Arunachal Pradesh,Upper Siang,Tenali,8.6,86.0,Zone 2,Zone 3
+2026-03-03 20:59:59,Arunachal Pradesh,Upper Siang,Tenali,8.3,87.0,Zone 2,Zone 3
+2026-03-03 21:14:24,Arunachal Pradesh,Upper Siang,Tenali,8.3,87.0,Zone 2,Zone 3
+2026-03-03 21:41:13,Arunachal Pradesh,Upper Siang,Tenali,,87.0,,
+2026-03-04 01:31:12,Arunachal Pradesh,Upper Siang,Tenali,6.9,90.0,Zone 2,Zone 3
+2026-03-04 03:14:14,Arunachal Pradesh,Upper Siang,Tenali,6.7,95.0,Zone 2,Zone 3
+2026-03-04 08:17:07,Arunachal Pradesh,Upper Siang,Tenali,11.7,57.0,Zone 2,Zone 4
+2026-03-04 09:37:21,Arunachal Pradesh,Upper Siang,Tenali,,56.0,,
+2026-03-04 10:19:23,Arunachal Pradesh,Upper Siang,Tenali,13.1,60.0,Zone 2,Zone 4
+2026-03-04 11:11:24,Arunachal Pradesh,Upper Siang,Tenali,15.5,59.0,Zone 2,Zone 4
+2026-03-04 11:25:38,Arunachal Pradesh,Upper Siang,Tenali,15.5,59.0,Zone 2,Zone 4
+2026-03-04 12:33:31,Arunachal Pradesh,Upper Siang,Tenali,,54.0,,
+2026-03-04 13:06:42,Arunachal Pradesh,Upper Siang,Tenali,17.2,49.0,Zone 3,Zone 4
+2026-03-04 13:18:27,Arunachal Pradesh,Upper Siang,Tenali,17.2,49.0,Zone 3,Zone 4
+2026-03-04 14:05:56,Arunachal Pradesh,Upper Siang,Tenali,18.6,45.0,Zone 3,Zone 4
+2026-03-04 14:24:07,Arunachal Pradesh,Upper Siang,Tenali,18.6,45.0,Zone 3,Zone 4
+2026-03-04 15:07:32,Arunachal Pradesh,Upper Siang,Tenali,16.9,50.0,Zone 3,Zone 4
+2026-03-04 15:24:54,Arunachal Pradesh,Upper Siang,Tenali,16.9,50.0,Zone 3,Zone 4
+2026-03-04 16:03:52,Arunachal Pradesh,Upper Siang,Tenali,13.7,65.0,Zone 2,Zone 4
+2026-03-04 16:21:39,Arunachal Pradesh,Upper Siang,Tenali,13.7,65.0,Zone 2,Zone 4
+2026-03-05 00:13:56,Arunachal Pradesh,Upper Siang,Tenali,9.7,79.0,Zone 2,Zone 3
+2026-03-05 01:32:22,Arunachal Pradesh,Upper Siang,Tenali,,82.0,,
+2026-03-05 03:15:50,Arunachal Pradesh,Upper Siang,Tenali,8.5,85.0,Zone 2,Zone 3
+2026-03-05 03:58:30,Arunachal Pradesh,Upper Siang,Tenali,8.0,87.0,Zone 2,Zone 3
+2026-03-05 04:13:45,Arunachal Pradesh,Upper Siang,Tenali,8.0,87.0,Zone 2,Zone 3
+2026-03-05 08:19:47,Arunachal Pradesh,Upper Siang,Tenali,12.5,67.0,Zone 2,Zone 4
+2026-03-05 09:40:27,Arunachal Pradesh,Upper Siang,Tenali,,60.0,,
+2026-03-05 10:23:50,Arunachal Pradesh,Upper Siang,Tenali,14.4,63.0,Zone 2,Zone 4
+2026-03-05 11:15:33,Arunachal Pradesh,Upper Siang,Tenali,14.7,65.0,Zone 2,Zone 4
+2026-03-05 11:28:21,Arunachal Pradesh,Upper Siang,Tenali,14.7,65.0,Zone 2,Zone 4
+2026-03-05 13:22:46,Arunachal Pradesh,Upper Siang,Tenali,18.9,49.0,Zone 3,Zone 4
+2026-03-05 14:07:14,Arunachal Pradesh,Upper Siang,Tenali,19.1,48.0,Zone 3,Zone 4
+2026-03-05 14:27:30,Arunachal Pradesh,Upper Siang,Tenali,19.1,48.0,Zone 3,Zone 4
+2026-03-05 15:09:52,Arunachal Pradesh,Upper Siang,Tenali,15.5,58.0,Zone 2,Zone 4
+2026-03-05 15:28:32,Arunachal Pradesh,Upper Siang,Tenali,15.5,58.0,Zone 2,Zone 4
+2026-03-05 16:06:11,Arunachal Pradesh,Upper Siang,Tenali,13.6,68.0,Zone 2,Zone 4
+2026-03-05 16:25:44,Arunachal Pradesh,Upper Siang,Tenali,13.6,68.0,Zone 2,Zone 4
+2026-03-05 17:02:17,Arunachal Pradesh,Upper Siang,Tenali,12.0,78.0,Zone 2,Zone 4
+2026-03-05 17:12:58,Arunachal Pradesh,Upper Siang,Tenali,12.0,78.0,Zone 2,Zone 4
+2026-03-18 13:21:22,Arunachal Pradesh,Upper Siang,Tenali,9.4,86.0,Zone 2,Zone 3
+2026-03-18 13:30:01,Arunachal Pradesh,Upper Siang,Tenali,9.4,86.0,Zone 2,Zone 3
+2026-03-26 02:06:37,Arunachal Pradesh,Upper Siang,Tenali,6.5,100.0,Zone 2,Zone 3
+2026-03-26 02:25:03,Arunachal Pradesh,Upper Siang,Tenali,6.5,100.0,Zone 2,Zone 3
+2026-03-26 13:38:47,Arunachal Pradesh,Upper Siang,Tenali,,70.0,,
+2026-03-26 15:10:06,Arunachal Pradesh,Upper Siang,Tenali,11.7,75.0,Zone 2,Zone 4
+2026-03-26 15:29:29,Arunachal Pradesh,Upper Siang,Tenali,11.7,75.0,Zone 2,Zone 4
+2026-03-26 16:26:38,Arunachal Pradesh,Upper Siang,Tenali,10.9,83.0,Zone 2,Zone 4
+2026-03-26 16:38:20,Arunachal Pradesh,Upper Siang,Tenali,,83.0,,
+2026-03-26 17:19:23,Arunachal Pradesh,Upper Siang,Tenali,8.4,100.0,Zone 2,Zone 3
+2026-03-26 18:37:59,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-03-26 20:32:08,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-03-26 21:24:37,Arunachal Pradesh,Upper Siang,Tenali,7.6,97.0,Zone 2,Zone 3
+2026-03-26 21:50:14,Arunachal Pradesh,Upper Siang,Tenali,7.4,98.0,Zone 2,Zone 3
+2026-03-26 22:46:55,Arunachal Pradesh,Upper Siang,Tenali,7.8,96.0,Zone 2,Zone 3
+2026-03-26 23:31:04,Arunachal Pradesh,Upper Siang,Tenali,7.8,96.0,Zone 2,Zone 3
+2026-03-27 02:06:57,Arunachal Pradesh,Upper Siang,Tenali,7.8,94.0,Zone 2,Zone 3
+2026-03-27 02:18:51,Arunachal Pradesh,Upper Siang,Tenali,7.8,94.0,Zone 2,Zone 3
+2026-03-27 03:57:29,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-03-27 04:15:13,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-03-27 07:33:27,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-03-27 15:23:33,Arunachal Pradesh,Upper Siang,Tenali,7.6,99.0,Zone 2,Zone 3
+2026-03-27 15:35:53,Arunachal Pradesh,Upper Siang,Tenali,,99.0,,
+2026-04-06 10:52:44,Arunachal Pradesh,Upper Siang,Tenali,8.6,100.0,Zone 2,Zone 3
+2026-04-06 11:21:19,Arunachal Pradesh,Upper Siang,Tenali,8.6,100.0,Zone 2,Zone 3
+2026-04-06 12:56:38,Arunachal Pradesh,Upper Siang,Tenali,7.9,100.0,Zone 2,Zone 3
+2026-04-06 13:29:47,Arunachal Pradesh,Upper Siang,Tenali,7.9,100.0,Zone 2,Zone 3
+2026-04-06 14:36:41,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-06 14:52:03,Arunachal Pradesh,Upper Siang,Tenali,7.2,100.0,Zone 2,Zone 3
+2026-04-06 16:11:28,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-06 16:24:45,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-06 17:16:54,Arunachal Pradesh,Upper Siang,Tenali,,99.0,,
+2026-04-06 17:27:55,Arunachal Pradesh,Upper Siang,Tenali,,99.0,,
+2026-04-06 18:34:12,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-06 19:12:56,Arunachal Pradesh,Upper Siang,Tenali,6.8,96.0,Zone 2,Zone 3
+2026-04-06 20:15:42,Arunachal Pradesh,Upper Siang,Tenali,6.6,98.0,Zone 2,Zone 3
+2026-04-06 20:32:17,Arunachal Pradesh,Upper Siang,Tenali,,98.0,,
+2026-04-06 21:15:15,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-06 21:30:32,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-06 22:14:02,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-06 22:32:56,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-06 23:13:21,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-06 23:28:00,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-07 01:23:42,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-07 01:38:41,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-07 02:06:39,Arunachal Pradesh,Upper Siang,Tenali,,95.0,,
+2026-04-07 02:39:58,Arunachal Pradesh,Upper Siang,Tenali,,95.0,,
+2026-04-07 04:24:26,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-07 05:03:54,Arunachal Pradesh,Upper Siang,Tenali,6.6,93.0,Zone 2,Zone 3
+2026-04-07 05:20:46,Arunachal Pradesh,Upper Siang,Tenali,6.6,93.0,Zone 2,Zone 3
+2026-04-07 07:35:19,Arunachal Pradesh,Upper Siang,Tenali,,93.0,,
+2026-04-07 10:38:06,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-07 11:00:18,Arunachal Pradesh,Upper Siang,Tenali,6.7,100.0,Zone 2,Zone 3
+2026-04-07 12:27:50,Arunachal Pradesh,Upper Siang,Tenali,6.6,100.0,Zone 2,Zone 3
+2026-04-07 14:29:45,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-07 15:19:01,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-07 17:24:23,Arunachal Pradesh,Upper Siang,Tenali,6.8,100.0,Zone 2,Zone 3
+2026-04-07 20:36:23,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-07 21:29:55,Arunachal Pradesh,Upper Siang,Tenali,,97.0,,
+2026-04-07 22:25:46,Arunachal Pradesh,Upper Siang,Tenali,,99.0,,
+2026-04-08 00:33:17,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-08 01:12:34,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-08 02:14:27,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-08 02:31:21,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-08 03:25:20,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-08 04:25:18,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-08 05:22:38,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-08 07:35:53,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-08 11:01:39,Arunachal Pradesh,Upper Siang,Tenali,7.3,100.0,Zone 2,Zone 3
+2026-04-08 12:29:31,Arunachal Pradesh,Upper Siang,Tenali,7.4,100.0,Zone 2,Zone 3
+2026-04-08 13:49:30,Arunachal Pradesh,Upper Siang,Tenali,9.5,91.0,Zone 2,Zone 3
+2026-04-08 14:29:01,Arunachal Pradesh,Upper Siang,Tenali,9.5,91.0,Zone 2,Zone 3
+2026-04-08 15:20:01,Arunachal Pradesh,Upper Siang,Tenali,9.3,95.0,Zone 2,Zone 3
+2026-04-08 15:39:52,Arunachal Pradesh,Upper Siang,Tenali,,95.0,,
+2026-04-08 17:25:11,Arunachal Pradesh,Upper Siang,Tenali,6.9,100.0,Zone 2,Zone 3
+2026-04-08 19:43:18,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-08 20:38:26,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-08 22:29:41,Arunachal Pradesh,Upper Siang,Tenali,6.7,99.0,Zone 2,Zone 3
+2026-04-09 00:21:08,Arunachal Pradesh,Upper Siang,Tenali,,96.0,,
+2026-04-09 01:29:45,Arunachal Pradesh,Upper Siang,Tenali,6.8,93.0,Zone 2,Zone 3
+2026-04-09 01:34:23,Arunachal Pradesh,Upper Siang,Tenali,,93.0,,
+2026-04-09 02:15:15,Arunachal Pradesh,Upper Siang,Tenali,6.6,95.0,Zone 2,Zone 3
+2026-04-09 02:29:38,Arunachal Pradesh,Upper Siang,Tenali,6.6,95.0,Zone 2,Zone 3
+2026-04-09 03:10:20,Arunachal Pradesh,Upper Siang,Tenali,,97.0,,
+2026-04-09 03:26:58,Arunachal Pradesh,Upper Siang,Tenali,,97.0,,
+2026-04-09 04:26:37,Arunachal Pradesh,Upper Siang,Tenali,,99.0,,
+2026-04-09 05:07:11,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-09 05:21:59,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-09 12:34:23,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-09 13:51:29,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-09 13:56:58,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-09 15:26:14,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-09 17:25:12,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-09 18:14:28,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-09 20:31:56,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-09 21:55:52,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-09 22:36:10,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-09 23:13:21,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-10 00:32:30,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-10 01:36:50,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-10 04:09:22,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-10 09:09:31,Arunachal Pradesh,Upper Siang,Tenali,9.2,95.0,Zone 2,Zone 3
+2026-04-10 10:54:28,Arunachal Pradesh,Upper Siang,Tenali,10.6,83.0,Zone 2,Zone 3
+2026-04-10 11:38:01,Arunachal Pradesh,Upper Siang,Tenali,,83.0,,
+2026-04-10 16:07:03,Arunachal Pradesh,Upper Siang,Tenali,7.0,100.0,Zone 2,Zone 3
+2026-04-10 16:23:18,Arunachal Pradesh,Upper Siang,Tenali,7.0,100.0,Zone 2,Zone 3
+2026-04-10 17:16:08,Arunachal Pradesh,Upper Siang,Tenali,6.7,100.0,Zone 2,Zone 3
+2026-04-10 18:33:47,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-10 19:29:59,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-10 20:15:56,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-10 20:31:17,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-10 21:20:48,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-10 21:35:06,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-10 22:18:04,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-10 22:35:08,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-10 23:28:55,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-11 00:18:19,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-11 00:39:50,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-11 01:13:08,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-11 01:36:00,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-11 02:24:21,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-11 18:23:03,Arunachal Pradesh,Upper Siang,Tenali,7.7,100.0,Zone 2,Zone 3
+2026-04-11 18:50:15,Arunachal Pradesh,Upper Siang,Tenali,7.5,100.0,Zone 2,Zone 3
+2026-04-11 19:25:41,Arunachal Pradesh,Upper Siang,Tenali,7.5,100.0,Zone 2,Zone 3
+2026-04-11 20:37:40,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-11 22:22:37,Arunachal Pradesh,Upper Siang,Tenali,7.3,100.0,Zone 2,Zone 3
+2026-04-11 23:00:15,Arunachal Pradesh,Upper Siang,Tenali,7.0,100.0,Zone 2,Zone 3
+2026-04-11 23:13:16,Arunachal Pradesh,Upper Siang,Tenali,7.0,100.0,Zone 2,Zone 3
+2026-04-12 01:04:33,Arunachal Pradesh,Upper Siang,Tenali,6.8,100.0,Zone 2,Zone 3
+2026-04-12 01:13:24,Arunachal Pradesh,Upper Siang,Tenali,6.8,100.0,Zone 2,Zone 3
+2026-04-12 03:00:55,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-12 03:15:34,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-12 04:00:04,Arunachal Pradesh,Upper Siang,Tenali,,99.0,,
+2026-04-12 04:16:27,Arunachal Pradesh,Upper Siang,Tenali,,99.0,,
+2026-04-12 05:19:12,Arunachal Pradesh,Upper Siang,Tenali,,99.0,,
+2026-04-12 09:10:43,Arunachal Pradesh,Upper Siang,Tenali,8.0,100.0,Zone 2,Zone 3
+2026-04-12 10:52:27,Arunachal Pradesh,Upper Siang,Tenali,7.9,98.0,Zone 2,Zone 3
+2026-04-12 11:32:40,Arunachal Pradesh,Upper Siang,Tenali,,98.0,,
+2026-04-12 13:10:27,Arunachal Pradesh,Upper Siang,Tenali,9.3,96.0,Zone 2,Zone 3
+2026-04-12 14:14:43,Arunachal Pradesh,Upper Siang,Tenali,7.4,100.0,Zone 2,Zone 3
+2026-04-12 14:33:16,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-12 15:13:56,Arunachal Pradesh,Upper Siang,Tenali,7.2,100.0,Zone 2,Zone 3
+2026-04-12 15:26:41,Arunachal Pradesh,Upper Siang,Tenali,7.2,100.0,Zone 2,Zone 3
+2026-04-12 16:07:33,Arunachal Pradesh,Upper Siang,Tenali,7.1,100.0,Zone 2,Zone 3
+2026-04-12 16:24:45,Arunachal Pradesh,Upper Siang,Tenali,7.1,100.0,Zone 2,Zone 3
+2026-04-12 17:03:30,Arunachal Pradesh,Upper Siang,Tenali,6.9,100.0,Zone 2,Zone 3
+2026-04-12 17:14:34,Arunachal Pradesh,Upper Siang,Tenali,6.9,100.0,Zone 2,Zone 3
+2026-04-12 18:26:31,Arunachal Pradesh,Upper Siang,Tenali,6.9,100.0,Zone 2,Zone 3
+2026-04-12 18:52:49,Arunachal Pradesh,Upper Siang,Tenali,6.7,100.0,Zone 2,Zone 3
+2026-04-12 19:30:46,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-12 19:53:20,Arunachal Pradesh,Upper Siang,Tenali,6.6,100.0,Zone 2,Zone 3
+2026-04-12 20:15:36,Arunachal Pradesh,Upper Siang,Tenali,6.6,100.0,Zone 2,Zone 3
+2026-04-12 22:06:27,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-12 22:26:22,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-12 23:04:28,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-12 23:18:36,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-13 00:13:25,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-13 00:35:23,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-13 02:03:43,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-13 02:20:56,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-13 05:03:12,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-13 05:19:57,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-13 09:18:53,Arunachal Pradesh,Upper Siang,Tenali,9.6,94.0,Zone 2,Zone 3
+2026-04-13 11:09:55,Arunachal Pradesh,Upper Siang,Tenali,11.2,90.0,Zone 2,Zone 4
+2026-04-13 13:30:58,Arunachal Pradesh,Upper Siang,Tenali,,99.0,,
+2026-04-13 14:05:08,Arunachal Pradesh,Upper Siang,Tenali,9.4,99.0,Zone 2,Zone 3
+2026-04-13 15:28:22,Arunachal Pradesh,Upper Siang,Tenali,8.4,100.0,Zone 2,Zone 3
+2026-04-13 15:50:52,Arunachal Pradesh,Upper Siang,Tenali,9.6,98.0,Zone 2,Zone 3
+2026-04-13 18:50:56,Arunachal Pradesh,Upper Siang,Tenali,7.4,100.0,Zone 2,Zone 3
+2026-04-13 19:35:51,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-13 21:14:21,Arunachal Pradesh,Upper Siang,Tenali,7.8,100.0,Zone 2,Zone 3
+2026-04-13 22:33:48,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-13 22:47:53,Arunachal Pradesh,Upper Siang,Tenali,7.6,100.0,Zone 2,Zone 3
+2026-04-14 01:36:09,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-14 03:15:55,Arunachal Pradesh,Upper Siang,Tenali,7.8,98.0,Zone 2,Zone 3
+2026-04-14 03:57:39,Arunachal Pradesh,Upper Siang,Tenali,7.7,98.0,Zone 2,Zone 3
+2026-04-14 04:12:59,Arunachal Pradesh,Upper Siang,Tenali,7.7,98.0,Zone 2,Zone 3
+2026-04-14 09:23:56,Arunachal Pradesh,Upper Siang,Tenali,8.5,100.0,Zone 2,Zone 3
+2026-04-14 10:53:32,Arunachal Pradesh,Upper Siang,Tenali,9.3,100.0,Zone 2,Zone 3
+2026-04-14 11:38:56,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-14 12:57:35,Arunachal Pradesh,Upper Siang,Tenali,8.3,100.0,Zone 2,Zone 3
+2026-04-14 13:45:17,Arunachal Pradesh,Upper Siang,Tenali,8.4,100.0,Zone 2,Zone 3
+2026-04-14 15:30:56,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-14 16:32:56,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-14 16:45:39,Arunachal Pradesh,Upper Siang,Tenali,7.9,100.0,Zone 2,Zone 3
+2026-04-14 17:35:00,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-14 18:14:28,Arunachal Pradesh,Upper Siang,Tenali,7.7,100.0,Zone 2,Zone 3
+2026-04-14 20:20:42,Arunachal Pradesh,Upper Siang,Tenali,7.3,100.0,Zone 2,Zone 3
+2026-04-14 20:28:39,Arunachal Pradesh,Upper Siang,Tenali,7.3,100.0,Zone 2,Zone 3
+2026-04-14 21:36:47,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-14 21:50:41,Arunachal Pradesh,Upper Siang,Tenali,6.7,100.0,Zone 2,Zone 3
+2026-04-14 23:17:58,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-14 23:34:55,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-15 02:36:14,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-15 03:19:45,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-15 03:34:08,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-15 04:13:47,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-15 04:29:16,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-15 05:11:24,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-15 05:26:40,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-15 07:39:09,Arunachal Pradesh,Upper Siang,Tenali,,98.0,,
+2026-04-15 09:05:45,Arunachal Pradesh,Upper Siang,Tenali,10.1,94.0,Zone 2,Zone 3
+2026-04-15 10:52:45,Arunachal Pradesh,Upper Siang,Tenali,12.7,79.0,Zone 2,Zone 4
+2026-04-15 13:33:51,Arunachal Pradesh,Upper Siang,Tenali,,69.0,,
+2026-04-15 15:18:35,Arunachal Pradesh,Upper Siang,Tenali,12.4,88.0,Zone 2,Zone 4
+2026-04-15 16:29:22,Arunachal Pradesh,Upper Siang,Tenali,10.7,94.0,Zone 2,Zone 3
+2026-04-15 17:27:28,Arunachal Pradesh,Upper Siang,Tenali,9.9,100.0,Zone 2,Zone 3
+2026-04-15 18:13:13,Arunachal Pradesh,Upper Siang,Tenali,9.0,100.0,Zone 2,Zone 3
+2026-04-15 20:21:30,Arunachal Pradesh,Upper Siang,Tenali,8.1,100.0,Zone 2,Zone 3
+2026-04-15 20:36:03,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-15 22:32:36,Arunachal Pradesh,Upper Siang,Tenali,,98.0,,
+2026-04-16 02:35:37,Arunachal Pradesh,Upper Siang,Tenali,,100.0,,
+2026-04-16 04:10:33,Arunachal Pradesh,Upper Siang,Tenali,7.4,100.0,Zone 2,Zone 3
+2026-04-16 04:26:20,Arunachal Pradesh,Upper Siang,Tenali,7.4,100.0,Zone 2,Zone 3
+2026-04-16 09:12:16,Arunachal Pradesh,Upper Siang,Tenali,15.5,70.0,Zone 3,Zone 4
+2026-04-16 10:59:47,Arunachal Pradesh,Upper Siang,Tenali,18.8,55.0,Zone 3,Zone 4
+2026-04-16 14:47:21,Arunachal Pradesh,Upper Siang,Tenali,15.2,68.0,Zone 3,Zone 4
+2026-04-16 15:31:46,Arunachal Pradesh,Upper Siang,Tenali,,68.0,,
+2026-04-16 16:32:44,Arunachal Pradesh,Upper Siang,Tenali,,79.0,,
+2026-04-16 17:34:57,Arunachal Pradesh,Upper Siang,Tenali,,88.0,,
+2026-04-16 18:17:07,Arunachal Pradesh,Upper Siang,Tenali,12.0,90.0,Zone 2,Zone 4
+2026-04-16 20:24:07,Arunachal Pradesh,Upper Siang,Tenali,11.4,95.0,Zone 2,Zone 4
+2026-04-16 20:35:42,Arunachal Pradesh,Upper Siang,Tenali,,95.0,,
+2026-04-16 21:51:46,Arunachal Pradesh,Upper Siang,Tenali,10.8,90.0,Zone 2,Zone 4
+2026-04-16 22:18:59,Arunachal Pradesh,Upper Siang,Tenali,10.8,90.0,Zone 2,Zone 4
+2026-04-17 01:19:30,Arunachal Pradesh,Upper Siang,Tenali,9.6,88.0,Zone 2,Zone 3
+2026-04-17 02:26:58,Arunachal Pradesh,Upper Siang,Tenali,9.7,96.0,Zone 2,Zone 3
+2026-04-17 02:32:33,Arunachal Pradesh,Upper Siang,Tenali,,96.0,,
+2026-04-17 03:26:34,Arunachal Pradesh,Upper Siang,Tenali,9.4,93.0,Zone 2,Zone 3
+2026-04-17 04:08:22,Arunachal Pradesh,Upper Siang,Tenali,8.8,97.0,Zone 2,Zone 3
+2026-04-17 04:27:33,Arunachal Pradesh,Upper Siang,Tenali,8.8,97.0,Zone 2,Zone 3
+2026-04-17 07:42:50,Arunachal Pradesh,Upper Siang,Tenali,13.0,72.0,Zone 2,Zone 4
+2026-04-17 09:08:59,Arunachal Pradesh,Upper Siang,Tenali,15.7,62.0,Zone 3,Zone 4

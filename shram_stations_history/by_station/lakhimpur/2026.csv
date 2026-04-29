@@ -1,0 +1,1440 @@
+logged_at_ist,state,district,station,Ta_C,RH_pct,zone_light,zone_hard
+2026-01-21 03:34:30,Assam,Lakhimpur,Lakhimpur,11.9,100.0,Zone 2,Zone 4
+2026-01-21 03:39:30,Assam,Lakhimpur,Lakhimpur,11.9,100.0,Zone 2,Zone 4
+2026-01-21 08:10:40,Assam,Lakhimpur,Lakhimpur,15.4,100.0,Zone 3,Zone 4
+2026-01-21 08:17:18,Assam,Lakhimpur,Lakhimpur,15.4,100.0,Zone 3,Zone 4
+2026-01-21 11:35:32,Assam,Lakhimpur,Lakhimpur,23.7,55.0,Zone 3,Zone 4
+2026-01-21 11:44:04,Assam,Lakhimpur,Lakhimpur,23.7,,,
+2026-01-21 14:38:36,Assam,Lakhimpur,Lakhimpur,25.6,47.0,Zone 4,Zone 4
+2026-01-21 14:45:04,Assam,Lakhimpur,Lakhimpur,25.6,47.0,Zone 4,Zone 4
+2026-01-21 15:35:54,Assam,Lakhimpur,Lakhimpur,25.1,47.0,Zone 3,Zone 4
+2026-01-21 15:41:30,Assam,Lakhimpur,Lakhimpur,25.1,47.0,Zone 3,Zone 4
+2026-01-21 16:35:49,Assam,Lakhimpur,Lakhimpur,21.3,70.0,Zone 3,Zone 4
+2026-01-21 16:40:44,Assam,Lakhimpur,Lakhimpur,21.3,70.0,Zone 3,Zone 4
+2026-01-21 17:35:20,Assam,Lakhimpur,Lakhimpur,18.2,94.0,Zone 3,Zone 4
+2026-01-21 17:45:32,Assam,Lakhimpur,Lakhimpur,18.2,94.0,Zone 3,Zone 4
+2026-01-21 18:48:41,Assam,Lakhimpur,Lakhimpur,18.1,100.0,Zone 3,Zone 4
+2026-01-21 18:53:23,Assam,Lakhimpur,Lakhimpur,17.9,100.0,Zone 3,Zone 4
+2026-01-21 19:39:21,Assam,Lakhimpur,Lakhimpur,17.7,100.0,Zone 3,Zone 4
+2026-01-21 19:45:39,Assam,Lakhimpur,Lakhimpur,17.7,100.0,Zone 3,Zone 4
+2026-01-21 20:38:20,Assam,Lakhimpur,Lakhimpur,16.5,100.0,Zone 3,Zone 4
+2026-01-21 20:43:45,Assam,Lakhimpur,Lakhimpur,16.5,100.0,Zone 3,Zone 4
+2026-01-21 21:38:05,Assam,Lakhimpur,Lakhimpur,16.0,100.0,Zone 3,Zone 4
+2026-01-21 21:45:18,Assam,Lakhimpur,Lakhimpur,16.0,100.0,Zone 3,Zone 4
+2026-01-21 22:52:55,Assam,Lakhimpur,Lakhimpur,14.9,100.0,Zone 3,Zone 4
+2026-01-21 22:59:29,Assam,Lakhimpur,Lakhimpur,14.9,100.0,Zone 3,Zone 4
+2026-01-21 23:43:45,Assam,Lakhimpur,Lakhimpur,14.8,100.0,Zone 3,Zone 4
+2026-01-21 23:50:07,Assam,Lakhimpur,Lakhimpur,13.5,100.0,Zone 2,Zone 4
+2026-01-22 00:41:10,Assam,Lakhimpur,Lakhimpur,13.9,100.0,Zone 2,Zone 4
+2026-01-22 00:45:21,Assam,Lakhimpur,Lakhimpur,13.9,100.0,Zone 2,Zone 4
+2026-01-22 01:37:18,Assam,Lakhimpur,Lakhimpur,12.2,100.0,Zone 2,Zone 4
+2026-01-22 01:43:44,Assam,Lakhimpur,Lakhimpur,12.2,100.0,Zone 2,Zone 4
+2026-01-22 02:37:50,Assam,Lakhimpur,Lakhimpur,12.3,100.0,Zone 2,Zone 4
+2026-01-22 02:43:36,Assam,Lakhimpur,Lakhimpur,12.3,100.0,Zone 2,Zone 4
+2026-01-22 03:35:38,Assam,Lakhimpur,Lakhimpur,12.4,100.0,Zone 2,Zone 4
+2026-01-22 03:40:28,Assam,Lakhimpur,Lakhimpur,12.4,100.0,Zone 2,Zone 4
+2026-01-22 04:36:04,Assam,Lakhimpur,Lakhimpur,12.2,100.0,Zone 2,Zone 4
+2026-01-22 04:40:52,Assam,Lakhimpur,Lakhimpur,12.2,100.0,Zone 2,Zone 4
+2026-01-22 07:02:57,Assam,Lakhimpur,Lakhimpur,11.9,100.0,Zone 2,Zone 4
+2026-01-22 07:07:59,Assam,Lakhimpur,Lakhimpur,11.9,100.0,Zone 2,Zone 4
+2026-01-22 08:13:53,Assam,Lakhimpur,Lakhimpur,16.2,100.0,Zone 3,Zone 4
+2026-01-22 08:21:39,Assam,Lakhimpur,Lakhimpur,17.1,100.0,Zone 3,Zone 4
+2026-01-22 09:03:32,Assam,Lakhimpur,Lakhimpur,18.9,98.0,Zone 3,Zone 4
+2026-01-22 09:09:51,Assam,Lakhimpur,Lakhimpur,19.3,96.0,Zone 3,Zone 4
+2026-01-22 09:52:39,Assam,Lakhimpur,Lakhimpur,22.7,62.0,Zone 3,Zone 4
+2026-01-22 09:57:44,Assam,Lakhimpur,Lakhimpur,22.7,62.0,Zone 3,Zone 4
+2026-01-22 10:40:02,Assam,Lakhimpur,Lakhimpur,23.6,58.0,Zone 3,Zone 4
+2026-01-22 10:45:26,Assam,Lakhimpur,Lakhimpur,23.6,58.0,Zone 3,Zone 4
+2026-01-22 11:35:11,Assam,Lakhimpur,Lakhimpur,25.3,52.0,Zone 4,Zone 4
+2026-01-22 11:43:29,Assam,Lakhimpur,Lakhimpur,25.3,52.0,Zone 4,Zone 4
+2026-01-22 12:38:31,Assam,Lakhimpur,Lakhimpur,26.5,48.0,Zone 4,Zone 4
+2026-01-22 12:44:22,Assam,Lakhimpur,Lakhimpur,26.5,48.0,Zone 4,Zone 4
+2026-01-22 13:34:52,Assam,Lakhimpur,Lakhimpur,25.7,49.0,Zone 4,Zone 4
+2026-01-22 13:42:34,Assam,Lakhimpur,Lakhimpur,25.8,49.0,Zone 4,Zone 4
+2026-01-22 14:39:04,Assam,Lakhimpur,Lakhimpur,25.7,48.0,Zone 4,Zone 4
+2026-01-22 14:45:07,Assam,Lakhimpur,Lakhimpur,25.7,48.0,Zone 4,Zone 4
+2026-01-22 15:42:04,Assam,Lakhimpur,Lakhimpur,25.4,51.0,Zone 4,Zone 4
+2026-01-22 16:36:05,Assam,Lakhimpur,Lakhimpur,21.9,69.0,Zone 3,Zone 4
+2026-01-22 16:41:08,Assam,Lakhimpur,Lakhimpur,21.9,69.0,Zone 3,Zone 4
+2026-01-22 17:35:22,Assam,Lakhimpur,Lakhimpur,18.0,100.0,Zone 3,Zone 4
+2026-01-22 17:46:08,Assam,Lakhimpur,Lakhimpur,18.0,100.0,Zone 3,Zone 4
+2026-01-22 18:48:50,Assam,Lakhimpur,Lakhimpur,16.8,100.0,Zone 3,Zone 4
+2026-01-22 18:54:01,Assam,Lakhimpur,Lakhimpur,16.8,100.0,Zone 3,Zone 4
+2026-01-22 19:40:03,Assam,Lakhimpur,Lakhimpur,16.9,100.0,Zone 3,Zone 4
+2026-01-22 20:38:12,Assam,Lakhimpur,Lakhimpur,14.8,100.0,Zone 3,Zone 4
+2026-01-22 20:43:51,Assam,Lakhimpur,Lakhimpur,14.8,100.0,Zone 3,Zone 4
+2026-01-22 21:37:02,Assam,Lakhimpur,Lakhimpur,13.7,100.0,Zone 2,Zone 4
+2026-01-22 21:43:32,Assam,Lakhimpur,Lakhimpur,13.7,100.0,Zone 2,Zone 4
+2026-01-22 22:38:56,Assam,Lakhimpur,Lakhimpur,13.7,100.0,Zone 2,Zone 4
+2026-01-22 22:43:38,Assam,Lakhimpur,Lakhimpur,13.7,100.0,Zone 2,Zone 4
+2026-01-22 23:35:34,Assam,Lakhimpur,Lakhimpur,13.1,100.0,Zone 2,Zone 4
+2026-01-22 23:41:53,Assam,Lakhimpur,Lakhimpur,13.1,100.0,Zone 2,Zone 4
+2026-01-23 00:38:15,Assam,Lakhimpur,Lakhimpur,13.3,100.0,Zone 2,Zone 4
+2026-01-23 00:42:02,Assam,Lakhimpur,Lakhimpur,13.3,100.0,Zone 2,Zone 4
+2026-01-23 01:34:34,Assam,Lakhimpur,Lakhimpur,11.4,100.0,Zone 2,Zone 4
+2026-01-23 01:40:32,Assam,Lakhimpur,Lakhimpur,11.4,100.0,Zone 2,Zone 4
+2026-01-23 02:35:20,Assam,Lakhimpur,Lakhimpur,11.2,100.0,Zone 2,Zone 4
+2026-01-23 02:40:03,Assam,Lakhimpur,Lakhimpur,11.2,100.0,Zone 2,Zone 4
+2026-01-23 03:34:28,Assam,Lakhimpur,Lakhimpur,11.8,100.0,Zone 2,Zone 4
+2026-01-23 03:39:22,Assam,Lakhimpur,Lakhimpur,11.6,100.0,Zone 2,Zone 4
+2026-01-23 04:34:47,Assam,Lakhimpur,Lakhimpur,10.7,100.0,Zone 2,Zone 3
+2026-01-23 04:39:54,Assam,Lakhimpur,Lakhimpur,11.2,100.0,Zone 2,Zone 4
+2026-01-23 07:02:38,Assam,Lakhimpur,Lakhimpur,10.9,100.0,Zone 2,Zone 4
+2026-01-23 07:08:03,Assam,Lakhimpur,Lakhimpur,12.1,100.0,Zone 2,Zone 4
+2026-01-23 08:10:25,Assam,Lakhimpur,Lakhimpur,16.5,100.0,Zone 3,Zone 4
+2026-01-23 08:18:21,Assam,Lakhimpur,Lakhimpur,16.5,100.0,Zone 3,Zone 4
+2026-01-23 09:02:46,Assam,Lakhimpur,Lakhimpur,18.8,99.0,Zone 3,Zone 4
+2026-01-23 09:07:57,Assam,Lakhimpur,Lakhimpur,19.8,97.0,Zone 3,Zone 4
+2026-01-23 09:49:09,Assam,Lakhimpur,Lakhimpur,22.4,66.0,Zone 3,Zone 4
+2026-01-23 09:55:00,Assam,Lakhimpur,Lakhimpur,22.4,66.0,Zone 3,Zone 4
+2026-01-23 10:38:57,Assam,Lakhimpur,Lakhimpur,23.8,56.0,Zone 3,Zone 4
+2026-01-23 10:44:04,Assam,Lakhimpur,Lakhimpur,23.8,56.0,Zone 3,Zone 4
+2026-01-23 11:35:01,Assam,Lakhimpur,Lakhimpur,24.9,47.0,Zone 3,Zone 4
+2026-01-23 11:43:02,Assam,Lakhimpur,Lakhimpur,24.9,47.0,Zone 3,Zone 4
+2026-01-23 12:37:38,Assam,Lakhimpur,Lakhimpur,26.8,43.0,Zone 4,Zone 4
+2026-01-23 12:42:24,Assam,Lakhimpur,Lakhimpur,26.8,43.0,Zone 4,Zone 4
+2026-01-23 13:34:39,Assam,Lakhimpur,Lakhimpur,26.4,43.0,Zone 4,Zone 4
+2026-01-23 13:41:53,Assam,Lakhimpur,Lakhimpur,26.4,43.0,Zone 4,Zone 4
+2026-01-23 14:37:11,Assam,Lakhimpur,Lakhimpur,26.5,42.0,Zone 4,Zone 4
+2026-01-23 14:43:22,Assam,Lakhimpur,Lakhimpur,26.5,42.0,Zone 4,Zone 4
+2026-01-23 15:34:41,Assam,Lakhimpur,Lakhimpur,26.2,43.0,Zone 4,Zone 4
+2026-01-23 15:40:25,Assam,Lakhimpur,Lakhimpur,26.5,45.0,Zone 4,Zone 4
+2026-01-23 16:35:32,Assam,Lakhimpur,Lakhimpur,22.0,66.0,Zone 3,Zone 4
+2026-01-23 16:39:46,Assam,Lakhimpur,Lakhimpur,22.0,66.0,Zone 3,Zone 4
+2026-01-23 17:35:40,Assam,Lakhimpur,Lakhimpur,18.5,99.0,Zone 3,Zone 4
+2026-01-23 17:45:31,Assam,Lakhimpur,Lakhimpur,18.5,99.0,Zone 3,Zone 4
+2026-01-23 18:47:42,Assam,Lakhimpur,Lakhimpur,16.9,100.0,Zone 3,Zone 4
+2026-01-23 18:52:44,Assam,Lakhimpur,Lakhimpur,15.8,100.0,Zone 3,Zone 4
+2026-01-23 19:36:45,Assam,Lakhimpur,Lakhimpur,16.1,100.0,Zone 3,Zone 4
+2026-01-23 19:41:23,Assam,Lakhimpur,Lakhimpur,16.1,100.0,Zone 3,Zone 4
+2026-01-23 20:35:52,Assam,Lakhimpur,Lakhimpur,15.0,100.0,Zone 3,Zone 4
+2026-01-23 20:41:36,Assam,Lakhimpur,Lakhimpur,15.0,100.0,Zone 3,Zone 4
+2026-01-23 21:35:42,Assam,Lakhimpur,Lakhimpur,14.3,100.0,Zone 3,Zone 4
+2026-01-23 21:41:54,Assam,Lakhimpur,Lakhimpur,14.3,100.0,Zone 3,Zone 4
+2026-01-23 22:37:30,Assam,Lakhimpur,Lakhimpur,13.6,100.0,Zone 2,Zone 4
+2026-01-23 22:42:32,Assam,Lakhimpur,Lakhimpur,13.6,100.0,Zone 2,Zone 4
+2026-01-23 23:35:04,Assam,Lakhimpur,Lakhimpur,12.9,100.0,Zone 2,Zone 4
+2026-01-23 23:42:45,Assam,Lakhimpur,Lakhimpur,12.9,100.0,Zone 2,Zone 4
+2026-01-24 00:37:35,Assam,Lakhimpur,Lakhimpur,12.9,100.0,Zone 2,Zone 4
+2026-01-24 00:42:23,Assam,Lakhimpur,Lakhimpur,12.9,100.0,Zone 2,Zone 4
+2026-01-24 01:34:30,Assam,Lakhimpur,Lakhimpur,11.5,100.0,Zone 2,Zone 4
+2026-01-24 01:39:53,Assam,Lakhimpur,Lakhimpur,11.4,100.0,Zone 2,Zone 4
+2026-01-24 02:34:32,Assam,Lakhimpur,Lakhimpur,11.4,100.0,Zone 2,Zone 4
+2026-01-24 02:38:42,Assam,Lakhimpur,Lakhimpur,11.5,100.0,Zone 2,Zone 4
+2026-01-24 03:34:11,Assam,Lakhimpur,Lakhimpur,11.5,100.0,Zone 2,Zone 4
+2026-01-24 03:38:11,Assam,Lakhimpur,Lakhimpur,11.2,100.0,Zone 2,Zone 4
+2026-01-24 04:34:34,Assam,Lakhimpur,Lakhimpur,11.4,100.0,Zone 2,Zone 4
+2026-01-24 04:39:17,Assam,Lakhimpur,Lakhimpur,11.1,100.0,Zone 2,Zone 4
+2026-01-24 07:02:16,Assam,Lakhimpur,Lakhimpur,11.3,100.0,Zone 2,Zone 4
+2026-01-24 07:07:37,Assam,Lakhimpur,Lakhimpur,12.1,100.0,Zone 2,Zone 4
+2026-01-24 08:07:20,Assam,Lakhimpur,Lakhimpur,17.1,100.0,Zone 3,Zone 4
+2026-01-24 08:14:18,Assam,Lakhimpur,Lakhimpur,17.1,100.0,Zone 3,Zone 4
+2026-01-24 09:01:37,Assam,Lakhimpur,Lakhimpur,19.8,90.0,Zone 3,Zone 4
+2026-01-24 09:06:56,Assam,Lakhimpur,Lakhimpur,20.4,89.0,Zone 3,Zone 4
+2026-01-24 09:44:59,Assam,Lakhimpur,Lakhimpur,22.8,60.0,Zone 3,Zone 4
+2026-01-24 09:49:47,Assam,Lakhimpur,Lakhimpur,23.2,59.0,Zone 3,Zone 4
+2026-01-24 10:35:34,Assam,Lakhimpur,Lakhimpur,24.2,54.0,Zone 3,Zone 4
+2026-01-24 10:39:57,Assam,Lakhimpur,Lakhimpur,24.2,54.0,Zone 3,Zone 4
+2026-01-24 11:34:21,Assam,Lakhimpur,Lakhimpur,25.6,50.0,Zone 4,Zone 4
+2026-01-24 11:42:08,Assam,Lakhimpur,Lakhimpur,26.3,50.0,Zone 4,Zone 4
+2026-01-24 12:35:07,Assam,Lakhimpur,Lakhimpur,26.3,47.0,Zone 4,Zone 4
+2026-01-24 12:39:01,Assam,Lakhimpur,Lakhimpur,26.3,47.0,Zone 4,Zone 4
+2026-01-24 13:34:39,Assam,Lakhimpur,Lakhimpur,27.2,42.0,Zone 4,Zone 4
+2026-01-24 13:40:44,Assam,Lakhimpur,Lakhimpur,26.9,43.0,Zone 4,Zone 4
+2026-01-24 14:33:59,Assam,Lakhimpur,Lakhimpur,26.9,42.0,Zone 4,Zone 4
+2026-01-24 14:38:51,Assam,Lakhimpur,Lakhimpur,27.6,41.0,Zone 4,Zone 4
+2026-01-24 15:34:14,Assam,Lakhimpur,Lakhimpur,27.2,44.0,Zone 4,Zone 4
+2026-01-24 15:38:46,Assam,Lakhimpur,Lakhimpur,26.9,47.0,Zone 4,Zone 4
+2026-01-24 16:34:19,Assam,Lakhimpur,Lakhimpur,23.9,56.0,Zone 3,Zone 4
+2026-01-24 16:37:51,Assam,Lakhimpur,Lakhimpur,22.5,67.0,Zone 3,Zone 4
+2026-01-24 17:34:48,Assam,Lakhimpur,Lakhimpur,19.1,100.0,Zone 3,Zone 4
+2026-01-24 17:42:45,Assam,Lakhimpur,Lakhimpur,17.5,100.0,Zone 3,Zone 4
+2026-01-24 18:43:00,Assam,Lakhimpur,Lakhimpur,16.9,100.0,Zone 3,Zone 4
+2026-01-24 18:46:54,Assam,Lakhimpur,Lakhimpur,16.9,100.0,Zone 3,Zone 4
+2026-01-24 19:34:16,Assam,Lakhimpur,Lakhimpur,16.5,100.0,Zone 3,Zone 4
+2026-01-24 19:38:06,Assam,Lakhimpur,Lakhimpur,15.9,100.0,Zone 3,Zone 4
+2026-01-24 20:34:23,Assam,Lakhimpur,Lakhimpur,15.6,100.0,Zone 3,Zone 4
+2026-01-24 20:37:58,Assam,Lakhimpur,Lakhimpur,14.9,100.0,Zone 3,Zone 4
+2026-01-24 21:34:17,Assam,Lakhimpur,Lakhimpur,14.3,100.0,Zone 3,Zone 4
+2026-01-24 21:44:13,Assam,Lakhimpur,Lakhimpur,13.6,100.0,Zone 2,Zone 4
+2026-01-24 22:34:16,Assam,Lakhimpur,Lakhimpur,13.5,100.0,Zone 2,Zone 4
+2026-01-24 22:38:03,Assam,Lakhimpur,Lakhimpur,13.7,100.0,Zone 2,Zone 4
+2026-01-24 23:34:48,Assam,Lakhimpur,Lakhimpur,12.8,100.0,Zone 2,Zone 4
+2026-01-24 23:41:35,Assam,Lakhimpur,Lakhimpur,13.0,100.0,Zone 2,Zone 4
+2026-01-25 00:33:57,Assam,Lakhimpur,Lakhimpur,13.1,100.0,Zone 2,Zone 4
+2026-01-25 00:37:40,Assam,Lakhimpur,Lakhimpur,12.8,100.0,Zone 2,Zone 4
+2026-01-25 01:34:44,Assam,Lakhimpur,Lakhimpur,13.2,100.0,Zone 2,Zone 4
+2026-01-25 01:38:53,Assam,Lakhimpur,Lakhimpur,12.1,100.0,Zone 2,Zone 4
+2026-01-25 02:34:22,Assam,Lakhimpur,Lakhimpur,12.7,100.0,Zone 2,Zone 4
+2026-01-25 02:38:10,Assam,Lakhimpur,Lakhimpur,13.3,100.0,Zone 2,Zone 4
+2026-01-25 03:34:23,Assam,Lakhimpur,Lakhimpur,14.1,100.0,Zone 3,Zone 4
+2026-01-25 03:38:41,Assam,Lakhimpur,Lakhimpur,14.2,100.0,Zone 3,Zone 4
+2026-01-25 04:34:20,Assam,Lakhimpur,Lakhimpur,13.8,100.0,Zone 2,Zone 4
+2026-01-25 04:38:30,Assam,Lakhimpur,Lakhimpur,13.6,100.0,Zone 2,Zone 4
+2026-01-25 07:02:57,Assam,Lakhimpur,Lakhimpur,13.0,100.0,Zone 2,Zone 4
+2026-01-25 07:08:10,Assam,Lakhimpur,Lakhimpur,13.2,100.0,Zone 2,Zone 4
+2026-01-25 08:18:22,Assam,Lakhimpur,Lakhimpur,18.0,100.0,Zone 3,Zone 4
+2026-01-25 08:26:30,Assam,Lakhimpur,Lakhimpur,18.3,100.0,Zone 3,Zone 4
+2026-01-25 09:06:32,Assam,Lakhimpur,Lakhimpur,20.3,77.0,Zone 3,Zone 4
+2026-01-25 09:11:47,Assam,Lakhimpur,Lakhimpur,20.3,77.0,Zone 3,Zone 4
+2026-01-25 09:55:20,Assam,Lakhimpur,Lakhimpur,22.5,59.0,Zone 3,Zone 4
+2026-01-25 10:00:12,Assam,Lakhimpur,Lakhimpur,22.5,59.0,Zone 3,Zone 4
+2026-01-25 10:41:03,Assam,Lakhimpur,Lakhimpur,23.7,55.0,Zone 3,Zone 4
+2026-01-25 10:45:10,Assam,Lakhimpur,Lakhimpur,23.7,55.0,Zone 3,Zone 4
+2026-01-25 11:34:42,Assam,Lakhimpur,Lakhimpur,25.7,45.0,Zone 4,Zone 4
+2026-01-25 11:42:25,Assam,Lakhimpur,Lakhimpur,25.9,50.0,Zone 4,Zone 4
+2026-01-25 12:35:31,Assam,Lakhimpur,Lakhimpur,25.9,48.0,Zone 4,Zone 4
+2026-01-25 12:40:18,Assam,Lakhimpur,Lakhimpur,25.9,48.0,Zone 4,Zone 4
+2026-01-25 13:34:25,Assam,Lakhimpur,Lakhimpur,25.9,47.0,Zone 4,Zone 4
+2026-01-25 13:41:00,Assam,Lakhimpur,Lakhimpur,26.8,46.0,Zone 4,Zone 4
+2026-01-25 14:34:18,Assam,Lakhimpur,Lakhimpur,25.4,48.0,Zone 4,Zone 4
+2026-01-25 14:39:23,Assam,Lakhimpur,Lakhimpur,25.8,45.0,Zone 4,Zone 4
+2026-01-25 15:34:17,Assam,Lakhimpur,Lakhimpur,26.0,47.0,Zone 4,Zone 4
+2026-01-25 15:38:51,Assam,Lakhimpur,Lakhimpur,26.0,48.0,Zone 4,Zone 4
+2026-01-25 16:33:55,Assam,Lakhimpur,Lakhimpur,23.7,61.0,Zone 3,Zone 4
+2026-01-25 16:37:50,Assam,Lakhimpur,Lakhimpur,22.6,63.0,Zone 3,Zone 4
+2026-01-25 17:35:08,Assam,Lakhimpur,Lakhimpur,18.1,100.0,Zone 3,Zone 4
+2026-01-25 17:44:02,Assam,Lakhimpur,Lakhimpur,18.1,100.0,Zone 3,Zone 4
+2026-01-25 18:47:56,Assam,Lakhimpur,Lakhimpur,17.5,100.0,Zone 3,Zone 4
+2026-01-25 19:34:22,Assam,Lakhimpur,Lakhimpur,14.8,100.0,Zone 3,Zone 4
+2026-01-25 19:38:18,Assam,Lakhimpur,Lakhimpur,14.8,100.0,Zone 3,Zone 4
+2026-01-25 20:34:29,Assam,Lakhimpur,Lakhimpur,15.6,100.0,Zone 3,Zone 4
+2026-01-25 20:38:10,Assam,Lakhimpur,Lakhimpur,15.0,100.0,Zone 3,Zone 4
+2026-01-25 21:34:23,Assam,Lakhimpur,Lakhimpur,14.5,100.0,Zone 3,Zone 4
+2026-01-25 21:39:38,Assam,Lakhimpur,Lakhimpur,14.5,100.0,Zone 3,Zone 4
+2026-01-25 22:34:10,Assam,Lakhimpur,Lakhimpur,13.6,100.0,Zone 2,Zone 4
+2026-01-25 22:38:00,Assam,Lakhimpur,Lakhimpur,13.7,100.0,Zone 2,Zone 4
+2026-01-25 23:34:30,Assam,Lakhimpur,Lakhimpur,13.2,100.0,Zone 2,Zone 4
+2026-01-25 23:41:43,Assam,Lakhimpur,Lakhimpur,13.1,100.0,Zone 2,Zone 4
+2026-01-26 00:34:02,Assam,Lakhimpur,Lakhimpur,13.7,100.0,Zone 2,Zone 4
+2026-01-26 00:37:40,Assam,Lakhimpur,Lakhimpur,13.2,100.0,Zone 2,Zone 4
+2026-01-26 01:34:37,Assam,Lakhimpur,Lakhimpur,13.3,100.0,Zone 2,Zone 4
+2026-01-26 01:39:52,Assam,Lakhimpur,Lakhimpur,13.1,100.0,Zone 2,Zone 4
+2026-01-26 02:34:16,Assam,Lakhimpur,Lakhimpur,12.3,100.0,Zone 2,Zone 4
+2026-01-26 02:38:16,Assam,Lakhimpur,Lakhimpur,12.4,100.0,Zone 2,Zone 4
+2026-01-26 03:34:12,Assam,Lakhimpur,Lakhimpur,12.6,100.0,Zone 2,Zone 4
+2026-01-26 03:38:49,Assam,Lakhimpur,Lakhimpur,12.6,100.0,Zone 2,Zone 4
+2026-01-26 04:34:21,Assam,Lakhimpur,Lakhimpur,12.7,100.0,Zone 2,Zone 4
+2026-01-26 04:38:25,Assam,Lakhimpur,Lakhimpur,13.0,100.0,Zone 2,Zone 4
+2026-01-26 07:03:05,Assam,Lakhimpur,Lakhimpur,12.9,100.0,Zone 2,Zone 4
+2026-01-26 07:09:20,Assam,Lakhimpur,Lakhimpur,13.9,100.0,Zone 2,Zone 4
+2026-01-26 08:26:58,Assam,Lakhimpur,Lakhimpur,18.6,100.0,Zone 3,Zone 4
+2026-01-26 09:08:22,Assam,Lakhimpur,Lakhimpur,20.7,68.0,Zone 3,Zone 4
+2026-01-26 09:14:29,Assam,Lakhimpur,Lakhimpur,20.7,68.0,Zone 3,Zone 4
+2026-01-26 09:56:39,Assam,Lakhimpur,Lakhimpur,22.1,59.0,Zone 3,Zone 4
+2026-01-26 10:02:15,Assam,Lakhimpur,Lakhimpur,22.1,59.0,Zone 3,Zone 4
+2026-01-26 10:43:15,Assam,Lakhimpur,Lakhimpur,24.2,53.0,Zone 3,Zone 4
+2026-01-26 10:47:49,Assam,Lakhimpur,Lakhimpur,24.2,53.0,Zone 3,Zone 4
+2026-01-26 11:36:08,Assam,Lakhimpur,Lakhimpur,25.4,51.0,Zone 4,Zone 4
+2026-01-26 11:45:19,Assam,Lakhimpur,Lakhimpur,25.4,51.0,Zone 4,Zone 4
+2026-01-26 12:39:21,Assam,Lakhimpur,Lakhimpur,25.7,44.0,Zone 4,Zone 4
+2026-01-26 12:45:13,Assam,Lakhimpur,Lakhimpur,25.7,44.0,Zone 4,Zone 4
+2026-01-26 13:34:37,Assam,Lakhimpur,Lakhimpur,25.7,48.0,Zone 4,Zone 4
+2026-01-26 13:43:10,Assam,Lakhimpur,Lakhimpur,26.4,44.0,Zone 4,Zone 4
+2026-01-26 14:39:22,Assam,Lakhimpur,Lakhimpur,26.3,42.0,Zone 4,Zone 4
+2026-01-26 14:46:06,Assam,Lakhimpur,Lakhimpur,26.3,42.0,Zone 4,Zone 4
+2026-01-26 15:36:17,Assam,Lakhimpur,Lakhimpur,25.5,45.0,Zone 4,Zone 4
+2026-01-26 15:41:15,Assam,Lakhimpur,Lakhimpur,25.5,45.0,Zone 4,Zone 4
+2026-01-26 16:35:12,Assam,Lakhimpur,Lakhimpur,22.5,57.0,Zone 3,Zone 4
+2026-01-26 16:39:48,Assam,Lakhimpur,Lakhimpur,22.5,57.0,Zone 3,Zone 4
+2026-01-26 17:35:21,Assam,Lakhimpur,Lakhimpur,17.8,88.0,Zone 3,Zone 4
+2026-01-26 17:46:09,Assam,Lakhimpur,Lakhimpur,17.8,88.0,Zone 3,Zone 4
+2026-01-26 18:48:20,Assam,Lakhimpur,Lakhimpur,16.6,100.0,Zone 3,Zone 4
+2026-01-26 18:53:36,Assam,Lakhimpur,Lakhimpur,15.8,100.0,Zone 3,Zone 4
+2026-01-26 19:38:06,Assam,Lakhimpur,Lakhimpur,15.4,100.0,Zone 3,Zone 4
+2026-01-26 19:43:57,Assam,Lakhimpur,Lakhimpur,15.4,100.0,Zone 3,Zone 4
+2026-01-26 20:37:05,Assam,Lakhimpur,Lakhimpur,15.2,100.0,Zone 3,Zone 4
+2026-01-26 20:42:30,Assam,Lakhimpur,Lakhimpur,15.2,100.0,Zone 3,Zone 4
+2026-01-26 21:36:21,Assam,Lakhimpur,Lakhimpur,14.0,100.0,Zone 2,Zone 4
+2026-01-26 21:43:15,Assam,Lakhimpur,Lakhimpur,14.0,100.0,Zone 2,Zone 4
+2026-01-26 22:38:49,Assam,Lakhimpur,Lakhimpur,13.1,100.0,Zone 2,Zone 4
+2026-01-26 22:44:10,Assam,Lakhimpur,Lakhimpur,13.1,100.0,Zone 2,Zone 4
+2026-01-27 00:34:20,Assam,Lakhimpur,Lakhimpur,13.0,100.0,Zone 2,Zone 4
+2026-01-27 00:36:14,Assam,Lakhimpur,Lakhimpur,12.6,100.0,Zone 2,Zone 4
+2026-01-27 02:24:36,Assam,Lakhimpur,Lakhimpur,11.0,100.0,Zone 2,Zone 4
+2026-01-27 02:25:20,Assam,Lakhimpur,Lakhimpur,11.0,100.0,Zone 2,Zone 4
+2026-01-27 03:17:48,Assam,Lakhimpur,Lakhimpur,11.6,100.0,Zone 2,Zone 4
+2026-01-27 03:19:54,Assam,Lakhimpur,Lakhimpur,11.4,100.0,Zone 2,Zone 4
+2026-01-27 04:19:55,Assam,Lakhimpur,Lakhimpur,11.4,100.0,Zone 2,Zone 4
+2026-01-27 04:22:01,Assam,Lakhimpur,Lakhimpur,11.4,100.0,Zone 2,Zone 4
+2026-01-27 05:13:01,Assam,Lakhimpur,Lakhimpur,11.4,100.0,Zone 2,Zone 4
+2026-01-27 05:17:17,Assam,Lakhimpur,Lakhimpur,11.4,100.0,Zone 2,Zone 4
+2026-01-27 09:44:17,Assam,Lakhimpur,Lakhimpur,22.7,55.0,Zone 3,Zone 4
+2026-01-27 09:45:23,Assam,Lakhimpur,Lakhimpur,22.7,55.0,Zone 3,Zone 4
+2026-01-27 11:23:41,Assam,Lakhimpur,Lakhimpur,24.8,47.0,Zone 3,Zone 4
+2026-01-27 11:25:03,Assam,Lakhimpur,Lakhimpur,24.8,47.0,Zone 3,Zone 4
+2026-01-27 12:34:06,Assam,Lakhimpur,Lakhimpur,25.6,41.0,Zone 3,Zone 4
+2026-01-27 12:35:37,Assam,Lakhimpur,Lakhimpur,25.4,41.0,Zone 3,Zone 4
+2026-01-27 14:33:16,Assam,Lakhimpur,Lakhimpur,26.3,37.0,Zone 4,Zone 4
+2026-01-27 14:35:07,Assam,Lakhimpur,Lakhimpur,26.4,39.0,Zone 4,Zone 4
+2026-01-27 16:29:35,Assam,Lakhimpur,Lakhimpur,24.4,47.0,Zone 3,Zone 4
+2026-01-27 16:31:08,Assam,Lakhimpur,Lakhimpur,24.4,47.0,Zone 3,Zone 4
+2026-01-27 17:16:32,Assam,Lakhimpur,Lakhimpur,20.1,71.0,Zone 3,Zone 4
+2026-01-27 17:19:21,Assam,Lakhimpur,Lakhimpur,19.1,75.0,Zone 3,Zone 4
+2026-01-27 19:30:25,Assam,Lakhimpur,Lakhimpur,15.8,100.0,Zone 3,Zone 4
+2026-01-27 19:31:59,Assam,Lakhimpur,Lakhimpur,15.8,100.0,Zone 3,Zone 4
+2026-01-27 20:34:38,Assam,Lakhimpur,Lakhimpur,14.6,100.0,Zone 3,Zone 4
+2026-01-27 21:26:29,Assam,Lakhimpur,Lakhimpur,13.4,100.0,Zone 2,Zone 4
+2026-01-27 22:32:58,Assam,Lakhimpur,Lakhimpur,12.5,100.0,Zone 2,Zone 4
+2026-01-27 22:34:12,Assam,Lakhimpur,Lakhimpur,12.5,100.0,Zone 2,Zone 4
+2026-01-28 00:47:52,Assam,Lakhimpur,Lakhimpur,10.9,100.0,Zone 2,Zone 4
+2026-01-28 00:49:10,Assam,Lakhimpur,Lakhimpur,10.8,100.0,Zone 2,Zone 4
+2026-01-28 02:19:16,Assam,Lakhimpur,Lakhimpur,10.6,100.0,Zone 2,Zone 3
+2026-01-28 02:21:14,Assam,Lakhimpur,Lakhimpur,10.6,100.0,Zone 2,Zone 3
+2026-01-28 03:08:35,Assam,Lakhimpur,Lakhimpur,10.4,100.0,Zone 2,Zone 3
+2026-01-28 03:10:36,Assam,Lakhimpur,Lakhimpur,10.4,100.0,Zone 2,Zone 3
+2026-01-28 04:16:41,Assam,Lakhimpur,Lakhimpur,9.6,100.0,Zone 2,Zone 3
+2026-01-28 04:19:51,Assam,Lakhimpur,Lakhimpur,9.3,100.0,Zone 2,Zone 3
+2026-01-28 05:11:46,Assam,Lakhimpur,Lakhimpur,9.9,100.0,Zone 2,Zone 3
+2026-01-28 05:15:03,Assam,Lakhimpur,Lakhimpur,9.9,100.0,Zone 2,Zone 3
+2026-01-28 09:36:33,Assam,Lakhimpur,Lakhimpur,24.1,46.0,Zone 3,Zone 4
+2026-01-28 09:43:01,Assam,Lakhimpur,Lakhimpur,24.1,46.0,Zone 3,Zone 4
+2026-01-28 11:25:13,Assam,Lakhimpur,Lakhimpur,26.8,40.0,Zone 4,Zone 4
+2026-01-28 11:26:16,Assam,Lakhimpur,Lakhimpur,26.8,40.0,Zone 4,Zone 4
+2026-01-28 12:33:49,Assam,Lakhimpur,Lakhimpur,27.1,36.0,Zone 4,Zone 4
+2026-01-28 12:35:12,Assam,Lakhimpur,Lakhimpur,26.4,36.0,Zone 4,Zone 4
+2026-01-28 14:34:33,Assam,Lakhimpur,Lakhimpur,26.6,35.0,Zone 4,Zone 4
+2026-01-28 14:36:07,Assam,Lakhimpur,Lakhimpur,26.6,35.0,Zone 4,Zone 4
+2026-01-28 17:14:33,Assam,Lakhimpur,Lakhimpur,20.4,69.0,Zone 3,Zone 4
+2026-01-28 17:17:59,Assam,Lakhimpur,Lakhimpur,20.4,69.0,Zone 3,Zone 4
+2026-01-28 20:33:14,Assam,Lakhimpur,Lakhimpur,16.5,99.0,Zone 3,Zone 4
+2026-01-29 05:21:59,Assam,Lakhimpur,Lakhimpur,14.8,100.0,Zone 3,Zone 4
+2026-01-29 05:23:54,Assam,Lakhimpur,Lakhimpur,14.8,100.0,Zone 3,Zone 4
+2026-01-29 15:33:23,Assam,Lakhimpur,Lakhimpur,27.2,40.0,Zone 4,Zone 4
+2026-01-29 15:35:50,Assam,Lakhimpur,Lakhimpur,27.2,40.0,Zone 4,Zone 4
+2026-01-30 04:28:53,Assam,Lakhimpur,Lakhimpur,13.2,100.0,Zone 2,Zone 4
+2026-01-30 04:30:44,Assam,Lakhimpur,Lakhimpur,13.2,100.0,Zone 2,Zone 4
+2026-01-30 15:28:11,Assam,Lakhimpur,Lakhimpur,24.7,58.0,Zone 3,Zone 4
+2026-01-30 15:30:23,Assam,Lakhimpur,Lakhimpur,24.7,58.0,Zone 3,Zone 4
+2026-01-30 21:35:14,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-01-30 21:36:09,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-01-31 15:24:00,Assam,Lakhimpur,Lakhimpur,25.9,43.0,Zone 4,Zone 4
+2026-01-31 15:25:17,Assam,Lakhimpur,Lakhimpur,25.9,43.0,Zone 4,Zone 4
+2026-01-31 20:23:35,Assam,Lakhimpur,Lakhimpur,15.4,100.0,Zone 3,Zone 4
+2026-01-31 20:25:44,Assam,Lakhimpur,Lakhimpur,15.4,100.0,Zone 3,Zone 4
+2026-01-31 23:21:26,Assam,Lakhimpur,Lakhimpur,14.0,100.0,Zone 2,Zone 4
+2026-01-31 23:23:34,Assam,Lakhimpur,Lakhimpur,14.0,100.0,Zone 2,Zone 4
+2026-02-01 01:08:57,Assam,Lakhimpur,Lakhimpur,12.2,100.0,Zone 2,Zone 4
+2026-02-01 20:26:20,Assam,Lakhimpur,Lakhimpur,15.1,100.0,Zone 3,Zone 4
+2026-02-01 20:27:26,Assam,Lakhimpur,Lakhimpur,15.1,100.0,Zone 3,Zone 4
+2026-02-01 23:23:49,Assam,Lakhimpur,Lakhimpur,14.3,100.0,Zone 3,Zone 4
+2026-02-01 23:25:27,Assam,Lakhimpur,Lakhimpur,14.3,100.0,Zone 3,Zone 4
+2026-02-02 03:15:45,Assam,Lakhimpur,Lakhimpur,11.4,100.0,Zone 2,Zone 4
+2026-02-02 03:18:53,Assam,Lakhimpur,Lakhimpur,11.4,100.0,Zone 2,Zone 4
+2026-02-02 10:49:11,Assam,Lakhimpur,Lakhimpur,24.8,48.0,Zone 3,Zone 4
+2026-02-02 13:31:57,Assam,Lakhimpur,Lakhimpur,27.2,41.0,Zone 4,Zone 4
+2026-02-02 13:32:41,Assam,Lakhimpur,Lakhimpur,27.2,41.0,Zone 4,Zone 4
+2026-02-02 16:54:01,Assam,Lakhimpur,Lakhimpur,24.0,57.0,Zone 3,Zone 4
+2026-02-02 16:55:31,Assam,Lakhimpur,Lakhimpur,24.0,57.0,Zone 3,Zone 4
+2026-02-02 19:56:19,Assam,Lakhimpur,Lakhimpur,16.8,,,
+2026-02-02 19:58:49,Assam,Lakhimpur,Lakhimpur,16.8,,,
+2026-02-02 21:35:01,Assam,Lakhimpur,Lakhimpur,14.4,100.0,Zone 3,Zone 4
+2026-02-02 21:36:06,Assam,Lakhimpur,Lakhimpur,14.4,100.0,Zone 3,Zone 4
+2026-02-03 04:45:08,Assam,Lakhimpur,Lakhimpur,11.7,,,
+2026-02-03 21:05:56,Assam,Lakhimpur,Lakhimpur,14.2,100.0,Zone 3,Zone 4
+2026-02-03 21:07:10,Assam,Lakhimpur,Lakhimpur,14.2,100.0,Zone 3,Zone 4
+2026-02-04 00:07:40,Assam,Lakhimpur,Lakhimpur,13.0,100.0,Zone 2,Zone 4
+2026-02-04 00:08:59,Assam,Lakhimpur,Lakhimpur,13.0,100.0,Zone 2,Zone 4
+2026-02-04 13:05:12,Assam,Lakhimpur,Lakhimpur,27.4,41.0,Zone 4,Zone 4
+2026-02-04 13:30:40,Assam,Lakhimpur,Lakhimpur,27.4,41.0,Zone 4,Zone 4
+2026-02-04 17:29:35,Assam,Lakhimpur,Lakhimpur,22.3,59.0,Zone 3,Zone 4
+2026-02-04 17:30:33,Assam,Lakhimpur,Lakhimpur,22.3,59.0,Zone 3,Zone 4
+2026-02-05 02:35:46,Assam,Lakhimpur,Lakhimpur,14.9,100.0,Zone 3,Zone 4
+2026-02-05 03:19:27,Assam,Lakhimpur,Lakhimpur,14.9,100.0,Zone 3,Zone 4
+2026-02-05 05:25:12,Assam,Lakhimpur,Lakhimpur,14.3,100.0,Zone 3,Zone 4
+2026-02-05 05:26:46,Assam,Lakhimpur,Lakhimpur,14.3,100.0,Zone 3,Zone 4
+2026-02-05 13:31:59,Assam,Lakhimpur,Lakhimpur,24.6,53.0,Zone 3,Zone 4
+2026-02-05 13:33:13,Assam,Lakhimpur,Lakhimpur,24.6,53.0,Zone 3,Zone 4
+2026-02-05 16:40:55,Assam,Lakhimpur,Lakhimpur,24.2,55.0,Zone 3,Zone 4
+2026-02-05 16:41:58,Assam,Lakhimpur,Lakhimpur,24.2,,,
+2026-02-06 01:22:13,Assam,Lakhimpur,Lakhimpur,13.3,100.0,Zone 2,Zone 4
+2026-02-06 01:24:00,Assam,Lakhimpur,Lakhimpur,13.3,100.0,Zone 2,Zone 4
+2026-02-06 16:39:47,Assam,Lakhimpur,Lakhimpur,,47.0,,
+2026-02-07 02:34:42,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-02-07 04:25:33,Assam,Lakhimpur,Lakhimpur,11.5,100.0,Zone 2,Zone 4
+2026-02-07 07:07:53,Assam,Lakhimpur,Lakhimpur,12.3,100.0,Zone 2,Zone 4
+2026-02-07 10:25:26,Assam,Lakhimpur,Lakhimpur,23.1,60.0,Zone 3,Zone 4
+2026-02-07 14:31:31,Assam,Lakhimpur,Lakhimpur,,46.0,,
+2026-02-07 14:32:43,Assam,Lakhimpur,Lakhimpur,,46.0,,
+2026-02-07 17:13:15,Assam,Lakhimpur,Lakhimpur,22.7,64.0,Zone 3,Zone 4
+2026-02-07 17:16:39,Assam,Lakhimpur,Lakhimpur,22.7,64.0,Zone 3,Zone 4
+2026-02-07 19:25:20,Assam,Lakhimpur,Lakhimpur,17.7,100.0,Zone 3,Zone 4
+2026-02-07 19:26:54,Assam,Lakhimpur,Lakhimpur,17.7,100.0,Zone 3,Zone 4
+2026-02-07 22:31:46,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-02-08 00:35:09,Assam,Lakhimpur,Lakhimpur,14.3,100.0,Zone 3,Zone 4
+2026-02-08 00:36:58,Assam,Lakhimpur,Lakhimpur,14.3,100.0,Zone 3,Zone 4
+2026-02-08 02:54:58,Assam,Lakhimpur,Lakhimpur,13.8,100.0,Zone 2,Zone 4
+2026-02-08 03:24:55,Assam,Lakhimpur,Lakhimpur,13.8,100.0,Zone 2,Zone 4
+2026-02-08 05:11:28,Assam,Lakhimpur,Lakhimpur,13.0,100.0,Zone 2,Zone 4
+2026-02-08 07:41:47,Assam,Lakhimpur,Lakhimpur,14.9,100.0,Zone 3,Zone 4
+2026-02-08 11:34:55,Assam,Lakhimpur,Lakhimpur,24.9,49.0,Zone 3,Zone 4
+2026-02-08 14:57:51,Assam,Lakhimpur,Lakhimpur,25.2,50.0,Zone 3,Zone 4
+2026-02-08 15:10:27,Assam,Lakhimpur,Lakhimpur,25.2,50.0,Zone 3,Zone 4
+2026-02-08 18:11:47,Assam,Lakhimpur,Lakhimpur,20.1,89.0,Zone 3,Zone 4
+2026-02-08 18:40:32,Assam,Lakhimpur,Lakhimpur,,89.0,,
+2026-02-08 19:12:34,Assam,Lakhimpur,Lakhimpur,18.3,100.0,Zone 3,Zone 4
+2026-02-08 19:32:59,Assam,Lakhimpur,Lakhimpur,18.3,100.0,Zone 3,Zone 4
+2026-02-08 21:56:27,Assam,Lakhimpur,Lakhimpur,14.7,,,
+2026-02-08 22:13:07,Assam,Lakhimpur,Lakhimpur,14.7,,,
+2026-02-09 00:02:01,Assam,Lakhimpur,Lakhimpur,14.0,100.0,Zone 2,Zone 4
+2026-02-09 00:22:10,Assam,Lakhimpur,Lakhimpur,14.0,100.0,Zone 2,Zone 4
+2026-02-09 01:21:33,Assam,Lakhimpur,Lakhimpur,13.4,100.0,Zone 2,Zone 4
+2026-02-09 01:53:02,Assam,Lakhimpur,Lakhimpur,13.4,,,
+2026-02-09 02:09:36,Assam,Lakhimpur,Lakhimpur,13.4,,,
+2026-02-09 03:53:38,Assam,Lakhimpur,Lakhimpur,10.1,100.0,Zone 2,Zone 3
+2026-02-09 04:09:49,Assam,Lakhimpur,Lakhimpur,10.1,100.0,Zone 2,Zone 3
+2026-02-09 05:11:08,Assam,Lakhimpur,Lakhimpur,11.0,100.0,Zone 2,Zone 4
+2026-02-09 08:45:09,Assam,Lakhimpur,Lakhimpur,16.6,,,
+2026-02-09 11:36:03,Assam,Lakhimpur,Lakhimpur,26.4,43.0,Zone 4,Zone 4
+2026-02-09 12:15:34,Assam,Lakhimpur,Lakhimpur,26.4,,,
+2026-02-09 15:29:27,Assam,Lakhimpur,Lakhimpur,27.7,35.0,Zone 4,Zone 4
+2026-02-09 18:31:49,Assam,Lakhimpur,Lakhimpur,18.5,82.0,Zone 3,Zone 4
+2026-02-09 21:23:05,Assam,Lakhimpur,Lakhimpur,14.1,100.0,Zone 3,Zone 4
+2026-02-09 21:38:09,Assam,Lakhimpur,Lakhimpur,14.1,100.0,Zone 3,Zone 4
+2026-02-10 00:00:46,Assam,Lakhimpur,Lakhimpur,12.2,100.0,Zone 2,Zone 4
+2026-02-10 02:25:04,Assam,Lakhimpur,Lakhimpur,10.5,100.0,Zone 2,Zone 3
+2026-02-10 03:07:00,Assam,Lakhimpur,Lakhimpur,10.5,,,
+2026-02-10 05:04:14,Assam,Lakhimpur,Lakhimpur,10.0,100.0,Zone 2,Zone 3
+2026-02-10 05:19:58,Assam,Lakhimpur,Lakhimpur,10.0,100.0,Zone 2,Zone 3
+2026-02-10 07:36:18,Assam,Lakhimpur,Lakhimpur,13.5,100.0,Zone 2,Zone 4
+2026-02-10 10:50:10,Assam,Lakhimpur,Lakhimpur,26.4,40.0,Zone 4,Zone 4
+2026-02-10 14:39:29,Assam,Lakhimpur,Lakhimpur,28.8,32.0,Zone 4,Zone 4
+2026-02-10 16:26:54,Assam,Lakhimpur,Lakhimpur,27.8,33.0,Zone 4,Zone 4
+2026-02-10 17:02:55,Assam,Lakhimpur,Lakhimpur,27.8,,,
+2026-02-10 19:33:48,Assam,Lakhimpur,Lakhimpur,16.4,100.0,Zone 3,Zone 4
+2026-02-10 22:11:47,Assam,Lakhimpur,Lakhimpur,13.7,100.0,Zone 2,Zone 4
+2026-02-11 00:47:32,Assam,Lakhimpur,Lakhimpur,12.0,,,
+2026-02-11 01:11:26,Assam,Lakhimpur,Lakhimpur,12.7,100.0,Zone 2,Zone 4
+2026-02-11 03:25:07,Assam,Lakhimpur,Lakhimpur,11.5,100.0,Zone 2,Zone 4
+2026-02-11 04:07:01,Assam,Lakhimpur,Lakhimpur,11.5,,,
+2026-02-11 08:50:39,Assam,Lakhimpur,Lakhimpur,18.1,,,
+2026-02-11 12:12:21,Assam,Lakhimpur,Lakhimpur,27.2,34.0,Zone 4,Zone 4
+2026-02-11 15:20:48,Assam,Lakhimpur,Lakhimpur,27.6,36.0,Zone 4,Zone 4
+2026-02-11 15:34:40,Assam,Lakhimpur,Lakhimpur,27.6,36.0,Zone 4,Zone 4
+2026-02-11 16:15:58,Assam,Lakhimpur,Lakhimpur,27.6,,,
+2026-02-11 18:32:06,Assam,Lakhimpur,Lakhimpur,19.2,84.0,Zone 3,Zone 4
+2026-02-11 19:13:12,Assam,Lakhimpur,Lakhimpur,19.2,,,
+2026-02-11 21:28:36,Assam,Lakhimpur,Lakhimpur,17.4,100.0,Zone 3,Zone 4
+2026-02-11 22:37:57,Assam,Lakhimpur,Lakhimpur,15.2,100.0,Zone 3,Zone 4
+2026-02-12 00:48:45,Assam,Lakhimpur,Lakhimpur,14.0,100.0,Zone 2,Zone 4
+2026-02-12 01:26:46,Assam,Lakhimpur,Lakhimpur,14.0,100.0,Zone 2,Zone 4
+2026-02-12 01:34:48,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-02-12 03:56:44,Assam,Lakhimpur,Lakhimpur,13.6,,,
+2026-02-12 04:11:33,Assam,Lakhimpur,Lakhimpur,13.6,,,
+2026-02-12 15:31:54,Assam,Lakhimpur,Lakhimpur,27.8,37.0,Zone 4,Zone 4
+2026-02-12 16:12:04,Assam,Lakhimpur,Lakhimpur,27.8,,,
+2026-02-12 18:30:40,Assam,Lakhimpur,Lakhimpur,20.2,79.0,Zone 3,Zone 4
+2026-02-12 21:19:43,Assam,Lakhimpur,Lakhimpur,18.0,100.0,Zone 3,Zone 4
+2026-02-12 21:33:33,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-02-12 22:25:01,Assam,Lakhimpur,Lakhimpur,16.1,100.0,Zone 3,Zone 4
+2026-02-13 00:29:14,Assam,Lakhimpur,Lakhimpur,15.4,100.0,Zone 3,Zone 4
+2026-02-13 01:06:21,Assam,Lakhimpur,Lakhimpur,15.4,,,
+2026-02-13 03:00:20,Assam,Lakhimpur,Lakhimpur,14.1,100.0,Zone 3,Zone 4
+2026-02-13 03:15:08,Assam,Lakhimpur,Lakhimpur,14.1,100.0,Zone 3,Zone 4
+2026-02-13 03:59:25,Assam,Lakhimpur,Lakhimpur,14.1,,,
+2026-02-13 08:46:52,Assam,Lakhimpur,Lakhimpur,20.8,81.0,Zone 3,Zone 4
+2026-02-13 12:08:04,Assam,Lakhimpur,Lakhimpur,26.7,45.0,Zone 4,Zone 4
+2026-02-13 12:32:05,Assam,Lakhimpur,Lakhimpur,,45.0,,
+2026-02-13 15:10:12,Assam,Lakhimpur,Lakhimpur,28.1,40.0,Zone 4,Zone 4
+2026-02-13 15:27:51,Assam,Lakhimpur,Lakhimpur,28.1,40.0,Zone 4,Zone 4
+2026-02-13 18:22:45,Assam,Lakhimpur,Lakhimpur,19.0,100.0,Zone 3,Zone 4
+2026-02-13 18:52:10,Assam,Lakhimpur,Lakhimpur,19.0,,,
+2026-02-13 21:09:16,Assam,Lakhimpur,Lakhimpur,16.7,100.0,Zone 3,Zone 4
+2026-02-13 21:40:56,Assam,Lakhimpur,Lakhimpur,16.7,100.0,Zone 3,Zone 4
+2026-02-13 23:37:06,Assam,Lakhimpur,Lakhimpur,14.2,100.0,Zone 3,Zone 4
+2026-02-14 00:13:09,Assam,Lakhimpur,Lakhimpur,14.2,100.0,Zone 3,Zone 4
+2026-02-14 02:04:59,Assam,Lakhimpur,Lakhimpur,12.6,100.0,Zone 2,Zone 4
+2026-02-14 02:23:36,Assam,Lakhimpur,Lakhimpur,12.6,100.0,Zone 2,Zone 4
+2026-02-14 04:58:18,Assam,Lakhimpur,Lakhimpur,11.4,100.0,Zone 2,Zone 4
+2026-02-14 05:10:05,Assam,Lakhimpur,Lakhimpur,11.4,100.0,Zone 2,Zone 4
+2026-02-14 08:18:09,Assam,Lakhimpur,Lakhimpur,16.7,100.0,Zone 3,Zone 4
+2026-02-14 10:19:23,Assam,Lakhimpur,Lakhimpur,25.3,49.0,Zone 3,Zone 4
+2026-02-14 11:11:39,Assam,Lakhimpur,Lakhimpur,25.3,,,
+2026-02-14 13:58:03,Assam,Lakhimpur,Lakhimpur,28.2,37.0,Zone 4,Zone 4
+2026-02-14 14:16:53,Assam,Lakhimpur,Lakhimpur,28.2,37.0,Zone 4,Zone 4
+2026-02-14 16:50:19,Assam,Lakhimpur,Lakhimpur,24.8,53.0,Zone 3,Zone 4
+2026-02-14 17:02:11,Assam,Lakhimpur,Lakhimpur,24.8,53.0,Zone 3,Zone 4
+2026-02-14 17:20:40,Assam,Lakhimpur,Lakhimpur,24.8,53.0,Zone 3,Zone 4
+2026-02-14 19:32:22,Assam,Lakhimpur,Lakhimpur,18.7,100.0,Zone 3,Zone 4
+2026-02-14 19:53:51,Assam,Lakhimpur,Lakhimpur,18.7,,,
+2026-02-14 20:08:45,Assam,Lakhimpur,Lakhimpur,18.7,,,
+2026-02-14 21:54:55,Assam,Lakhimpur,Lakhimpur,16.7,100.0,Zone 3,Zone 4
+2026-02-14 22:13:14,Assam,Lakhimpur,Lakhimpur,16.7,100.0,Zone 3,Zone 4
+2026-02-14 22:53:23,Assam,Lakhimpur,Lakhimpur,15.5,,,
+2026-02-14 23:05:21,Assam,Lakhimpur,Lakhimpur,15.5,,,
+2026-02-15 01:21:17,Assam,Lakhimpur,Lakhimpur,14.0,100.0,Zone 2,Zone 4
+2026-02-15 01:52:09,Assam,Lakhimpur,Lakhimpur,14.0,,,
+2026-02-15 04:06:17,Assam,Lakhimpur,Lakhimpur,16.2,100.0,Zone 3,Zone 4
+2026-02-15 04:50:58,Assam,Lakhimpur,Lakhimpur,16.2,,,
+2026-02-15 09:53:09,Assam,Lakhimpur,Lakhimpur,23.8,,,
+2026-02-15 11:24:28,Assam,Lakhimpur,Lakhimpur,25.1,47.0,Zone 3,Zone 4
+2026-02-15 11:59:25,Assam,Lakhimpur,Lakhimpur,25.1,,,
+2026-02-15 12:54:20,Assam,Lakhimpur,Lakhimpur,25.1,,,
+2026-02-15 13:06:32,Assam,Lakhimpur,Lakhimpur,25.1,,,
+2026-02-15 15:52:42,Assam,Lakhimpur,Lakhimpur,23.9,58.0,Zone 3,Zone 4
+2026-02-15 16:09:23,Assam,Lakhimpur,Lakhimpur,23.9,58.0,Zone 3,Zone 4
+2026-02-15 18:41:31,Assam,Lakhimpur,Lakhimpur,18.8,100.0,Zone 3,Zone 4
+2026-02-15 19:12:54,Assam,Lakhimpur,Lakhimpur,18.8,100.0,Zone 3,Zone 4
+2026-02-15 19:33:11,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-02-15 21:05:29,Assam,Lakhimpur,Lakhimpur,16.3,100.0,Zone 3,Zone 4
+2026-02-15 21:24:35,Assam,Lakhimpur,Lakhimpur,16.3,100.0,Zone 3,Zone 4
+2026-02-15 21:55:51,Assam,Lakhimpur,Lakhimpur,16.3,,,
+2026-02-16 00:01:24,Assam,Lakhimpur,Lakhimpur,14.6,100.0,Zone 3,Zone 4
+2026-02-16 00:21:26,Assam,Lakhimpur,Lakhimpur,14.6,100.0,Zone 3,Zone 4
+2026-02-16 02:09:06,Assam,Lakhimpur,Lakhimpur,12.1,100.0,Zone 2,Zone 4
+2026-02-16 02:51:35,Assam,Lakhimpur,Lakhimpur,12.3,100.0,Zone 2,Zone 4
+2026-02-16 03:04:55,Assam,Lakhimpur,Lakhimpur,12.3,100.0,Zone 2,Zone 4
+2026-02-16 03:24:20,Assam,Lakhimpur,Lakhimpur,12.3,100.0,Zone 2,Zone 4
+2026-02-16 03:50:44,Assam,Lakhimpur,Lakhimpur,12.5,100.0,Zone 2,Zone 4
+2026-02-16 04:06:53,Assam,Lakhimpur,Lakhimpur,12.5,100.0,Zone 2,Zone 4
+2026-02-16 08:26:33,Assam,Lakhimpur,Lakhimpur,20.0,82.0,Zone 3,Zone 4
+2026-02-16 11:34:39,Assam,Lakhimpur,Lakhimpur,25.4,51.0,Zone 4,Zone 4
+2026-02-16 14:13:04,Assam,Lakhimpur,Lakhimpur,27.6,37.0,Zone 4,Zone 4
+2026-02-16 14:31:56,Assam,Lakhimpur,Lakhimpur,27.6,37.0,Zone 4,Zone 4
+2026-02-16 16:15:36,Assam,Lakhimpur,Lakhimpur,27.8,35.0,Zone 4,Zone 4
+2026-02-16 16:34:30,Assam,Lakhimpur,Lakhimpur,27.8,35.0,Zone 4,Zone 4
+2026-02-16 17:08:22,Assam,Lakhimpur,Lakhimpur,22.5,63.0,Zone 3,Zone 4
+2026-02-16 17:21:34,Assam,Lakhimpur,Lakhimpur,22.5,63.0,Zone 3,Zone 4
+2026-02-16 18:26:18,Assam,Lakhimpur,Lakhimpur,19.3,75.0,Zone 3,Zone 4
+2026-02-16 20:42:15,Assam,Lakhimpur,Lakhimpur,16.0,,,
+2026-02-16 21:08:17,Assam,Lakhimpur,Lakhimpur,15.1,100.0,Zone 3,Zone 4
+2026-02-16 21:39:29,Assam,Lakhimpur,Lakhimpur,15.1,100.0,Zone 3,Zone 4
+2026-02-17 00:08:36,Assam,Lakhimpur,Lakhimpur,13.1,100.0,Zone 2,Zone 4
+2026-02-17 00:31:22,Assam,Lakhimpur,Lakhimpur,13.1,100.0,Zone 2,Zone 4
+2026-02-17 01:57:13,Assam,Lakhimpur,Lakhimpur,12.3,100.0,Zone 2,Zone 4
+2026-02-17 02:12:27,Assam,Lakhimpur,Lakhimpur,12.3,100.0,Zone 2,Zone 4
+2026-02-17 04:10:59,Assam,Lakhimpur,Lakhimpur,11.8,100.0,Zone 2,Zone 4
+2026-02-17 04:56:30,Assam,Lakhimpur,Lakhimpur,11.8,,,
+2026-02-17 08:23:20,Assam,Lakhimpur,Lakhimpur,19.2,100.0,Zone 3,Zone 4
+2026-02-17 10:31:34,Assam,Lakhimpur,Lakhimpur,25.8,45.0,Zone 4,Zone 4
+2026-02-17 13:20:40,Assam,Lakhimpur,Lakhimpur,29.2,34.0,Zone 4,Zone 4
+2026-02-17 13:37:36,Assam,Lakhimpur,Lakhimpur,29.2,34.0,Zone 4,Zone 4
+2026-02-17 14:11:01,Assam,Lakhimpur,Lakhimpur,29.2,,,
+2026-02-17 16:56:17,Assam,Lakhimpur,Lakhimpur,26.2,49.0,Zone 4,Zone 4
+2026-02-17 17:07:46,Assam,Lakhimpur,Lakhimpur,26.2,49.0,Zone 4,Zone 4
+2026-02-17 17:33:20,Assam,Lakhimpur,Lakhimpur,26.2,49.0,Zone 4,Zone 4
+2026-02-17 19:36:45,Assam,Lakhimpur,Lakhimpur,17.6,100.0,Zone 3,Zone 4
+2026-02-17 22:25:07,Assam,Lakhimpur,Lakhimpur,16.1,100.0,Zone 3,Zone 4
+2026-02-17 22:41:25,Assam,Lakhimpur,Lakhimpur,16.1,,,
+2026-02-17 23:24:23,Assam,Lakhimpur,Lakhimpur,14.8,100.0,Zone 3,Zone 4
+2026-02-18 00:01:38,Assam,Lakhimpur,Lakhimpur,14.8,,,
+2026-02-18 01:01:23,Assam,Lakhimpur,Lakhimpur,13.4,100.0,Zone 2,Zone 4
+2026-02-18 01:15:03,Assam,Lakhimpur,Lakhimpur,13.4,100.0,Zone 2,Zone 4
+2026-02-18 01:33:01,Assam,Lakhimpur,Lakhimpur,13.4,100.0,Zone 2,Zone 4
+2026-02-18 03:57:42,Assam,Lakhimpur,Lakhimpur,11.8,,,
+2026-02-18 04:14:56,Assam,Lakhimpur,Lakhimpur,11.8,,,
+2026-02-18 04:56:05,Assam,Lakhimpur,Lakhimpur,12.6,100.0,Zone 2,Zone 4
+2026-02-18 05:09:44,Assam,Lakhimpur,Lakhimpur,12.6,100.0,Zone 2,Zone 4
+2026-02-18 11:40:47,Assam,Lakhimpur,Lakhimpur,28.6,34.0,Zone 4,Zone 4
+2026-02-18 12:36:55,Assam,Lakhimpur,Lakhimpur,,34.0,,
+2026-02-18 15:13:37,Assam,Lakhimpur,Lakhimpur,30.9,27.0,Zone 4,Zone 4
+2026-02-18 15:56:27,Assam,Lakhimpur,Lakhimpur,30.9,,,
+2026-02-18 17:06:40,Assam,Lakhimpur,Lakhimpur,25.2,47.0,Zone 3,Zone 4
+2026-02-18 17:33:28,Assam,Lakhimpur,Lakhimpur,25.2,47.0,Zone 3,Zone 4
+2026-02-18 20:27:20,Assam,Lakhimpur,Lakhimpur,16.1,100.0,Zone 3,Zone 4
+2026-02-18 22:29:58,Assam,Lakhimpur,Lakhimpur,15.9,100.0,Zone 3,Zone 4
+2026-02-18 22:45:58,Assam,Lakhimpur,Lakhimpur,15.9,,,
+2026-02-19 01:02:01,Assam,Lakhimpur,Lakhimpur,12.9,100.0,Zone 2,Zone 4
+2026-02-19 01:15:21,Assam,Lakhimpur,Lakhimpur,12.9,100.0,Zone 2,Zone 4
+2026-02-19 01:36:35,Assam,Lakhimpur,Lakhimpur,12.9,100.0,Zone 2,Zone 4
+2026-02-19 03:30:59,Assam,Lakhimpur,Lakhimpur,12.1,100.0,Zone 2,Zone 4
+2026-02-19 03:59:39,Assam,Lakhimpur,Lakhimpur,12.1,,,
+2026-02-19 08:24:58,Assam,Lakhimpur,Lakhimpur,21.3,73.0,Zone 3,Zone 4
+2026-02-19 09:48:48,Assam,Lakhimpur,Lakhimpur,25.0,,,
+2026-02-19 13:04:44,Assam,Lakhimpur,Lakhimpur,30.7,30.0,Zone 4,Zone 4
+2026-02-19 13:25:12,Assam,Lakhimpur,Lakhimpur,30.7,30.0,Zone 4,Zone 4
+2026-02-19 13:37:30,Assam,Lakhimpur,Lakhimpur,,30.0,,
+2026-02-19 15:55:42,Assam,Lakhimpur,Lakhimpur,31.2,26.0,Zone 4,Zone 4
+2026-02-19 16:09:53,Assam,Lakhimpur,Lakhimpur,31.2,26.0,Zone 4,Zone 4
+2026-02-19 19:10:35,Assam,Lakhimpur,Lakhimpur,20.6,69.0,Zone 3,Zone 4
+2026-02-19 19:40:28,Assam,Lakhimpur,Lakhimpur,,69.0,,
+2026-02-19 20:29:40,Assam,Lakhimpur,Lakhimpur,18.2,93.0,Zone 3,Zone 4
+2026-02-19 22:36:16,Assam,Lakhimpur,Lakhimpur,16.0,100.0,Zone 3,Zone 4
+2026-02-19 23:18:11,Assam,Lakhimpur,Lakhimpur,16.0,100.0,Zone 3,Zone 4
+2026-02-20 00:00:38,Assam,Lakhimpur,Lakhimpur,14.8,100.0,Zone 3,Zone 4
+2026-02-20 00:16:07,Assam,Lakhimpur,Lakhimpur,14.8,100.0,Zone 3,Zone 4
+2026-02-20 02:59:28,Assam,Lakhimpur,Lakhimpur,15.0,,,
+2026-02-20 03:13:31,Assam,Lakhimpur,Lakhimpur,15.0,,,
+2026-02-20 04:57:05,Assam,Lakhimpur,Lakhimpur,13.5,100.0,Zone 2,Zone 4
+2026-02-20 05:10:34,Assam,Lakhimpur,Lakhimpur,13.5,100.0,Zone 2,Zone 4
+2026-02-20 07:19:55,Assam,Lakhimpur,Lakhimpur,15.3,100.0,Zone 3,Zone 4
+2026-02-20 11:21:59,Assam,Lakhimpur,Lakhimpur,28.6,37.0,Zone 4,Zone 4
+2026-02-20 11:33:01,Assam,Lakhimpur,Lakhimpur,,37.0,,
+2026-02-20 14:07:20,Assam,Lakhimpur,Lakhimpur,31.8,27.0,Zone 4,Zone 4
+2026-02-20 14:27:28,Assam,Lakhimpur,Lakhimpur,31.8,27.0,Zone 4,Zone 4
+2026-02-20 17:10:45,Assam,Lakhimpur,Lakhimpur,25.4,55.0,Zone 4,Zone 4
+2026-02-20 18:22:21,Assam,Lakhimpur,Lakhimpur,20.9,72.0,Zone 3,Zone 4
+2026-02-20 18:50:20,Assam,Lakhimpur,Lakhimpur,20.9,,,
+2026-02-20 20:41:27,Assam,Lakhimpur,Lakhimpur,17.0,100.0,Zone 3,Zone 4
+2026-02-20 21:05:30,Assam,Lakhimpur,Lakhimpur,17.0,100.0,Zone 3,Zone 4
+2026-02-20 21:36:06,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-02-20 23:05:19,Assam,Lakhimpur,Lakhimpur,14.8,100.0,Zone 3,Zone 4
+2026-02-20 23:19:34,Assam,Lakhimpur,Lakhimpur,14.8,100.0,Zone 3,Zone 4
+2026-02-21 01:57:58,Assam,Lakhimpur,Lakhimpur,13.6,,,
+2026-02-21 02:14:48,Assam,Lakhimpur,Lakhimpur,13.6,,,
+2026-02-21 03:52:23,Assam,Lakhimpur,Lakhimpur,13.4,100.0,Zone 2,Zone 4
+2026-02-21 04:09:16,Assam,Lakhimpur,Lakhimpur,13.4,100.0,Zone 2,Zone 4
+2026-02-21 09:34:56,Assam,Lakhimpur,Lakhimpur,,74.0,,
+2026-02-21 11:09:40,Assam,Lakhimpur,Lakhimpur,27.0,43.0,Zone 4,Zone 4
+2026-02-21 11:22:14,Assam,Lakhimpur,Lakhimpur,27.0,43.0,Zone 4,Zone 4
+2026-02-21 14:57:08,Assam,Lakhimpur,Lakhimpur,29.8,,,
+2026-02-21 15:10:17,Assam,Lakhimpur,Lakhimpur,29.8,,,
+2026-02-21 17:20:04,Assam,Lakhimpur,Lakhimpur,22.8,68.0,Zone 3,Zone 4
+2026-02-21 18:09:40,Assam,Lakhimpur,Lakhimpur,22.8,,,
+2026-02-21 19:53:28,Assam,Lakhimpur,Lakhimpur,17.5,100.0,Zone 3,Zone 4
+2026-02-21 20:07:20,Assam,Lakhimpur,Lakhimpur,17.3,100.0,Zone 3,Zone 4
+2026-02-21 20:51:54,Assam,Lakhimpur,Lakhimpur,17.3,,,
+2026-02-21 22:52:23,Assam,Lakhimpur,Lakhimpur,16.8,,,
+2026-02-21 23:05:50,Assam,Lakhimpur,Lakhimpur,16.8,,,
+2026-02-22 00:51:46,Assam,Lakhimpur,Lakhimpur,15.7,100.0,Zone 3,Zone 4
+2026-02-22 01:03:45,Assam,Lakhimpur,Lakhimpur,15.7,100.0,Zone 3,Zone 4
+2026-02-22 01:22:00,Assam,Lakhimpur,Lakhimpur,15.7,100.0,Zone 3,Zone 4
+2026-02-22 01:51:05,Assam,Lakhimpur,Lakhimpur,15.7,,,
+2026-02-22 02:50:14,Assam,Lakhimpur,Lakhimpur,14.7,,,
+2026-02-22 03:04:06,Assam,Lakhimpur,Lakhimpur,14.7,,,
+2026-02-22 03:22:11,Assam,Lakhimpur,Lakhimpur,14.8,100.0,Zone 3,Zone 4
+2026-02-22 03:50:09,Assam,Lakhimpur,Lakhimpur,14.8,,,
+2026-02-22 05:23:35,Assam,Lakhimpur,Lakhimpur,13.7,100.0,Zone 2,Zone 4
+2026-02-22 08:26:48,Assam,Lakhimpur,Lakhimpur,17.8,100.0,Zone 3,Zone 4
+2026-02-22 09:44:50,Assam,Lakhimpur,Lakhimpur,20.9,,,
+2026-02-22 12:12:45,Assam,Lakhimpur,Lakhimpur,26.0,51.0,Zone 4,Zone 4
+2026-02-22 12:31:30,Assam,Lakhimpur,Lakhimpur,26.0,51.0,Zone 4,Zone 4
+2026-02-22 14:57:58,Assam,Lakhimpur,Lakhimpur,24.0,58.0,Zone 3,Zone 4
+2026-02-22 15:11:24,Assam,Lakhimpur,Lakhimpur,24.0,58.0,Zone 3,Zone 4
+2026-02-22 17:18:56,Assam,Lakhimpur,Lakhimpur,21.2,65.0,Zone 3,Zone 4
+2026-02-22 18:11:33,Assam,Lakhimpur,Lakhimpur,20.1,71.0,Zone 3,Zone 4
+2026-02-22 18:40:37,Assam,Lakhimpur,Lakhimpur,20.1,71.0,Zone 3,Zone 4
+2026-02-22 20:52:04,Assam,Lakhimpur,Lakhimpur,16.4,,,
+2026-02-22 21:06:19,Assam,Lakhimpur,Lakhimpur,16.4,,,
+2026-02-22 23:05:24,Assam,Lakhimpur,Lakhimpur,15.9,100.0,Zone 3,Zone 4
+2026-02-22 23:25:52,Assam,Lakhimpur,Lakhimpur,15.9,100.0,Zone 3,Zone 4
+2026-02-23 00:00:52,Assam,Lakhimpur,Lakhimpur,15.9,,,
+2026-02-23 00:21:11,Assam,Lakhimpur,Lakhimpur,15.9,100.0,Zone 3,Zone 4
+2026-02-23 00:52:01,Assam,Lakhimpur,Lakhimpur,15.9,,,
+2026-02-23 01:04:36,Assam,Lakhimpur,Lakhimpur,15.9,,,
+2026-02-23 02:08:48,Assam,Lakhimpur,Lakhimpur,14.9,100.0,Zone 3,Zone 4
+2026-02-23 02:51:32,Assam,Lakhimpur,Lakhimpur,14.9,,,
+2026-02-23 04:52:31,Assam,Lakhimpur,Lakhimpur,14.4,100.0,Zone 3,Zone 4
+2026-02-23 05:06:27,Assam,Lakhimpur,Lakhimpur,14.4,100.0,Zone 3,Zone 4
+2026-02-23 07:23:31,Assam,Lakhimpur,Lakhimpur,16.4,100.0,Zone 3,Zone 4
+2026-02-23 10:38:10,Assam,Lakhimpur,Lakhimpur,25.2,55.0,Zone 4,Zone 4
+2026-02-23 13:23:03,Assam,Lakhimpur,Lakhimpur,27.4,44.0,Zone 4,Zone 4
+2026-02-23 13:30:54,Assam,Lakhimpur,Lakhimpur,27.4,44.0,Zone 4,Zone 4
+2026-02-23 14:14:55,Assam,Lakhimpur,Lakhimpur,27.4,,,
+2026-02-23 16:54:29,Assam,Lakhimpur,Lakhimpur,25.4,,,
+2026-02-23 17:08:32,Assam,Lakhimpur,Lakhimpur,25.4,,,
+2026-02-23 19:09:44,Assam,Lakhimpur,Lakhimpur,20.5,84.0,Zone 3,Zone 4
+2026-02-23 19:38:32,Assam,Lakhimpur,Lakhimpur,20.5,84.0,Zone 3,Zone 4
+2026-02-23 22:23:51,Assam,Lakhimpur,Lakhimpur,17.1,100.0,Zone 3,Zone 4
+2026-02-24 00:07:56,Assam,Lakhimpur,Lakhimpur,14.9,100.0,Zone 3,Zone 4
+2026-02-24 00:42:35,Assam,Lakhimpur,Lakhimpur,14.9,,,
+2026-02-24 01:31:47,Assam,Lakhimpur,Lakhimpur,14.5,100.0,Zone 3,Zone 4
+2026-02-24 04:08:13,Assam,Lakhimpur,Lakhimpur,13.9,100.0,Zone 2,Zone 4
+2026-02-24 04:25:00,Assam,Lakhimpur,Lakhimpur,13.9,100.0,Zone 2,Zone 4
+2026-02-24 05:02:56,Assam,Lakhimpur,Lakhimpur,13.9,,,
+2026-02-24 05:11:56,Assam,Lakhimpur,Lakhimpur,13.9,,,
+2026-02-24 07:20:59,Assam,Lakhimpur,Lakhimpur,14.9,100.0,Zone 3,Zone 4
+2026-02-24 10:31:02,Assam,Lakhimpur,Lakhimpur,24.7,53.0,Zone 3,Zone 4
+2026-02-24 11:27:08,Assam,Lakhimpur,Lakhimpur,26.5,47.0,Zone 4,Zone 4
+2026-02-24 11:37:20,Assam,Lakhimpur,Lakhimpur,26.5,47.0,Zone 4,Zone 4
+2026-02-24 15:02:34,Assam,Lakhimpur,Lakhimpur,28.0,36.0,Zone 4,Zone 4
+2026-02-24 15:19:18,Assam,Lakhimpur,Lakhimpur,28.0,36.0,Zone 4,Zone 4
+2026-02-24 17:35:15,Assam,Lakhimpur,Lakhimpur,21.8,74.0,Zone 3,Zone 4
+2026-02-24 18:28:38,Assam,Lakhimpur,Lakhimpur,21.8,74.0,Zone 3,Zone 4
+2026-02-24 19:12:22,Assam,Lakhimpur,Lakhimpur,18.1,100.0,Zone 3,Zone 4
+2026-02-24 19:43:15,Assam,Lakhimpur,Lakhimpur,18.1,,,
+2026-02-24 21:24:50,Assam,Lakhimpur,Lakhimpur,17.0,100.0,Zone 3,Zone 4
+2026-02-24 21:40:48,Assam,Lakhimpur,Lakhimpur,17.0,100.0,Zone 3,Zone 4
+2026-02-25 00:27:36,Assam,Lakhimpur,Lakhimpur,15.8,100.0,Zone 3,Zone 4
+2026-02-25 00:45:23,Assam,Lakhimpur,Lakhimpur,15.8,,,
+2026-02-25 03:01:43,Assam,Lakhimpur,Lakhimpur,14.4,100.0,Zone 3,Zone 4
+2026-02-25 03:17:44,Assam,Lakhimpur,Lakhimpur,14.4,100.0,Zone 3,Zone 4
+2026-02-25 04:58:57,Assam,Lakhimpur,Lakhimpur,13.0,,,
+2026-02-25 05:11:56,Assam,Lakhimpur,Lakhimpur,13.0,,,
+2026-02-25 07:23:44,Assam,Lakhimpur,Lakhimpur,15.1,100.0,Zone 3,Zone 4
+2026-02-25 09:49:03,Assam,Lakhimpur,Lakhimpur,24.4,55.0,Zone 3,Zone 4
+2026-02-25 10:32:40,Assam,Lakhimpur,Lakhimpur,24.4,55.0,Zone 3,Zone 4
+2026-02-25 12:38:57,Assam,Lakhimpur,Lakhimpur,27.5,39.0,Zone 4,Zone 4
+2026-02-25 15:22:06,Assam,Lakhimpur,Lakhimpur,29.1,29.0,Zone 4,Zone 4
+2026-02-25 15:35:32,Assam,Lakhimpur,Lakhimpur,29.1,29.0,Zone 4,Zone 4
+2026-02-25 18:27:47,Assam,Lakhimpur,Lakhimpur,22.2,65.0,Zone 3,Zone 4
+2026-02-25 21:29:44,Assam,Lakhimpur,Lakhimpur,18.4,99.0,Zone 3,Zone 4
+2026-02-25 23:09:36,Assam,Lakhimpur,Lakhimpur,17.8,100.0,Zone 3,Zone 4
+2026-02-26 02:02:23,Assam,Lakhimpur,Lakhimpur,18.6,97.0,Zone 3,Zone 4
+2026-02-26 02:20:12,Assam,Lakhimpur,Lakhimpur,18.6,97.0,Zone 3,Zone 4
+2026-02-26 04:16:24,Assam,Lakhimpur,Lakhimpur,16.8,100.0,Zone 3,Zone 4
+2026-02-26 04:55:55,Assam,Lakhimpur,Lakhimpur,16.8,,,
+2026-02-26 08:20:30,Assam,Lakhimpur,Lakhimpur,19.1,100.0,Zone 3,Zone 4
+2026-02-26 11:36:23,Assam,Lakhimpur,Lakhimpur,24.3,64.0,Zone 3,Zone 4
+2026-02-26 12:27:04,Assam,Lakhimpur,Lakhimpur,24.3,64.0,Zone 3,Zone 4
+2026-02-26 14:59:31,Assam,Lakhimpur,Lakhimpur,26.1,53.0,Zone 4,Zone 4
+2026-02-26 15:15:25,Assam,Lakhimpur,Lakhimpur,26.1,53.0,Zone 4,Zone 4
+2026-02-26 17:35:18,Assam,Lakhimpur,Lakhimpur,21.7,85.0,Zone 3,Zone 4
+2026-02-26 18:28:50,Assam,Lakhimpur,Lakhimpur,21.7,85.0,Zone 3,Zone 4
+2026-02-26 20:28:14,Assam,Lakhimpur,Lakhimpur,18.1,100.0,Zone 3,Zone 4
+2026-02-26 23:25:50,Assam,Lakhimpur,Lakhimpur,16.8,100.0,Zone 3,Zone 4
+2026-02-26 23:41:27,Assam,Lakhimpur,Lakhimpur,16.8,,,
+2026-02-27 01:35:35,Assam,Lakhimpur,Lakhimpur,15.6,100.0,Zone 3,Zone 4
+2026-02-27 02:03:50,Assam,Lakhimpur,Lakhimpur,15.6,100.0,Zone 3,Zone 4
+2026-02-27 02:23:38,Assam,Lakhimpur,Lakhimpur,15.6,100.0,Zone 3,Zone 4
+2026-02-27 03:00:04,Assam,Lakhimpur,Lakhimpur,15.5,100.0,Zone 3,Zone 4
+2026-02-27 03:11:43,Assam,Lakhimpur,Lakhimpur,15.5,100.0,Zone 3,Zone 4
+2026-02-27 04:00:31,Assam,Lakhimpur,Lakhimpur,15.8,100.0,Zone 3,Zone 4
+2026-02-27 04:15:54,Assam,Lakhimpur,Lakhimpur,15.8,100.0,Zone 3,Zone 4
+2026-02-27 09:41:06,Assam,Lakhimpur,Lakhimpur,20.0,99.0,Zone 3,Zone 4
+2026-02-27 12:19:05,Assam,Lakhimpur,Lakhimpur,21.8,91.0,Zone 3,Zone 5
+2026-02-27 12:37:42,Assam,Lakhimpur,Lakhimpur,21.8,91.0,Zone 3,Zone 5
+2026-02-27 15:07:39,Assam,Lakhimpur,Lakhimpur,22.1,77.0,Zone 3,Zone 4
+2026-02-27 15:26:03,Assam,Lakhimpur,Lakhimpur,22.1,77.0,Zone 3,Zone 4
+2026-02-27 17:00:21,Assam,Lakhimpur,Lakhimpur,20.7,98.0,Zone 3,Zone 5
+2026-02-27 17:11:10,Assam,Lakhimpur,Lakhimpur,20.7,98.0,Zone 3,Zone 5
+2026-02-27 19:29:00,Assam,Lakhimpur,Lakhimpur,18.6,100.0,Zone 3,Zone 4
+2026-02-27 19:41:53,Assam,Lakhimpur,Lakhimpur,18.6,,,
+2026-02-27 20:12:32,Assam,Lakhimpur,Lakhimpur,18.6,,,
+2026-02-27 21:34:42,Assam,Lakhimpur,Lakhimpur,17.7,100.0,Zone 3,Zone 4
+2026-02-27 22:07:46,Assam,Lakhimpur,Lakhimpur,17.7,,,
+2026-02-28 00:07:31,Assam,Lakhimpur,Lakhimpur,17.9,100.0,Zone 3,Zone 4
+2026-02-28 00:29:24,Assam,Lakhimpur,Lakhimpur,17.9,100.0,Zone 3,Zone 4
+2026-02-28 02:56:54,Assam,Lakhimpur,Lakhimpur,17.5,,,
+2026-02-28 03:09:15,Assam,Lakhimpur,Lakhimpur,17.5,,,
+2026-02-28 04:51:42,Assam,Lakhimpur,Lakhimpur,17.4,100.0,Zone 3,Zone 4
+2026-02-28 05:05:12,Assam,Lakhimpur,Lakhimpur,17.4,100.0,Zone 3,Zone 4
+2026-02-28 05:24:23,Assam,Lakhimpur,Lakhimpur,17.6,100.0,Zone 3,Zone 4
+2026-02-28 11:28:49,Assam,Lakhimpur,Lakhimpur,21.4,94.0,Zone 3,Zone 5
+2026-02-28 12:04:15,Assam,Lakhimpur,Lakhimpur,21.4,,,
+2026-02-28 13:22:01,Assam,Lakhimpur,Lakhimpur,22.0,83.0,Zone 3,Zone 4
+2026-02-28 13:55:20,Assam,Lakhimpur,Lakhimpur,22.0,,,
+2026-02-28 14:11:27,Assam,Lakhimpur,Lakhimpur,22.0,,,
+2026-02-28 15:50:33,Assam,Lakhimpur,Lakhimpur,20.5,83.0,Zone 3,Zone 4
+2026-02-28 16:05:50,Assam,Lakhimpur,Lakhimpur,20.5,83.0,Zone 3,Zone 4
+2026-02-28 16:24:02,Assam,Lakhimpur,Lakhimpur,20.5,83.0,Zone 3,Zone 4
+2026-02-28 18:34:40,Assam,Lakhimpur,Lakhimpur,18.6,100.0,Zone 3,Zone 4
+2026-02-28 19:04:58,Assam,Lakhimpur,Lakhimpur,18.6,,,
+2026-02-28 19:15:59,Assam,Lakhimpur,Lakhimpur,18.6,,,
+2026-02-28 20:49:27,Assam,Lakhimpur,Lakhimpur,19.0,100.0,Zone 3,Zone 4
+2026-02-28 21:03:16,Assam,Lakhimpur,Lakhimpur,19.0,100.0,Zone 3,Zone 4
+2026-02-28 21:20:36,Assam,Lakhimpur,Lakhimpur,19.0,100.0,Zone 3,Zone 4
+2026-02-28 23:59:13,Assam,Lakhimpur,Lakhimpur,18.1,,,
+2026-03-01 00:49:17,Assam,Lakhimpur,Lakhimpur,17.7,100.0,Zone 3,Zone 4
+2026-03-01 00:59:39,Assam,Lakhimpur,Lakhimpur,17.7,100.0,Zone 3,Zone 4
+2026-03-01 01:16:07,Assam,Lakhimpur,Lakhimpur,17.7,100.0,Zone 3,Zone 4
+2026-03-01 03:18:19,Assam,Lakhimpur,Lakhimpur,17.4,100.0,Zone 3,Zone 4
+2026-03-01 03:49:47,Assam,Lakhimpur,Lakhimpur,17.4,,,
+2026-03-01 08:50:47,Assam,Lakhimpur,Lakhimpur,17.4,,,
+2026-03-01 11:19:45,Assam,Lakhimpur,Lakhimpur,18.9,100.0,Zone 3,Zone 4
+2026-03-01 11:39:49,Assam,Lakhimpur,Lakhimpur,18.9,100.0,Zone 3,Zone 4
+2026-03-01 14:13:31,Assam,Lakhimpur,Lakhimpur,19.6,100.0,Zone 3,Zone 4
+2026-03-01 14:57:15,Assam,Lakhimpur,Lakhimpur,19.6,,,
+2026-03-01 17:00:10,Assam,Lakhimpur,Lakhimpur,17.9,100.0,Zone 3,Zone 4
+2026-03-01 17:17:31,Assam,Lakhimpur,Lakhimpur,17.9,100.0,Zone 3,Zone 4
+2026-03-01 19:28:34,Assam,Lakhimpur,Lakhimpur,17.3,100.0,Zone 3,Zone 4
+2026-03-01 19:52:13,Assam,Lakhimpur,Lakhimpur,17.3,,,
+2026-03-01 20:05:16,Assam,Lakhimpur,Lakhimpur,17.3,,,
+2026-03-01 20:25:03,Assam,Lakhimpur,Lakhimpur,17.0,100.0,Zone 3,Zone 4
+2026-03-01 20:50:56,Assam,Lakhimpur,Lakhimpur,17.0,,,
+2026-03-01 21:04:01,Assam,Lakhimpur,Lakhimpur,17.0,,,
+2026-03-01 23:21:49,Assam,Lakhimpur,Lakhimpur,17.0,100.0,Zone 3,Zone 4
+2026-03-01 23:59:07,Assam,Lakhimpur,Lakhimpur,17.0,,,
+2026-03-02 00:19:30,Assam,Lakhimpur,Lakhimpur,16.9,100.0,Zone 3,Zone 4
+2026-03-02 00:51:12,Assam,Lakhimpur,Lakhimpur,16.9,,,
+2026-03-02 01:01:33,Assam,Lakhimpur,Lakhimpur,16.9,,,
+2026-03-02 02:08:55,Assam,Lakhimpur,Lakhimpur,16.6,100.0,Zone 3,Zone 4
+2026-03-02 02:50:12,Assam,Lakhimpur,Lakhimpur,16.6,,,
+2026-03-02 04:51:03,Assam,Lakhimpur,Lakhimpur,16.4,100.0,Zone 3,Zone 4
+2026-03-02 05:04:34,Assam,Lakhimpur,Lakhimpur,16.4,100.0,Zone 3,Zone 4
+2026-03-02 05:23:45,Assam,Lakhimpur,Lakhimpur,16.4,100.0,Zone 3,Zone 4
+2026-03-02 07:21:19,Assam,Lakhimpur,Lakhimpur,16.8,100.0,Zone 3,Zone 4
+2026-03-02 10:26:47,Assam,Lakhimpur,Lakhimpur,18.0,100.0,Zone 3,Zone 4
+2026-03-02 12:24:09,Assam,Lakhimpur,Lakhimpur,20.2,100.0,Zone 3,Zone 5
+2026-03-02 15:14:45,Assam,Lakhimpur,Lakhimpur,21.4,98.0,Zone 3,Zone 5
+2026-03-02 15:33:02,Assam,Lakhimpur,Lakhimpur,,98.0,,
+2026-03-02 18:22:49,Assam,Lakhimpur,Lakhimpur,18.5,100.0,Zone 3,Zone 4
+2026-03-02 18:51:32,Assam,Lakhimpur,Lakhimpur,18.5,,,
+2026-03-02 21:09:50,Assam,Lakhimpur,Lakhimpur,18.1,100.0,Zone 3,Zone 4
+2026-03-02 21:36:35,Assam,Lakhimpur,Lakhimpur,18.1,100.0,Zone 3,Zone 4
+2026-03-02 23:37:45,Assam,Lakhimpur,Lakhimpur,17.2,100.0,Zone 3,Zone 4
+2026-03-03 00:11:35,Assam,Lakhimpur,Lakhimpur,17.2,100.0,Zone 3,Zone 4
+2026-03-03 02:19:54,Assam,Lakhimpur,Lakhimpur,16.7,100.0,Zone 3,Zone 4
+2026-03-03 03:00:01,Assam,Lakhimpur,Lakhimpur,16.7,,,
+2026-03-03 04:52:57,Assam,Lakhimpur,Lakhimpur,15.5,100.0,Zone 3,Zone 4
+2026-03-03 05:07:51,Assam,Lakhimpur,Lakhimpur,15.5,100.0,Zone 3,Zone 4
+2026-03-03 07:23:29,Assam,Lakhimpur,Lakhimpur,17.1,100.0,Zone 3,Zone 4
+2026-03-03 10:25:33,Assam,Lakhimpur,Lakhimpur,24.8,59.0,Zone 3,Zone 4
+2026-03-03 14:07:29,Assam,Lakhimpur,Lakhimpur,28.1,43.0,Zone 4,Zone 4
+2026-03-03 14:27:58,Assam,Lakhimpur,Lakhimpur,28.1,43.0,Zone 4,Zone 4
+2026-03-03 17:00:24,Assam,Lakhimpur,Lakhimpur,26.7,55.0,Zone 4,Zone 4
+2026-03-03 17:12:14,Assam,Lakhimpur,Lakhimpur,26.7,55.0,Zone 4,Zone 4
+2026-03-03 18:21:02,Assam,Lakhimpur,Lakhimpur,21.0,99.0,Zone 3,Zone 5
+2026-03-03 18:49:50,Assam,Lakhimpur,Lakhimpur,21.0,,,
+2026-03-03 20:59:59,Assam,Lakhimpur,Lakhimpur,18.0,100.0,Zone 3,Zone 4
+2026-03-03 21:14:24,Assam,Lakhimpur,Lakhimpur,18.0,100.0,Zone 3,Zone 4
+2026-03-03 21:41:13,Assam,Lakhimpur,Lakhimpur,18.0,100.0,Zone 3,Zone 4
+2026-03-03 23:39:59,Assam,Lakhimpur,Lakhimpur,16.0,100.0,Zone 3,Zone 4
+2026-03-04 00:13:10,Assam,Lakhimpur,Lakhimpur,16.0,100.0,Zone 3,Zone 4
+2026-03-04 02:12:32,Assam,Lakhimpur,Lakhimpur,14.6,100.0,Zone 3,Zone 4
+2026-03-04 03:01:28,Assam,Lakhimpur,Lakhimpur,14.6,,,
+2026-03-04 04:54:34,Assam,Lakhimpur,Lakhimpur,15.1,100.0,Zone 3,Zone 4
+2026-03-04 05:07:52,Assam,Lakhimpur,Lakhimpur,15.1,100.0,Zone 3,Zone 4
+2026-03-04 07:17:46,Assam,Lakhimpur,Lakhimpur,17.2,100.0,Zone 3,Zone 4
+2026-03-04 11:11:24,Assam,Lakhimpur,Lakhimpur,26.7,52.0,Zone 4,Zone 4
+2026-03-04 11:25:38,Assam,Lakhimpur,Lakhimpur,26.7,52.0,Zone 4,Zone 4
+2026-03-04 14:05:56,Assam,Lakhimpur,Lakhimpur,29.6,41.0,Zone 4,Zone 4
+2026-03-04 14:24:07,Assam,Lakhimpur,Lakhimpur,29.6,41.0,Zone 4,Zone 4
+2026-03-04 17:10:17,Assam,Lakhimpur,Lakhimpur,27.1,51.0,Zone 4,Zone 4
+2026-03-04 20:07:27,Assam,Lakhimpur,Lakhimpur,20.3,100.0,Zone 3,Zone 5
+2026-03-04 20:38:51,Assam,Lakhimpur,Lakhimpur,20.3,100.0,Zone 3,Zone 5
+2026-03-04 23:06:50,Assam,Lakhimpur,Lakhimpur,18.0,100.0,Zone 3,Zone 4
+2026-03-04 23:37:04,Assam,Lakhimpur,Lakhimpur,18.0,100.0,Zone 3,Zone 4
+2026-03-05 01:59:34,Assam,Lakhimpur,Lakhimpur,15.9,100.0,Zone 3,Zone 4
+2026-03-05 02:13:58,Assam,Lakhimpur,Lakhimpur,15.9,100.0,Zone 3,Zone 4
+2026-03-05 04:57:39,Assam,Lakhimpur,Lakhimpur,15.6,,,
+2026-03-05 05:10:24,Assam,Lakhimpur,Lakhimpur,15.6,,,
+2026-03-05 10:23:50,Assam,Lakhimpur,Lakhimpur,27.2,46.0,Zone 4,Zone 4
+2026-03-05 14:07:14,Assam,Lakhimpur,Lakhimpur,31.6,37.0,Zone 4,Zone 4
+2026-03-05 14:27:30,Assam,Lakhimpur,Lakhimpur,31.6,37.0,Zone 4,Zone 4
+2026-03-05 19:57:26,Assam,Lakhimpur,Lakhimpur,21.3,100.0,Zone 3,Zone 5
+2026-03-05 20:25:49,Assam,Lakhimpur,Lakhimpur,21.3,100.0,Zone 3,Zone 5
+2026-03-06 00:59:40,Assam,Lakhimpur,Lakhimpur,18.5,100.0,Zone 3,Zone 4
+2026-03-06 01:37:04,Assam,Lakhimpur,Lakhimpur,18.5,100.0,Zone 3,Zone 4
+2026-03-06 03:20:31,Assam,Lakhimpur,Lakhimpur,17.0,100.0,Zone 3,Zone 4
+2026-03-06 03:58:41,Assam,Lakhimpur,Lakhimpur,17.0,,,
+2026-03-06 08:20:10,Assam,Lakhimpur,Lakhimpur,23.7,81.0,Zone 3,Zone 5
+2026-03-06 12:13:05,Assam,Lakhimpur,Lakhimpur,29.7,42.0,Zone 4,Zone 4
+2026-03-06 12:34:29,Assam,Lakhimpur,Lakhimpur,,42.0,,
+2026-03-06 13:07:20,Assam,Lakhimpur,Lakhimpur,31.9,38.0,Zone 4,Zone 5
+2026-03-06 13:19:38,Assam,Lakhimpur,Lakhimpur,31.9,38.0,Zone 4,Zone 5
+2026-03-06 16:56:44,Assam,Lakhimpur,Lakhimpur,28.4,51.0,Zone 4,Zone 5
+2026-03-06 17:09:11,Assam,Lakhimpur,Lakhimpur,27.8,53.0,Zone 4,Zone 5
+2026-03-06 18:48:04,Assam,Lakhimpur,Lakhimpur,23.5,84.0,Zone 3,Zone 5
+2026-03-06 19:23:34,Assam,Lakhimpur,Lakhimpur,23.5,84.0,Zone 3,Zone 5
+2026-03-06 19:39:21,Assam,Lakhimpur,Lakhimpur,,84.0,,
+2026-03-06 21:05:20,Assam,Lakhimpur,Lakhimpur,21.7,100.0,Zone 3,Zone 5
+2026-03-06 21:35:05,Assam,Lakhimpur,Lakhimpur,21.7,100.0,Zone 3,Zone 5
+2026-03-06 23:02:48,Assam,Lakhimpur,Lakhimpur,20.6,100.0,Zone 3,Zone 5
+2026-03-06 23:17:39,Assam,Lakhimpur,Lakhimpur,20.6,100.0,Zone 3,Zone 5
+2026-03-07 00:09:50,Assam,Lakhimpur,Lakhimpur,19.9,100.0,Zone 3,Zone 5
+2026-03-07 00:30:36,Assam,Lakhimpur,Lakhimpur,19.9,100.0,Zone 3,Zone 5
+2026-03-07 02:57:08,Assam,Lakhimpur,Lakhimpur,20.5,100.0,Zone 3,Zone 5
+2026-03-07 03:09:19,Assam,Lakhimpur,Lakhimpur,20.5,100.0,Zone 3,Zone 5
+2026-03-07 09:28:36,Assam,Lakhimpur,Lakhimpur,28.3,54.0,Zone 4,Zone 5
+2026-03-07 10:08:40,Assam,Lakhimpur,Lakhimpur,29.1,47.0,Zone 4,Zone 5
+2026-03-07 10:32:02,Assam,Lakhimpur,Lakhimpur,29.1,47.0,Zone 4,Zone 5
+2026-03-07 13:57:44,Assam,Lakhimpur,Lakhimpur,31.8,,,
+2026-03-07 14:14:49,Assam,Lakhimpur,Lakhimpur,31.8,,,
+2026-03-07 16:24:42,Assam,Lakhimpur,Lakhimpur,29.1,52.0,Zone 4,Zone 5
+2026-03-07 16:47:59,Assam,Lakhimpur,Lakhimpur,29.1,,,
+2026-03-07 17:00:55,Assam,Lakhimpur,Lakhimpur,29.1,,,
+2026-03-07 19:28:05,Assam,Lakhimpur,Lakhimpur,25.0,80.0,Zone 4,Zone 5
+2026-03-07 19:51:51,Assam,Lakhimpur,Lakhimpur,25.0,,,
+2026-03-07 20:05:28,Assam,Lakhimpur,Lakhimpur,25.0,,,
+2026-03-07 21:53:48,Assam,Lakhimpur,Lakhimpur,21.2,100.0,Zone 3,Zone 5
+2026-03-07 22:10:16,Assam,Lakhimpur,Lakhimpur,21.2,100.0,Zone 3,Zone 5
+2026-03-07 23:21:14,Assam,Lakhimpur,Lakhimpur,20.2,100.0,Zone 3,Zone 5
+2026-03-07 23:59:24,Assam,Lakhimpur,Lakhimpur,20.2,,,
+2026-03-08 02:48:49,Assam,Lakhimpur,Lakhimpur,20.9,,,
+2026-03-08 03:01:49,Assam,Lakhimpur,Lakhimpur,20.9,,,
+2026-03-08 04:49:52,Assam,Lakhimpur,Lakhimpur,20.8,100.0,Zone 3,Zone 5
+2026-03-08 05:03:35,Assam,Lakhimpur,Lakhimpur,20.8,100.0,Zone 3,Zone 5
+2026-03-08 05:21:16,Assam,Lakhimpur,Lakhimpur,20.8,100.0,Zone 3,Zone 5
+2026-03-08 08:23:50,Assam,Lakhimpur,Lakhimpur,23.7,100.0,Zone 4,Zone 5
+2026-03-08 11:24:03,Assam,Lakhimpur,Lakhimpur,29.2,52.0,Zone 4,Zone 5
+2026-03-08 12:09:11,Assam,Lakhimpur,Lakhimpur,29.2,,,
+2026-03-09 11:26:07,Assam,Lakhimpur,Lakhimpur,26.2,67.0,Zone 4,Zone 5
+2026-03-09 11:36:43,Assam,Lakhimpur,Lakhimpur,26.2,67.0,Zone 4,Zone 5
+2026-03-09 14:59:37,Assam,Lakhimpur,Lakhimpur,29.8,54.0,Zone 4,Zone 5
+2026-03-09 15:16:20,Assam,Lakhimpur,Lakhimpur,29.8,54.0,Zone 4,Zone 5
+2026-03-09 18:26:18,Assam,Lakhimpur,Lakhimpur,24.3,83.0,Zone 4,Zone 5
+2026-03-09 21:06:26,Assam,Lakhimpur,Lakhimpur,21.2,100.0,Zone 3,Zone 5
+2026-03-09 21:26:45,Assam,Lakhimpur,Lakhimpur,21.2,100.0,Zone 3,Zone 5
+2026-03-10 00:17:58,Assam,Lakhimpur,Lakhimpur,20.0,100.0,Zone 3,Zone 5
+2026-03-10 00:35:59,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-03-10 03:00:38,Assam,Lakhimpur,Lakhimpur,18.5,,,
+2026-03-10 03:13:24,Assam,Lakhimpur,Lakhimpur,18.5,,,
+2026-03-10 03:56:17,Assam,Lakhimpur,Lakhimpur,18.4,,,
+2026-03-10 04:11:11,Assam,Lakhimpur,Lakhimpur,18.4,,,
+2026-03-10 09:37:41,Assam,Lakhimpur,Lakhimpur,25.4,89.0,Zone 4,Zone 5
+2026-03-10 13:09:42,Assam,Lakhimpur,Lakhimpur,30.9,50.0,Zone 4,Zone 5
+2026-03-10 13:22:04,Assam,Lakhimpur,Lakhimpur,30.9,50.0,Zone 4,Zone 5
+2026-03-10 14:08:09,Assam,Lakhimpur,Lakhimpur,31.8,47.0,Zone 4,Zone 5
+2026-03-10 14:28:01,Assam,Lakhimpur,Lakhimpur,31.8,47.0,Zone 4,Zone 5
+2026-03-10 17:01:06,Assam,Lakhimpur,Lakhimpur,28.3,61.0,Zone 4,Zone 5
+2026-03-10 17:12:18,Assam,Lakhimpur,Lakhimpur,28.3,61.0,Zone 4,Zone 5
+2026-03-10 19:58:03,Assam,Lakhimpur,Lakhimpur,22.5,100.0,Zone 3,Zone 5
+2026-03-10 20:30:55,Assam,Lakhimpur,Lakhimpur,22.5,100.0,Zone 3,Zone 5
+2026-03-10 21:09:12,Assam,Lakhimpur,Lakhimpur,22.0,100.0,Zone 3,Zone 5
+2026-03-10 21:36:36,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-03-10 23:14:11,Assam,Lakhimpur,Lakhimpur,20.9,100.0,Zone 3,Zone 5
+2026-03-10 23:28:48,Assam,Lakhimpur,Lakhimpur,20.9,100.0,Zone 3,Zone 5
+2026-03-11 02:00:41,Assam,Lakhimpur,Lakhimpur,19.9,100.0,Zone 3,Zone 5
+2026-03-11 02:16:29,Assam,Lakhimpur,Lakhimpur,19.9,100.0,Zone 3,Zone 5
+2026-03-11 03:08:53,Assam,Lakhimpur,Lakhimpur,20.1,100.0,Zone 3,Zone 5
+2026-03-11 03:56:05,Assam,Lakhimpur,Lakhimpur,18.4,100.0,Zone 3,Zone 4
+2026-03-11 04:10:37,Assam,Lakhimpur,Lakhimpur,18.4,100.0,Zone 3,Zone 4
+2026-03-11 07:15:53,Assam,Lakhimpur,Lakhimpur,19.1,,,
+2026-03-11 09:38:10,Assam,Lakhimpur,Lakhimpur,26.8,67.0,Zone 4,Zone 5
+2026-03-11 10:22:26,Assam,Lakhimpur,Lakhimpur,26.8,67.0,Zone 4,Zone 5
+2026-03-11 11:16:43,Assam,Lakhimpur,Lakhimpur,29.1,56.0,Zone 4,Zone 5
+2026-03-11 11:29:24,Assam,Lakhimpur,Lakhimpur,29.1,56.0,Zone 4,Zone 5
+2026-03-11 14:28:45,Assam,Lakhimpur,Lakhimpur,30.9,53.0,Zone 4,Zone 5
+2026-03-11 15:09:49,Assam,Lakhimpur,Lakhimpur,29.9,58.0,Zone 4,Zone 5
+2026-03-11 15:26:59,Assam,Lakhimpur,Lakhimpur,29.9,58.0,Zone 4,Zone 5
+2026-03-11 18:24:41,Assam,Lakhimpur,Lakhimpur,25.4,100.0,Zone 4,Zone 5
+2026-03-11 18:53:44,Assam,Lakhimpur,Lakhimpur,25.3,100.0,Zone 4,Zone 5
+2026-03-11 19:35:41,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-03-11 22:01:03,Assam,Lakhimpur,Lakhimpur,24.7,,,
+2026-03-12 00:21:06,Assam,Lakhimpur,Lakhimpur,23.1,100.0,Zone 3,Zone 5
+2026-03-12 00:58:11,Assam,Lakhimpur,Lakhimpur,23.1,,,
+2026-03-12 01:10:44,Assam,Lakhimpur,Lakhimpur,23.1,,,
+2026-03-12 03:00:35,Assam,Lakhimpur,Lakhimpur,21.9,100.0,Zone 3,Zone 5
+2026-03-12 03:13:41,Assam,Lakhimpur,Lakhimpur,21.9,100.0,Zone 3,Zone 5
+2026-03-12 08:21:50,Assam,Lakhimpur,Lakhimpur,20.7,100.0,Zone 3,Zone 5
+2026-03-12 11:31:11,Assam,Lakhimpur,Lakhimpur,22.6,99.0,Zone 3,Zone 5
+2026-03-12 14:29:38,Assam,Lakhimpur,Lakhimpur,23.5,96.0,Zone 3,Zone 5
+2026-03-12 15:10:26,Assam,Lakhimpur,Lakhimpur,23.5,,,
+2026-03-12 21:05:03,Assam,Lakhimpur,Lakhimpur,20.9,,,
+2026-03-12 22:10:17,Assam,Lakhimpur,Lakhimpur,20.2,100.0,Zone 3,Zone 5
+2026-03-12 22:27:47,Assam,Lakhimpur,Lakhimpur,20.2,100.0,Zone 3,Zone 5
+2026-03-13 00:37:19,Assam,Lakhimpur,Lakhimpur,20.5,100.0,Zone 3,Zone 5
+2026-03-13 01:11:42,Assam,Lakhimpur,Lakhimpur,20.5,100.0,Zone 3,Zone 5
+2026-03-13 01:33:07,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-03-13 02:20:06,Assam,Lakhimpur,Lakhimpur,20.3,100.0,Zone 3,Zone 5
+2026-03-13 03:00:44,Assam,Lakhimpur,Lakhimpur,20.3,,,
+2026-03-13 04:56:08,Assam,Lakhimpur,Lakhimpur,20.3,100.0,Zone 3,Zone 5
+2026-03-13 05:09:02,Assam,Lakhimpur,Lakhimpur,20.3,100.0,Zone 3,Zone 5
+2026-03-13 08:19:15,Assam,Lakhimpur,Lakhimpur,20.5,100.0,Zone 3,Zone 5
+2026-03-13 11:16:51,Assam,Lakhimpur,Lakhimpur,20.8,100.0,Zone 3,Zone 5
+2026-03-13 11:29:46,Assam,Lakhimpur,Lakhimpur,20.8,100.0,Zone 3,Zone 5
+2026-03-13 13:13:47,Assam,Lakhimpur,Lakhimpur,20.3,100.0,Zone 3,Zone 5
+2026-03-13 13:35:17,Assam,Lakhimpur,Lakhimpur,20.3,100.0,Zone 3,Zone 5
+2026-03-13 16:22:21,Assam,Lakhimpur,Lakhimpur,20.6,100.0,Zone 3,Zone 5
+2026-03-13 16:59:49,Assam,Lakhimpur,Lakhimpur,20.6,,,
+2026-03-13 19:29:40,Assam,Lakhimpur,Lakhimpur,20.0,100.0,Zone 3,Zone 5
+2026-03-13 19:56:27,Assam,Lakhimpur,Lakhimpur,20.0,,,
+2026-03-13 22:07:19,Assam,Lakhimpur,Lakhimpur,19.9,100.0,Zone 3,Zone 5
+2026-03-13 22:40:20,Assam,Lakhimpur,Lakhimpur,19.9,100.0,Zone 3,Zone 5
+2026-03-14 00:29:57,Assam,Lakhimpur,Lakhimpur,18.6,100.0,Zone 3,Zone 4
+2026-03-14 01:00:00,Assam,Lakhimpur,Lakhimpur,18.6,,,
+2026-03-14 01:10:51,Assam,Lakhimpur,Lakhimpur,18.6,,,
+2026-03-14 03:00:31,Assam,Lakhimpur,Lakhimpur,18.6,100.0,Zone 3,Zone 4
+2026-03-14 03:14:38,Assam,Lakhimpur,Lakhimpur,18.6,100.0,Zone 3,Zone 4
+2026-03-14 08:18:01,Assam,Lakhimpur,Lakhimpur,18.2,100.0,Zone 3,Zone 4
+2026-03-14 11:13:36,Assam,Lakhimpur,Lakhimpur,19.0,100.0,Zone 3,Zone 4
+2026-03-14 11:26:47,Assam,Lakhimpur,Lakhimpur,19.0,100.0,Zone 3,Zone 4
+2026-03-14 14:02:04,Assam,Lakhimpur,Lakhimpur,19.3,100.0,Zone 3,Zone 4
+2026-03-14 16:51:56,Assam,Lakhimpur,Lakhimpur,19.5,,,
+2026-03-14 17:05:00,Assam,Lakhimpur,Lakhimpur,19.5,,,
+2026-03-14 18:13:32,Assam,Lakhimpur,Lakhimpur,18.8,100.0,Zone 3,Zone 4
+2026-03-14 18:43:16,Assam,Lakhimpur,Lakhimpur,18.8,,,
+2026-03-14 19:56:14,Assam,Lakhimpur,Lakhimpur,18.8,100.0,Zone 3,Zone 4
+2026-03-14 20:12:41,Assam,Lakhimpur,Lakhimpur,18.8,100.0,Zone 3,Zone 4
+2026-03-14 22:15:09,Assam,Lakhimpur,Lakhimpur,18.0,100.0,Zone 3,Zone 4
+2026-03-14 22:54:45,Assam,Lakhimpur,Lakhimpur,18.0,,,
+2026-03-15 00:55:30,Assam,Lakhimpur,Lakhimpur,17.8,100.0,Zone 3,Zone 4
+2026-03-15 01:06:50,Assam,Lakhimpur,Lakhimpur,17.8,100.0,Zone 3,Zone 4
+2026-03-15 01:24:45,Assam,Lakhimpur,Lakhimpur,17.8,100.0,Zone 3,Zone 4
+2026-03-15 03:06:27,Assam,Lakhimpur,Lakhimpur,17.2,100.0,Zone 3,Zone 4
+2026-03-15 03:26:18,Assam,Lakhimpur,Lakhimpur,17.2,100.0,Zone 3,Zone 4
+2026-03-15 03:52:53,Assam,Lakhimpur,Lakhimpur,17.2,,,
+2026-03-15 07:33:15,Assam,Lakhimpur,Lakhimpur,17.7,100.0,Zone 3,Zone 4
+2026-03-15 10:33:48,Assam,Lakhimpur,Lakhimpur,18.9,100.0,Zone 3,Zone 4
+2026-03-15 13:01:48,Assam,Lakhimpur,Lakhimpur,19.1,100.0,Zone 3,Zone 4
+2026-03-15 13:13:37,Assam,Lakhimpur,Lakhimpur,19.1,100.0,Zone 3,Zone 4
+2026-03-15 13:32:39,Assam,Lakhimpur,Lakhimpur,19.1,100.0,Zone 3,Zone 4
+2026-03-15 15:56:31,Assam,Lakhimpur,Lakhimpur,18.6,100.0,Zone 3,Zone 4
+2026-03-15 16:12:54,Assam,Lakhimpur,Lakhimpur,18.6,100.0,Zone 3,Zone 4
+2026-03-15 18:44:41,Assam,Lakhimpur,Lakhimpur,17.8,100.0,Zone 3,Zone 4
+2026-03-15 19:15:09,Assam,Lakhimpur,Lakhimpur,17.8,100.0,Zone 3,Zone 4
+2026-03-15 19:35:29,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-03-15 21:09:49,Assam,Lakhimpur,Lakhimpur,17.9,100.0,Zone 3,Zone 4
+2026-03-16 00:05:01,Assam,Lakhimpur,Lakhimpur,17.2,100.0,Zone 3,Zone 4
+2026-03-16 00:26:11,Assam,Lakhimpur,Lakhimpur,17.2,100.0,Zone 3,Zone 4
+2026-03-16 02:55:33,Assam,Lakhimpur,Lakhimpur,17.1,,,
+2026-03-16 03:09:01,Assam,Lakhimpur,Lakhimpur,17.1,,,
+2026-03-16 04:10:00,Assam,Lakhimpur,Lakhimpur,17.1,100.0,Zone 3,Zone 4
+2026-03-16 04:57:34,Assam,Lakhimpur,Lakhimpur,17.1,,,
+2026-03-16 07:34:50,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-03-16 12:26:27,Assam,Lakhimpur,Lakhimpur,18.6,100.0,Zone 3,Zone 4
+2026-03-16 12:42:45,Assam,Lakhimpur,Lakhimpur,18.6,,,
+2026-03-16 13:43:58,Assam,Lakhimpur,Lakhimpur,18.5,,,
+2026-03-16 16:37:22,Assam,Lakhimpur,Lakhimpur,18.0,100.0,Zone 3,Zone 4
+2026-03-16 18:34:28,Assam,Lakhimpur,Lakhimpur,18.0,100.0,Zone 3,Zone 4
+2026-03-16 21:34:59,Assam,Lakhimpur,Lakhimpur,18.1,100.0,Zone 3,Zone 4
+2026-03-16 23:36:27,Assam,Lakhimpur,Lakhimpur,17.9,100.0,Zone 3,Zone 4
+2026-03-17 00:36:50,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-03-17 03:07:23,Assam,Lakhimpur,Lakhimpur,16.9,100.0,Zone 3,Zone 4
+2026-03-17 03:22:06,Assam,Lakhimpur,Lakhimpur,16.9,100.0,Zone 3,Zone 4
+2026-03-17 08:22:10,Assam,Lakhimpur,Lakhimpur,18.2,100.0,Zone 3,Zone 4
+2026-03-17 11:28:07,Assam,Lakhimpur,Lakhimpur,20.4,100.0,Zone 3,Zone 5
+2026-03-17 11:38:28,Assam,Lakhimpur,Lakhimpur,20.4,100.0,Zone 3,Zone 5
+2026-03-17 14:20:44,Assam,Lakhimpur,Lakhimpur,21.4,100.0,Zone 3,Zone 5
+2026-03-17 14:34:19,Assam,Lakhimpur,Lakhimpur,21.4,100.0,Zone 3,Zone 5
+2026-03-17 17:12:41,Assam,Lakhimpur,Lakhimpur,20.0,100.0,Zone 3,Zone 5
+2026-03-17 17:24:06,Assam,Lakhimpur,Lakhimpur,20.0,100.0,Zone 3,Zone 5
+2026-03-17 20:24:20,Assam,Lakhimpur,Lakhimpur,18.9,100.0,Zone 3,Zone 4
+2026-03-17 20:40:58,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-03-17 22:14:16,Assam,Lakhimpur,Lakhimpur,17.5,100.0,Zone 3,Zone 4
+2026-03-18 00:50:09,Assam,Lakhimpur,Lakhimpur,17.3,100.0,Zone 3,Zone 4
+2026-03-18 01:26:33,Assam,Lakhimpur,Lakhimpur,17.3,100.0,Zone 3,Zone 4
+2026-03-18 01:36:06,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-03-18 03:21:09,Assam,Lakhimpur,Lakhimpur,17.3,100.0,Zone 3,Zone 4
+2026-03-18 04:00:43,Assam,Lakhimpur,Lakhimpur,17.3,,,
+2026-03-18 09:54:10,Assam,Lakhimpur,Lakhimpur,19.8,100.0,Zone 3,Zone 5
+2026-03-18 10:46:12,Assam,Lakhimpur,Lakhimpur,19.8,,,
+2026-03-18 14:14:24,Assam,Lakhimpur,Lakhimpur,21.1,100.0,Zone 3,Zone 5
+2026-03-18 14:33:33,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-03-18 16:58:44,Assam,Lakhimpur,Lakhimpur,20.8,99.0,Zone 3,Zone 5
+2026-03-18 17:13:51,Assam,Lakhimpur,Lakhimpur,20.8,99.0,Zone 3,Zone 5
+2026-03-18 17:38:52,Assam,Lakhimpur,Lakhimpur,,99.0,,
+2026-03-18 19:33:40,Assam,Lakhimpur,Lakhimpur,18.6,100.0,Zone 3,Zone 4
+2026-03-18 22:11:20,Assam,Lakhimpur,Lakhimpur,18.7,100.0,Zone 3,Zone 4
+2026-03-19 00:39:27,Assam,Lakhimpur,Lakhimpur,18.1,100.0,Zone 3,Zone 4
+2026-03-19 00:47:58,Assam,Lakhimpur,Lakhimpur,18.1,100.0,Zone 3,Zone 4
+2026-03-19 01:32:51,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-03-19 04:00:37,Assam,Lakhimpur,Lakhimpur,17.8,,,
+2026-03-19 04:12:55,Assam,Lakhimpur,Lakhimpur,17.8,,,
+2026-03-19 12:26:13,Assam,Lakhimpur,Lakhimpur,25.1,67.0,Zone 4,Zone 5
+2026-03-19 13:16:06,Assam,Lakhimpur,Lakhimpur,25.1,,,
+2026-03-19 15:29:07,Assam,Lakhimpur,Lakhimpur,23.2,79.0,Zone 3,Zone 5
+2026-03-19 16:08:17,Assam,Lakhimpur,Lakhimpur,23.2,,,
+2026-03-19 16:27:00,Assam,Lakhimpur,Lakhimpur,22.2,87.0,Zone 3,Zone 5
+2026-03-19 17:04:43,Assam,Lakhimpur,Lakhimpur,22.2,,,
+2026-03-19 17:16:14,Assam,Lakhimpur,Lakhimpur,22.2,,,
+2026-03-19 19:09:55,Assam,Lakhimpur,Lakhimpur,19.3,100.0,Zone 3,Zone 4
+2026-03-19 19:39:31,Assam,Lakhimpur,Lakhimpur,19.6,100.0,Zone 3,Zone 4
+2026-03-19 20:31:13,Assam,Lakhimpur,Lakhimpur,18.9,100.0,Zone 3,Zone 4
+2026-03-19 22:41:51,Assam,Lakhimpur,Lakhimpur,17.8,100.0,Zone 3,Zone 4
+2026-03-19 23:22:53,Assam,Lakhimpur,Lakhimpur,18.0,100.0,Zone 3,Zone 4
+2026-03-19 23:42:33,Assam,Lakhimpur,Lakhimpur,18.0,,,
+2026-03-20 02:04:43,Assam,Lakhimpur,Lakhimpur,17.6,100.0,Zone 3,Zone 4
+2026-03-20 02:24:01,Assam,Lakhimpur,Lakhimpur,17.6,100.0,Zone 3,Zone 4
+2026-03-20 04:58:15,Assam,Lakhimpur,Lakhimpur,17.9,,,
+2026-03-20 05:10:44,Assam,Lakhimpur,Lakhimpur,17.9,,,
+2026-03-20 07:21:50,Assam,Lakhimpur,Lakhimpur,18.8,100.0,Zone 3,Zone 4
+2026-03-20 09:42:47,Assam,Lakhimpur,Lakhimpur,20.9,100.0,Zone 3,Zone 5
+2026-03-20 10:27:19,Assam,Lakhimpur,Lakhimpur,20.9,100.0,Zone 3,Zone 5
+2026-03-20 11:20:30,Assam,Lakhimpur,Lakhimpur,22.7,97.0,Zone 3,Zone 5
+2026-03-20 11:32:32,Assam,Lakhimpur,Lakhimpur,22.7,97.0,Zone 3,Zone 5
+2026-03-20 12:22:06,Assam,Lakhimpur,Lakhimpur,23.3,94.0,Zone 3,Zone 5
+2026-03-20 12:39:57,Assam,Lakhimpur,Lakhimpur,23.3,94.0,Zone 3,Zone 5
+2026-03-20 15:26:33,Assam,Lakhimpur,Lakhimpur,22.0,100.0,Zone 3,Zone 5
+2026-03-20 16:06:16,Assam,Lakhimpur,Lakhimpur,22.0,,,
+2026-03-20 18:24:10,Assam,Lakhimpur,Lakhimpur,20.5,100.0,Zone 3,Zone 5
+2026-03-20 18:51:43,Assam,Lakhimpur,Lakhimpur,20.5,,,
+2026-03-20 19:57:50,Assam,Lakhimpur,Lakhimpur,18.4,100.0,Zone 3,Zone 4
+2026-03-20 20:22:50,Assam,Lakhimpur,Lakhimpur,18.4,100.0,Zone 3,Zone 4
+2026-03-20 22:10:26,Assam,Lakhimpur,Lakhimpur,18.5,100.0,Zone 3,Zone 4
+2026-03-21 00:36:14,Assam,Lakhimpur,Lakhimpur,18.3,100.0,Zone 3,Zone 4
+2026-03-21 01:06:49,Assam,Lakhimpur,Lakhimpur,18.3,,,
+2026-03-21 01:59:25,Assam,Lakhimpur,Lakhimpur,18.2,100.0,Zone 3,Zone 4
+2026-03-21 02:17:34,Assam,Lakhimpur,Lakhimpur,18.2,100.0,Zone 3,Zone 4
+2026-03-21 04:56:52,Assam,Lakhimpur,Lakhimpur,18.2,100.0,Zone 3,Zone 4
+2026-03-21 05:10:06,Assam,Lakhimpur,Lakhimpur,18.2,100.0,Zone 3,Zone 4
+2026-03-21 08:14:45,Assam,Lakhimpur,Lakhimpur,21.6,100.0,Zone 3,Zone 5
+2026-03-21 11:22:23,Assam,Lakhimpur,Lakhimpur,27.9,56.0,Zone 4,Zone 5
+2026-03-21 12:09:17,Assam,Lakhimpur,Lakhimpur,27.9,,,
+2026-03-21 14:59:59,Assam,Lakhimpur,Lakhimpur,29.1,48.0,Zone 4,Zone 5
+2026-03-21 15:12:44,Assam,Lakhimpur,Lakhimpur,29.1,48.0,Zone 4,Zone 5
+2026-03-21 18:12:03,Assam,Lakhimpur,Lakhimpur,24.7,84.0,Zone 4,Zone 5
+2026-03-21 18:40:21,Assam,Lakhimpur,Lakhimpur,,84.0,,
+2026-03-21 19:31:40,Assam,Lakhimpur,Lakhimpur,23.0,100.0,Zone 3,Zone 5
+2026-03-21 19:55:13,Assam,Lakhimpur,Lakhimpur,23.0,,,
+2026-03-21 20:08:25,Assam,Lakhimpur,Lakhimpur,23.0,,,
+2026-03-21 22:53:53,Assam,Lakhimpur,Lakhimpur,21.4,,,
+2026-03-21 23:06:34,Assam,Lakhimpur,Lakhimpur,21.4,,,
+2026-03-22 00:52:43,Assam,Lakhimpur,Lakhimpur,19.7,100.0,Zone 3,Zone 4
+2026-03-22 01:05:08,Assam,Lakhimpur,Lakhimpur,19.7,100.0,Zone 3,Zone 4
+2026-03-22 01:22:05,Assam,Lakhimpur,Lakhimpur,19.7,100.0,Zone 3,Zone 4
+2026-03-22 03:24:10,Assam,Lakhimpur,Lakhimpur,18.6,100.0,Zone 3,Zone 4
+2026-03-22 03:51:37,Assam,Lakhimpur,Lakhimpur,18.6,,,
+2026-03-22 04:07:45,Assam,Lakhimpur,Lakhimpur,18.6,,,
+2026-03-22 08:47:53,Assam,Lakhimpur,Lakhimpur,19.2,,,
+2026-03-22 11:22:34,Assam,Lakhimpur,Lakhimpur,21.5,100.0,Zone 3,Zone 5
+2026-03-22 12:00:03,Assam,Lakhimpur,Lakhimpur,21.5,,,
+2026-03-22 12:16:53,Assam,Lakhimpur,Lakhimpur,21.5,,,
+2026-03-22 14:20:13,Assam,Lakhimpur,Lakhimpur,23.4,91.0,Zone 3,Zone 5
+2026-03-22 15:00:04,Assam,Lakhimpur,Lakhimpur,23.4,,,
+2026-03-22 15:14:16,Assam,Lakhimpur,Lakhimpur,23.4,,,
+2026-03-22 17:23:02,Assam,Lakhimpur,Lakhimpur,21.1,100.0,Zone 3,Zone 5
+2026-03-22 18:14:10,Assam,Lakhimpur,Lakhimpur,21.1,,,
+2026-03-22 19:55:52,Assam,Lakhimpur,Lakhimpur,19.1,100.0,Zone 3,Zone 4
+2026-03-22 20:10:48,Assam,Lakhimpur,Lakhimpur,19.2,100.0,Zone 3,Zone 4
+2026-03-22 20:53:52,Assam,Lakhimpur,Lakhimpur,19.2,,,
+2026-03-22 21:06:49,Assam,Lakhimpur,Lakhimpur,19.1,100.0,Zone 3,Zone 4
+2026-03-22 21:25:58,Assam,Lakhimpur,Lakhimpur,19.1,100.0,Zone 3,Zone 4
+2026-03-22 21:57:35,Assam,Lakhimpur,Lakhimpur,19.1,,,
+2026-03-23 00:03:13,Assam,Lakhimpur,Lakhimpur,18.4,100.0,Zone 3,Zone 4
+2026-03-23 00:23:08,Assam,Lakhimpur,Lakhimpur,18.4,100.0,Zone 3,Zone 4
+2026-03-23 02:54:14,Assam,Lakhimpur,Lakhimpur,18.7,,,
+2026-03-23 03:06:37,Assam,Lakhimpur,Lakhimpur,18.7,,,
+2026-03-23 04:55:30,Assam,Lakhimpur,Lakhimpur,18.8,100.0,Zone 3,Zone 4
+2026-03-23 05:09:16,Assam,Lakhimpur,Lakhimpur,18.8,100.0,Zone 3,Zone 4
+2026-03-23 07:28:26,Assam,Lakhimpur,Lakhimpur,19.1,100.0,Zone 3,Zone 4
+2026-03-23 10:53:45,Assam,Lakhimpur,Lakhimpur,22.1,,,
+2026-03-23 13:31:57,Assam,Lakhimpur,Lakhimpur,,66.0,,
+2026-03-23 13:37:53,Assam,Lakhimpur,Lakhimpur,,66.0,,
+2026-03-23 14:41:12,Assam,Lakhimpur,Lakhimpur,26.3,63.0,Zone 4,Zone 5
+2026-03-23 15:11:56,Assam,Lakhimpur,Lakhimpur,26.3,,,
+2026-03-23 17:23:54,Assam,Lakhimpur,Lakhimpur,23.2,89.0,Zone 3,Zone 5
+2026-03-23 20:39:22,Assam,Lakhimpur,Lakhimpur,20.7,100.0,Zone 3,
+2026-03-23 23:23:53,Assam,Lakhimpur,Lakhimpur,20.9,100.0,Zone 3,Zone 5
+2026-03-23 23:59:07,Assam,Lakhimpur,Lakhimpur,20.9,,,
+2026-03-24 02:06:18,Assam,Lakhimpur,Lakhimpur,19.4,100.0,Zone 3,Zone 4
+2026-03-24 02:23:58,Assam,Lakhimpur,Lakhimpur,19.4,100.0,Zone 3,Zone 4
+2026-03-24 05:00:43,Assam,Lakhimpur,Lakhimpur,19.3,100.0,Zone 3,Zone 4
+2026-03-24 05:13:45,Assam,Lakhimpur,Lakhimpur,19.3,100.0,Zone 3,Zone 4
+2026-03-24 08:22:53,Assam,Lakhimpur,Lakhimpur,19.8,100.0,Zone 3,Zone 5
+2026-03-24 11:28:53,Assam,Lakhimpur,Lakhimpur,23.0,100.0,Zone 3,Zone 5
+2026-03-24 11:40:31,Assam,Lakhimpur,Lakhimpur,23.0,100.0,Zone 3,Zone 5
+2026-03-24 12:37:39,Assam,Lakhimpur,Lakhimpur,23.5,95.0,Zone 3,Zone 5
+2026-03-24 15:25:00,Assam,Lakhimpur,Lakhimpur,25.5,68.0,Zone 4,Zone 5
+2026-03-24 15:37:00,Assam,Lakhimpur,Lakhimpur,25.5,68.0,Zone 4,Zone 5
+2026-03-24 16:20:30,Assam,Lakhimpur,Lakhimpur,25.0,67.0,Zone 4,Zone 5
+2026-03-24 16:38:02,Assam,Lakhimpur,Lakhimpur,25.0,67.0,Zone 4,Zone 5
+2026-03-24 17:14:14,Assam,Lakhimpur,Lakhimpur,23.6,86.0,Zone 3,Zone 5
+2026-03-24 17:38:18,Assam,Lakhimpur,Lakhimpur,23.6,86.0,Zone 3,Zone 5
+2026-03-24 20:26:05,Assam,Lakhimpur,Lakhimpur,21.6,100.0,Zone 3,Zone 5
+2026-03-24 20:43:41,Assam,Lakhimpur,Lakhimpur,21.6,,,
+2026-03-24 21:35:18,Assam,Lakhimpur,Lakhimpur,21.1,100.0,Zone 3,Zone 5
+2026-03-25 00:29:51,Assam,Lakhimpur,Lakhimpur,19.4,100.0,Zone 3,Zone 4
+2026-03-25 03:06:20,Assam,Lakhimpur,Lakhimpur,19.1,100.0,Zone 3,Zone 4
+2026-03-25 03:20:13,Assam,Lakhimpur,Lakhimpur,19.1,100.0,Zone 3,Zone 4
+2026-03-25 08:27:45,Assam,Lakhimpur,Lakhimpur,19.4,100.0,Zone 3,Zone 4
+2026-03-25 09:50:14,Assam,Lakhimpur,Lakhimpur,19.8,100.0,Zone 3,Zone 5
+2026-03-25 10:35:00,Assam,Lakhimpur,Lakhimpur,19.8,100.0,Zone 3,Zone 5
+2026-03-25 13:08:43,Assam,Lakhimpur,Lakhimpur,21.5,100.0,Zone 3,Zone 5
+2026-03-25 15:23:08,Assam,Lakhimpur,Lakhimpur,21.5,100.0,Zone 3,Zone 5
+2026-03-25 15:35:56,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-03-25 18:32:49,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-03-25 20:27:15,Assam,Lakhimpur,Lakhimpur,19.2,100.0,Zone 3,Zone 4
+2026-03-25 20:45:29,Assam,Lakhimpur,Lakhimpur,19.2,,,
+2026-03-25 23:27:20,Assam,Lakhimpur,Lakhimpur,18.9,100.0,Zone 3,Zone 4
+2026-03-25 23:36:07,Assam,Lakhimpur,Lakhimpur,18.9,100.0,Zone 3,Zone 4
+2026-03-26 02:25:03,Assam,Lakhimpur,Lakhimpur,17.9,100.0,Zone 3,Zone 4
+2026-03-26 03:07:05,Assam,Lakhimpur,Lakhimpur,17.9,,,
+2026-03-26 05:17:22,Assam,Lakhimpur,Lakhimpur,16.9,100.0,Zone 3,Zone 4
+2026-03-26 14:21:38,Assam,Lakhimpur,Lakhimpur,28.6,52.0,Zone 4,Zone 5
+2026-03-26 15:10:06,Assam,Lakhimpur,Lakhimpur,28.6,,,
+2026-03-26 17:41:51,Assam,Lakhimpur,Lakhimpur,24.8,82.0,Zone 4,Zone 5
+2026-03-26 18:37:59,Assam,Lakhimpur,Lakhimpur,,82.0,,
+2026-03-26 21:24:37,Assam,Lakhimpur,Lakhimpur,22.2,100.0,Zone 3,Zone 5
+2026-03-26 23:31:04,Assam,Lakhimpur,Lakhimpur,21.5,100.0,Zone 3,Zone 5
+2026-03-27 00:08:11,Assam,Lakhimpur,Lakhimpur,21.5,,,
+2026-03-27 02:59:52,Assam,Lakhimpur,Lakhimpur,20.3,,,
+2026-03-27 03:11:54,Assam,Lakhimpur,Lakhimpur,20.3,,,
+2026-03-27 08:56:34,Assam,Lakhimpur,Lakhimpur,22.8,100.0,Zone 3,Zone 5
+2026-03-27 12:19:30,Assam,Lakhimpur,Lakhimpur,25.0,69.0,Zone 4,Zone 5
+2026-03-27 12:34:08,Assam,Lakhimpur,Lakhimpur,25.0,69.0,Zone 4,Zone 5
+2026-03-27 14:37:08,Assam,Lakhimpur,Lakhimpur,25.1,67.0,Zone 4,Zone 5
+2026-03-27 17:23:20,Assam,Lakhimpur,Lakhimpur,22.8,100.0,Zone 3,Zone 5
+2026-03-27 19:45:14,Assam,Lakhimpur,Lakhimpur,21.9,100.0,Zone 3,Zone 5
+2026-03-27 20:03:59,Assam,Lakhimpur,Lakhimpur,21.9,100.0,Zone 3,Zone 5
+2026-03-27 20:59:41,Assam,Lakhimpur,Lakhimpur,21.1,100.0,Zone 3,Zone 5
+2026-03-27 21:21:31,Assam,Lakhimpur,Lakhimpur,21.1,100.0,Zone 3,Zone 5
+2026-03-28 00:02:52,Assam,Lakhimpur,Lakhimpur,19.4,100.0,Zone 3,Zone 4
+2026-03-28 00:23:02,Assam,Lakhimpur,Lakhimpur,19.4,100.0,Zone 3,Zone 4
+2026-03-28 02:24:01,Assam,Lakhimpur,Lakhimpur,19.3,100.0,Zone 3,Zone 4
+2026-03-28 03:01:55,Assam,Lakhimpur,Lakhimpur,19.3,,,
+2026-03-28 08:26:19,Assam,Lakhimpur,Lakhimpur,20.8,100.0,Zone 3,Zone 5
+2026-03-28 11:25:46,Assam,Lakhimpur,Lakhimpur,19.8,100.0,Zone 3,Zone 5
+2026-03-28 11:37:13,Assam,Lakhimpur,Lakhimpur,19.8,100.0,Zone 3,Zone 5
+2026-03-28 15:05:15,Assam,Lakhimpur,Lakhimpur,20.2,100.0,Zone 3,Zone 5
+2026-03-28 15:20:27,Assam,Lakhimpur,Lakhimpur,20.2,100.0,Zone 3,Zone 5
+2026-03-28 16:14:29,Assam,Lakhimpur,Lakhimpur,20.1,100.0,Zone 3,Zone 5
+2026-03-28 16:56:47,Assam,Lakhimpur,Lakhimpur,20.1,,,
+2026-03-28 19:20:03,Assam,Lakhimpur,Lakhimpur,19.3,100.0,Zone 3,Zone 4
+2026-03-28 19:37:25,Assam,Lakhimpur,Lakhimpur,19.3,100.0,Zone 3,Zone 4
+2026-03-28 20:00:33,Assam,Lakhimpur,Lakhimpur,19.3,,,
+2026-03-28 22:18:19,Assam,Lakhimpur,Lakhimpur,19.2,100.0,Zone 3,Zone 4
+2026-03-28 22:57:15,Assam,Lakhimpur,Lakhimpur,19.2,,,
+2026-03-29 00:58:42,Assam,Lakhimpur,Lakhimpur,18.7,100.0,Zone 3,Zone 4
+2026-03-29 01:09:47,Assam,Lakhimpur,Lakhimpur,18.7,100.0,Zone 3,Zone 4
+2026-03-29 04:12:07,Assam,Lakhimpur,Lakhimpur,18.1,100.0,Zone 3,Zone 4
+2026-03-29 07:35:54,Assam,Lakhimpur,Lakhimpur,18.9,100.0,Zone 3,Zone 4
+2026-03-29 10:40:10,Assam,Lakhimpur,Lakhimpur,24.0,74.0,Zone 3,Zone 5
+2026-03-29 10:57:34,Assam,Lakhimpur,Lakhimpur,24.0,,,
+2026-03-29 13:25:50,Assam,Lakhimpur,Lakhimpur,22.9,97.0,Zone 3,Zone 5
+2026-03-29 13:28:17,Assam,Lakhimpur,Lakhimpur,22.9,97.0,Zone 3,Zone 5
+2026-03-29 14:07:38,Assam,Lakhimpur,Lakhimpur,22.9,,,
+2026-03-29 16:57:12,Assam,Lakhimpur,Lakhimpur,21.9,,,
+2026-03-29 17:09:33,Assam,Lakhimpur,Lakhimpur,21.9,,,
+2026-03-29 19:22:33,Assam,Lakhimpur,Lakhimpur,20.5,100.0,Zone 3,Zone 5
+2026-03-29 19:38:37,Assam,Lakhimpur,Lakhimpur,20.5,100.0,Zone 3,Zone 5
+2026-03-29 22:19:24,Assam,Lakhimpur,Lakhimpur,19.9,100.0,Zone 3,Zone 5
+2026-03-29 22:58:30,Assam,Lakhimpur,Lakhimpur,19.9,,,
+2026-03-30 00:09:10,Assam,Lakhimpur,Lakhimpur,19.7,100.0,Zone 3,Zone 4
+2026-03-30 00:29:59,Assam,Lakhimpur,Lakhimpur,19.7,100.0,Zone 3,Zone 4
+2026-03-30 02:17:40,Assam,Lakhimpur,Lakhimpur,19.5,100.0,Zone 3,Zone 4
+2026-03-30 03:00:10,Assam,Lakhimpur,Lakhimpur,19.5,,,
+2026-03-30 03:59:06,Assam,Lakhimpur,Lakhimpur,19.3,100.0,Zone 3,Zone 4
+2026-03-30 04:15:03,Assam,Lakhimpur,Lakhimpur,19.1,100.0,Zone 3,Zone 4
+2026-03-30 05:00:12,Assam,Lakhimpur,Lakhimpur,19.1,100.0,Zone 3,Zone 4
+2026-03-30 05:14:42,Assam,Lakhimpur,Lakhimpur,19.1,100.0,Zone 3,Zone 4
+2026-03-30 07:38:20,Assam,Lakhimpur,Lakhimpur,19.2,100.0,Zone 3,Zone 4
+2026-03-30 10:52:43,Assam,Lakhimpur,Lakhimpur,23.8,,,
+2026-03-30 13:28:56,Assam,Lakhimpur,Lakhimpur,24.1,95.0,Zone 4,Zone 5
+2026-03-30 16:30:49,Assam,Lakhimpur,Lakhimpur,22.7,100.0,Zone 3,Zone 5
+2026-03-30 19:30:10,Assam,Lakhimpur,Lakhimpur,20.9,100.0,Zone 3,Zone 5
+2026-03-30 22:24:21,Assam,Lakhimpur,Lakhimpur,20.9,100.0,Zone 3,Zone 5
+2026-03-30 23:04:44,Assam,Lakhimpur,Lakhimpur,20.9,,,
+2026-03-31 01:26:21,Assam,Lakhimpur,Lakhimpur,20.4,100.0,Zone 3,Zone 5
+2026-03-31 02:13:18,Assam,Lakhimpur,Lakhimpur,20.4,,,
+2026-03-31 04:22:07,Assam,Lakhimpur,Lakhimpur,20.0,100.0,Zone 3,Zone 5
+2026-03-31 05:03:43,Assam,Lakhimpur,Lakhimpur,20.0,,,
+2026-03-31 07:34:24,Assam,Lakhimpur,Lakhimpur,21.2,100.0,Zone 3,Zone 5
+2026-03-31 10:59:12,Assam,Lakhimpur,Lakhimpur,27.2,66.0,Zone 4,Zone 5
+2026-03-31 12:39:25,Assam,Lakhimpur,Lakhimpur,28.7,59.0,Zone 4,Zone 5
+2026-03-31 15:15:28,Assam,Lakhimpur,Lakhimpur,28.1,65.0,Zone 4,Zone 5
+2026-03-31 15:35:23,Assam,Lakhimpur,Lakhimpur,28.1,65.0,Zone 4,Zone 5
+2026-03-31 18:41:43,Assam,Lakhimpur,Lakhimpur,25.1,,,
+2026-03-31 21:41:25,Assam,Lakhimpur,Lakhimpur,23.2,100.0,Zone 3,Zone 5
+2026-04-01 00:28:57,Assam,Lakhimpur,Lakhimpur,22.5,100.0,Zone 3,Zone 5
+2026-04-01 00:47:44,Assam,Lakhimpur,Lakhimpur,22.5,,,
+2026-04-01 03:07:22,Assam,Lakhimpur,Lakhimpur,21.5,100.0,Zone 3,Zone 5
+2026-04-01 03:37:41,Assam,Lakhimpur,Lakhimpur,21.5,100.0,Zone 3,Zone 5
+2026-04-01 09:08:46,Assam,Lakhimpur,Lakhimpur,23.9,100.0,Zone 4,Zone 5
+2026-04-02 18:36:38,Assam,Lakhimpur,Lakhimpur,21.1,100.0,Zone 3,Zone 5
+2026-04-02 21:30:05,Assam,Lakhimpur,Lakhimpur,20.8,100.0,Zone 3,Zone 5
+2026-04-02 23:43:16,Assam,Lakhimpur,Lakhimpur,20.3,100.0,Zone 3,Zone 5
+2026-04-03 00:24:38,Assam,Lakhimpur,Lakhimpur,20.3,100.0,Zone 3,Zone 5
+2026-04-03 03:05:44,Assam,Lakhimpur,Lakhimpur,20.2,100.0,Zone 3,Zone 5
+2026-04-03 03:21:14,Assam,Lakhimpur,Lakhimpur,20.2,100.0,Zone 3,Zone 5
+2026-04-03 08:53:16,Assam,Lakhimpur,Lakhimpur,21.9,100.0,Zone 3,Zone 5
+2026-04-03 12:21:13,Assam,Lakhimpur,Lakhimpur,26.0,91.0,Zone 4,Zone 5
+2026-04-03 13:32:27,Assam,Lakhimpur,Lakhimpur,27.6,72.0,Zone 4,Zone 5
+2026-04-03 13:38:21,Assam,Lakhimpur,Lakhimpur,27.6,72.0,Zone 4,Zone 5
+2026-04-03 16:55:14,Assam,Lakhimpur,Lakhimpur,25.5,100.0,Zone 4,Zone 5
+2026-04-03 17:06:56,Assam,Lakhimpur,Lakhimpur,25.5,100.0,Zone 4,Zone 5
+2026-04-03 17:35:02,Assam,Lakhimpur,Lakhimpur,25.5,100.0,Zone 4,Zone 5
+2026-04-03 19:33:37,Assam,Lakhimpur,Lakhimpur,23.1,100.0,Zone 3,Zone 5
+2026-04-03 22:08:26,Assam,Lakhimpur,Lakhimpur,21.7,100.0,Zone 3,Zone 5
+2026-04-03 22:25:50,Assam,Lakhimpur,Lakhimpur,21.7,100.0,Zone 3,Zone 5
+2026-04-04 01:08:33,Assam,Lakhimpur,Lakhimpur,20.9,100.0,Zone 3,Zone 5
+2026-04-04 01:20:40,Assam,Lakhimpur,Lakhimpur,20.9,100.0,Zone 3,Zone 5
+2026-04-04 04:00:55,Assam,Lakhimpur,Lakhimpur,21.2,100.0,Zone 3,Zone 5
+2026-04-04 04:18:40,Assam,Lakhimpur,Lakhimpur,21.2,100.0,Zone 3,Zone 5
+2026-04-04 07:24:58,Assam,Lakhimpur,Lakhimpur,21.8,100.0,Zone 3,Zone 5
+2026-04-04 09:47:07,Assam,Lakhimpur,Lakhimpur,25.5,93.0,Zone 4,Zone 5
+2026-04-04 10:31:48,Assam,Lakhimpur,Lakhimpur,,93.0,,
+2026-04-04 12:46:27,Assam,Lakhimpur,Lakhimpur,24.4,100.0,Zone 4,Zone 5
+2026-04-04 13:19:21,Assam,Lakhimpur,Lakhimpur,24.4,100.0,Zone 4,Zone 5
+2026-04-04 13:36:04,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-04-04 16:01:12,Assam,Lakhimpur,Lakhimpur,24.6,100.0,Zone 4,Zone 5
+2026-04-04 16:18:48,Assam,Lakhimpur,Lakhimpur,24.6,100.0,Zone 4,Zone 5
+2026-04-04 16:57:38,Assam,Lakhimpur,Lakhimpur,24.4,100.0,Zone 4,Zone 5
+2026-04-04 17:09:28,Assam,Lakhimpur,Lakhimpur,24.4,100.0,Zone 4,Zone 5
+2026-04-04 19:38:51,Assam,Lakhimpur,Lakhimpur,22.8,100.0,Zone 3,Zone 5
+2026-04-04 20:02:47,Assam,Lakhimpur,Lakhimpur,22.8,100.0,Zone 3,Zone 5
+2026-04-04 20:33:24,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-04-04 22:21:01,Assam,Lakhimpur,Lakhimpur,22.6,100.0,Zone 3,Zone 5
+2026-04-04 22:58:16,Assam,Lakhimpur,Lakhimpur,22.6,,,
+2026-04-04 23:12:37,Assam,Lakhimpur,Lakhimpur,22.6,,,
+2026-04-05 01:10:39,Assam,Lakhimpur,Lakhimpur,21.9,100.0,Zone 3,Zone 5
+2026-04-05 01:58:29,Assam,Lakhimpur,Lakhimpur,21.9,,,
+2026-04-05 03:57:50,Assam,Lakhimpur,Lakhimpur,21.6,100.0,Zone 3,Zone 5
+2026-04-05 04:12:49,Assam,Lakhimpur,Lakhimpur,21.6,100.0,Zone 3,Zone 5
+2026-04-05 07:37:48,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-04-05 10:59:22,Assam,Lakhimpur,Lakhimpur,22.8,100.0,Zone 3,Zone 5
+2026-04-05 14:10:34,Assam,Lakhimpur,Lakhimpur,23.6,100.0,Zone 4,Zone 5
+2026-04-05 14:28:09,Assam,Lakhimpur,Lakhimpur,23.6,100.0,Zone 4,Zone 5
+2026-04-05 16:58:54,Assam,Lakhimpur,Lakhimpur,23.0,100.0,Zone 3,Zone 5
+2026-04-05 17:10:59,Assam,Lakhimpur,Lakhimpur,23.0,100.0,Zone 3,Zone 5
+2026-04-05 20:04:07,Assam,Lakhimpur,Lakhimpur,22.0,100.0,Zone 3,Zone 5
+2026-04-05 20:35:58,Assam,Lakhimpur,Lakhimpur,22.0,100.0,Zone 3,Zone 5
+2026-04-05 22:04:41,Assam,Lakhimpur,Lakhimpur,21.2,,,
+2026-04-06 00:10:46,Assam,Lakhimpur,Lakhimpur,20.8,100.0,Zone 3,Zone 5
+2026-04-06 00:31:20,Assam,Lakhimpur,Lakhimpur,20.8,100.0,Zone 3,Zone 5
+2026-04-06 03:13:34,Assam,Lakhimpur,Lakhimpur,20.3,100.0,Zone 3,Zone 5
+2026-04-06 03:59:02,Assam,Lakhimpur,Lakhimpur,20.3,,,
+2026-04-06 16:11:28,Assam,Lakhimpur,Lakhimpur,31.2,,,
+2026-04-06 17:16:54,Assam,Lakhimpur,Lakhimpur,29.2,59.0,Zone 4,Zone 5
+2026-04-06 17:27:55,Assam,Lakhimpur,Lakhimpur,29.2,59.0,Zone 4,Zone 5
+2026-04-06 20:15:42,Assam,Lakhimpur,Lakhimpur,24.5,100.0,Zone 4,Zone 5
+2026-04-06 20:32:17,Assam,Lakhimpur,Lakhimpur,24.5,100.0,Zone 4,Zone 5
+2026-04-06 23:13:21,Assam,Lakhimpur,Lakhimpur,22.1,100.0,Zone 3,Zone 5
+2026-04-06 23:28:00,Assam,Lakhimpur,Lakhimpur,22.1,100.0,Zone 3,Zone 5
+2026-04-07 00:26:26,Assam,Lakhimpur,Lakhimpur,21.2,100.0,Zone 3,Zone 5
+2026-04-07 00:46:20,Assam,Lakhimpur,Lakhimpur,21.2,,,
+2026-04-07 03:06:37,Assam,Lakhimpur,Lakhimpur,21.0,100.0,Zone 3,Zone 5
+2026-04-07 03:34:26,Assam,Lakhimpur,Lakhimpur,21.0,100.0,Zone 3,Zone 5
+2026-04-07 12:27:50,Assam,Lakhimpur,Lakhimpur,22.0,100.0,Zone 3,Zone 5
+2026-04-07 12:43:09,Assam,Lakhimpur,Lakhimpur,22.0,,,
+2026-04-07 15:19:01,Assam,Lakhimpur,Lakhimpur,23.7,97.0,Zone 4,Zone 5
+2026-04-07 15:41:31,Assam,Lakhimpur,Lakhimpur,23.7,,,
+2026-04-07 18:43:46,Assam,Lakhimpur,Lakhimpur,21.4,,,
+2026-04-07 20:36:23,Assam,Lakhimpur,Lakhimpur,19.8,100.0,Zone 3,Zone 5
+2026-04-07 21:29:55,Assam,Lakhimpur,Lakhimpur,19.6,100.0,Zone 3,Zone 4
+2026-04-08 00:04:29,Assam,Lakhimpur,Lakhimpur,19.2,100.0,Zone 3,Zone 4
+2026-04-08 00:33:17,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-04-08 02:31:21,Assam,Lakhimpur,Lakhimpur,18.1,100.0,Zone 3,Zone 4
+2026-04-08 03:11:03,Assam,Lakhimpur,Lakhimpur,18.1,,,
+2026-04-08 05:06:50,Assam,Lakhimpur,Lakhimpur,18.3,100.0,Zone 3,Zone 4
+2026-04-08 05:22:38,Assam,Lakhimpur,Lakhimpur,18.3,100.0,Zone 3,Zone 4
+2026-04-08 07:35:53,Assam,Lakhimpur,Lakhimpur,20.2,100.0,Zone 3,Zone 5
+2026-04-08 10:40:12,Assam,Lakhimpur,Lakhimpur,24.3,,,
+2026-04-08 11:01:39,Assam,Lakhimpur,Lakhimpur,24.3,,,
+2026-04-08 13:49:30,Assam,Lakhimpur,Lakhimpur,25.9,58.0,Zone 4,Zone 4
+2026-04-08 14:29:01,Assam,Lakhimpur,Lakhimpur,25.9,58.0,Zone 4,Zone 4
+2026-04-08 17:25:11,Assam,Lakhimpur,Lakhimpur,24.3,70.0,Zone 3,Zone 5
+2026-04-08 17:42:33,Assam,Lakhimpur,Lakhimpur,24.3,,,
+2026-04-08 20:38:26,Assam,Lakhimpur,Lakhimpur,20.8,100.0,Zone 3,Zone 5
+2026-04-08 22:29:41,Assam,Lakhimpur,Lakhimpur,19.4,100.0,Zone 3,Zone 4
+2026-04-08 22:48:55,Assam,Lakhimpur,Lakhimpur,19.4,,,
+2026-04-09 01:29:45,Assam,Lakhimpur,Lakhimpur,19.3,100.0,Zone 3,Zone 4
+2026-04-09 01:34:23,Assam,Lakhimpur,Lakhimpur,19.3,100.0,Zone 3,Zone 4
+2026-04-09 03:26:58,Assam,Lakhimpur,Lakhimpur,18.9,100.0,Zone 3,Zone 4
+2026-04-09 04:08:18,Assam,Lakhimpur,Lakhimpur,18.9,,,
+2026-04-09 08:53:07,Assam,Lakhimpur,Lakhimpur,19.3,,,
+2026-04-09 11:52:24,Assam,Lakhimpur,Lakhimpur,20.4,,,
+2026-04-09 17:25:12,Assam,Lakhimpur,Lakhimpur,21.9,100.0,Zone 3,Zone 5
+2026-04-09 18:14:28,Assam,Lakhimpur,Lakhimpur,21.9,,,
+2026-04-09 20:31:56,Assam,Lakhimpur,Lakhimpur,20.0,100.0,Zone 3,Zone 5
+2026-04-09 22:36:10,Assam,Lakhimpur,Lakhimpur,18.9,100.0,Zone 3,Zone 4
+2026-04-09 23:13:21,Assam,Lakhimpur,Lakhimpur,18.9,100.0,Zone 3,Zone 4
+2026-04-10 01:36:50,Assam,Lakhimpur,Lakhimpur,18.6,100.0,Zone 3,Zone 4
+2026-04-10 01:59:25,Assam,Lakhimpur,Lakhimpur,18.6,,,
+2026-04-10 03:41:25,Assam,Lakhimpur,Lakhimpur,18.1,100.0,Zone 3,Zone 4
+2026-04-10 04:09:22,Assam,Lakhimpur,Lakhimpur,18.1,100.0,Zone 3,Zone 4
+2026-04-10 10:54:28,Assam,Lakhimpur,Lakhimpur,19.3,100.0,Zone 3,Zone 4
+2026-04-10 11:38:01,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-04-10 12:54:30,Assam,Lakhimpur,Lakhimpur,19.6,,,
+2026-04-10 16:07:03,Assam,Lakhimpur,Lakhimpur,21.9,,,
+2026-04-10 18:33:47,Assam,Lakhimpur,Lakhimpur,19.3,100.0,Zone 3,Zone 4
+2026-04-10 21:20:48,Assam,Lakhimpur,Lakhimpur,18.8,100.0,Zone 3,Zone 4
+2026-04-10 21:35:06,Assam,Lakhimpur,Lakhimpur,18.8,100.0,Zone 3,Zone 4
+2026-04-11 00:18:19,Assam,Lakhimpur,Lakhimpur,18.4,100.0,Zone 3,Zone 4
+2026-04-11 00:39:50,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-04-11 02:24:21,Assam,Lakhimpur,Lakhimpur,17.9,100.0,Zone 3,Zone 4
+2026-04-11 05:04:48,Assam,Lakhimpur,Lakhimpur,18.1,100.0,Zone 3,Zone 4
+2026-04-11 05:19:35,Assam,Lakhimpur,Lakhimpur,18.1,100.0,Zone 3,Zone 4
+2026-04-11 09:54:49,Assam,Lakhimpur,Lakhimpur,25.3,68.0,Zone 4,Zone 5
+2026-04-11 13:27:50,Assam,Lakhimpur,Lakhimpur,26.7,57.0,Zone 4,Zone 4
+2026-04-11 14:10:31,Assam,Lakhimpur,Lakhimpur,26.7,,,
+2026-04-11 16:02:28,Assam,Lakhimpur,Lakhimpur,25.9,61.0,Zone 4,Zone 5
+2026-04-11 16:20:13,Assam,Lakhimpur,Lakhimpur,25.9,61.0,Zone 4,Zone 5
+2026-04-11 18:23:03,Assam,Lakhimpur,Lakhimpur,23.5,98.0,Zone 3,Zone 5
+2026-04-11 18:50:15,Assam,Lakhimpur,Lakhimpur,23.5,,,
+2026-04-11 22:04:29,Assam,Lakhimpur,Lakhimpur,21.8,,,
+2026-04-11 22:22:37,Assam,Lakhimpur,Lakhimpur,21.4,100.0,Zone 3,Zone 5
+2026-04-11 23:00:15,Assam,Lakhimpur,Lakhimpur,21.4,,,
+2026-04-11 23:13:16,Assam,Lakhimpur,Lakhimpur,21.4,,,
+2026-04-12 01:13:24,Assam,Lakhimpur,Lakhimpur,20.4,100.0,Zone 3,Zone 5
+2026-04-12 04:16:27,Assam,Lakhimpur,Lakhimpur,19.7,100.0,Zone 3,Zone 4
+2026-04-12 12:41:23,Assam,Lakhimpur,Lakhimpur,20.6,100.0,Zone 3,Zone 5
+2026-04-12 13:10:27,Assam,Lakhimpur,Lakhimpur,20.6,100.0,Zone 3,Zone 5
+2026-04-12 16:07:33,Assam,Lakhimpur,Lakhimpur,21.2,100.0,Zone 3,Zone 5
+2026-04-12 16:24:45,Assam,Lakhimpur,Lakhimpur,21.2,100.0,Zone 3,Zone 5
+2026-04-12 18:52:49,Assam,Lakhimpur,Lakhimpur,19.8,100.0,Zone 3,Zone 5
+2026-04-12 19:30:46,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-04-12 22:06:27,Assam,Lakhimpur,Lakhimpur,18.8,100.0,Zone 3,Zone 4
+2026-04-12 22:26:22,Assam,Lakhimpur,Lakhimpur,18.8,100.0,Zone 3,Zone 4
+2026-04-13 00:13:25,Assam,Lakhimpur,Lakhimpur,18.8,100.0,Zone 3,Zone 4
+2026-04-13 00:35:23,Assam,Lakhimpur,Lakhimpur,18.8,100.0,Zone 3,Zone 4
+2026-04-13 03:03:12,Assam,Lakhimpur,Lakhimpur,18.8,100.0,Zone 3,Zone 4
+2026-04-13 03:18:03,Assam,Lakhimpur,Lakhimpur,18.8,100.0,Zone 3,Zone 4
+2026-04-13 05:19:57,Assam,Lakhimpur,Lakhimpur,18.6,100.0,Zone 3,Zone 4
+2026-04-15 01:10:15,Assam,Lakhimpur,Lakhimpur,20.9,,,
+2026-04-15 03:19:45,Assam,Lakhimpur,Lakhimpur,20.0,100.0,Zone 3,Zone 5
+2026-04-15 03:34:08,Assam,Lakhimpur,Lakhimpur,20.0,100.0,Zone 3,Zone 5
+2026-04-15 05:26:40,Assam,Lakhimpur,Lakhimpur,19.9,100.0,Zone 3,Zone 5
+2026-04-15 12:59:08,Assam,Lakhimpur,Lakhimpur,23.5,98.0,Zone 3,Zone 5
+2026-04-15 13:33:51,Assam,Lakhimpur,Lakhimpur,23.5,98.0,Zone 3,Zone 5
+2026-04-15 16:29:22,Assam,Lakhimpur,Lakhimpur,21.6,100.0,Zone 3,Zone 5
+2026-04-15 18:13:13,Assam,Lakhimpur,Lakhimpur,20.2,100.0,Zone 3,Zone 5
+2026-04-15 18:50:40,Assam,Lakhimpur,Lakhimpur,20.2,,,
+2026-04-15 20:36:03,Assam,Lakhimpur,Lakhimpur,19.8,100.0,Zone 3,Zone 5
+2026-04-15 23:13:53,Assam,Lakhimpur,Lakhimpur,18.9,100.0,Zone 3,Zone 4
+2026-04-15 23:40:18,Assam,Lakhimpur,Lakhimpur,18.9,,,
+2026-04-16 01:12:24,Assam,Lakhimpur,Lakhimpur,18.2,,,
+2026-04-16 03:20:08,Assam,Lakhimpur,Lakhimpur,17.6,100.0,Zone 3,Zone 4
+2026-04-16 03:33:12,Assam,Lakhimpur,Lakhimpur,17.6,100.0,Zone 3,Zone 4
+2026-04-16 05:27:35,Assam,Lakhimpur,Lakhimpur,17.6,100.0,Zone 3,Zone 4
+2026-04-16 10:59:47,Assam,Lakhimpur,Lakhimpur,28.1,,,
+2026-04-16 12:58:30,Assam,Lakhimpur,Lakhimpur,29.6,48.0,Zone 4,Zone 5
+2026-04-16 16:32:44,Assam,Lakhimpur,Lakhimpur,28.6,60.0,Zone 4,Zone 5
+2026-04-16 20:24:07,Assam,Lakhimpur,Lakhimpur,23.0,100.0,Zone 3,Zone 5
+2026-04-16 20:35:42,Assam,Lakhimpur,Lakhimpur,23.0,100.0,Zone 3,Zone 5
+2026-04-16 22:18:59,Assam,Lakhimpur,Lakhimpur,21.7,100.0,Zone 3,Zone 5
+2026-04-17 01:19:30,Assam,Lakhimpur,Lakhimpur,20.2,100.0,Zone 3,Zone 5
+2026-04-17 04:08:22,Assam,Lakhimpur,Lakhimpur,19.6,100.0,Zone 3,Zone 4
+2026-04-17 04:27:33,Assam,Lakhimpur,Lakhimpur,19.6,100.0,Zone 3,Zone 4
+2026-04-17 10:56:53,Assam,Lakhimpur,Lakhimpur,30.2,,,
+2026-04-17 13:47:05,Assam,Lakhimpur,Lakhimpur,31.9,47.0,Zone 4,Zone 5
+2026-04-17 17:21:26,Assam,Lakhimpur,Lakhimpur,28.3,74.0,Zone 4,Zone 5
+2026-04-17 18:10:46,Assam,Lakhimpur,Lakhimpur,28.3,,,
+2026-04-17 20:24:35,Assam,Lakhimpur,Lakhimpur,25.4,100.0,Zone 4,Zone 5
+2026-04-17 21:11:56,Assam,Lakhimpur,Lakhimpur,24.9,100.0,Zone 4,Zone 5
+2026-04-17 21:29:20,Assam,Lakhimpur,Lakhimpur,24.9,100.0,Zone 4,Zone 5
+2026-04-18 00:27:40,Assam,Lakhimpur,Lakhimpur,23.7,100.0,Zone 4,Zone 5
+2026-04-18 00:47:12,Assam,Lakhimpur,Lakhimpur,23.7,,,
+2026-04-18 03:08:55,Assam,Lakhimpur,Lakhimpur,22.7,100.0,Zone 3,Zone 5
+2026-04-18 03:40:50,Assam,Lakhimpur,Lakhimpur,22.7,,,
+2026-04-18 10:35:47,Assam,Lakhimpur,Lakhimpur,,66.0,,
+2026-04-18 13:41:35,Assam,Lakhimpur,Lakhimpur,31.3,,,
+2026-04-18 15:43:12,Assam,Lakhimpur,Lakhimpur,29.1,,,
+2026-04-18 16:08:53,Assam,Lakhimpur,Lakhimpur,29.1,,,
+2026-04-18 18:27:20,Assam,Lakhimpur,Lakhimpur,24.9,93.0,Zone 4,Zone 5
+2026-04-18 18:54:24,Assam,Lakhimpur,Lakhimpur,24.9,,,
+2026-04-18 20:21:49,Assam,Lakhimpur,Lakhimpur,23.9,95.0,Zone 4,Zone 5
+2026-04-18 20:42:15,Assam,Lakhimpur,Lakhimpur,23.9,,,
+2026-04-18 23:06:03,Assam,Lakhimpur,Lakhimpur,23.0,100.0,Zone 3,Zone 5
+2026-04-18 23:20:31,Assam,Lakhimpur,Lakhimpur,23.0,100.0,Zone 3,Zone 5
+2026-04-19 01:10:29,Assam,Lakhimpur,Lakhimpur,22.3,100.0,Zone 3,Zone 5
+2026-04-19 01:21:46,Assam,Lakhimpur,Lakhimpur,22.3,100.0,Zone 3,Zone 5
+2026-04-19 04:02:37,Assam,Lakhimpur,Lakhimpur,22.0,,,
+2026-04-19 09:16:40,Assam,Lakhimpur,Lakhimpur,28.5,84.0,Zone 4,Zone 5
+2026-04-19 10:57:34,Assam,Lakhimpur,Lakhimpur,29.4,,,
+2026-04-19 14:22:15,Assam,Lakhimpur,Lakhimpur,32.3,56.0,Zone 4,Zone 5
+2026-04-19 14:35:27,Assam,Lakhimpur,Lakhimpur,32.3,56.0,Zone 4,Zone 5
+2026-04-19 18:53:50,Assam,Lakhimpur,Lakhimpur,27.4,81.0,Zone 4,Zone 5
+2026-04-19 19:30:50,Assam,Lakhimpur,Lakhimpur,27.2,84.0,Zone 4,Zone 5
+2026-04-19 19:54:03,Assam,Lakhimpur,Lakhimpur,27.2,,,
+2026-04-19 22:08:00,Assam,Lakhimpur,Lakhimpur,24.9,100.0,Zone 4,Zone 5
+2026-04-19 22:28:25,Assam,Lakhimpur,Lakhimpur,24.9,100.0,Zone 4,Zone 5
+2026-04-19 23:05:11,Assam,Lakhimpur,Lakhimpur,24.9,,,
+2026-04-20 00:36:16,Assam,Lakhimpur,Lakhimpur,24.0,100.0,Zone 4,Zone 5
+2026-04-20 01:10:48,Assam,Lakhimpur,Lakhimpur,24.0,,,
+2026-04-20 04:03:38,Assam,Lakhimpur,Lakhimpur,23.4,,,
+2026-04-20 05:21:17,Assam,Lakhimpur,Lakhimpur,23.4,100.0,Zone 3,Zone 5
+2026-04-20 21:27:05,Assam,Lakhimpur,Lakhimpur,23.7,100.0,Zone 4,Zone 5
+2026-04-21 00:09:47,Assam,Lakhimpur,Lakhimpur,23.0,100.0,Zone 3,Zone 5
+2026-04-21 00:32:14,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-04-21 03:14:48,Assam,Lakhimpur,Lakhimpur,22.3,100.0,Zone 3,Zone 5
+2026-04-21 03:29:27,Assam,Lakhimpur,Lakhimpur,22.3,100.0,Zone 3,Zone 5
+2026-04-21 09:09:52,Assam,Lakhimpur,Lakhimpur,24.4,100.0,Zone 4,Zone 5
+2026-04-21 11:42:38,Assam,Lakhimpur,Lakhimpur,24.9,100.0,Zone 4,Zone 5
+2026-04-21 14:54:09,Assam,Lakhimpur,Lakhimpur,24.5,100.0,Zone 4,Zone 5
+2026-04-21 15:36:43,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-04-21 16:35:17,Assam,Lakhimpur,Lakhimpur,24.5,100.0,Zone 4,Zone 5
+2026-04-21 16:53:24,Assam,Lakhimpur,Lakhimpur,24.5,,,
+2026-04-21 22:29:09,Assam,Lakhimpur,Lakhimpur,22.6,100.0,Zone 3,Zone 5
+2026-04-21 23:09:21,Assam,Lakhimpur,Lakhimpur,22.6,,,
+2026-04-22 04:07:11,Assam,Lakhimpur,Lakhimpur,21.8,100.0,Zone 3,Zone 5
+2026-04-22 04:43:09,Assam,Lakhimpur,Lakhimpur,21.8,,,
+2026-04-22 07:41:24,Assam,Lakhimpur,Lakhimpur,21.1,,,
+2026-04-22 10:54:36,Assam,Lakhimpur,Lakhimpur,24.7,100.0,Zone 4,Zone 5
+2026-04-22 11:39:34,Assam,Lakhimpur,Lakhimpur,,100.0,,
+2026-04-22 14:48:49,Assam,Lakhimpur,Lakhimpur,27.5,,,
+2026-04-22 20:24:36,Assam,Lakhimpur,Lakhimpur,23.2,100.0,Zone 3,Zone 5
+2026-04-22 20:41:20,Assam,Lakhimpur,Lakhimpur,23.2,,,
+2026-04-22 23:07:53,Assam,Lakhimpur,Lakhimpur,22.7,100.0,Zone 3,Zone 5
+2026-04-22 23:30:24,Assam,Lakhimpur,Lakhimpur,22.7,100.0,Zone 3,Zone 5
+2026-04-23 01:45:06,Assam,Lakhimpur,Lakhimpur,21.5,100.0,Zone 3,Zone 5
+2026-04-23 02:23:39,Assam,Lakhimpur,Lakhimpur,21.5,100.0,Zone 3,Zone 5
+2026-04-23 05:00:44,Assam,Lakhimpur,Lakhimpur,20.3,100.0,Zone 3,Zone 5
+2026-04-23 05:14:46,Assam,Lakhimpur,Lakhimpur,20.3,100.0,Zone 3,Zone 5
+2026-04-23 12:37:14,Assam,Lakhimpur,Lakhimpur,29.9,62.0,Zone 4,Zone 5
+2026-04-23 16:14:06,Assam,Lakhimpur,Lakhimpur,32.2,55.0,Zone 4,Zone 5
+2026-04-23 16:37:33,Assam,Lakhimpur,Lakhimpur,32.2,55.0,Zone 4,Zone 5
+2026-04-23 18:52:26,Assam,Lakhimpur,Lakhimpur,25.9,100.0,Zone 4,Zone 5
+2026-04-23 19:40:01,Assam,Lakhimpur,Lakhimpur,26.3,100.0,Zone 4,Zone 5
+2026-04-23 22:48:50,Assam,Lakhimpur,Lakhimpur,24.0,,,
+2026-04-24 00:59:13,Assam,Lakhimpur,Lakhimpur,23.6,100.0,Zone 4,Zone 5
+2026-04-24 04:12:47,Assam,Lakhimpur,Lakhimpur,22.5,100.0,Zone 3,Zone 5
+2026-04-24 11:04:05,Assam,Lakhimpur,Lakhimpur,31.6,63.0,Zone 4,Zone 5
+2026-04-24 11:50:40,Assam,Lakhimpur,Lakhimpur,32.3,56.0,Zone 4,Zone 5
+2026-04-24 15:18:08,Assam,Lakhimpur,Lakhimpur,32.1,52.0,Zone 4,Zone 5
+2026-04-24 15:42:32,Assam,Lakhimpur,Lakhimpur,32.1,,,
+2026-04-24 20:37:39,Assam,Lakhimpur,Lakhimpur,26.9,100.0,Zone 4,Zone 5
+2026-04-24 20:49:34,Assam,Lakhimpur,Lakhimpur,26.9,100.0,Zone 4,Zone 5
+2026-04-24 23:41:37,Assam,Lakhimpur,Lakhimpur,25.5,100.0,Zone 4,Zone 5
+2026-04-25 00:16:07,Assam,Lakhimpur,Lakhimpur,25.5,100.0,Zone 4,Zone 5

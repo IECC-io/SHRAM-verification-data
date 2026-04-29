@@ -1,0 +1,57 @@
+logged_at_ist,state,district,station,Ta_C,RH_pct,zone_light,zone_hard
+2026-02-17 21:32:44,Bihar,Darbhanga,Darbangha Arg,34.8,94.0,Zone 6,Zone 6
+2026-02-17 22:25:07,Bihar,Darbhanga,Darbangha Arg,34.6,94.0,Zone 6,Zone 6
+2026-02-17 22:41:25,Bihar,Darbhanga,Darbangha Arg,34.5,95.0,Zone 6,Zone 6
+2026-02-17 23:24:23,Bihar,Darbhanga,Darbangha Arg,34.2,95.0,Zone 6,Zone 6
+2026-02-18 00:01:38,Bihar,Darbhanga,Darbangha Arg,34.1,96.0,Zone 6,Zone 6
+2026-02-18 00:23:47,Bihar,Darbhanga,Darbangha Arg,34.1,96.0,Zone 6,Zone 6
+2026-02-18 11:28:47,Bihar,Darbhanga,Darbangha Arg,38.1,67.0,Zone 5,Zone 6
+2026-02-18 11:40:47,Bihar,Darbhanga,Darbangha Arg,38.5,64.0,Zone 5,Zone 6
+2026-02-18 12:36:55,Bihar,Darbhanga,Darbangha Arg,39.0,61.0,Zone 5,Zone 6
+2026-02-18 13:05:48,Bihar,Darbhanga,Darbangha Arg,39.0,63.0,Zone 5,Zone 6
+2026-02-18 13:38:48,Bihar,Darbhanga,Darbangha Arg,39.5,61.0,Zone 5,Zone 6
+2026-02-18 14:11:05,Bihar,Darbhanga,Darbangha Arg,39.6,58.0,Zone 5,Zone 6
+2026-02-18 14:57:55,Bihar,Darbhanga,Darbangha Arg,39.7,61.0,Zone 5,Zone 6
+2026-02-18 15:13:37,Bihar,Darbhanga,Darbangha Arg,39.7,61.0,Zone 5,Zone 6
+2026-02-18 15:56:27,Bihar,Darbhanga,Darbangha Arg,39.7,53.0,Zone 5,Zone 6
+2026-02-18 16:11:19,Bihar,Darbhanga,Darbangha Arg,39.7,57.0,Zone 5,Zone 6
+2026-02-18 16:54:56,Bihar,Darbhanga,Darbangha Arg,39.1,64.0,Zone 5,Zone 6
+2026-02-18 17:06:40,Bihar,Darbhanga,Darbangha Arg,39.0,68.0,Zone 6,Zone 6
+2026-02-18 17:33:28,Bihar,Darbhanga,Darbangha Arg,38.0,75.0,Zone 6,Zone 6
+2026-02-18 18:27:29,Bihar,Darbhanga,Darbangha Arg,36.3,85.0,Zone 6,Zone 6
+2026-02-18 19:08:44,Bihar,Darbhanga,Darbangha Arg,35.5,89.0,Zone 6,Zone 6
+2026-02-18 19:37:52,Bihar,Darbhanga,Darbangha Arg,35.3,90.0,Zone 6,Zone 6
+2026-02-18 20:27:20,Bihar,Darbhanga,Darbangha Arg,34.9,92.0,Zone 6,Zone 6
+2026-02-18 21:18:39,Bihar,Darbhanga,Darbangha Arg,34.6,93.0,Zone 6,Zone 6
+2026-02-18 21:32:37,Bihar,Darbhanga,Darbangha Arg,34.5,94.0,Zone 6,Zone 6
+2026-02-18 22:29:58,Bihar,Darbhanga,Darbangha Arg,34.0,95.0,Zone 6,Zone 6
+2026-02-18 22:45:58,Bihar,Darbhanga,Darbangha Arg,34.1,95.0,Zone 6,Zone 6
+2026-02-18 23:25:29,Bihar,Darbhanga,Darbangha Arg,33.8,95.0,Zone 6,Zone 6
+2026-02-18 23:39:38,Bihar,Darbhanga,Darbangha Arg,33.8,95.0,Zone 6,Zone 6
+2026-02-19 00:20:12,Bihar,Darbhanga,Darbangha Arg,33.7,96.0,Zone 6,Zone 6
+2026-02-19 11:27:17,Bihar,Darbhanga,Darbangha Arg,39.5,61.0,Zone 5,Zone 6
+2026-02-19 11:39:20,Bihar,Darbhanga,Darbangha Arg,39.9,60.0,Zone 5,Zone 6
+2026-02-19 12:31:02,Bihar,Darbhanga,Darbangha Arg,40.3,49.0,Zone 5,Zone 6
+2026-02-19 13:04:44,Bihar,Darbhanga,Darbangha Arg,,53.0,,
+2026-02-19 13:25:12,Bihar,Darbhanga,Darbangha Arg,,53.0,,
+2026-02-19 13:37:30,Bihar,Darbhanga,Darbangha Arg,,51.0,,
+2026-02-19 14:09:45,Bihar,Darbhanga,Darbangha Arg,,52.0,,
+2026-02-19 14:56:32,Bihar,Darbhanga,Darbangha Arg,40.3,46.0,Zone 5,Zone 6
+2026-02-19 15:12:07,Bihar,Darbhanga,Darbangha Arg,40.2,48.0,Zone 5,Zone 6
+2026-02-19 15:55:42,Bihar,Darbhanga,Darbangha Arg,39.7,53.0,Zone 5,Zone 6
+2026-02-19 16:09:53,Bihar,Darbhanga,Darbangha Arg,39.6,53.0,Zone 5,Zone 6
+2026-02-19 16:54:52,Bihar,Darbhanga,Darbangha Arg,38.6,60.0,Zone 5,Zone 6
+2026-02-19 17:06:40,Bihar,Darbhanga,Darbangha Arg,38.6,60.0,Zone 5,Zone 6
+2026-02-19 17:33:35,Bihar,Darbhanga,Darbangha Arg,38.5,69.0,Zone 6,Zone 6
+2026-02-19 18:28:18,Bihar,Darbhanga,Darbangha Arg,36.5,82.0,Zone 6,Zone 6
+2026-02-19 19:10:35,Bihar,Darbhanga,Darbangha Arg,35.9,85.0,Zone 6,Zone 6
+2026-02-19 19:40:28,Bihar,Darbhanga,Darbangha Arg,35.7,87.0,Zone 6,Zone 6
+2026-02-19 20:29:40,Bihar,Darbhanga,Darbangha Arg,35.1,89.0,Zone 6,Zone 6
+2026-02-19 21:14:46,Bihar,Darbhanga,Darbangha Arg,34.6,91.0,Zone 6,Zone 6
+2026-02-19 21:29:30,Bihar,Darbhanga,Darbangha Arg,34.8,91.0,Zone 6,Zone 6
+2026-02-19 22:18:10,Bihar,Darbhanga,Darbangha Arg,34.5,90.0,Zone 5,Zone 6
+2026-02-19 22:36:16,Bihar,Darbhanga,Darbangha Arg,34.5,91.0,Zone 6,Zone 6
+2026-02-19 23:18:11,Bihar,Darbhanga,Darbangha Arg,34.3,91.0,Zone 5,Zone 6
+2026-02-20 00:00:38,Bihar,Darbhanga,Darbangha Arg,34.0,93.0,Zone 5,Zone 6
+2026-02-20 00:16:07,Bihar,Darbhanga,Darbangha Arg,34.0,93.0,Zone 5,Zone 6
+2026-03-19 23:42:33,Bihar,Darbhanga,Darbangha Arg,36.3,,,

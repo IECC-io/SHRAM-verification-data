@@ -1,0 +1,230 @@
+logged_at_ist,state,district,station,Ta_C,RH_pct,zone_light,zone_hard
+2026-04-17 16:23:55,Punjab,Patiala,Patiala,34.9,21.0,Zone 4,Zone 4
+2026-04-17 16:39:12,Punjab,Patiala,Patiala,34.9,17.0,Zone 4,Zone 4
+2026-04-17 17:21:26,Punjab,Patiala,Patiala,34.5,20.0,Zone 4,Zone 4
+2026-04-17 18:10:46,Punjab,Patiala,Patiala,32.6,26.0,Zone 4,Zone 4
+2026-04-17 18:43:17,Punjab,Patiala,Patiala,30.6,34.0,Zone 4,Zone 4
+2026-04-17 19:55:23,Punjab,Patiala,Patiala,29.4,30.0,Zone 4,Zone 4
+2026-04-17 20:24:35,Punjab,Patiala,Patiala,29.2,31.0,Zone 4,Zone 4
+2026-04-17 21:11:56,Punjab,Patiala,Patiala,28.1,34.0,Zone 4,Zone 4
+2026-04-17 21:29:20,Punjab,Patiala,Patiala,27.7,35.0,Zone 4,Zone 4
+2026-04-17 22:27:22,Punjab,Patiala,Patiala,24.9,42.0,Zone 3,Zone 4
+2026-04-17 22:35:26,Punjab,Patiala,Patiala,24.9,42.0,Zone 3,Zone 4
+2026-04-17 23:19:15,Punjab,Patiala,Patiala,25.4,43.0,Zone 3,Zone 4
+2026-04-17 23:31:04,Punjab,Patiala,Patiala,25.4,43.0,Zone 3,Zone 4
+2026-04-18 00:27:40,Punjab,Patiala,Patiala,23.5,51.0,Zone 3,Zone 4
+2026-04-18 00:47:12,Punjab,Patiala,Patiala,23.5,54.0,Zone 3,Zone 4
+2026-04-18 01:29:10,Punjab,Patiala,Patiala,23.3,56.0,Zone 3,Zone 4
+2026-04-18 01:42:25,Punjab,Patiala,Patiala,23.1,57.0,Zone 3,Zone 4
+2026-04-18 02:14:52,Punjab,Patiala,Patiala,23.0,57.0,Zone 3,Zone 4
+2026-04-18 02:55:38,Punjab,Patiala,Patiala,22.4,63.0,Zone 3,Zone 4
+2026-04-18 03:08:55,Punjab,Patiala,Patiala,22.1,66.0,Zone 3,Zone 4
+2026-04-18 03:40:50,Punjab,Patiala,Patiala,21.9,65.0,Zone 3,Zone 4
+2026-04-18 04:06:56,Punjab,Patiala,Patiala,21.9,64.0,Zone 3,Zone 4
+2026-04-18 04:42:40,Punjab,Patiala,Patiala,21.7,64.0,Zone 3,Zone 4
+2026-04-18 05:08:09,Punjab,Patiala,Patiala,20.5,69.0,Zone 3,Zone 4
+2026-04-18 07:33:33,Punjab,Patiala,Patiala,22.3,60.0,Zone 3,Zone 4
+2026-04-18 09:10:42,Punjab,Patiala,Patiala,29.1,35.0,Zone 4,Zone 4
+2026-04-18 10:35:47,Punjab,Patiala,Patiala,33.6,12.0,Zone 4,Zone 4
+2026-04-18 11:18:29,Punjab,Patiala,Patiala,34.6,23.0,Zone 4,Zone 4
+2026-04-18 12:34:34,Punjab,Patiala,Patiala,35.8,20.0,Zone 4,Zone 4
+2026-04-18 12:54:42,Punjab,Patiala,Patiala,36.0,18.0,Zone 4,Zone 4
+2026-04-18 13:41:35,Punjab,Patiala,Patiala,37.0,19.0,Zone 4,Zone 4
+2026-04-18 14:15:17,Punjab,Patiala,Patiala,37.2,19.0,Zone 4,Zone 4
+2026-04-18 15:00:05,Punjab,Patiala,Patiala,37.3,18.0,Zone 4,Zone 4
+2026-04-18 15:15:26,Punjab,Patiala,Patiala,38.1,17.0,Zone 4,Zone 4
+2026-04-18 15:43:12,Punjab,Patiala,Patiala,37.5,17.0,Zone 4,Zone 4
+2026-04-18 16:08:53,Punjab,Patiala,Patiala,37.8,18.0,Zone 4,Zone 4
+2026-04-18 16:42:52,Punjab,Patiala,Patiala,37.3,19.0,Zone 4,Zone 4
+2026-04-18 17:03:58,Punjab,Patiala,Patiala,37.1,20.0,Zone 4,Zone 4
+2026-04-18 17:33:08,Punjab,Patiala,Patiala,36.7,19.0,Zone 4,Zone 4
+2026-04-18 18:27:20,Punjab,Patiala,Patiala,32.8,27.0,Zone 4,Zone 4
+2026-04-18 18:54:24,Punjab,Patiala,Patiala,30.9,34.0,Zone 4,Zone 4
+2026-04-18 19:31:48,Punjab,Patiala,Patiala,29.1,39.0,Zone 4,Zone 4
+2026-04-18 19:54:00,Punjab,Patiala,Patiala,29.0,41.0,Zone 4,Zone 4
+2026-04-18 20:21:49,Punjab,Patiala,Patiala,27.8,44.0,Zone 4,Zone 4
+2026-04-18 20:42:15,Punjab,Patiala,Patiala,27.9,42.0,Zone 4,Zone 4
+2026-04-18 21:06:37,Punjab,Patiala,Patiala,27.3,43.0,Zone 4,Zone 4
+2026-04-18 21:37:07,Punjab,Patiala,Patiala,26.8,46.0,Zone 4,Zone 4
+2026-04-18 22:07:21,Punjab,Patiala,Patiala,28.1,37.0,Zone 4,Zone 4
+2026-04-18 22:28:57,Punjab,Patiala,Patiala,27.8,39.0,Zone 4,Zone 4
+2026-04-18 23:06:03,Punjab,Patiala,Patiala,26.0,48.0,Zone 4,Zone 4
+2026-04-18 23:20:31,Punjab,Patiala,Patiala,26.0,48.0,Zone 4,Zone 4
+2026-04-19 00:14:15,Punjab,Patiala,Patiala,24.2,38.0,Zone 3,Zone 4
+2026-04-19 00:36:25,Punjab,Patiala,Patiala,24.2,45.0,Zone 3,Zone 4
+2026-04-19 01:10:29,Punjab,Patiala,Patiala,24.0,42.0,Zone 3,Zone 4
+2026-04-19 01:21:46,Punjab,Patiala,Patiala,24.3,,,
+2026-04-19 02:04:40,Punjab,Patiala,Patiala,23.7,60.0,Zone 3,Zone 4
+2026-04-19 02:21:16,Punjab,Patiala,Patiala,23.4,61.0,Zone 3,Zone 4
+2026-04-19 03:03:02,Punjab,Patiala,Patiala,23.6,58.0,Zone 3,Zone 4
+2026-04-19 03:18:59,Punjab,Patiala,Patiala,23.6,59.0,Zone 3,Zone 4
+2026-04-19 04:02:37,Punjab,Patiala,Patiala,24.2,56.0,Zone 3,Zone 4
+2026-04-19 04:20:48,Punjab,Patiala,Patiala,24.5,54.0,Zone 3,Zone 4
+2026-04-19 05:03:16,Punjab,Patiala,Patiala,23.7,57.0,Zone 3,Zone 4
+2026-04-19 05:19:05,Punjab,Patiala,Patiala,23.0,60.0,Zone 3,Zone 4
+2026-04-19 07:54:26,Punjab,Patiala,Patiala,24.9,47.0,Zone 3,Zone 4
+2026-04-19 09:16:40,Punjab,Patiala,Patiala,29.0,41.0,Zone 4,Zone 4
+2026-04-19 10:57:34,Punjab,Patiala,Patiala,35.3,23.0,Zone 4,Zone 4
+2026-04-19 11:37:24,Punjab,Patiala,Patiala,36.8,15.0,Zone 4,Zone 4
+2026-04-19 12:46:40,Punjab,Patiala,Patiala,37.1,16.0,Zone 4,Zone 4
+2026-04-19 13:16:06,Punjab,Patiala,Patiala,37.5,,,
+2026-04-19 14:22:15,Punjab,Patiala,Patiala,37.8,19.0,Zone 4,Zone 4
+2026-04-19 14:35:27,Punjab,Patiala,Patiala,37.8,19.0,Zone 4,Zone 4
+2026-04-19 15:15:17,Punjab,Patiala,Patiala,37.6,16.0,Zone 4,Zone 4
+2026-04-19 15:30:41,Punjab,Patiala,Patiala,37.5,15.0,Zone 4,Zone 4
+2026-04-19 16:08:17,Punjab,Patiala,Patiala,37.5,16.0,Zone 4,Zone 4
+2026-04-19 16:26:07,Punjab,Patiala,Patiala,36.7,16.0,Zone 4,Zone 4
+2026-04-19 17:04:56,Punjab,Patiala,Patiala,35.5,18.0,Zone 4,Zone 4
+2026-04-19 17:17:54,Punjab,Patiala,Patiala,35.5,18.0,Zone 4,Zone 4
+2026-04-19 18:26:45,Punjab,Patiala,Patiala,33.2,23.0,Zone 4,Zone 4
+2026-04-19 18:53:50,Punjab,Patiala,Patiala,32.2,26.0,Zone 4,Zone 4
+2026-04-19 19:30:50,Punjab,Patiala,Patiala,31.6,28.0,Zone 4,Zone 4
+2026-04-19 19:54:03,Punjab,Patiala,Patiala,30.8,31.0,Zone 4,Zone 4
+2026-04-19 20:16:57,Punjab,Patiala,Patiala,30.2,,,
+2026-04-19 20:42:18,Punjab,Patiala,Patiala,29.6,34.0,Zone 4,Zone 4
+2026-04-19 21:07:01,Punjab,Patiala,Patiala,28.7,35.0,Zone 4,Zone 4
+2026-04-19 21:37:04,Punjab,Patiala,Patiala,28.2,38.0,Zone 4,Zone 4
+2026-04-19 22:08:00,Punjab,Patiala,Patiala,27.4,40.0,Zone 4,Zone 4
+2026-04-19 22:28:25,Punjab,Patiala,Patiala,26.8,42.0,Zone 4,Zone 4
+2026-04-19 23:05:11,Punjab,Patiala,Patiala,26.4,44.0,Zone 4,Zone 4
+2026-04-19 23:20:03,Punjab,Patiala,Patiala,26.4,44.0,Zone 4,Zone 4
+2026-04-20 00:14:59,Punjab,Patiala,Patiala,25.4,29.0,Zone 3,Zone 4
+2026-04-20 00:36:16,Punjab,Patiala,Patiala,25.7,22.0,Zone 3,Zone 4
+2026-04-20 01:10:48,Punjab,Patiala,Patiala,24.7,23.0,Zone 3,Zone 4
+2026-04-20 01:22:21,Punjab,Patiala,Patiala,24.7,23.0,Zone 3,Zone 4
+2026-04-20 02:05:45,Punjab,Patiala,Patiala,24.2,52.0,Zone 3,Zone 4
+2026-04-20 02:22:50,Punjab,Patiala,Patiala,23.9,54.0,Zone 3,Zone 4
+2026-04-20 03:04:36,Punjab,Patiala,Patiala,23.9,53.0,Zone 3,Zone 4
+2026-04-20 03:19:41,Punjab,Patiala,Patiala,23.5,54.0,Zone 3,Zone 4
+2026-04-20 04:03:38,Punjab,Patiala,Patiala,22.9,57.0,Zone 3,Zone 4
+2026-04-20 04:21:25,Punjab,Patiala,Patiala,22.8,58.0,Zone 3,Zone 4
+2026-04-20 05:04:23,Punjab,Patiala,Patiala,22.7,58.0,Zone 3,Zone 4
+2026-04-20 05:21:17,Punjab,Patiala,Patiala,22.7,58.0,Zone 3,Zone 4
+2026-04-20 07:55:52,Punjab,Patiala,Patiala,25.4,47.0,Zone 4,Zone 4
+2026-04-20 09:18:45,Punjab,Patiala,Patiala,31.8,,,
+2026-04-20 11:09:22,Punjab,Patiala,Patiala,34.4,,,
+2026-04-20 13:33:06,Punjab,Patiala,Patiala,36.2,14.0,Zone 4,Zone 4
+2026-04-20 14:09:18,Punjab,Patiala,Patiala,37.0,12.0,Zone 4,Zone 4
+2026-04-20 16:16:31,Punjab,Patiala,Patiala,36.6,,,
+2026-04-20 16:28:13,Punjab,Patiala,Patiala,36.4,,,
+2026-04-20 17:33:50,Punjab,Patiala,Patiala,35.4,,,
+2026-04-20 19:53:52,Punjab,Patiala,Patiala,28.8,22.0,Zone 4,Zone 4
+2026-04-20 20:18:38,Punjab,Patiala,Patiala,28.0,9.0,Zone 4,Zone 4
+2026-04-20 21:27:05,Punjab,Patiala,Patiala,27.2,24.0,Zone 4,Zone 4
+2026-04-20 22:48:49,Punjab,Patiala,Patiala,26.3,27.0,Zone 4,Zone 4
+2026-04-20 23:26:31,Punjab,Patiala,Patiala,26.8,27.0,Zone 4,Zone 4
+2026-04-21 00:09:47,Punjab,Patiala,Patiala,25.7,30.0,Zone 3,Zone 4
+2026-04-21 00:32:14,Punjab,Patiala,Patiala,25.0,32.0,Zone 3,Zone 4
+2026-04-21 01:34:51,Punjab,Patiala,Patiala,23.1,,,
+2026-04-21 01:36:46,Punjab,Patiala,Patiala,23.1,,,
+2026-04-21 02:31:27,Punjab,Patiala,Patiala,23.5,,,
+2026-04-21 03:14:48,Punjab,Patiala,Patiala,23.1,,,
+2026-04-21 03:29:27,Punjab,Patiala,Patiala,22.8,,,
+2026-04-21 04:11:55,Punjab,Patiala,Patiala,23.7,,,
+2026-04-21 04:29:23,Punjab,Patiala,Patiala,23.7,,,
+2026-04-21 05:11:32,Punjab,Patiala,Patiala,23.4,,,
+2026-04-21 05:26:50,Punjab,Patiala,Patiala,23.0,,,
+2026-04-21 07:43:44,Punjab,Patiala,Patiala,25.2,,,
+2026-04-21 09:09:52,Punjab,Patiala,Patiala,30.8,,,
+2026-04-21 10:56:16,Punjab,Patiala,Patiala,34.1,,,
+2026-04-21 11:42:38,Punjab,Patiala,Patiala,34.9,,,
+2026-04-21 13:16:01,Punjab,Patiala,Patiala,36.0,,,
+2026-04-21 13:51:55,Punjab,Patiala,Patiala,36.2,,,
+2026-04-21 14:54:09,Punjab,Patiala,Patiala,36.8,,,
+2026-04-21 15:36:43,Punjab,Patiala,Patiala,37.1,,,
+2026-04-21 16:35:17,Punjab,Patiala,Patiala,36.9,,,
+2026-04-21 16:53:24,Punjab,Patiala,Patiala,36.3,,,
+2026-04-21 18:15:35,Punjab,Patiala,Patiala,34.2,,,
+2026-04-21 18:50:07,Punjab,Patiala,Patiala,31.4,,,
+2026-04-21 20:24:13,Punjab,Patiala,Patiala,27.1,27.0,Zone 4,Zone 4
+2026-04-21 20:42:31,Punjab,Patiala,Patiala,28.1,26.0,Zone 4,Zone 4
+2026-04-21 21:51:12,Punjab,Patiala,Patiala,27.5,27.0,Zone 4,Zone 4
+2026-04-21 22:29:09,Punjab,Patiala,Patiala,27.2,29.0,Zone 4,Zone 4
+2026-04-21 23:09:21,Punjab,Patiala,Patiala,26.5,31.0,Zone 4,Zone 4
+2026-04-21 23:31:19,Punjab,Patiala,Patiala,26.5,32.0,Zone 4,Zone 4
+2026-04-22 00:51:57,Punjab,Patiala,Patiala,25.7,30.0,Zone 3,Zone 4
+2026-04-22 00:56:36,Punjab,Patiala,Patiala,25.7,30.0,Zone 3,Zone 4
+2026-04-22 02:00:43,Punjab,Patiala,Patiala,24.6,41.0,Zone 3,Zone 4
+2026-04-22 02:19:56,Punjab,Patiala,Patiala,26.0,36.0,Zone 4,Zone 4
+2026-04-22 02:56:33,Punjab,Patiala,Patiala,25.8,38.0,Zone 4,Zone 4
+2026-04-22 03:13:47,Punjab,Patiala,Patiala,25.4,37.0,Zone 3,Zone 4
+2026-04-22 03:55:25,Punjab,Patiala,Patiala,25.3,40.0,Zone 3,Zone 4
+2026-04-22 04:07:11,Punjab,Patiala,Patiala,25.0,42.0,Zone 3,Zone 4
+2026-04-22 04:43:09,Punjab,Patiala,Patiala,24.7,41.0,Zone 3,Zone 4
+2026-04-22 05:04:24,Punjab,Patiala,Patiala,23.8,45.0,Zone 3,Zone 4
+2026-04-22 07:41:24,Punjab,Patiala,Patiala,24.5,43.0,Zone 3,Zone 4
+2026-04-22 09:09:44,Punjab,Patiala,Patiala,31.4,,,
+2026-04-22 10:54:36,Punjab,Patiala,Patiala,35.4,,,
+2026-04-22 11:39:34,Punjab,Patiala,Patiala,36.1,,,
+2026-04-22 12:59:40,Punjab,Patiala,Patiala,36.8,,,
+2026-04-22 13:50:10,Punjab,Patiala,Patiala,37.3,,,
+2026-04-22 14:48:49,Punjab,Patiala,Patiala,37.9,,,
+2026-04-22 15:36:55,Punjab,Patiala,Patiala,38.0,,,
+2026-04-22 16:33:54,Punjab,Patiala,Patiala,37.7,,,
+2026-04-22 16:51:52,Punjab,Patiala,Patiala,37.7,,,
+2026-04-22 18:13:58,Punjab,Patiala,Patiala,35.4,,,
+2026-04-22 18:51:36,Punjab,Patiala,Patiala,32.6,,,
+2026-04-22 20:24:36,Punjab,Patiala,Patiala,29.9,,,
+2026-04-22 20:41:20,Punjab,Patiala,Patiala,29.6,,,
+2026-04-22 21:49:20,Punjab,Patiala,Patiala,27.9,,,
+2026-04-22 22:27:14,Punjab,Patiala,Patiala,27.2,,,
+2026-04-22 23:07:53,Punjab,Patiala,Patiala,27.2,,,
+2026-04-22 23:30:24,Punjab,Patiala,Patiala,27.2,,,
+2026-04-23 00:15:54,Punjab,Patiala,Patiala,26.1,,,
+2026-04-23 00:51:27,Punjab,Patiala,Patiala,26.1,,,
+2026-04-23 01:45:06,Punjab,Patiala,Patiala,25.4,,,
+2026-04-23 02:23:39,Punjab,Patiala,Patiala,24.5,52.0,Zone 3,Zone 4
+2026-04-23 03:01:46,Punjab,Patiala,Patiala,24.0,,,
+2026-04-23 03:19:40,Punjab,Patiala,Patiala,23.7,56.0,Zone 3,Zone 4
+2026-04-23 03:57:55,Punjab,Patiala,Patiala,24.0,56.0,Zone 3,Zone 4
+2026-04-23 04:15:32,Punjab,Patiala,Patiala,23.9,55.0,Zone 3,Zone 4
+2026-04-23 05:00:44,Punjab,Patiala,Patiala,22.6,58.0,Zone 3,Zone 4
+2026-04-23 05:14:46,Punjab,Patiala,Patiala,23.1,53.0,Zone 3,Zone 4
+2026-04-23 06:42:48,Punjab,Patiala,Patiala,23.1,58.0,Zone 3,Zone 4
+2026-04-23 07:45:45,Punjab,Patiala,Patiala,26.8,13.0,Zone 3,Zone 4
+2026-04-23 10:09:37,Punjab,Patiala,Patiala,33.6,,,
+2026-04-23 12:37:14,Punjab,Patiala,Patiala,37.4,,,
+2026-04-23 13:17:58,Punjab,Patiala,Patiala,38.3,,,
+2026-04-23 14:33:27,Punjab,Patiala,Patiala,38.2,,,
+2026-04-23 14:56:24,Punjab,Patiala,Patiala,38.8,,,
+2026-04-23 16:14:06,Punjab,Patiala,Patiala,38.7,,,
+2026-04-23 16:37:33,Punjab,Patiala,Patiala,38.6,,,
+2026-04-23 17:37:44,Punjab,Patiala,Patiala,37.2,,,
+2026-04-23 18:52:26,Punjab,Patiala,Patiala,32.8,,,
+2026-04-23 19:40:01,Punjab,Patiala,Patiala,29.9,35.0,Zone 4,Zone 4
+2026-04-23 21:21:34,Punjab,Patiala,Patiala,27.7,,,
+2026-04-23 21:51:22,Punjab,Patiala,Patiala,26.9,,,
+2026-04-23 22:48:50,Punjab,Patiala,Patiala,27.3,,,
+2026-04-23 23:27:19,Punjab,Patiala,Patiala,29.0,,,
+2026-04-24 00:35:55,Punjab,Patiala,Patiala,28.7,,,
+2026-04-24 00:59:13,Punjab,Patiala,Patiala,27.3,,,
+2026-04-24 02:06:08,Punjab,Patiala,Patiala,25.9,,,
+2026-04-24 02:20:45,Punjab,Patiala,Patiala,25.9,,,
+2026-04-24 02:58:47,Punjab,Patiala,Patiala,25.5,48.0,Zone 4,Zone 4
+2026-04-24 03:14:10,Punjab,Patiala,Patiala,25.5,48.0,Zone 4,Zone 4
+2026-04-24 03:43:38,Punjab,Patiala,Patiala,25.3,51.0,Zone 4,Zone 4
+2026-04-24 04:12:47,Punjab,Patiala,Patiala,25.3,42.0,Zone 3,Zone 4
+2026-04-24 04:59:24,Punjab,Patiala,Patiala,24.7,,,
+2026-04-24 05:13:23,Punjab,Patiala,Patiala,24.5,49.0,Zone 3,Zone 4
+2026-04-24 07:46:13,Punjab,Patiala,Patiala,26.3,,,
+2026-04-24 09:32:31,Punjab,Patiala,Patiala,33.6,,,
+2026-04-24 11:04:05,Punjab,Patiala,Patiala,37.2,,,
+2026-04-24 11:50:40,Punjab,Patiala,Patiala,38.0,,,
+2026-04-24 13:29:30,Punjab,Patiala,Patiala,39.1,,,
+2026-04-24 14:06:09,Punjab,Patiala,Patiala,39.4,,,
+2026-04-24 15:18:08,Punjab,Patiala,Patiala,39.5,,,
+2026-04-24 15:42:32,Punjab,Patiala,Patiala,39.4,,,
+2026-04-24 16:36:07,Punjab,Patiala,Patiala,38.8,,,
+2026-04-24 17:14:39,Punjab,Patiala,Patiala,38.9,,,
+2026-04-24 18:47:56,Punjab,Patiala,Patiala,34.5,,,
+2026-04-24 19:33:59,Punjab,Patiala,Patiala,32.7,,,
+2026-04-24 20:37:39,Punjab,Patiala,Patiala,30.9,,,
+2026-04-24 20:49:34,Punjab,Patiala,Patiala,29.6,,,
+2026-04-24 22:06:51,Punjab,Patiala,Patiala,28.1,,,
+2026-04-24 22:24:03,Punjab,Patiala,Patiala,28.0,,,
+2026-04-24 23:05:55,Punjab,Patiala,Patiala,30.6,,,
+2026-04-24 23:19:21,Punjab,Patiala,Patiala,30.9,,,
+2026-04-24 23:41:37,Punjab,Patiala,Patiala,30.4,,,
+2026-04-25 00:16:07,Punjab,Patiala,Patiala,30.4,,,
+2026-04-25 01:05:42,Punjab,Patiala,Patiala,29.4,,,
+2026-04-25 01:22:01,Punjab,Patiala,Patiala,29.4,,,

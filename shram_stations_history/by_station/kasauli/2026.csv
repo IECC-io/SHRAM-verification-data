@@ -1,0 +1,1134 @@
+logged_at_ist,state,district,station,Ta_C,RH_pct,zone_light,zone_hard
+2026-01-21 03:34:30,Himachal Pradesh,Solan,Kasauli,,47.0,,
+2026-01-21 03:39:30,Himachal Pradesh,Solan,Kasauli,,47.0,,
+2026-01-21 04:34:10,Himachal Pradesh,Solan,Kasauli,,52.0,,
+2026-01-21 04:39:01,Himachal Pradesh,Solan,Kasauli,,52.0,,
+2026-01-21 09:02:51,Himachal Pradesh,Solan,Kasauli,7.7,48.0,Zone 2,Zone 3
+2026-01-21 09:08:28,Himachal Pradesh,Solan,Kasauli,7.7,48.0,Zone 2,Zone 3
+2026-01-21 10:39:37,Himachal Pradesh,Solan,Kasauli,,47.0,,
+2026-01-21 12:39:37,Himachal Pradesh,Solan,Kasauli,,47.0,,
+2026-01-21 13:35:03,Himachal Pradesh,Solan,Kasauli,,47.0,,
+2026-01-21 14:38:36,Himachal Pradesh,Solan,Kasauli,,48.0,,
+2026-01-21 15:35:54,Himachal Pradesh,Solan,Kasauli,,44.0,,
+2026-01-21 16:35:49,Himachal Pradesh,Solan,Kasauli,,43.0,,
+2026-01-21 16:40:44,Himachal Pradesh,Solan,Kasauli,,43.0,,
+2026-01-21 19:39:21,Himachal Pradesh,Solan,Kasauli,,38.0,,
+2026-01-21 20:38:20,Himachal Pradesh,Solan,Kasauli,,14.0,,
+2026-01-22 01:37:18,Himachal Pradesh,Solan,Kasauli,,7.0,,
+2026-01-22 02:37:50,Himachal Pradesh,Solan,Kasauli,,13.0,,
+2026-01-22 03:35:38,Himachal Pradesh,Solan,Kasauli,,13.0,,
+2026-01-22 03:40:28,Himachal Pradesh,Solan,Kasauli,,13.0,,
+2026-01-22 04:36:04,Himachal Pradesh,Solan,Kasauli,,13.0,,
+2026-01-22 04:40:52,Himachal Pradesh,Solan,Kasauli,,13.0,,
+2026-01-22 08:21:39,Himachal Pradesh,Solan,Kasauli,10.9,8.0,Zone 2,Zone 3
+2026-01-22 09:03:32,Himachal Pradesh,Solan,Kasauli,10.9,13.0,Zone 2,Zone 3
+2026-01-22 09:09:51,Himachal Pradesh,Solan,Kasauli,10.9,13.0,Zone 2,Zone 3
+2026-01-22 10:40:02,Himachal Pradesh,Solan,Kasauli,,16.0,,
+2026-01-22 12:38:31,Himachal Pradesh,Solan,Kasauli,,16.0,,
+2026-01-22 13:34:52,Himachal Pradesh,Solan,Kasauli,,16.0,,
+2026-01-22 19:40:03,Himachal Pradesh,Solan,Kasauli,,46.0,,
+2026-01-22 21:37:02,Himachal Pradesh,Solan,Kasauli,,46.0,,
+2026-01-22 22:38:56,Himachal Pradesh,Solan,Kasauli,,39.0,,
+2026-01-23 00:38:15,Himachal Pradesh,Solan,Kasauli,,38.0,,
+2026-01-23 01:34:34,Himachal Pradesh,Solan,Kasauli,,34.0,,
+2026-01-23 01:40:32,Himachal Pradesh,Solan,Kasauli,,34.0,,
+2026-01-23 02:35:20,Himachal Pradesh,Solan,Kasauli,,34.0,,
+2026-01-23 02:40:03,Himachal Pradesh,Solan,Kasauli,,34.0,,
+2026-01-23 03:34:28,Himachal Pradesh,Solan,Kasauli,,34.0,,
+2026-01-23 03:39:22,Himachal Pradesh,Solan,Kasauli,,34.0,,
+2026-01-24 03:34:11,Himachal Pradesh,Solan,Kasauli,,95.0,,
+2026-01-24 03:38:11,Himachal Pradesh,Solan,Kasauli,,95.0,,
+2026-01-24 04:34:34,Himachal Pradesh,Solan,Kasauli,,95.0,,
+2026-01-24 04:39:17,Himachal Pradesh,Solan,Kasauli,,95.0,,
+2026-01-24 07:07:37,Himachal Pradesh,Solan,Kasauli,0.6,49.0,Zone 2,Zone 3
+2026-01-24 08:07:20,Himachal Pradesh,Solan,Kasauli,1.1,62.0,Zone 2,Zone 3
+2026-01-24 08:14:18,Himachal Pradesh,Solan,Kasauli,1.1,62.0,Zone 2,Zone 3
+2026-01-24 13:34:39,Himachal Pradesh,Solan,Kasauli,,83.0,,
+2026-01-24 13:40:44,Himachal Pradesh,Solan,Kasauli,,83.0,,
+2026-01-24 14:38:51,Himachal Pradesh,Solan,Kasauli,,77.0,,
+2026-01-24 15:34:14,Himachal Pradesh,Solan,Kasauli,,73.0,,
+2026-01-24 15:38:46,Himachal Pradesh,Solan,Kasauli,,73.0,,
+2026-01-24 16:34:19,Himachal Pradesh,Solan,Kasauli,,77.0,,
+2026-01-24 16:37:51,Himachal Pradesh,Solan,Kasauli,,77.0,,
+2026-01-24 17:34:48,Himachal Pradesh,Solan,Kasauli,,82.0,,
+2026-01-24 22:38:03,Himachal Pradesh,Solan,Kasauli,,78.0,,
+2026-01-24 23:34:48,Himachal Pradesh,Solan,Kasauli,,75.0,,
+2026-01-25 00:37:40,Himachal Pradesh,Solan,Kasauli,,68.0,,
+2026-01-25 01:34:44,Himachal Pradesh,Solan,Kasauli,,66.0,,
+2026-01-25 01:38:53,Himachal Pradesh,Solan,Kasauli,,66.0,,
+2026-01-25 02:38:10,Himachal Pradesh,Solan,Kasauli,,69.0,,
+2026-01-25 03:38:41,Himachal Pradesh,Solan,Kasauli,,62.0,,
+2026-01-25 04:34:20,Himachal Pradesh,Solan,Kasauli,,61.0,,
+2026-01-25 04:38:30,Himachal Pradesh,Solan,Kasauli,,61.0,,
+2026-01-25 07:02:57,Himachal Pradesh,Solan,Kasauli,7.8,44.0,Zone 2,Zone 3
+2026-01-25 07:08:10,Himachal Pradesh,Solan,Kasauli,7.8,44.0,Zone 2,Zone 3
+2026-01-25 09:06:32,Himachal Pradesh,Solan,Kasauli,8.5,43.0,Zone 2,Zone 3
+2026-01-25 09:11:47,Himachal Pradesh,Solan,Kasauli,8.5,43.0,Zone 2,Zone 3
+2026-01-25 10:41:03,Himachal Pradesh,Solan,Kasauli,,47.0,,
+2026-01-25 12:35:31,Himachal Pradesh,Solan,Kasauli,,61.0,,
+2026-01-25 12:40:18,Himachal Pradesh,Solan,Kasauli,,61.0,,
+2026-01-25 13:41:00,Himachal Pradesh,Solan,Kasauli,,64.0,,
+2026-01-25 14:34:18,Himachal Pradesh,Solan,Kasauli,,65.0,,
+2026-01-25 14:39:23,Himachal Pradesh,Solan,Kasauli,,65.0,,
+2026-01-25 16:33:55,Himachal Pradesh,Solan,Kasauli,,66.0,,
+2026-01-25 16:37:50,Himachal Pradesh,Solan,Kasauli,,66.0,,
+2026-01-25 20:34:29,Himachal Pradesh,Solan,Kasauli,,64.0,,
+2026-01-25 20:38:10,Himachal Pradesh,Solan,Kasauli,,64.0,,
+2026-01-25 21:34:23,Himachal Pradesh,Solan,Kasauli,,61.0,,
+2026-01-25 21:39:38,Himachal Pradesh,Solan,Kasauli,,61.0,,
+2026-01-25 22:34:10,Himachal Pradesh,Solan,Kasauli,,60.0,,
+2026-01-25 22:38:00,Himachal Pradesh,Solan,Kasauli,,60.0,,
+2026-01-25 23:34:30,Himachal Pradesh,Solan,Kasauli,,60.0,,
+2026-01-26 00:34:02,Himachal Pradesh,Solan,Kasauli,,68.0,,
+2026-01-26 00:37:40,Himachal Pradesh,Solan,Kasauli,,68.0,,
+2026-01-26 01:34:37,Himachal Pradesh,Solan,Kasauli,,43.0,,
+2026-01-26 01:39:52,Himachal Pradesh,Solan,Kasauli,,43.0,,
+2026-01-26 02:34:16,Himachal Pradesh,Solan,Kasauli,,64.0,,
+2026-01-26 02:38:16,Himachal Pradesh,Solan,Kasauli,,64.0,,
+2026-01-26 03:34:12,Himachal Pradesh,Solan,Kasauli,,61.0,,
+2026-01-26 03:38:49,Himachal Pradesh,Solan,Kasauli,,61.0,,
+2026-01-26 04:34:21,Himachal Pradesh,Solan,Kasauli,,34.0,,
+2026-01-26 04:38:25,Himachal Pradesh,Solan,Kasauli,,34.0,,
+2026-01-26 07:03:05,Himachal Pradesh,Solan,Kasauli,7.9,47.0,Zone 2,Zone 3
+2026-01-26 07:09:20,Himachal Pradesh,Solan,Kasauli,7.9,47.0,Zone 2,Zone 3
+2026-01-26 08:26:58,Himachal Pradesh,Solan,Kasauli,7.8,44.0,Zone 2,Zone 3
+2026-01-26 09:08:22,Himachal Pradesh,Solan,Kasauli,10.0,39.0,Zone 2,Zone 3
+2026-01-26 09:14:29,Himachal Pradesh,Solan,Kasauli,10.0,39.0,Zone 2,Zone 3
+2026-01-26 11:36:08,Himachal Pradesh,Solan,Kasauli,,31.0,,
+2026-01-26 14:39:22,Himachal Pradesh,Solan,Kasauli,,52.0,,
+2026-01-26 15:36:17,Himachal Pradesh,Solan,Kasauli,,48.0,,
+2026-01-26 16:35:12,Himachal Pradesh,Solan,Kasauli,,34.0,,
+2026-01-26 16:39:48,Himachal Pradesh,Solan,Kasauli,,34.0,,
+2026-01-26 17:35:21,Himachal Pradesh,Solan,Kasauli,,56.0,,
+2026-01-26 19:38:06,Himachal Pradesh,Solan,Kasauli,,43.0,,
+2026-01-26 20:37:05,Himachal Pradesh,Solan,Kasauli,,44.0,,
+2026-01-26 22:38:49,Himachal Pradesh,Solan,Kasauli,,74.0,,
+2026-01-27 02:24:36,Himachal Pradesh,Solan,Kasauli,9.7,39.0,Zone 2,Zone 3
+2026-01-27 02:25:20,Himachal Pradesh,Solan,Kasauli,9.7,39.0,Zone 2,Zone 3
+2026-01-27 03:17:48,Himachal Pradesh,Solan,Kasauli,9.7,39.0,Zone 2,Zone 3
+2026-01-27 03:19:54,Himachal Pradesh,Solan,Kasauli,9.7,39.0,Zone 2,Zone 3
+2026-01-27 04:19:55,Himachal Pradesh,Solan,Kasauli,9.3,40.0,Zone 2,Zone 3
+2026-01-27 04:22:01,Himachal Pradesh,Solan,Kasauli,9.3,40.0,Zone 2,Zone 3
+2026-01-27 05:13:01,Himachal Pradesh,Solan,Kasauli,9.6,40.0,Zone 2,Zone 3
+2026-01-27 05:17:17,Himachal Pradesh,Solan,Kasauli,9.6,40.0,Zone 2,Zone 3
+2026-01-28 12:35:12,Himachal Pradesh,Solan,Kasauli,,86.0,,
+2026-01-28 17:14:33,Himachal Pradesh,Solan,Kasauli,6.9,92.0,Zone 2,Zone 3
+2026-01-28 17:17:59,Himachal Pradesh,Solan,Kasauli,6.9,92.0,Zone 2,Zone 3
+2026-01-28 19:30:15,Himachal Pradesh,Solan,Kasauli,4.6,94.0,Zone 2,Zone 3
+2026-01-28 19:31:49,Himachal Pradesh,Solan,Kasauli,,94.0,,
+2026-01-28 21:34:54,Himachal Pradesh,Solan,Kasauli,,73.0,,
+2026-01-28 23:20:32,Himachal Pradesh,Solan,Kasauli,5.2,86.0,Zone 2,Zone 3
+2026-01-28 23:30:59,Himachal Pradesh,Solan,Kasauli,5.2,86.0,Zone 2,Zone 3
+2026-01-29 02:32:46,Himachal Pradesh,Solan,Kasauli,,44.0,,
+2026-01-29 02:33:56,Himachal Pradesh,Solan,Kasauli,,44.0,,
+2026-01-29 04:28:40,Himachal Pradesh,Solan,Kasauli,6.7,39.0,Zone 2,Zone 3
+2026-01-29 04:30:07,Himachal Pradesh,Solan,Kasauli,6.7,39.0,Zone 2,Zone 3
+2026-01-29 05:21:59,Himachal Pradesh,Solan,Kasauli,6.7,37.0,Zone 2,Zone 3
+2026-01-29 05:23:54,Himachal Pradesh,Solan,Kasauli,6.7,37.0,Zone 2,Zone 3
+2026-01-29 15:35:50,Himachal Pradesh,Solan,Kasauli,,82.0,,
+2026-01-29 17:27:37,Himachal Pradesh,Solan,Kasauli,7.8,94.0,Zone 2,Zone 3
+2026-01-29 17:28:41,Himachal Pradesh,Solan,Kasauli,7.8,94.0,Zone 2,Zone 3
+2026-01-29 22:35:37,Himachal Pradesh,Solan,Kasauli,,40.0,,
+2026-01-29 22:37:59,Himachal Pradesh,Solan,Kasauli,,40.0,,
+2026-01-30 01:11:53,Himachal Pradesh,Solan,Kasauli,7.6,51.0,Zone 2,Zone 3
+2026-01-30 01:15:20,Himachal Pradesh,Solan,Kasauli,7.6,51.0,Zone 2,Zone 3
+2026-01-30 02:27:47,Himachal Pradesh,Solan,Kasauli,8.6,31.0,Zone 2,Zone 3
+2026-01-30 02:28:43,Himachal Pradesh,Solan,Kasauli,8.6,31.0,Zone 2,Zone 3
+2026-01-30 03:25:31,Himachal Pradesh,Solan,Kasauli,8.0,47.0,Zone 2,Zone 3
+2026-01-30 03:27:15,Himachal Pradesh,Solan,Kasauli,8.0,47.0,Zone 2,Zone 3
+2026-01-30 04:28:53,Himachal Pradesh,Solan,Kasauli,8.2,37.0,Zone 2,Zone 3
+2026-01-30 04:30:44,Himachal Pradesh,Solan,Kasauli,8.2,37.0,Zone 2,Zone 3
+2026-01-30 05:22:10,Himachal Pradesh,Solan,Kasauli,9.7,13.0,Zone 2,Zone 3
+2026-01-30 05:24:12,Himachal Pradesh,Solan,Kasauli,9.7,13.0,Zone 2,Zone 3
+2026-01-30 10:28:28,Himachal Pradesh,Solan,Kasauli,13.1,22.0,Zone 2,Zone 4
+2026-01-30 10:30:55,Himachal Pradesh,Solan,Kasauli,13.1,22.0,Zone 2,Zone 4
+2026-01-30 19:36:50,Himachal Pradesh,Solan,Kasauli,,25.0,,
+2026-01-30 19:38:38,Himachal Pradesh,Solan,Kasauli,,25.0,,
+2026-01-30 21:35:14,Himachal Pradesh,Solan,Kasauli,,20.0,,
+2026-01-30 21:36:09,Himachal Pradesh,Solan,Kasauli,,20.0,,
+2026-01-31 13:20:27,Himachal Pradesh,Solan,Kasauli,11.2,73.0,Zone 2,Zone 3
+2026-01-31 13:22:44,Himachal Pradesh,Solan,Kasauli,11.2,73.0,Zone 2,Zone 3
+2026-01-31 14:30:03,Himachal Pradesh,Solan,Kasauli,11.0,49.0,Zone 2,Zone 3
+2026-01-31 14:31:12,Himachal Pradesh,Solan,Kasauli,11.0,49.0,Zone 2,Zone 3
+2026-01-31 15:24:00,Himachal Pradesh,Solan,Kasauli,10.7,53.0,Zone 2,Zone 3
+2026-01-31 15:25:17,Himachal Pradesh,Solan,Kasauli,10.7,53.0,Zone 2,Zone 3
+2026-01-31 20:23:35,Himachal Pradesh,Solan,Kasauli,9.3,69.0,Zone 2,Zone 3
+2026-01-31 20:25:44,Himachal Pradesh,Solan,Kasauli,9.3,69.0,Zone 2,Zone 3
+2026-01-31 22:28:38,Himachal Pradesh,Solan,Kasauli,9.2,64.0,Zone 2,Zone 3
+2026-01-31 22:30:10,Himachal Pradesh,Solan,Kasauli,9.2,64.0,Zone 2,Zone 3
+2026-01-31 23:21:26,Himachal Pradesh,Solan,Kasauli,9.0,64.0,Zone 2,Zone 3
+2026-01-31 23:23:34,Himachal Pradesh,Solan,Kasauli,9.0,64.0,Zone 2,Zone 3
+2026-02-01 03:11:55,Himachal Pradesh,Solan,Kasauli,9.6,69.0,Zone 2,Zone 3
+2026-02-01 03:15:15,Himachal Pradesh,Solan,Kasauli,9.6,69.0,Zone 2,Zone 3
+2026-02-01 21:20:33,Himachal Pradesh,Solan,Kasauli,6.9,95.0,Zone 2,Zone 3
+2026-02-01 21:22:38,Himachal Pradesh,Solan,Kasauli,6.9,95.0,Zone 2,Zone 3
+2026-02-01 23:23:49,Himachal Pradesh,Solan,Kasauli,7.0,94.0,Zone 2,Zone 3
+2026-02-01 23:25:27,Himachal Pradesh,Solan,Kasauli,7.0,94.0,Zone 2,Zone 3
+2026-02-02 03:15:45,Himachal Pradesh,Solan,Kasauli,7.0,82.0,Zone 2,Zone 3
+2026-02-02 03:18:53,Himachal Pradesh,Solan,Kasauli,7.0,82.0,Zone 2,Zone 3
+2026-02-02 04:25:57,Himachal Pradesh,Solan,Kasauli,7.3,69.0,Zone 2,Zone 3
+2026-02-02 04:27:08,Himachal Pradesh,Solan,Kasauli,7.3,69.0,Zone 2,Zone 3
+2026-02-02 13:31:57,Himachal Pradesh,Solan,Kasauli,,74.0,,
+2026-02-02 13:32:41,Himachal Pradesh,Solan,Kasauli,,74.0,,
+2026-02-02 21:35:01,Himachal Pradesh,Solan,Kasauli,,79.0,,
+2026-02-02 21:36:06,Himachal Pradesh,Solan,Kasauli,,79.0,,
+2026-02-03 10:38:03,Himachal Pradesh,Solan,Kasauli,,86.0,,
+2026-02-03 10:39:24,Himachal Pradesh,Solan,Kasauli,,86.0,,
+2026-02-03 13:28:20,Himachal Pradesh,Solan,Kasauli,7.5,90.0,Zone 2,Zone 2
+2026-02-03 13:29:24,Himachal Pradesh,Solan,Kasauli,7.5,90.0,Zone 2,Zone 2
+2026-02-03 15:36:35,Himachal Pradesh,Solan,Kasauli,,83.0,,
+2026-02-03 15:39:02,Himachal Pradesh,Solan,Kasauli,,83.0,,
+2026-02-04 00:07:40,Himachal Pradesh,Solan,Kasauli,6.2,57.0,Zone 2,Zone 3
+2026-02-04 00:08:59,Himachal Pradesh,Solan,Kasauli,6.2,57.0,Zone 2,Zone 3
+2026-02-04 01:35:58,Himachal Pradesh,Solan,Kasauli,,56.0,,
+2026-02-04 01:36:40,Himachal Pradesh,Solan,Kasauli,,56.0,,
+2026-02-04 03:33:43,Himachal Pradesh,Solan,Kasauli,,60.0,,
+2026-02-04 03:34:29,Himachal Pradesh,Solan,Kasauli,,60.0,,
+2026-02-04 05:24:56,Himachal Pradesh,Solan,Kasauli,6.2,69.0,Zone 2,Zone 3
+2026-02-04 05:26:33,Himachal Pradesh,Solan,Kasauli,6.2,69.0,Zone 2,Zone 3
+2026-02-04 10:30:22,Himachal Pradesh,Solan,Kasauli,10.6,52.0,Zone 2,Zone 3
+2026-02-04 10:32:16,Himachal Pradesh,Solan,Kasauli,,52.0,,
+2026-02-04 13:05:12,Himachal Pradesh,Solan,Kasauli,13.0,53.0,Zone 2,Zone 4
+2026-02-04 13:30:40,Himachal Pradesh,Solan,Kasauli,13.0,53.0,Zone 2,Zone 4
+2026-02-04 15:40:33,Himachal Pradesh,Solan,Kasauli,,52.0,,
+2026-02-05 01:24:13,Himachal Pradesh,Solan,Kasauli,8.7,53.0,Zone 2,Zone 3
+2026-02-05 01:26:01,Himachal Pradesh,Solan,Kasauli,8.7,53.0,Zone 2,Zone 3
+2026-02-05 02:35:46,Himachal Pradesh,Solan,Kasauli,,56.0,,
+2026-02-05 03:19:27,Himachal Pradesh,Solan,Kasauli,8.6,40.0,Zone 2,Zone 3
+2026-02-05 13:31:59,Himachal Pradesh,Solan,Kasauli,,40.0,,
+2026-02-05 13:33:13,Himachal Pradesh,Solan,Kasauli,,40.0,,
+2026-02-05 16:40:55,Himachal Pradesh,Solan,Kasauli,,43.0,,
+2026-02-06 02:34:54,Himachal Pradesh,Solan,Kasauli,,53.0,,
+2026-02-06 02:36:23,Himachal Pradesh,Solan,Kasauli,,53.0,,
+2026-02-06 05:22:34,Himachal Pradesh,Solan,Kasauli,9.6,34.0,Zone 2,Zone 3
+2026-02-06 16:39:47,Himachal Pradesh,Solan,Kasauli,,62.0,,
+2026-02-07 01:22:07,Himachal Pradesh,Solan,Kasauli,8.8,27.0,Zone 2,Zone 3
+2026-02-07 02:34:42,Himachal Pradesh,Solan,Kasauli,,30.0,,
+2026-02-07 04:25:33,Himachal Pradesh,Solan,Kasauli,9.0,33.0,Zone 2,Zone 3
+2026-02-07 05:25:50,Himachal Pradesh,Solan,Kasauli,9.5,26.0,Zone 2,Zone 3
+2026-02-07 16:26:41,Himachal Pradesh,Solan,Kasauli,14.7,40.0,Zone 2,Zone 4
+2026-02-07 16:28:02,Himachal Pradesh,Solan,Kasauli,14.7,40.0,Zone 2,Zone 4
+2026-02-07 17:13:15,Himachal Pradesh,Solan,Kasauli,12.8,51.0,Zone 2,Zone 4
+2026-02-07 17:16:39,Himachal Pradesh,Solan,Kasauli,12.8,51.0,Zone 2,Zone 4
+2026-02-07 22:31:46,Himachal Pradesh,Solan,Kasauli,,48.0,,
+2026-02-08 00:35:09,Himachal Pradesh,Solan,Kasauli,,52.0,,
+2026-02-08 00:36:58,Himachal Pradesh,Solan,Kasauli,,52.0,,
+2026-02-08 01:17:08,Himachal Pradesh,Solan,Kasauli,7.4,55.0,Zone 2,Zone 3
+2026-02-08 02:26:36,Himachal Pradesh,Solan,Kasauli,7.4,56.0,Zone 2,Zone 3
+2026-02-08 02:28:20,Himachal Pradesh,Solan,Kasauli,7.4,56.0,Zone 2,Zone 3
+2026-02-08 03:24:55,Himachal Pradesh,Solan,Kasauli,7.9,52.0,Zone 2,Zone 3
+2026-02-08 03:52:00,Himachal Pradesh,Solan,Kasauli,9.4,46.0,Zone 2,Zone 3
+2026-02-08 04:31:45,Himachal Pradesh,Solan,Kasauli,,46.0,,
+2026-02-08 04:56:48,Himachal Pradesh,Solan,Kasauli,10.9,35.0,Zone 2,Zone 3
+2026-02-08 05:11:28,Himachal Pradesh,Solan,Kasauli,10.9,35.0,Zone 2,Zone 3
+2026-02-08 10:31:09,Himachal Pradesh,Solan,Kasauli,13.4,17.0,Zone 2,Zone 4
+2026-02-08 11:34:55,Himachal Pradesh,Solan,Kasauli,,24.0,,
+2026-02-08 12:35:50,Himachal Pradesh,Solan,Kasauli,,44.0,,
+2026-02-08 13:07:22,Himachal Pradesh,Solan,Kasauli,13.1,47.0,Zone 2,Zone 4
+2026-02-08 13:18:26,Himachal Pradesh,Solan,Kasauli,13.1,47.0,Zone 2,Zone 4
+2026-02-08 14:15:59,Himachal Pradesh,Solan,Kasauli,14.1,52.0,Zone 2,Zone 4
+2026-02-08 16:09:55,Himachal Pradesh,Solan,Kasauli,13.4,55.0,Zone 2,Zone 4
+2026-02-08 17:20:54,Himachal Pradesh,Solan,Kasauli,12.8,60.0,Zone 2,Zone 4
+2026-02-09 00:22:10,Himachal Pradesh,Solan,Kasauli,10.0,37.0,Zone 2,Zone 3
+2026-02-09 00:52:47,Himachal Pradesh,Solan,Kasauli,9.1,51.0,Zone 2,Zone 3
+2026-02-09 01:04:13,Himachal Pradesh,Solan,Kasauli,9.1,51.0,Zone 2,Zone 3
+2026-02-09 01:21:33,Himachal Pradesh,Solan,Kasauli,9.1,51.0,Zone 2,Zone 3
+2026-02-09 01:53:02,Himachal Pradesh,Solan,Kasauli,9.8,47.0,Zone 2,Zone 3
+2026-02-09 02:09:36,Himachal Pradesh,Solan,Kasauli,9.8,47.0,Zone 2,Zone 3
+2026-02-09 05:11:08,Himachal Pradesh,Solan,Kasauli,9.0,30.0,Zone 2,Zone 3
+2026-02-09 07:25:38,Himachal Pradesh,Solan,Kasauli,8.3,26.0,Zone 2,Zone 3
+2026-02-09 11:36:03,Himachal Pradesh,Solan,Kasauli,,24.0,,
+2026-02-09 13:25:45,Himachal Pradesh,Solan,Kasauli,13.0,51.0,Zone 2,Zone 4
+2026-02-09 13:31:55,Himachal Pradesh,Solan,Kasauli,,51.0,,
+2026-02-09 15:29:27,Himachal Pradesh,Solan,Kasauli,12.2,65.0,Zone 2,Zone 4
+2026-02-09 16:07:38,Himachal Pradesh,Solan,Kasauli,13.2,62.0,Zone 2,Zone 4
+2026-02-09 16:30:59,Himachal Pradesh,Solan,Kasauli,13.2,62.0,Zone 2,Zone 4
+2026-02-09 17:23:27,Himachal Pradesh,Solan,Kasauli,10.3,73.0,Zone 2,Zone 3
+2026-02-09 18:31:49,Himachal Pradesh,Solan,Kasauli,,65.0,,
+2026-02-10 03:07:00,Himachal Pradesh,Solan,Kasauli,8.0,73.0,Zone 2,Zone 3
+2026-02-10 03:21:43,Himachal Pradesh,Solan,Kasauli,8.0,73.0,Zone 2,Zone 3
+2026-02-10 04:03:28,Himachal Pradesh,Solan,Kasauli,7.8,62.0,Zone 2,Zone 3
+2026-02-10 04:21:43,Himachal Pradesh,Solan,Kasauli,7.8,62.0,Zone 2,Zone 3
+2026-02-10 05:04:14,Himachal Pradesh,Solan,Kasauli,8.3,21.0,Zone 2,Zone 3
+2026-02-10 05:19:58,Himachal Pradesh,Solan,Kasauli,8.3,21.0,Zone 2,Zone 3
+2026-02-10 07:36:18,Himachal Pradesh,Solan,Kasauli,,8.0,,
+2026-02-10 13:32:34,Himachal Pradesh,Solan,Kasauli,,49.0,,
+2026-02-10 13:33:44,Himachal Pradesh,Solan,Kasauli,,49.0,,
+2026-02-10 14:39:29,Himachal Pradesh,Solan,Kasauli,,51.0,,
+2026-02-10 15:28:31,Himachal Pradesh,Solan,Kasauli,14.1,52.0,Zone 2,Zone 4
+2026-02-10 16:26:54,Himachal Pradesh,Solan,Kasauli,14.4,51.0,Zone 2,Zone 4
+2026-02-10 17:02:55,Himachal Pradesh,Solan,Kasauli,14.3,52.0,Zone 2,Zone 4
+2026-02-10 17:21:02,Himachal Pradesh,Solan,Kasauli,14.3,52.0,Zone 2,Zone 4
+2026-02-10 17:39:47,Himachal Pradesh,Solan,Kasauli,,52.0,,
+2026-02-10 19:33:48,Himachal Pradesh,Solan,Kasauli,,65.0,,
+2026-02-10 20:25:54,Himachal Pradesh,Solan,Kasauli,8.5,65.0,Zone 2,Zone 3
+2026-02-10 21:34:37,Himachal Pradesh,Solan,Kasauli,,49.0,,
+2026-02-11 01:11:26,Himachal Pradesh,Solan,Kasauli,10.8,14.0,Zone 2,Zone 3
+2026-02-11 03:09:43,Himachal Pradesh,Solan,Kasauli,10.5,16.0,Zone 2,Zone 3
+2026-02-11 03:25:07,Himachal Pradesh,Solan,Kasauli,10.5,16.0,Zone 2,Zone 3
+2026-02-11 04:07:01,Himachal Pradesh,Solan,Kasauli,10.2,21.0,Zone 2,Zone 3
+2026-02-11 04:24:57,Himachal Pradesh,Solan,Kasauli,10.2,21.0,Zone 2,Zone 3
+2026-02-11 07:32:03,Himachal Pradesh,Solan,Kasauli,,39.0,,
+2026-02-11 10:29:52,Himachal Pradesh,Solan,Kasauli,11.0,38.0,Zone 2,Zone 3
+2026-02-11 15:20:48,Himachal Pradesh,Solan,Kasauli,18.9,40.0,Zone 3,Zone 4
+2026-02-11 15:34:40,Himachal Pradesh,Solan,Kasauli,,40.0,,
+2026-02-11 16:15:58,Himachal Pradesh,Solan,Kasauli,17.0,42.0,Zone 3,Zone 4
+2026-02-11 16:35:25,Himachal Pradesh,Solan,Kasauli,,42.0,,
+2026-02-11 19:13:12,Himachal Pradesh,Solan,Kasauli,8.9,70.0,Zone 2,Zone 3
+2026-02-11 20:20:06,Himachal Pradesh,Solan,Kasauli,9.1,68.0,Zone 2,Zone 3
+2026-02-11 20:36:06,Himachal Pradesh,Solan,Kasauli,,68.0,,
+2026-02-11 21:28:36,Himachal Pradesh,Solan,Kasauli,8.9,65.0,Zone 2,Zone 3
+2026-02-11 22:37:57,Himachal Pradesh,Solan,Kasauli,,60.0,,
+2026-02-11 23:35:15,Himachal Pradesh,Solan,Kasauli,,56.0,,
+2026-02-12 01:26:46,Himachal Pradesh,Solan,Kasauli,11.5,48.0,Zone 2,Zone 3
+2026-02-12 01:34:48,Himachal Pradesh,Solan,Kasauli,,48.0,,
+2026-02-12 03:01:14,Himachal Pradesh,Solan,Kasauli,11.3,47.0,Zone 2,Zone 3
+2026-02-12 03:12:26,Himachal Pradesh,Solan,Kasauli,11.3,47.0,Zone 2,Zone 3
+2026-02-12 04:59:03,Himachal Pradesh,Solan,Kasauli,12.3,29.0,Zone 2,Zone 4
+2026-02-12 05:12:26,Himachal Pradesh,Solan,Kasauli,12.3,29.0,Zone 2,Zone 4
+2026-02-12 07:25:06,Himachal Pradesh,Solan,Kasauli,13.4,24.0,Zone 2,Zone 4
+2026-02-12 13:19:55,Himachal Pradesh,Solan,Kasauli,16.1,49.0,Zone 3,Zone 4
+2026-02-12 13:28:12,Himachal Pradesh,Solan,Kasauli,16.1,49.0,Zone 3,Zone 4
+2026-02-12 14:31:00,Himachal Pradesh,Solan,Kasauli,15.1,56.0,Zone 2,Zone 4
+2026-02-12 15:31:54,Himachal Pradesh,Solan,Kasauli,,57.0,,
+2026-02-12 16:12:04,Himachal Pradesh,Solan,Kasauli,15.7,64.0,Zone 3,Zone 4
+2026-02-12 16:29:28,Himachal Pradesh,Solan,Kasauli,15.7,64.0,Zone 3,Zone 4
+2026-02-12 17:07:31,Himachal Pradesh,Solan,Kasauli,13.3,73.0,Zone 2,Zone 4
+2026-02-12 17:20:13,Himachal Pradesh,Solan,Kasauli,13.3,73.0,Zone 2,Zone 4
+2026-02-12 18:30:40,Himachal Pradesh,Solan,Kasauli,10.8,73.0,Zone 2,Zone 3
+2026-02-12 19:11:01,Himachal Pradesh,Solan,Kasauli,10.5,69.0,Zone 2,Zone 3
+2026-02-12 21:19:43,Himachal Pradesh,Solan,Kasauli,10.4,65.0,Zone 2,Zone 3
+2026-02-12 21:33:33,Himachal Pradesh,Solan,Kasauli,,65.0,,
+2026-02-12 22:25:01,Himachal Pradesh,Solan,Kasauli,10.4,66.0,Zone 2,Zone 3
+2026-02-12 23:25:45,Himachal Pradesh,Solan,Kasauli,10.2,64.0,Zone 2,Zone 3
+2026-02-13 00:29:14,Himachal Pradesh,Solan,Kasauli,11.6,51.0,Zone 2,Zone 3
+2026-02-13 01:06:21,Himachal Pradesh,Solan,Kasauli,10.5,61.0,Zone 2,Zone 3
+2026-02-13 01:23:58,Himachal Pradesh,Solan,Kasauli,10.5,61.0,Zone 2,Zone 3
+2026-02-13 02:17:34,Himachal Pradesh,Solan,Kasauli,10.2,60.0,Zone 2,Zone 3
+2026-02-13 03:00:20,Himachal Pradesh,Solan,Kasauli,10.4,60.0,Zone 2,Zone 3
+2026-02-13 03:15:08,Himachal Pradesh,Solan,Kasauli,10.4,60.0,Zone 2,Zone 3
+2026-02-13 04:15:39,Himachal Pradesh,Solan,Kasauli,10.4,52.0,Zone 2,Zone 3
+2026-02-13 04:55:51,Himachal Pradesh,Solan,Kasauli,10.3,53.0,Zone 2,Zone 3
+2026-02-13 05:09:49,Himachal Pradesh,Solan,Kasauli,10.3,53.0,Zone 2,Zone 3
+2026-02-13 10:41:13,Himachal Pradesh,Solan,Kasauli,,25.0,,
+2026-02-13 12:08:04,Himachal Pradesh,Solan,Kasauli,15.1,39.0,Zone 2,Zone 4
+2026-02-13 12:32:05,Himachal Pradesh,Solan,Kasauli,,39.0,,
+2026-02-13 14:08:49,Himachal Pradesh,Solan,Kasauli,17.4,51.0,Zone 3,Zone 4
+2026-02-13 14:26:50,Himachal Pradesh,Solan,Kasauli,17.4,51.0,Zone 3,Zone 4
+2026-02-13 15:27:51,Himachal Pradesh,Solan,Kasauli,17.0,55.0,Zone 3,Zone 4
+2026-02-13 16:06:48,Himachal Pradesh,Solan,Kasauli,16.2,56.0,Zone 3,Zone 4
+2026-02-13 16:24:44,Himachal Pradesh,Solan,Kasauli,16.2,56.0,Zone 3,Zone 4
+2026-02-13 17:09:50,Himachal Pradesh,Solan,Kasauli,15.8,65.0,Zone 3,Zone 4
+2026-02-13 20:23:26,Himachal Pradesh,Solan,Kasauli,9.9,82.0,Zone 2,Zone 3
+2026-02-13 22:11:36,Himachal Pradesh,Solan,Kasauli,9.7,82.0,Zone 2,Zone 3
+2026-02-13 23:08:25,Himachal Pradesh,Solan,Kasauli,9.6,79.0,Zone 2,Zone 3
+2026-02-13 23:37:06,Himachal Pradesh,Solan,Kasauli,,79.0,,
+2026-02-14 00:13:09,Himachal Pradesh,Solan,Kasauli,9.0,86.0,Zone 2,Zone 3
+2026-02-14 01:10:59,Himachal Pradesh,Solan,Kasauli,8.7,79.0,Zone 2,Zone 3
+2026-02-14 01:33:14,Himachal Pradesh,Solan,Kasauli,,79.0,,
+2026-02-14 02:04:59,Himachal Pradesh,Solan,Kasauli,9.1,69.0,Zone 2,Zone 3
+2026-02-14 02:23:36,Himachal Pradesh,Solan,Kasauli,9.1,69.0,Zone 2,Zone 3
+2026-02-14 03:02:00,Himachal Pradesh,Solan,Kasauli,9.4,72.0,Zone 2,Zone 3
+2026-02-14 03:18:22,Himachal Pradesh,Solan,Kasauli,9.4,72.0,Zone 2,Zone 3
+2026-02-14 04:14:50,Himachal Pradesh,Solan,Kasauli,9.7,65.0,Zone 2,Zone 3
+2026-02-14 05:10:05,Himachal Pradesh,Solan,Kasauli,10.3,43.0,Zone 2,Zone 3
+2026-02-14 08:18:09,Himachal Pradesh,Solan,Kasauli,10.0,51.0,Zone 2,Zone 3
+2026-02-14 09:38:18,Himachal Pradesh,Solan,Kasauli,,48.0,,
+2026-02-14 11:11:39,Himachal Pradesh,Solan,Kasauli,13.4,40.0,Zone 2,Zone 4
+2026-02-14 11:25:01,Himachal Pradesh,Solan,Kasauli,13.4,40.0,Zone 2,Zone 4
+2026-02-14 12:10:15,Himachal Pradesh,Solan,Kasauli,15.1,42.0,Zone 2,Zone 4
+2026-02-14 12:29:48,Himachal Pradesh,Solan,Kasauli,15.1,42.0,Zone 2,Zone 4
+2026-02-14 14:16:53,Himachal Pradesh,Solan,Kasauli,17.0,48.0,Zone 3,Zone 4
+2026-02-14 15:11:39,Himachal Pradesh,Solan,Kasauli,15.4,53.0,Zone 2,Zone 4
+2026-02-14 17:20:40,Himachal Pradesh,Solan,Kasauli,15.1,60.0,Zone 2,Zone 4
+2026-02-14 19:12:13,Himachal Pradesh,Solan,Kasauli,10.6,68.0,Zone 2,Zone 3
+2026-02-14 19:32:22,Himachal Pradesh,Solan,Kasauli,,68.0,,
+2026-02-14 19:53:51,Himachal Pradesh,Solan,Kasauli,10.3,70.0,Zone 2,Zone 3
+2026-02-14 20:08:45,Himachal Pradesh,Solan,Kasauli,10.3,70.0,Zone 2,Zone 3
+2026-02-14 21:24:27,Himachal Pradesh,Solan,Kasauli,9.7,60.0,Zone 2,Zone 3
+2026-02-14 23:05:21,Himachal Pradesh,Solan,Kasauli,9.6,59.0,Zone 2,Zone 3
+2026-02-14 23:24:46,Himachal Pradesh,Solan,Kasauli,9.6,59.0,Zone 2,Zone 3
+2026-02-15 00:20:29,Himachal Pradesh,Solan,Kasauli,9.7,52.0,Zone 2,Zone 3
+2026-02-15 01:52:09,Himachal Pradesh,Solan,Kasauli,9.6,47.0,Zone 2,Zone 3
+2026-02-15 02:08:03,Himachal Pradesh,Solan,Kasauli,9.6,47.0,Zone 2,Zone 3
+2026-02-15 03:04:44,Himachal Pradesh,Solan,Kasauli,10.0,40.0,Zone 2,Zone 3
+2026-02-15 03:23:39,Himachal Pradesh,Solan,Kasauli,10.0,40.0,Zone 2,Zone 3
+2026-02-15 03:50:04,Himachal Pradesh,Solan,Kasauli,11.1,31.0,Zone 2,Zone 3
+2026-02-15 04:06:17,Himachal Pradesh,Solan,Kasauli,11.1,31.0,Zone 2,Zone 3
+2026-02-15 05:04:43,Himachal Pradesh,Solan,Kasauli,11.0,33.0,Zone 2,Zone 3
+2026-02-15 05:24:07,Himachal Pradesh,Solan,Kasauli,11.0,33.0,Zone 2,Zone 3
+2026-02-15 07:26:59,Himachal Pradesh,Solan,Kasauli,10.9,30.0,Zone 2,Zone 3
+2026-02-15 10:40:38,Himachal Pradesh,Solan,Kasauli,,30.0,,
+2026-02-15 11:24:28,Himachal Pradesh,Solan,Kasauli,13.4,30.0,Zone 2,Zone 4
+2026-02-15 12:17:18,Himachal Pradesh,Solan,Kasauli,15.6,38.0,Zone 2,Zone 4
+2026-02-15 15:12:06,Himachal Pradesh,Solan,Kasauli,16.6,46.0,Zone 3,Zone 4
+2026-02-15 16:09:23,Himachal Pradesh,Solan,Kasauli,16.7,47.0,Zone 3,Zone 4
+2026-02-15 18:12:24,Himachal Pradesh,Solan,Kasauli,12.4,55.0,Zone 2,Zone 4
+2026-02-15 19:12:54,Himachal Pradesh,Solan,Kasauli,9.5,82.0,Zone 2,Zone 3
+2026-02-15 19:33:11,Himachal Pradesh,Solan,Kasauli,,82.0,,
+2026-02-15 20:10:45,Himachal Pradesh,Solan,Kasauli,8.9,86.0,Zone 2,Zone 3
+2026-02-15 21:05:29,Himachal Pradesh,Solan,Kasauli,9.8,69.0,Zone 2,Zone 3
+2026-02-15 21:24:35,Himachal Pradesh,Solan,Kasauli,9.8,69.0,Zone 2,Zone 3
+2026-02-15 21:55:51,Himachal Pradesh,Solan,Kasauli,9.7,69.0,Zone 2,Zone 3
+2026-02-15 22:13:12,Himachal Pradesh,Solan,Kasauli,9.7,69.0,Zone 2,Zone 3
+2026-02-15 23:05:43,Himachal Pradesh,Solan,Kasauli,9.8,72.0,Zone 2,Zone 3
+2026-02-15 23:26:21,Himachal Pradesh,Solan,Kasauli,9.8,72.0,Zone 2,Zone 3
+2026-02-16 00:21:26,Himachal Pradesh,Solan,Kasauli,10.2,65.0,Zone 2,Zone 3
+2026-02-16 00:52:49,Himachal Pradesh,Solan,Kasauli,10.5,60.0,Zone 2,Zone 3
+2026-02-16 01:05:24,Himachal Pradesh,Solan,Kasauli,10.5,60.0,Zone 2,Zone 3
+2026-02-16 01:22:18,Himachal Pradesh,Solan,Kasauli,10.5,60.0,Zone 2,Zone 3
+2026-02-16 01:52:27,Himachal Pradesh,Solan,Kasauli,10.1,62.0,Zone 2,Zone 3
+2026-02-16 02:09:06,Himachal Pradesh,Solan,Kasauli,10.1,62.0,Zone 2,Zone 3
+2026-02-16 02:51:35,Himachal Pradesh,Solan,Kasauli,10.4,59.0,Zone 2,Zone 3
+2026-02-16 03:04:55,Himachal Pradesh,Solan,Kasauli,10.4,59.0,Zone 2,Zone 3
+2026-02-16 03:24:20,Himachal Pradesh,Solan,Kasauli,10.4,59.0,Zone 2,Zone 3
+2026-02-16 04:06:53,Himachal Pradesh,Solan,Kasauli,10.4,56.0,Zone 2,Zone 3
+2026-02-16 04:52:59,Himachal Pradesh,Solan,Kasauli,10.0,56.0,Zone 2,Zone 3
+2026-02-16 05:07:04,Himachal Pradesh,Solan,Kasauli,10.0,56.0,Zone 2,Zone 3
+2026-02-16 10:38:42,Himachal Pradesh,Solan,Kasauli,,31.0,,
+2026-02-16 11:34:39,Himachal Pradesh,Solan,Kasauli,,34.0,,
+2026-02-16 12:13:47,Himachal Pradesh,Solan,Kasauli,16.9,30.0,Zone 3,Zone 4
+2026-02-16 13:22:10,Himachal Pradesh,Solan,Kasauli,17.2,44.0,Zone 3,Zone 4
+2026-02-16 13:29:31,Himachal Pradesh,Solan,Kasauli,17.2,44.0,Zone 3,Zone 4
+2026-02-16 14:13:04,Himachal Pradesh,Solan,Kasauli,15.6,48.0,Zone 2,Zone 4
+2026-02-16 14:31:56,Himachal Pradesh,Solan,Kasauli,,48.0,,
+2026-02-16 15:20:58,Himachal Pradesh,Solan,Kasauli,16.3,47.0,Zone 3,Zone 4
+2026-02-16 15:35:45,Himachal Pradesh,Solan,Kasauli,,47.0,,
+2026-02-16 16:15:36,Himachal Pradesh,Solan,Kasauli,16.3,53.0,Zone 3,Zone 4
+2026-02-16 16:34:30,Himachal Pradesh,Solan,Kasauli,,53.0,,
+2026-02-16 17:08:22,Himachal Pradesh,Solan,Kasauli,14.2,61.0,Zone 2,Zone 4
+2026-02-16 17:21:34,Himachal Pradesh,Solan,Kasauli,14.2,61.0,Zone 2,Zone 4
+2026-02-16 18:26:18,Himachal Pradesh,Solan,Kasauli,12.3,70.0,Zone 2,Zone 4
+2026-02-16 19:35:04,Himachal Pradesh,Solan,Kasauli,,47.0,,
+2026-02-16 21:39:29,Himachal Pradesh,Solan,Kasauli,,66.0,,
+2026-02-16 22:09:05,Himachal Pradesh,Solan,Kasauli,10.4,69.0,Zone 2,Zone 3
+2026-02-16 22:52:42,Himachal Pradesh,Solan,Kasauli,10.5,73.0,Zone 2,Zone 3
+2026-02-16 23:06:05,Himachal Pradesh,Solan,Kasauli,10.5,73.0,Zone 2,Zone 3
+2026-02-16 23:35:30,Himachal Pradesh,Solan,Kasauli,,73.0,,
+2026-02-17 00:08:36,Himachal Pradesh,Solan,Kasauli,10.3,57.0,Zone 2,Zone 3
+2026-02-17 00:31:22,Himachal Pradesh,Solan,Kasauli,10.3,57.0,Zone 2,Zone 3
+2026-02-17 01:57:13,Himachal Pradesh,Solan,Kasauli,10.1,55.0,Zone 2,Zone 3
+2026-02-17 02:12:27,Himachal Pradesh,Solan,Kasauli,10.1,55.0,Zone 2,Zone 3
+2026-02-17 04:10:59,Himachal Pradesh,Solan,Kasauli,10.0,34.0,Zone 2,Zone 3
+2026-02-17 04:56:30,Himachal Pradesh,Solan,Kasauli,10.2,21.0,Zone 2,Zone 3
+2026-02-17 05:09:39,Himachal Pradesh,Solan,Kasauli,10.2,21.0,Zone 2,Zone 3
+2026-02-17 07:21:23,Himachal Pradesh,Solan,Kasauli,10.0,16.0,Zone 2,Zone 3
+2026-02-17 08:23:20,Himachal Pradesh,Solan,Kasauli,10.6,17.0,Zone 2,Zone 3
+2026-02-17 12:26:31,Himachal Pradesh,Solan,Kasauli,15.0,35.0,Zone 2,Zone 4
+2026-02-17 15:14:20,Himachal Pradesh,Solan,Kasauli,17.8,34.0,Zone 3,Zone 4
+2026-02-17 17:33:20,Himachal Pradesh,Solan,Kasauli,,47.0,,
+2026-02-17 19:36:45,Himachal Pradesh,Solan,Kasauli,,52.0,,
+2026-02-17 21:20:08,Himachal Pradesh,Solan,Kasauli,12.6,30.0,Zone 2,Zone 4
+2026-02-17 21:32:44,Himachal Pradesh,Solan,Kasauli,,30.0,,
+2026-02-17 22:25:07,Himachal Pradesh,Solan,Kasauli,12.5,42.0,Zone 2,Zone 4
+2026-02-18 00:23:47,Himachal Pradesh,Solan,Kasauli,11.7,39.0,Zone 2,Zone 3
+2026-02-18 01:01:23,Himachal Pradesh,Solan,Kasauli,10.8,27.0,Zone 2,Zone 3
+2026-02-18 01:15:03,Himachal Pradesh,Solan,Kasauli,10.8,27.0,Zone 2,Zone 3
+2026-02-18 01:33:01,Himachal Pradesh,Solan,Kasauli,,27.0,,
+2026-02-18 02:03:34,Himachal Pradesh,Solan,Kasauli,10.7,51.0,Zone 2,Zone 3
+2026-02-18 02:22:39,Himachal Pradesh,Solan,Kasauli,10.7,51.0,Zone 2,Zone 3
+2026-02-18 03:02:40,Himachal Pradesh,Solan,Kasauli,11.3,27.0,Zone 2,Zone 3
+2026-02-18 03:15:08,Himachal Pradesh,Solan,Kasauli,11.3,27.0,Zone 2,Zone 3
+2026-02-18 03:57:42,Himachal Pradesh,Solan,Kasauli,10.4,35.0,Zone 2,Zone 3
+2026-02-18 04:14:56,Himachal Pradesh,Solan,Kasauli,10.4,35.0,Zone 2,Zone 3
+2026-02-18 04:56:05,Himachal Pradesh,Solan,Kasauli,10.2,47.0,Zone 2,Zone 3
+2026-02-18 05:09:44,Himachal Pradesh,Solan,Kasauli,10.2,47.0,Zone 2,Zone 3
+2026-02-18 07:24:54,Himachal Pradesh,Solan,Kasauli,8.3,62.0,Zone 2,Zone 3
+2026-02-18 11:28:47,Himachal Pradesh,Solan,Kasauli,11.4,51.0,Zone 2,Zone 3
+2026-02-18 11:40:47,Himachal Pradesh,Solan,Kasauli,,51.0,,
+2026-02-18 12:36:55,Himachal Pradesh,Solan,Kasauli,,51.0,,
+2026-02-18 13:38:48,Himachal Pradesh,Solan,Kasauli,,48.0,,
+2026-02-18 14:11:05,Himachal Pradesh,Solan,Kasauli,12.7,43.0,Zone 2,Zone 4
+2026-02-18 15:13:37,Himachal Pradesh,Solan,Kasauli,12.6,52.0,Zone 2,Zone 4
+2026-02-18 18:27:29,Himachal Pradesh,Solan,Kasauli,9.7,59.0,Zone 2,Zone 3
+2026-02-18 21:18:39,Himachal Pradesh,Solan,Kasauli,9.3,57.0,Zone 2,Zone 3
+2026-02-18 21:32:37,Himachal Pradesh,Solan,Kasauli,,57.0,,
+2026-02-18 22:29:58,Himachal Pradesh,Solan,Kasauli,9.4,56.0,Zone 2,Zone 3
+2026-02-18 23:39:38,Himachal Pradesh,Solan,Kasauli,,60.0,,
+2026-02-19 01:02:01,Himachal Pradesh,Solan,Kasauli,9.2,60.0,Zone 2,Zone 3
+2026-02-19 01:15:21,Himachal Pradesh,Solan,Kasauli,9.2,60.0,Zone 2,Zone 3
+2026-02-19 01:36:35,Himachal Pradesh,Solan,Kasauli,,60.0,,
+2026-02-19 02:05:48,Himachal Pradesh,Solan,Kasauli,10.0,60.0,Zone 2,Zone 3
+2026-02-19 02:38:35,Himachal Pradesh,Solan,Kasauli,,60.0,,
+2026-02-19 03:02:27,Himachal Pradesh,Solan,Kasauli,9.2,64.0,Zone 2,Zone 3
+2026-02-19 03:30:59,Himachal Pradesh,Solan,Kasauli,9.2,64.0,Zone 2,Zone 3
+2026-02-19 04:15:33,Himachal Pradesh,Solan,Kasauli,10.0,59.0,Zone 2,Zone 3
+2026-02-19 05:10:00,Himachal Pradesh,Solan,Kasauli,9.6,61.0,Zone 2,Zone 3
+2026-02-19 07:23:49,Himachal Pradesh,Solan,Kasauli,10.5,51.0,Zone 2,Zone 3
+2026-02-19 08:24:58,Himachal Pradesh,Solan,Kasauli,10.8,49.0,Zone 2,Zone 3
+2026-02-19 11:27:17,Himachal Pradesh,Solan,Kasauli,12.9,53.0,Zone 2,Zone 4
+2026-02-19 11:39:20,Himachal Pradesh,Solan,Kasauli,,53.0,,
+2026-02-19 12:31:02,Himachal Pradesh,Solan,Kasauli,14.0,56.0,Zone 2,Zone 4
+2026-02-19 13:04:44,Himachal Pradesh,Solan,Kasauli,14.6,61.0,Zone 2,Zone 4
+2026-02-19 13:25:12,Himachal Pradesh,Solan,Kasauli,14.6,61.0,Zone 2,Zone 4
+2026-02-19 13:37:30,Himachal Pradesh,Solan,Kasauli,,61.0,,
+2026-02-19 14:09:45,Himachal Pradesh,Solan,Kasauli,13.8,61.0,Zone 2,Zone 4
+2026-02-19 15:12:07,Himachal Pradesh,Solan,Kasauli,13.7,60.0,Zone 2,Zone 4
+2026-02-19 16:09:53,Himachal Pradesh,Solan,Kasauli,13.0,64.0,Zone 2,Zone 4
+2026-02-19 17:06:40,Himachal Pradesh,Solan,Kasauli,13.0,62.0,Zone 2,Zone 4
+2026-02-19 17:33:35,Himachal Pradesh,Solan,Kasauli,,62.0,,
+2026-02-19 20:29:40,Himachal Pradesh,Solan,Kasauli,10.5,72.0,Zone 2,Zone 3
+2026-02-19 21:14:46,Himachal Pradesh,Solan,Kasauli,10.8,70.0,Zone 2,Zone 3
+2026-02-19 21:29:30,Himachal Pradesh,Solan,Kasauli,10.8,70.0,Zone 2,Zone 3
+2026-02-19 22:18:10,Himachal Pradesh,Solan,Kasauli,11.1,68.0,Zone 2,Zone 3
+2026-02-19 22:36:16,Himachal Pradesh,Solan,Kasauli,,68.0,,
+2026-02-20 00:16:07,Himachal Pradesh,Solan,Kasauli,9.8,73.0,Zone 2,Zone 3
+2026-02-20 01:07:48,Himachal Pradesh,Solan,Kasauli,10.2,68.0,Zone 2,Zone 3
+2026-02-20 01:31:40,Himachal Pradesh,Solan,Kasauli,,68.0,,
+2026-02-20 01:59:11,Himachal Pradesh,Solan,Kasauli,10.0,69.0,Zone 2,Zone 3
+2026-02-20 02:15:35,Himachal Pradesh,Solan,Kasauli,10.0,69.0,Zone 2,Zone 3
+2026-02-20 03:13:31,Himachal Pradesh,Solan,Kasauli,10.6,65.0,Zone 2,Zone 3
+2026-02-20 04:13:54,Himachal Pradesh,Solan,Kasauli,10.8,62.0,Zone 2,Zone 3
+2026-02-20 04:57:05,Himachal Pradesh,Solan,Kasauli,10.4,64.0,Zone 2,Zone 3
+2026-02-20 05:10:34,Himachal Pradesh,Solan,Kasauli,10.4,64.0,Zone 2,Zone 3
+2026-02-20 11:21:59,Himachal Pradesh,Solan,Kasauli,14.6,52.0,Zone 2,Zone 4
+2026-02-20 11:33:01,Himachal Pradesh,Solan,Kasauli,,52.0,,
+2026-02-20 12:40:44,Himachal Pradesh,Solan,Kasauli,,52.0,,
+2026-02-20 13:15:48,Himachal Pradesh,Solan,Kasauli,18.0,49.0,Zone 3,Zone 4
+2026-02-20 13:35:41,Himachal Pradesh,Solan,Kasauli,,49.0,,
+2026-02-20 14:27:28,Himachal Pradesh,Solan,Kasauli,17.1,60.0,Zone 3,Zone 4
+2026-02-20 15:07:42,Himachal Pradesh,Solan,Kasauli,17.9,53.0,Zone 3,Zone 4
+2026-02-20 15:24:16,Himachal Pradesh,Solan,Kasauli,17.9,53.0,Zone 3,Zone 4
+2026-02-20 16:22:02,Himachal Pradesh,Solan,Kasauli,19.2,47.0,Zone 3,Zone 4
+2026-02-21 18:38:32,Himachal Pradesh,Solan,Kasauli,,85.0,,
+2026-02-21 19:10:29,Himachal Pradesh,Solan,Kasauli,9.7,90.0,Zone 2,Zone 3
+2026-02-21 19:31:31,Himachal Pradesh,Solan,Kasauli,,90.0,,
+2026-02-21 20:07:20,Himachal Pradesh,Solan,Kasauli,9.2,85.0,Zone 2,Zone 3
+2026-02-21 20:51:54,Himachal Pradesh,Solan,Kasauli,9.8,79.0,Zone 2,Zone 3
+2026-02-21 21:06:02,Himachal Pradesh,Solan,Kasauli,9.8,79.0,Zone 2,Zone 3
+2026-02-21 22:12:18,Himachal Pradesh,Solan,Kasauli,10.2,78.0,Zone 2,Zone 3
+2026-02-21 23:05:50,Himachal Pradesh,Solan,Kasauli,10.3,82.0,Zone 2,Zone 3
+2026-02-21 23:25:30,Himachal Pradesh,Solan,Kasauli,10.3,82.0,Zone 2,Zone 3
+2026-02-22 03:04:06,Himachal Pradesh,Solan,Kasauli,10.4,79.0,Zone 2,Zone 3
+2026-02-22 03:22:11,Himachal Pradesh,Solan,Kasauli,10.4,79.0,Zone 2,Zone 3
+2026-02-22 04:05:40,Himachal Pradesh,Solan,Kasauli,10.3,79.0,Zone 2,Zone 3
+2026-02-22 04:26:40,Himachal Pradesh,Solan,Kasauli,10.3,79.0,Zone 2,Zone 3
+2026-02-22 05:04:44,Himachal Pradesh,Solan,Kasauli,9.9,81.0,Zone 2,Zone 3
+2026-02-22 05:23:35,Himachal Pradesh,Solan,Kasauli,9.9,81.0,Zone 2,Zone 3
+2026-02-22 07:22:41,Himachal Pradesh,Solan,Kasauli,9.9,72.0,Zone 2,Zone 3
+2026-02-22 08:26:48,Himachal Pradesh,Solan,Kasauli,9.8,79.0,Zone 2,Zone 3
+2026-02-22 10:28:06,Himachal Pradesh,Solan,Kasauli,12.7,60.0,Zone 2,Zone 4
+2026-02-22 11:19:06,Himachal Pradesh,Solan,Kasauli,14.1,56.0,Zone 2,Zone 4
+2026-02-22 11:30:25,Himachal Pradesh,Solan,Kasauli,14.1,56.0,Zone 2,Zone 4
+2026-02-22 12:12:45,Himachal Pradesh,Solan,Kasauli,16.5,52.0,Zone 3,Zone 4
+2026-02-22 12:31:30,Himachal Pradesh,Solan,Kasauli,,52.0,,
+2026-02-22 13:04:03,Himachal Pradesh,Solan,Kasauli,17.8,53.0,Zone 3,Zone 4
+2026-02-22 13:12:24,Himachal Pradesh,Solan,Kasauli,17.8,53.0,Zone 3,Zone 4
+2026-02-22 15:11:24,Himachal Pradesh,Solan,Kasauli,18.5,46.0,Zone 3,Zone 4
+2026-02-22 16:07:35,Himachal Pradesh,Solan,Kasauli,18.6,43.0,Zone 3,Zone 4
+2026-02-22 19:31:44,Himachal Pradesh,Solan,Kasauli,,94.0,,
+2026-02-22 23:05:24,Himachal Pradesh,Solan,Kasauli,9.9,91.0,Zone 2,Zone 3
+2026-02-22 23:25:52,Himachal Pradesh,Solan,Kasauli,9.9,91.0,Zone 2,Zone 3
+2026-02-23 01:04:36,Himachal Pradesh,Solan,Kasauli,10.2,69.0,Zone 2,Zone 3
+2026-02-23 01:22:01,Himachal Pradesh,Solan,Kasauli,10.2,69.0,Zone 2,Zone 3
+2026-02-23 02:08:48,Himachal Pradesh,Solan,Kasauli,10.0,72.0,Zone 2,Zone 3
+2026-02-23 03:04:30,Himachal Pradesh,Solan,Kasauli,10.1,73.0,Zone 2,Zone 3
+2026-02-23 03:23:41,Himachal Pradesh,Solan,Kasauli,10.1,73.0,Zone 2,Zone 3
+2026-02-23 04:07:26,Himachal Pradesh,Solan,Kasauli,10.3,72.0,Zone 2,Zone 3
+2026-02-23 04:52:31,Himachal Pradesh,Solan,Kasauli,10.3,65.0,Zone 2,Zone 3
+2026-02-23 05:06:27,Himachal Pradesh,Solan,Kasauli,10.3,65.0,Zone 2,Zone 3
+2026-02-23 07:23:31,Himachal Pradesh,Solan,Kasauli,10.2,62.0,Zone 2,Zone 3
+2026-02-23 08:26:59,Himachal Pradesh,Solan,Kasauli,10.2,64.0,Zone 2,Zone 3
+2026-02-23 10:38:10,Himachal Pradesh,Solan,Kasauli,,51.0,,
+2026-02-23 11:34:11,Himachal Pradesh,Solan,Kasauli,,42.0,,
+2026-02-23 13:23:03,Himachal Pradesh,Solan,Kasauli,17.8,56.0,Zone 3,Zone 4
+2026-02-23 13:30:54,Himachal Pradesh,Solan,Kasauli,17.8,56.0,Zone 3,Zone 4
+2026-02-23 14:14:55,Himachal Pradesh,Solan,Kasauli,13.6,74.0,Zone 2,Zone 4
+2026-02-23 14:32:41,Himachal Pradesh,Solan,Kasauli,,74.0,,
+2026-02-23 15:37:21,Himachal Pradesh,Solan,Kasauli,,61.0,,
+2026-02-23 16:16:54,Himachal Pradesh,Solan,Kasauli,17.7,60.0,Zone 3,Zone 4
+2026-02-23 17:08:32,Himachal Pradesh,Solan,Kasauli,17.4,60.0,Zone 3,Zone 4
+2026-02-23 17:33:56,Himachal Pradesh,Solan,Kasauli,,60.0,,
+2026-02-23 18:27:31,Himachal Pradesh,Solan,Kasauli,12.8,72.0,Zone 2,Zone 4
+2026-02-23 19:09:44,Himachal Pradesh,Solan,Kasauli,10.2,92.0,Zone 2,Zone 3
+2026-02-23 19:38:32,Himachal Pradesh,Solan,Kasauli,,92.0,,
+2026-02-23 21:12:27,Himachal Pradesh,Solan,Kasauli,10.5,82.0,Zone 2,Zone 3
+2026-02-23 21:27:38,Himachal Pradesh,Solan,Kasauli,10.5,82.0,Zone 2,Zone 3
+2026-02-23 22:23:51,Himachal Pradesh,Solan,Kasauli,10.5,83.0,Zone 2,Zone 3
+2026-02-23 23:30:28,Himachal Pradesh,Solan,Kasauli,11.2,75.0,Zone 2,Zone 3
+2026-02-24 00:07:56,Himachal Pradesh,Solan,Kasauli,11.2,69.0,Zone 2,Zone 3
+2026-02-24 01:31:47,Himachal Pradesh,Solan,Kasauli,,85.0,,
+2026-02-24 02:11:48,Himachal Pradesh,Solan,Kasauli,10.8,75.0,Zone 2,Zone 3
+2026-02-24 02:28:13,Himachal Pradesh,Solan,Kasauli,10.8,75.0,Zone 2,Zone 3
+2026-02-24 03:11:52,Himachal Pradesh,Solan,Kasauli,11.0,69.0,Zone 2,Zone 3
+2026-02-24 03:27:12,Himachal Pradesh,Solan,Kasauli,11.0,69.0,Zone 2,Zone 3
+2026-02-24 04:25:00,Himachal Pradesh,Solan,Kasauli,10.7,74.0,Zone 2,Zone 3
+2026-02-24 05:02:56,Himachal Pradesh,Solan,Kasauli,10.7,75.0,Zone 2,Zone 3
+2026-02-24 05:11:56,Himachal Pradesh,Solan,Kasauli,10.7,75.0,Zone 2,Zone 3
+2026-02-24 07:20:59,Himachal Pradesh,Solan,Kasauli,11.1,44.0,Zone 2,Zone 3
+2026-02-24 10:31:02,Himachal Pradesh,Solan,Kasauli,13.5,26.0,Zone 2,Zone 4
+2026-02-24 11:27:08,Himachal Pradesh,Solan,Kasauli,16.1,27.0,Zone 2,Zone 4
+2026-02-24 11:37:20,Himachal Pradesh,Solan,Kasauli,,27.0,,
+2026-02-24 12:29:57,Himachal Pradesh,Solan,Kasauli,17.8,39.0,Zone 3,Zone 4
+2026-02-25 11:29:19,Himachal Pradesh,Solan,Kasauli,,48.0,,
+2026-02-27 15:07:39,Himachal Pradesh,Solan,Kasauli,20.3,43.0,Zone 3,Zone 4
+2026-02-27 15:26:03,Himachal Pradesh,Solan,Kasauli,20.3,43.0,Zone 3,Zone 4
+2026-02-28 15:06:30,Himachal Pradesh,Solan,Kasauli,19.3,34.0,Zone 3,Zone 4
+2026-03-01 11:39:49,Himachal Pradesh,Solan,Kasauli,,38.0,,
+2026-03-01 16:07:08,Himachal Pradesh,Solan,Kasauli,18.3,34.0,Zone 3,Zone 4
+2026-03-03 12:16:04,Himachal Pradesh,Solan,Kasauli,19.2,17.0,Zone 3,Zone 4
+2026-03-03 12:36:25,Himachal Pradesh,Solan,Kasauli,,17.0,,
+2026-03-04 01:31:12,Himachal Pradesh,Solan,Kasauli,16.4,29.0,Zone 2,Zone 4
+2026-03-05 10:23:50,Himachal Pradesh,Solan,Kasauli,20.2,27.0,Zone 3,Zone 4
+2026-03-05 18:24:03,Himachal Pradesh,Solan,Kasauli,19.6,64.0,Zone 3,Zone 4
+2026-03-05 19:30:46,Himachal Pradesh,Solan,Kasauli,19.0,52.0,Zone 3,Zone 4
+2026-03-05 19:57:26,Himachal Pradesh,Solan,Kasauli,19.2,47.0,Zone 3,Zone 4
+2026-03-05 20:25:49,Himachal Pradesh,Solan,Kasauli,19.2,47.0,Zone 3,Zone 4
+2026-03-05 23:18:44,Himachal Pradesh,Solan,Kasauli,19.1,39.0,Zone 3,Zone 4
+2026-03-05 23:31:22,Himachal Pradesh,Solan,Kasauli,19.1,39.0,Zone 3,Zone 4
+2026-03-06 00:59:40,Himachal Pradesh,Solan,Kasauli,18.4,43.0,Zone 3,Zone 4
+2026-03-06 01:37:04,Himachal Pradesh,Solan,Kasauli,,43.0,,
+2026-03-06 02:35:15,Himachal Pradesh,Solan,Kasauli,,46.0,,
+2026-03-06 03:02:49,Himachal Pradesh,Solan,Kasauli,17.6,49.0,Zone 3,Zone 4
+2026-03-06 03:20:31,Himachal Pradesh,Solan,Kasauli,17.6,49.0,Zone 3,Zone 4
+2026-03-06 07:21:27,Himachal Pradesh,Solan,Kasauli,18.7,33.0,Zone 3,Zone 4
+2026-03-06 08:20:10,Himachal Pradesh,Solan,Kasauli,18.5,34.0,Zone 3,Zone 4
+2026-03-06 09:38:15,Himachal Pradesh,Solan,Kasauli,,33.0,,
+2026-03-06 11:13:14,Himachal Pradesh,Solan,Kasauli,21.8,31.0,Zone 3,Zone 4
+2026-03-06 11:26:02,Himachal Pradesh,Solan,Kasauli,21.8,31.0,Zone 3,Zone 4
+2026-03-06 12:34:29,Himachal Pradesh,Solan,Kasauli,,46.0,,
+2026-03-06 13:07:20,Himachal Pradesh,Solan,Kasauli,24.0,49.0,Zone 3,Zone 4
+2026-03-06 13:19:38,Himachal Pradesh,Solan,Kasauli,24.0,49.0,Zone 3,Zone 4
+2026-03-06 14:04:45,Himachal Pradesh,Solan,Kasauli,22.6,49.0,Zone 3,Zone 4
+2026-03-06 14:23:25,Himachal Pradesh,Solan,Kasauli,22.6,49.0,Zone 3,Zone 4
+2026-03-06 15:05:43,Himachal Pradesh,Solan,Kasauli,24.1,56.0,Zone 3,Zone 4
+2026-03-06 15:23:50,Himachal Pradesh,Solan,Kasauli,24.1,56.0,Zone 3,Zone 4
+2026-03-06 16:20:48,Himachal Pradesh,Solan,Kasauli,21.0,70.0,Zone 3,Zone 4
+2026-03-06 18:18:13,Himachal Pradesh,Solan,Kasauli,17.0,91.0,Zone 3,Zone 4
+2026-03-06 19:23:34,Himachal Pradesh,Solan,Kasauli,15.6,90.0,Zone 3,Zone 4
+2026-03-06 19:39:21,Himachal Pradesh,Solan,Kasauli,,90.0,,
+2026-03-06 20:05:31,Himachal Pradesh,Solan,Kasauli,16.2,86.0,Zone 3,Zone 4
+2026-03-06 20:38:12,Himachal Pradesh,Solan,Kasauli,,86.0,,
+2026-03-06 21:05:20,Himachal Pradesh,Solan,Kasauli,16.1,82.0,Zone 3,Zone 4
+2026-03-06 21:35:05,Himachal Pradesh,Solan,Kasauli,,82.0,,
+2026-03-06 22:07:12,Himachal Pradesh,Solan,Kasauli,16.1,78.0,Zone 3,Zone 4
+2026-03-06 22:28:17,Himachal Pradesh,Solan,Kasauli,16.1,78.0,Zone 3,Zone 4
+2026-03-06 23:17:39,Himachal Pradesh,Solan,Kasauli,15.8,82.0,Zone 3,Zone 4
+2026-03-07 00:30:36,Himachal Pradesh,Solan,Kasauli,15.2,90.0,Zone 3,Zone 4
+2026-03-07 01:11:15,Himachal Pradesh,Solan,Kasauli,15.3,91.0,Zone 3,Zone 4
+2026-03-07 02:14:36,Himachal Pradesh,Solan,Kasauli,15.0,92.0,Zone 3,Zone 4
+2026-03-07 03:09:19,Himachal Pradesh,Solan,Kasauli,14.7,86.0,Zone 3,Zone 4
+2026-03-07 03:55:19,Himachal Pradesh,Solan,Kasauli,16.2,69.0,Zone 3,Zone 4
+2026-03-07 04:10:53,Himachal Pradesh,Solan,Kasauli,16.2,69.0,Zone 3,Zone 4
+2026-03-07 05:07:44,Himachal Pradesh,Solan,Kasauli,16.1,69.0,Zone 3,Zone 4
+2026-03-07 07:13:52,Himachal Pradesh,Solan,Kasauli,16.2,60.0,Zone 3,Zone 4
+2026-03-07 08:11:05,Himachal Pradesh,Solan,Kasauli,16.8,59.0,Zone 3,Zone 4
+2026-03-07 09:28:36,Himachal Pradesh,Solan,Kasauli,17.0,57.0,Zone 3,Zone 4
+2026-03-07 12:26:26,Himachal Pradesh,Solan,Kasauli,21.5,57.0,Zone 3,Zone 4
+2026-03-07 16:06:26,Himachal Pradesh,Solan,Kasauli,23.7,64.0,Zone 3,Zone 4
+2026-03-07 16:24:42,Himachal Pradesh,Solan,Kasauli,23.7,64.0,Zone 3,Zone 4
+2026-03-07 17:18:04,Himachal Pradesh,Solan,Kasauli,22.2,69.0,Zone 3,Zone 4
+2026-03-07 18:37:08,Himachal Pradesh,Solan,Kasauli,,82.0,,
+2026-03-07 19:28:05,Himachal Pradesh,Solan,Kasauli,16.5,87.0,Zone 3,Zone 4
+2026-03-07 20:05:28,Himachal Pradesh,Solan,Kasauli,16.7,85.0,Zone 3,Zone 4
+2026-03-07 20:25:34,Himachal Pradesh,Solan,Kasauli,16.7,85.0,Zone 3,Zone 4
+2026-03-07 22:10:16,Himachal Pradesh,Solan,Kasauli,17.9,62.0,Zone 3,Zone 4
+2026-03-07 23:21:14,Himachal Pradesh,Solan,Kasauli,18.9,35.0,Zone 3,Zone 4
+2026-03-07 23:59:24,Himachal Pradesh,Solan,Kasauli,19.0,31.0,Zone 3,Zone 4
+2026-03-08 00:19:33,Himachal Pradesh,Solan,Kasauli,19.0,31.0,Zone 3,Zone 4
+2026-03-08 01:00:53,Himachal Pradesh,Solan,Kasauli,18.6,34.0,Zone 3,Zone 4
+2026-03-08 01:17:53,Himachal Pradesh,Solan,Kasauli,18.6,34.0,Zone 3,Zone 4
+2026-03-08 02:07:11,Himachal Pradesh,Solan,Kasauli,18.0,42.0,Zone 3,Zone 4
+2026-03-08 03:18:47,Himachal Pradesh,Solan,Kasauli,17.6,43.0,Zone 3,Zone 4
+2026-03-08 04:04:59,Himachal Pradesh,Solan,Kasauli,17.5,43.0,Zone 3,Zone 4
+2026-03-08 04:24:52,Himachal Pradesh,Solan,Kasauli,17.5,43.0,Zone 3,Zone 4
+2026-03-08 07:21:22,Himachal Pradesh,Solan,Kasauli,17.7,31.0,Zone 3,Zone 4
+2026-03-08 08:23:50,Himachal Pradesh,Solan,Kasauli,18.1,25.0,Zone 3,Zone 4
+2026-03-08 09:39:34,Himachal Pradesh,Solan,Kasauli,,35.0,,
+2026-03-08 10:21:55,Himachal Pradesh,Solan,Kasauli,20.5,27.0,Zone 3,Zone 4
+2026-03-08 11:11:17,Himachal Pradesh,Solan,Kasauli,21.6,26.0,Zone 3,Zone 4
+2026-03-08 11:24:03,Himachal Pradesh,Solan,Kasauli,21.6,26.0,Zone 3,Zone 4
+2026-03-08 13:09:44,Himachal Pradesh,Solan,Kasauli,24.8,46.0,Zone 3,Zone 4
+2026-03-08 17:18:33,Himachal Pradesh,Solan,Kasauli,22.0,52.0,Zone 3,Zone 4
+2026-03-08 18:11:47,Himachal Pradesh,Solan,Kasauli,19.4,59.0,Zone 3,Zone 4
+2026-03-08 18:39:05,Himachal Pradesh,Solan,Kasauli,,59.0,,
+2026-03-08 19:08:24,Himachal Pradesh,Solan,Kasauli,17.1,69.0,Zone 3,Zone 4
+2026-03-08 19:29:45,Himachal Pradesh,Solan,Kasauli,17.1,69.0,Zone 3,Zone 4
+2026-03-08 20:06:00,Himachal Pradesh,Solan,Kasauli,17.6,60.0,Zone 3,Zone 4
+2026-03-08 20:26:02,Himachal Pradesh,Solan,Kasauli,17.6,60.0,Zone 3,Zone 4
+2026-03-08 21:04:44,Himachal Pradesh,Solan,Kasauli,18.0,56.0,Zone 3,Zone 4
+2026-03-08 21:22:09,Himachal Pradesh,Solan,Kasauli,18.0,56.0,Zone 3,Zone 4
+2026-03-08 21:54:04,Himachal Pradesh,Solan,Kasauli,19.4,25.0,Zone 3,Zone 4
+2026-03-08 22:11:36,Himachal Pradesh,Solan,Kasauli,19.4,25.0,Zone 3,Zone 4
+2026-03-08 23:03:48,Himachal Pradesh,Solan,Kasauli,19.0,26.0,Zone 3,Zone 4
+2026-03-08 23:24:01,Himachal Pradesh,Solan,Kasauli,19.0,26.0,Zone 3,Zone 4
+2026-03-09 00:20:22,Himachal Pradesh,Solan,Kasauli,19.4,16.0,Zone 3,Zone 4
+2026-03-09 01:02:57,Himachal Pradesh,Solan,Kasauli,,13.0,,
+2026-03-09 01:19:31,Himachal Pradesh,Solan,Kasauli,19.3,13.0,Zone 3,Zone 4
+2026-03-09 02:08:36,Himachal Pradesh,Solan,Kasauli,19.1,16.0,Zone 3,Zone 4
+2026-03-09 03:04:29,Himachal Pradesh,Solan,Kasauli,18.6,18.0,Zone 3,Zone 4
+2026-03-09 03:22:26,Himachal Pradesh,Solan,Kasauli,18.6,18.0,Zone 3,Zone 4
+2026-03-09 04:06:04,Himachal Pradesh,Solan,Kasauli,18.8,16.0,Zone 3,Zone 4
+2026-03-09 04:26:07,Himachal Pradesh,Solan,Kasauli,18.8,16.0,Zone 3,Zone 4
+2026-03-09 07:22:37,Himachal Pradesh,Solan,Kasauli,18.6,22.0,Zone 3,Zone 4
+2026-03-09 08:25:12,Himachal Pradesh,Solan,Kasauli,18.8,21.0,Zone 3,Zone 4
+2026-03-09 10:31:49,Himachal Pradesh,Solan,Kasauli,,24.0,,
+2026-03-09 12:28:33,Himachal Pradesh,Solan,Kasauli,23.1,27.0,Zone 3,Zone 4
+2026-03-09 13:06:33,Himachal Pradesh,Solan,Kasauli,24.1,34.0,Zone 3,Zone 4
+2026-03-09 13:22:04,Himachal Pradesh,Solan,Kasauli,24.1,34.0,Zone 3,Zone 4
+2026-03-09 13:36:38,Himachal Pradesh,Solan,Kasauli,,34.0,,
+2026-03-09 15:16:20,Himachal Pradesh,Solan,Kasauli,25.0,43.0,Zone 3,Zone 4
+2026-03-09 18:26:18,Himachal Pradesh,Solan,Kasauli,18.6,72.0,Zone 3,Zone 4
+2026-03-09 19:35:57,Himachal Pradesh,Solan,Kasauli,,65.0,,
+2026-03-09 22:07:32,Himachal Pradesh,Solan,Kasauli,17.9,69.0,Zone 3,Zone 4
+2026-03-09 22:26:22,Himachal Pradesh,Solan,Kasauli,17.9,69.0,Zone 3,Zone 4
+2026-03-10 00:17:58,Himachal Pradesh,Solan,Kasauli,18.6,43.0,Zone 3,Zone 4
+2026-03-10 00:35:59,Himachal Pradesh,Solan,Kasauli,,43.0,,
+2026-03-10 01:19:24,Himachal Pradesh,Solan,Kasauli,18.5,38.0,Zone 3,Zone 4
+2026-03-10 02:17:29,Himachal Pradesh,Solan,Kasauli,18.1,42.0,Zone 3,Zone 4
+2026-03-10 03:13:24,Himachal Pradesh,Solan,Kasauli,18.0,40.0,Zone 3,Zone 4
+2026-03-10 04:11:11,Himachal Pradesh,Solan,Kasauli,16.9,46.0,Zone 3,Zone 4
+2026-03-10 05:08:16,Himachal Pradesh,Solan,Kasauli,17.4,21.0,Zone 3,Zone 4
+2026-03-10 13:22:04,Himachal Pradesh,Solan,Kasauli,24.0,61.0,Zone 3,Zone 4
+2026-03-10 14:28:01,Himachal Pradesh,Solan,Kasauli,20.7,61.0,Zone 3,Zone 4
+2026-03-10 15:11:10,Himachal Pradesh,Solan,Kasauli,21.5,74.0,Zone 3,Zone 4
+2026-03-10 15:27:24,Himachal Pradesh,Solan,Kasauli,21.5,74.0,Zone 3,Zone 4
+2026-03-10 16:07:05,Himachal Pradesh,Solan,Kasauli,22.8,64.0,Zone 3,Zone 4
+2026-03-10 16:25:23,Himachal Pradesh,Solan,Kasauli,22.8,64.0,Zone 3,Zone 4
+2026-03-10 18:24:42,Himachal Pradesh,Solan,Kasauli,17.8,91.0,Zone 3,Zone 4
+2026-03-10 19:31:04,Himachal Pradesh,Solan,Kasauli,16.0,94.0,Zone 3,Zone 4
+2026-03-10 21:36:36,Himachal Pradesh,Solan,Kasauli,,59.0,,
+2026-03-10 22:34:50,Himachal Pradesh,Solan,Kasauli,,57.0,,
+2026-03-10 23:14:11,Himachal Pradesh,Solan,Kasauli,17.0,56.0,Zone 3,Zone 4
+2026-03-10 23:28:48,Himachal Pradesh,Solan,Kasauli,17.0,56.0,Zone 3,Zone 4
+2026-03-11 00:13:33,Himachal Pradesh,Solan,Kasauli,16.9,52.0,Zone 3,Zone 4
+2026-03-11 00:33:52,Himachal Pradesh,Solan,Kasauli,,52.0,,
+2026-03-11 01:06:53,Himachal Pradesh,Solan,Kasauli,16.6,44.0,Zone 3,Zone 4
+2026-03-11 01:19:22,Himachal Pradesh,Solan,Kasauli,16.6,44.0,Zone 3,Zone 4
+2026-03-11 02:16:29,Himachal Pradesh,Solan,Kasauli,17.4,24.0,Zone 3,Zone 4
+2026-03-11 02:57:20,Himachal Pradesh,Solan,Kasauli,17.2,18.0,Zone 2,Zone 4
+2026-03-11 03:08:53,Himachal Pradesh,Solan,Kasauli,17.2,18.0,Zone 2,Zone 4
+2026-03-11 03:56:05,Himachal Pradesh,Solan,Kasauli,17.5,13.0,Zone 2,Zone 4
+2026-03-11 04:10:37,Himachal Pradesh,Solan,Kasauli,17.5,13.0,Zone 2,Zone 4
+2026-03-11 04:55:16,Himachal Pradesh,Solan,Kasauli,16.1,13.0,Zone 2,Zone 4
+2026-03-11 05:08:09,Himachal Pradesh,Solan,Kasauli,16.1,13.0,Zone 2,Zone 4
+2026-03-11 07:15:53,Himachal Pradesh,Solan,Kasauli,17.3,20.0,Zone 2,Zone 4
+2026-03-11 08:16:34,Himachal Pradesh,Solan,Kasauli,17.8,18.0,Zone 3,Zone 4
+2026-03-11 09:38:10,Himachal Pradesh,Solan,Kasauli,,21.0,,
+2026-03-11 10:22:26,Himachal Pradesh,Solan,Kasauli,20.5,20.0,Zone 3,Zone 4
+2026-03-11 11:16:43,Himachal Pradesh,Solan,Kasauli,22.4,18.0,Zone 3,Zone 4
+2026-03-11 11:29:24,Himachal Pradesh,Solan,Kasauli,22.4,18.0,Zone 3,Zone 4
+2026-03-11 13:12:26,Himachal Pradesh,Solan,Kasauli,25.3,24.0,Zone 3,Zone 4
+2026-03-11 13:34:31,Himachal Pradesh,Solan,Kasauli,,24.0,,
+2026-03-11 15:09:49,Himachal Pradesh,Solan,Kasauli,25.5,21.0,Zone 3,Zone 4
+2026-03-11 15:26:59,Himachal Pradesh,Solan,Kasauli,25.5,21.0,Zone 3,Zone 4
+2026-03-11 17:12:30,Himachal Pradesh,Solan,Kasauli,23.6,21.0,Zone 3,Zone 4
+2026-03-11 18:24:41,Himachal Pradesh,Solan,Kasauli,20.7,22.0,Zone 3,Zone 4
+2026-03-11 19:35:41,Himachal Pradesh,Solan,Kasauli,,31.0,,
+2026-03-11 21:14:45,Himachal Pradesh,Solan,Kasauli,17.5,34.0,Zone 3,Zone 4
+2026-03-11 22:18:01,Himachal Pradesh,Solan,Kasauli,17.4,34.0,Zone 3,Zone 4
+2026-03-11 23:16:53,Himachal Pradesh,Solan,Kasauli,18.0,30.0,Zone 3,Zone 4
+2026-03-12 01:10:44,Himachal Pradesh,Solan,Kasauli,18.5,21.0,Zone 3,Zone 4
+2026-03-12 01:32:22,Himachal Pradesh,Solan,Kasauli,,21.0,,
+2026-03-12 04:07:41,Himachal Pradesh,Solan,Kasauli,18.5,26.0,Zone 3,Zone 4
+2026-03-12 07:17:44,Himachal Pradesh,Solan,Kasauli,17.7,30.0,Zone 3,Zone 4
+2026-03-12 08:21:50,Himachal Pradesh,Solan,Kasauli,18.1,38.0,Zone 3,Zone 4
+2026-03-12 10:26:40,Himachal Pradesh,Solan,Kasauli,18.7,38.0,Zone 3,Zone 4
+2026-03-12 11:19:15,Himachal Pradesh,Solan,Kasauli,21.6,33.0,Zone 3,Zone 4
+2026-03-12 11:31:11,Himachal Pradesh,Solan,Kasauli,21.6,33.0,Zone 3,Zone 4
+2026-03-12 12:21:21,Himachal Pradesh,Solan,Kasauli,23.2,33.0,Zone 3,Zone 4
+2026-03-12 12:39:55,Himachal Pradesh,Solan,Kasauli,,33.0,,
+2026-03-12 13:14:38,Himachal Pradesh,Solan,Kasauli,24.6,31.0,Zone 3,Zone 4
+2026-03-12 13:34:50,Himachal Pradesh,Solan,Kasauli,,31.0,,
+2026-03-12 14:09:16,Himachal Pradesh,Solan,Kasauli,24.8,31.0,Zone 3,Zone 4
+2026-03-12 14:29:38,Himachal Pradesh,Solan,Kasauli,24.8,31.0,Zone 3,Zone 4
+2026-03-12 15:27:56,Himachal Pradesh,Solan,Kasauli,25.6,34.0,Zone 3,Zone 4
+2026-03-12 18:23:48,Himachal Pradesh,Solan,Kasauli,20.0,43.0,Zone 3,Zone 4
+2026-03-12 19:32:46,Himachal Pradesh,Solan,Kasauli,,47.0,,
+2026-03-12 21:26:50,Himachal Pradesh,Solan,Kasauli,16.9,43.0,Zone 3,Zone 4
+2026-03-12 22:10:17,Himachal Pradesh,Solan,Kasauli,16.3,47.0,Zone 3,Zone 4
+2026-03-12 22:27:47,Himachal Pradesh,Solan,Kasauli,16.3,47.0,Zone 3,Zone 4
+2026-03-12 23:19:47,Himachal Pradesh,Solan,Kasauli,14.2,70.0,Zone 2,Zone 4
+2026-03-12 23:28:18,Himachal Pradesh,Solan,Kasauli,14.2,70.0,Zone 2,Zone 4
+2026-03-13 00:37:19,Himachal Pradesh,Solan,Kasauli,,52.0,,
+2026-03-13 02:20:06,Himachal Pradesh,Solan,Kasauli,14.6,60.0,Zone 2,Zone 4
+2026-03-13 03:14:29,Himachal Pradesh,Solan,Kasauli,14.4,60.0,Zone 2,Zone 4
+2026-03-13 03:53:03,Himachal Pradesh,Solan,Kasauli,14.5,56.0,Zone 2,Zone 4
+2026-03-13 04:08:15,Himachal Pradesh,Solan,Kasauli,14.5,56.0,Zone 2,Zone 4
+2026-03-13 04:56:08,Himachal Pradesh,Solan,Kasauli,14.4,56.0,Zone 2,Zone 4
+2026-03-13 05:09:02,Himachal Pradesh,Solan,Kasauli,14.4,56.0,Zone 2,Zone 4
+2026-03-13 07:19:39,Himachal Pradesh,Solan,Kasauli,15.0,48.0,Zone 2,Zone 4
+2026-03-13 08:19:15,Himachal Pradesh,Solan,Kasauli,15.3,47.0,Zone 2,Zone 4
+2026-03-13 09:40:42,Himachal Pradesh,Solan,Kasauli,,37.0,,
+2026-03-13 10:24:01,Himachal Pradesh,Solan,Kasauli,18.7,37.0,Zone 3,Zone 4
+2026-03-13 11:16:51,Himachal Pradesh,Solan,Kasauli,20.6,37.0,Zone 3,Zone 4
+2026-03-13 11:29:46,Himachal Pradesh,Solan,Kasauli,20.6,37.0,Zone 3,Zone 4
+2026-03-13 12:18:31,Himachal Pradesh,Solan,Kasauli,19.5,49.0,Zone 3,Zone 4
+2026-03-13 12:38:53,Himachal Pradesh,Solan,Kasauli,,49.0,,
+2026-03-13 13:13:47,Himachal Pradesh,Solan,Kasauli,21.4,47.0,Zone 3,Zone 4
+2026-03-13 13:35:17,Himachal Pradesh,Solan,Kasauli,,47.0,,
+2026-03-13 14:26:49,Himachal Pradesh,Solan,Kasauli,23.0,39.0,Zone 3,Zone 4
+2026-03-13 15:07:08,Himachal Pradesh,Solan,Kasauli,21.6,42.0,Zone 3,Zone 4
+2026-03-13 15:23:48,Himachal Pradesh,Solan,Kasauli,21.6,42.0,Zone 3,Zone 4
+2026-03-13 17:10:25,Himachal Pradesh,Solan,Kasauli,21.4,46.0,Zone 3,Zone 4
+2026-03-13 18:22:56,Himachal Pradesh,Solan,Kasauli,17.1,52.0,Zone 3,Zone 4
+2026-03-13 19:29:40,Himachal Pradesh,Solan,Kasauli,14.0,66.0,Zone 2,Zone 4
+2026-03-13 20:19:12,Himachal Pradesh,Solan,Kasauli,14.8,55.0,Zone 2,Zone 4
+2026-03-13 21:37:05,Himachal Pradesh,Solan,Kasauli,,64.0,,
+2026-03-13 22:07:19,Himachal Pradesh,Solan,Kasauli,13.9,64.0,Zone 2,Zone 4
+2026-03-13 22:40:20,Himachal Pradesh,Solan,Kasauli,,64.0,,
+2026-03-13 23:03:42,Himachal Pradesh,Solan,Kasauli,14.2,62.0,Zone 2,Zone 4
+2026-03-13 23:34:00,Himachal Pradesh,Solan,Kasauli,,62.0,,
+2026-03-14 00:07:48,Himachal Pradesh,Solan,Kasauli,14.7,59.0,Zone 2,Zone 4
+2026-03-14 00:29:57,Himachal Pradesh,Solan,Kasauli,14.7,59.0,Zone 2,Zone 4
+2026-03-14 01:00:00,Himachal Pradesh,Solan,Kasauli,16.5,22.0,Zone 2,Zone 4
+2026-03-14 01:10:51,Himachal Pradesh,Solan,Kasauli,16.5,22.0,Zone 2,Zone 4
+2026-03-14 02:02:17,Himachal Pradesh,Solan,Kasauli,15.8,37.0,Zone 2,Zone 4
+2026-03-14 02:20:54,Himachal Pradesh,Solan,Kasauli,15.8,37.0,Zone 2,Zone 4
+2026-03-14 03:14:38,Himachal Pradesh,Solan,Kasauli,15.8,34.0,Zone 2,Zone 4
+2026-03-14 04:09:17,Himachal Pradesh,Solan,Kasauli,16.5,22.0,Zone 2,Zone 4
+2026-03-14 05:09:06,Himachal Pradesh,Solan,Kasauli,17.3,13.0,Zone 2,Zone 4
+2026-03-14 09:38:57,Himachal Pradesh,Solan,Kasauli,,30.0,,
+2026-03-14 10:21:13,Himachal Pradesh,Solan,Kasauli,20.7,30.0,Zone 3,Zone 4
+2026-03-14 12:11:43,Himachal Pradesh,Solan,Kasauli,20.2,27.0,Zone 3,Zone 4
+2026-03-14 12:33:27,Himachal Pradesh,Solan,Kasauli,,27.0,,
+2026-03-14 13:03:54,Himachal Pradesh,Solan,Kasauli,23.4,29.0,Zone 3,Zone 4
+2026-03-14 13:14:26,Himachal Pradesh,Solan,Kasauli,23.4,29.0,Zone 3,Zone 4
+2026-03-14 15:16:18,Himachal Pradesh,Solan,Kasauli,21.2,42.0,Zone 3,Zone 4
+2026-03-14 17:05:00,Himachal Pradesh,Solan,Kasauli,17.8,31.0,Zone 3,Zone 4
+2026-03-14 17:23:53,Himachal Pradesh,Solan,Kasauli,17.8,31.0,Zone 3,Zone 4
+2026-03-14 18:13:32,Himachal Pradesh,Solan,Kasauli,17.5,31.0,Zone 3,Zone 4
+2026-03-14 19:13:54,Himachal Pradesh,Solan,Kasauli,16.2,8.0,Zone 2,Zone 4
+2026-03-14 19:33:47,Himachal Pradesh,Solan,Kasauli,,8.0,,
+2026-03-14 22:15:09,Himachal Pradesh,Solan,Kasauli,16.5,,,
+2026-03-14 23:08:20,Himachal Pradesh,Solan,Kasauli,15.9,,,
+2026-03-15 00:04:04,Himachal Pradesh,Solan,Kasauli,15.6,17.0,Zone 2,Zone 4
+2026-03-15 00:24:25,Himachal Pradesh,Solan,Kasauli,15.6,17.0,Zone 2,Zone 4
+2026-03-15 01:06:50,Himachal Pradesh,Solan,Kasauli,15.7,17.0,Zone 2,Zone 4
+2026-03-15 01:24:45,Himachal Pradesh,Solan,Kasauli,15.7,17.0,Zone 2,Zone 4
+2026-03-15 01:55:08,Himachal Pradesh,Solan,Kasauli,15.3,11.0,Zone 2,Zone 4
+2026-03-15 02:10:57,Himachal Pradesh,Solan,Kasauli,15.3,11.0,Zone 2,Zone 4
+2026-03-15 02:54:35,Himachal Pradesh,Solan,Kasauli,15.3,8.0,Zone 2,Zone 4
+2026-03-15 03:06:27,Himachal Pradesh,Solan,Kasauli,15.3,8.0,Zone 2,Zone 4
+2026-03-15 03:26:18,Himachal Pradesh,Solan,Kasauli,15.3,8.0,Zone 2,Zone 4
+2026-03-15 10:33:48,Himachal Pradesh,Solan,Kasauli,,52.0,,
+2026-03-15 19:35:29,Himachal Pradesh,Solan,Kasauli,,82.0,,
+2026-03-15 20:18:06,Himachal Pradesh,Solan,Kasauli,9.2,75.0,Zone 2,Zone 3
+2026-03-15 21:09:49,Himachal Pradesh,Solan,Kasauli,6.1,95.0,Zone 2,Zone 3
+2026-03-16 01:07:45,Himachal Pradesh,Solan,Kasauli,9.7,57.0,Zone 2,Zone 3
+2026-03-16 03:09:01,Himachal Pradesh,Solan,Kasauli,9.5,56.0,Zone 2,Zone 3
+2026-03-16 16:37:22,Himachal Pradesh,Solan,Kasauli,,81.0,,
+2026-03-16 18:34:28,Himachal Pradesh,Solan,Kasauli,,86.0,,
+2026-03-16 19:33:13,Himachal Pradesh,Solan,Kasauli,,85.0,,
+2026-03-16 20:27:57,Himachal Pradesh,Solan,Kasauli,10.5,79.0,Zone 2,Zone 3
+2026-03-16 21:34:59,Himachal Pradesh,Solan,Kasauli,,77.0,,
+2026-03-16 22:11:37,Himachal Pradesh,Solan,Kasauli,10.6,72.0,Zone 2,Zone 3
+2026-03-17 00:36:50,Himachal Pradesh,Solan,Kasauli,,83.0,,
+2026-03-17 02:23:56,Himachal Pradesh,Solan,Kasauli,10.4,77.0,Zone 2,Zone 3
+2026-03-17 04:17:14,Himachal Pradesh,Solan,Kasauli,10.9,59.0,Zone 2,Zone 3
+2026-03-17 07:22:09,Himachal Pradesh,Solan,Kasauli,10.8,44.0,Zone 2,Zone 3
+2026-03-17 08:22:10,Himachal Pradesh,Solan,Kasauli,11.3,52.0,Zone 2,Zone 3
+2026-03-17 15:37:08,Himachal Pradesh,Solan,Kasauli,,56.0,,
+2026-03-17 16:18:49,Himachal Pradesh,Solan,Kasauli,18.4,51.0,Zone 3,Zone 4
+2026-03-17 16:36:44,Himachal Pradesh,Solan,Kasauli,,51.0,,
+2026-03-17 17:12:41,Himachal Pradesh,Solan,Kasauli,17.0,59.0,Zone 3,Zone 4
+2026-03-17 17:24:06,Himachal Pradesh,Solan,Kasauli,17.0,59.0,Zone 3,Zone 4
+2026-03-17 18:34:56,Himachal Pradesh,Solan,Kasauli,,61.0,,
+2026-03-17 19:16:45,Himachal Pradesh,Solan,Kasauli,12.5,72.0,Zone 2,Zone 4
+2026-03-17 20:40:58,Himachal Pradesh,Solan,Kasauli,,61.0,,
+2026-03-17 22:14:16,Himachal Pradesh,Solan,Kasauli,13.7,47.0,Zone 2,Zone 4
+2026-03-17 23:35:27,Himachal Pradesh,Solan,Kasauli,,43.0,,
+2026-03-18 00:30:45,Himachal Pradesh,Solan,Kasauli,13.7,47.0,Zone 2,Zone 4
+2026-03-18 01:26:33,Himachal Pradesh,Solan,Kasauli,13.2,47.0,Zone 2,Zone 4
+2026-03-18 01:36:06,Himachal Pradesh,Solan,Kasauli,,47.0,,
+2026-03-18 02:25:28,Himachal Pradesh,Solan,Kasauli,13.5,43.0,Zone 2,Zone 4
+2026-03-18 03:06:13,Himachal Pradesh,Solan,Kasauli,13.9,33.0,Zone 2,Zone 4
+2026-03-18 03:21:09,Himachal Pradesh,Solan,Kasauli,13.9,33.0,Zone 2,Zone 4
+2026-03-18 04:17:28,Himachal Pradesh,Solan,Kasauli,13.3,33.0,Zone 2,Zone 4
+2026-03-18 05:12:45,Himachal Pradesh,Solan,Kasauli,12.1,46.0,Zone 2,Zone 4
+2026-03-18 07:26:30,Himachal Pradesh,Solan,Kasauli,11.9,55.0,Zone 2,Zone 4
+2026-03-18 14:14:24,Himachal Pradesh,Solan,Kasauli,14.5,44.0,Zone 2,Zone 4
+2026-03-18 14:33:33,Himachal Pradesh,Solan,Kasauli,,44.0,,
+2026-03-18 15:23:09,Himachal Pradesh,Solan,Kasauli,13.5,51.0,Zone 2,Zone 4
+2026-03-18 15:37:34,Himachal Pradesh,Solan,Kasauli,,51.0,,
+2026-03-18 16:20:23,Himachal Pradesh,Solan,Kasauli,13.3,48.0,Zone 2,Zone 4
+2026-03-18 17:38:52,Himachal Pradesh,Solan,Kasauli,,55.0,,
+2026-03-18 18:34:15,Himachal Pradesh,Solan,Kasauli,,53.0,,
+2026-03-18 23:30:26,Himachal Pradesh,Solan,Kasauli,12.8,49.0,Zone 2,Zone 4
+2026-03-18 23:37:20,Himachal Pradesh,Solan,Kasauli,,49.0,,
+2026-03-19 00:39:27,Himachal Pradesh,Solan,Kasauli,,51.0,,
+2026-03-19 01:32:51,Himachal Pradesh,Solan,Kasauli,,49.0,,
+2026-03-19 02:03:47,Himachal Pradesh,Solan,Kasauli,12.2,53.0,Zone 2,Zone 4
+2026-03-19 02:23:20,Himachal Pradesh,Solan,Kasauli,12.2,53.0,Zone 2,Zone 4
+2026-03-19 03:18:05,Himachal Pradesh,Solan,Kasauli,11.5,60.0,Zone 2,Zone 4
+2026-03-19 07:27:36,Himachal Pradesh,Solan,Kasauli,11.3,60.0,Zone 2,Zone 4
+2026-03-20 23:35:00,Himachal Pradesh,Solan,Kasauli,,78.0,,
+2026-03-21 00:13:59,Himachal Pradesh,Solan,Kasauli,6.4,78.0,Zone 2,Zone 3
+2026-03-21 00:36:14,Himachal Pradesh,Solan,Kasauli,,78.0,,
+2026-03-21 02:17:34,Himachal Pradesh,Solan,Kasauli,6.0,87.0,Zone 2,Zone 3
+2026-03-21 04:11:00,Himachal Pradesh,Solan,Kasauli,5.2,91.0,Zone 2,Zone 3
+2026-03-21 05:10:06,Himachal Pradesh,Solan,Kasauli,5.8,90.0,Zone 2,Zone 3
+2026-03-21 08:14:45,Himachal Pradesh,Solan,Kasauli,7.0,75.0,Zone 2,Zone 3
+2026-03-21 09:33:55,Himachal Pradesh,Solan,Kasauli,,69.0,,
+2026-03-21 10:16:07,Himachal Pradesh,Solan,Kasauli,11.4,51.0,Zone 2,Zone 3
+2026-03-21 11:09:19,Himachal Pradesh,Solan,Kasauli,12.5,69.0,Zone 2,Zone 4
+2026-03-21 11:22:23,Himachal Pradesh,Solan,Kasauli,12.5,69.0,Zone 2,Zone 4
+2026-03-21 12:30:02,Himachal Pradesh,Solan,Kasauli,14.4,65.0,Zone 2,Zone 4
+2026-03-21 14:18:19,Himachal Pradesh,Solan,Kasauli,16.8,64.0,Zone 3,Zone 4
+2026-03-21 15:12:44,Himachal Pradesh,Solan,Kasauli,15.4,70.0,Zone 3,Zone 4
+2026-03-21 17:03:38,Himachal Pradesh,Solan,Kasauli,12.9,75.0,Zone 2,Zone 4
+2026-03-21 17:22:09,Himachal Pradesh,Solan,Kasauli,12.9,75.0,Zone 2,Zone 4
+2026-03-21 18:12:03,Himachal Pradesh,Solan,Kasauli,10.2,86.0,Zone 2,Zone 3
+2026-03-21 18:40:21,Himachal Pradesh,Solan,Kasauli,,86.0,,
+2026-03-21 20:08:25,Himachal Pradesh,Solan,Kasauli,9.7,82.0,Zone 2,Zone 3
+2026-03-21 23:06:34,Himachal Pradesh,Solan,Kasauli,11.1,57.0,Zone 2,Zone 3
+2026-03-21 23:26:36,Himachal Pradesh,Solan,Kasauli,11.1,57.0,Zone 2,Zone 3
+2026-03-22 01:05:08,Himachal Pradesh,Solan,Kasauli,11.4,42.0,Zone 2,Zone 3
+2026-03-22 01:22:05,Himachal Pradesh,Solan,Kasauli,11.4,42.0,Zone 2,Zone 3
+2026-03-22 02:09:44,Himachal Pradesh,Solan,Kasauli,11.1,42.0,Zone 2,Zone 3
+2026-03-22 02:52:54,Himachal Pradesh,Solan,Kasauli,11.3,39.0,Zone 2,Zone 3
+2026-03-22 03:06:01,Himachal Pradesh,Solan,Kasauli,11.3,39.0,Zone 2,Zone 3
+2026-03-22 03:24:10,Himachal Pradesh,Solan,Kasauli,11.3,39.0,Zone 2,Zone 3
+2026-03-22 04:07:45,Himachal Pradesh,Solan,Kasauli,9.0,72.0,Zone 2,Zone 3
+2026-03-22 04:52:41,Himachal Pradesh,Solan,Kasauli,9.3,72.0,Zone 2,Zone 3
+2026-03-22 05:06:07,Himachal Pradesh,Solan,Kasauli,9.3,72.0,Zone 2,Zone 3
+2026-03-22 05:25:51,Himachal Pradesh,Solan,Kasauli,9.3,72.0,Zone 2,Zone 3
+2026-03-22 07:27:07,Himachal Pradesh,Solan,Kasauli,10.1,60.0,Zone 2,Zone 3
+2026-03-22 10:41:00,Himachal Pradesh,Solan,Kasauli,,52.0,,
+2026-03-22 12:16:53,Himachal Pradesh,Solan,Kasauli,16.6,47.0,Zone 3,Zone 4
+2026-03-22 13:07:33,Himachal Pradesh,Solan,Kasauli,17.6,52.0,Zone 3,Zone 4
+2026-03-22 13:30:48,Himachal Pradesh,Solan,Kasauli,17.6,52.0,Zone 3,Zone 4
+2026-03-22 14:20:13,Himachal Pradesh,Solan,Kasauli,19.7,57.0,Zone 3,Zone 4
+2026-03-22 16:10:42,Himachal Pradesh,Solan,Kasauli,16.1,72.0,Zone 3,Zone 4
+2026-03-22 17:04:20,Himachal Pradesh,Solan,Kasauli,15.2,72.0,Zone 3,Zone 4
+2026-03-22 17:23:02,Himachal Pradesh,Solan,Kasauli,15.2,72.0,Zone 3,Zone 4
+2026-03-22 20:10:48,Himachal Pradesh,Solan,Kasauli,10.1,95.0,Zone 2,Zone 3
+2026-03-22 23:06:14,Himachal Pradesh,Solan,Kasauli,11.2,65.0,Zone 2,Zone 3
+2026-03-22 23:26:48,Himachal Pradesh,Solan,Kasauli,11.2,65.0,Zone 2,Zone 3
+2026-03-23 00:03:13,Himachal Pradesh,Solan,Kasauli,11.3,48.0,Zone 2,Zone 3
+2026-03-23 00:23:08,Himachal Pradesh,Solan,Kasauli,11.3,48.0,Zone 2,Zone 3
+2026-03-23 00:53:54,Himachal Pradesh,Solan,Kasauli,11.0,60.0,Zone 2,Zone 3
+2026-03-23 01:06:19,Himachal Pradesh,Solan,Kasauli,11.0,60.0,Zone 2,Zone 3
+2026-03-23 01:23:08,Himachal Pradesh,Solan,Kasauli,11.0,60.0,Zone 2,Zone 3
+2026-03-23 02:10:50,Himachal Pradesh,Solan,Kasauli,11.3,49.0,Zone 2,Zone 3
+2026-03-23 02:54:14,Himachal Pradesh,Solan,Kasauli,10.9,56.0,Zone 2,Zone 3
+2026-03-23 03:06:37,Himachal Pradesh,Solan,Kasauli,10.9,56.0,Zone 2,Zone 3
+2026-03-23 03:26:42,Himachal Pradesh,Solan,Kasauli,10.9,56.0,Zone 2,Zone 3
+2026-03-23 04:08:34,Himachal Pradesh,Solan,Kasauli,11.0,52.0,Zone 2,Zone 3
+2026-03-23 04:55:30,Himachal Pradesh,Solan,Kasauli,11.3,56.0,Zone 2,Zone 4
+2026-03-23 05:09:16,Himachal Pradesh,Solan,Kasauli,11.3,56.0,Zone 2,Zone 4
+2026-03-23 12:21:08,Himachal Pradesh,Solan,Kasauli,16.6,68.0,Zone 3,Zone 4
+2026-03-23 14:41:12,Himachal Pradesh,Solan,Kasauli,,69.0,,
+2026-03-23 15:11:56,Himachal Pradesh,Solan,Kasauli,,62.0,,
+2026-03-23 17:13:20,Himachal Pradesh,Solan,Kasauli,13.8,85.0,Zone 2,Zone 4
+2026-03-23 17:23:54,Himachal Pradesh,Solan,Kasauli,13.8,85.0,Zone 2,Zone 4
+2026-03-23 18:30:57,Himachal Pradesh,Solan,Kasauli,13.3,87.0,Zone 2,Zone 4
+2026-03-23 19:13:47,Himachal Pradesh,Solan,Kasauli,12.8,88.0,Zone 2,Zone 4
+2026-03-23 20:39:22,Himachal Pradesh,Solan,Kasauli,,94.0,,
+2026-03-24 01:02:32,Himachal Pradesh,Solan,Kasauli,10.7,92.0,Zone 2,Zone 3
+2026-03-24 01:17:06,Himachal Pradesh,Solan,Kasauli,10.7,92.0,Zone 2,Zone 3
+2026-03-24 01:36:45,Himachal Pradesh,Solan,Kasauli,,92.0,,
+2026-03-24 04:16:27,Himachal Pradesh,Solan,Kasauli,10.9,82.0,Zone 2,Zone 4
+2026-03-24 05:13:45,Himachal Pradesh,Solan,Kasauli,10.8,79.0,Zone 2,Zone 4
+2026-03-24 07:20:02,Himachal Pradesh,Solan,Kasauli,10.7,70.0,Zone 2,Zone 3
+2026-03-24 08:22:53,Himachal Pradesh,Solan,Kasauli,11.3,65.0,Zone 2,Zone 4
+2026-03-24 11:28:53,Himachal Pradesh,Solan,Kasauli,16.1,61.0,Zone 3,Zone 4
+2026-03-24 11:40:31,Himachal Pradesh,Solan,Kasauli,,61.0,,
+2026-03-24 12:37:39,Himachal Pradesh,Solan,Kasauli,,64.0,,
+2026-03-24 14:19:27,Himachal Pradesh,Solan,Kasauli,18.8,56.0,Zone 3,Zone 4
+2026-03-24 14:35:07,Himachal Pradesh,Solan,Kasauli,,56.0,,
+2026-03-24 15:25:00,Himachal Pradesh,Solan,Kasauli,18.0,64.0,Zone 3,Zone 4
+2026-03-24 15:37:00,Himachal Pradesh,Solan,Kasauli,,64.0,,
+2026-03-24 16:20:30,Himachal Pradesh,Solan,Kasauli,16.4,61.0,Zone 3,Zone 4
+2026-03-24 16:38:02,Himachal Pradesh,Solan,Kasauli,,61.0,,
+2026-03-24 17:14:14,Himachal Pradesh,Solan,Kasauli,15.6,65.0,Zone 3,Zone 4
+2026-03-24 17:38:18,Himachal Pradesh,Solan,Kasauli,,65.0,,
+2026-03-24 18:35:31,Himachal Pradesh,Solan,Kasauli,,69.0,,
+2026-03-24 19:30:51,Himachal Pradesh,Solan,Kasauli,12.1,74.0,Zone 2,Zone 4
+2026-03-24 21:35:18,Himachal Pradesh,Solan,Kasauli,,65.0,,
+2026-03-25 01:35:59,Himachal Pradesh,Solan,Kasauli,,65.0,,
+2026-03-25 02:27:02,Himachal Pradesh,Solan,Kasauli,11.5,65.0,Zone 2,Zone 4
+2026-03-25 04:14:13,Himachal Pradesh,Solan,Kasauli,10.6,86.0,Zone 2,Zone 3
+2026-03-25 07:25:35,Himachal Pradesh,Solan,Kasauli,10.3,86.0,Zone 2,Zone 3
+2026-03-25 08:27:45,Himachal Pradesh,Solan,Kasauli,11.1,79.0,Zone 2,Zone 4
+2026-03-25 10:35:00,Himachal Pradesh,Solan,Kasauli,,56.0,,
+2026-03-25 11:29:51,Himachal Pradesh,Solan,Kasauli,15.5,39.0,Zone 2,Zone 4
+2026-03-25 12:39:12,Himachal Pradesh,Solan,Kasauli,,42.0,,
+2026-03-25 13:08:43,Himachal Pradesh,Solan,Kasauli,21.0,34.0,Zone 3,Zone 4
+2026-03-25 15:23:08,Himachal Pradesh,Solan,Kasauli,21.7,52.0,Zone 3,Zone 4
+2026-03-25 15:35:56,Himachal Pradesh,Solan,Kasauli,,52.0,,
+2026-03-25 16:16:06,Himachal Pradesh,Solan,Kasauli,21.5,44.0,Zone 3,Zone 4
+2026-03-25 16:34:43,Himachal Pradesh,Solan,Kasauli,,44.0,,
+2026-03-25 17:11:06,Himachal Pradesh,Solan,Kasauli,19.7,55.0,Zone 3,Zone 4
+2026-03-25 17:24:09,Himachal Pradesh,Solan,Kasauli,19.7,55.0,Zone 3,Zone 4
+2026-03-25 18:32:49,Himachal Pradesh,Solan,Kasauli,,61.0,,
+2026-03-25 19:15:28,Himachal Pradesh,Solan,Kasauli,13.2,75.0,Zone 2,Zone 4
+2026-03-25 20:27:15,Himachal Pradesh,Solan,Kasauli,13.0,78.0,Zone 2,Zone 4
+2026-03-25 23:36:07,Himachal Pradesh,Solan,Kasauli,,78.0,,
+2026-03-26 00:23:54,Himachal Pradesh,Solan,Kasauli,13.7,77.0,Zone 2,Zone 4
+2026-03-26 00:41:08,Himachal Pradesh,Solan,Kasauli,,77.0,,
+2026-03-26 02:06:37,Himachal Pradesh,Solan,Kasauli,13.7,74.0,Zone 2,Zone 4
+2026-03-26 02:25:03,Himachal Pradesh,Solan,Kasauli,13.7,74.0,Zone 2,Zone 4
+2026-03-26 03:07:05,Himachal Pradesh,Solan,Kasauli,14.2,46.0,Zone 2,Zone 4
+2026-03-26 03:22:03,Himachal Pradesh,Solan,Kasauli,14.2,46.0,Zone 2,Zone 4
+2026-03-26 04:03:48,Himachal Pradesh,Solan,Kasauli,13.2,72.0,Zone 2,Zone 4
+2026-03-26 04:21:50,Himachal Pradesh,Solan,Kasauli,13.2,72.0,Zone 2,Zone 4
+2026-03-26 05:02:45,Himachal Pradesh,Solan,Kasauli,13.8,57.0,Zone 2,Zone 4
+2026-03-26 05:17:22,Himachal Pradesh,Solan,Kasauli,13.8,57.0,Zone 2,Zone 4
+2026-03-26 12:19:13,Himachal Pradesh,Solan,Kasauli,20.8,43.0,Zone 3,Zone 4
+2026-03-26 12:34:24,Himachal Pradesh,Solan,Kasauli,,43.0,,
+2026-03-26 13:38:47,Himachal Pradesh,Solan,Kasauli,,43.0,,
+2026-03-26 15:10:06,Himachal Pradesh,Solan,Kasauli,23.4,43.0,Zone 3,Zone 4
+2026-03-26 15:29:29,Himachal Pradesh,Solan,Kasauli,23.4,43.0,Zone 3,Zone 4
+2026-03-26 16:38:20,Himachal Pradesh,Solan,Kasauli,,62.0,,
+2026-03-26 17:19:23,Himachal Pradesh,Solan,Kasauli,17.8,57.0,Zone 3,Zone 4
+2026-03-26 18:37:59,Himachal Pradesh,Solan,Kasauli,,69.0,,
+2026-03-26 19:38:55,Himachal Pradesh,Solan,Kasauli,,69.0,,
+2026-03-26 20:32:08,Himachal Pradesh,Solan,Kasauli,,65.0,,
+2026-03-26 21:24:37,Himachal Pradesh,Solan,Kasauli,14.3,57.0,Zone 2,Zone 4
+2026-03-26 23:31:04,Himachal Pradesh,Solan,Kasauli,14.1,62.0,Zone 2,Zone 4
+2026-03-27 00:08:11,Himachal Pradesh,Solan,Kasauli,13.9,64.0,Zone 2,Zone 4
+2026-03-27 01:28:23,Himachal Pradesh,Solan,Kasauli,14.3,61.0,Zone 2,Zone 4
+2026-03-27 02:06:57,Himachal Pradesh,Solan,Kasauli,14.9,55.0,Zone 2,Zone 4
+2026-03-27 02:18:51,Himachal Pradesh,Solan,Kasauli,14.9,55.0,Zone 2,Zone 4
+2026-03-27 03:11:54,Himachal Pradesh,Solan,Kasauli,14.7,56.0,Zone 2,Zone 4
+2026-03-27 04:15:13,Himachal Pradesh,Solan,Kasauli,14.9,53.0,Zone 2,Zone 4
+2026-03-27 07:33:27,Himachal Pradesh,Solan,Kasauli,,64.0,,
+2026-03-27 13:34:55,Himachal Pradesh,Solan,Kasauli,,59.0,,
+2026-03-27 14:17:32,Himachal Pradesh,Solan,Kasauli,20.4,53.0,Zone 3,Zone 4
+2026-03-27 14:37:08,Himachal Pradesh,Solan,Kasauli,,53.0,,
+2026-03-27 15:23:33,Himachal Pradesh,Solan,Kasauli,16.2,60.0,Zone 3,Zone 4
+2026-03-27 15:35:53,Himachal Pradesh,Solan,Kasauli,,60.0,,
+2026-03-27 16:34:07,Himachal Pradesh,Solan,Kasauli,,55.0,,
+2026-03-27 17:10:45,Himachal Pradesh,Solan,Kasauli,19.9,52.0,Zone 3,Zone 4
+2026-03-27 17:23:20,Himachal Pradesh,Solan,Kasauli,19.9,52.0,Zone 3,Zone 4
+2026-03-27 18:29:51,Himachal Pradesh,Solan,Kasauli,17.6,64.0,Zone 3,Zone 4
+2026-03-27 20:59:41,Himachal Pradesh,Solan,Kasauli,11.8,94.0,Zone 2,Zone 4
+2026-03-27 21:21:31,Himachal Pradesh,Solan,Kasauli,11.8,94.0,Zone 2,Zone 4
+2026-03-27 22:22:46,Himachal Pradesh,Solan,Kasauli,12.1,91.0,Zone 2,Zone 4
+2026-03-27 23:18:25,Himachal Pradesh,Solan,Kasauli,12.0,91.0,Zone 2,Zone 4
+2026-03-28 00:02:52,Himachal Pradesh,Solan,Kasauli,11.9,91.0,Zone 2,Zone 4
+2026-03-28 00:23:02,Himachal Pradesh,Solan,Kasauli,11.9,91.0,Zone 2,Zone 4
+2026-03-28 02:06:24,Himachal Pradesh,Solan,Kasauli,12.3,83.0,Zone 2,Zone 4
+2026-03-28 02:24:01,Himachal Pradesh,Solan,Kasauli,12.3,83.0,Zone 2,Zone 4
+2026-03-28 03:19:48,Himachal Pradesh,Solan,Kasauli,13.4,69.0,Zone 2,Zone 4
+2026-03-28 04:18:01,Himachal Pradesh,Solan,Kasauli,13.3,70.0,Zone 2,Zone 4
+2026-03-28 05:13:12,Himachal Pradesh,Solan,Kasauli,13.4,73.0,Zone 2,Zone 4
+2026-03-28 11:25:46,Himachal Pradesh,Solan,Kasauli,18.3,70.0,Zone 3,Zone 4
+2026-03-28 11:37:13,Himachal Pradesh,Solan,Kasauli,,70.0,,
+2026-03-28 12:26:15,Himachal Pradesh,Solan,Kasauli,18.0,66.0,Zone 3,Zone 4
+2026-03-28 13:14:15,Himachal Pradesh,Solan,Kasauli,16.9,73.0,Zone 3,Zone 4
+2026-03-28 13:34:29,Himachal Pradesh,Solan,Kasauli,,73.0,,
+2026-03-28 14:06:40,Himachal Pradesh,Solan,Kasauli,18.6,69.0,Zone 3,Zone 4
+2026-03-28 14:26:29,Himachal Pradesh,Solan,Kasauli,18.6,69.0,Zone 3,Zone 4
+2026-03-28 16:14:29,Himachal Pradesh,Solan,Kasauli,20.5,56.0,Zone 3,Zone 4
+2026-03-28 17:08:35,Himachal Pradesh,Solan,Kasauli,20.3,56.0,Zone 3,Zone 4
+2026-03-28 19:20:03,Himachal Pradesh,Solan,Kasauli,14.8,70.0,Zone 2,Zone 4
+2026-03-28 19:37:25,Himachal Pradesh,Solan,Kasauli,,70.0,,
+2026-03-28 20:32:22,Himachal Pradesh,Solan,Kasauli,,70.0,,
+2026-03-28 21:12:05,Himachal Pradesh,Solan,Kasauli,,73.0,,
+2026-03-28 22:18:19,Himachal Pradesh,Solan,Kasauli,14.7,72.0,Zone 2,Zone 4
+2026-03-28 23:11:05,Himachal Pradesh,Solan,Kasauli,14.9,72.0,Zone 2,Zone 4
+2026-03-29 00:07:07,Himachal Pradesh,Solan,Kasauli,15.1,69.0,Zone 2,Zone 4
+2026-03-29 00:27:45,Himachal Pradesh,Solan,Kasauli,15.1,69.0,Zone 2,Zone 4
+2026-03-29 01:57:21,Himachal Pradesh,Solan,Kasauli,15.2,61.0,Zone 2,Zone 4
+2026-03-29 02:15:09,Himachal Pradesh,Solan,Kasauli,15.2,61.0,Zone 2,Zone 4
+2026-03-29 02:58:39,Himachal Pradesh,Solan,Kasauli,16.0,43.0,Zone 2,Zone 4
+2026-03-29 03:10:40,Himachal Pradesh,Solan,Kasauli,16.0,43.0,Zone 2,Zone 4
+2026-03-29 04:58:58,Himachal Pradesh,Solan,Kasauli,15.9,43.0,Zone 2,Zone 4
+2026-03-29 05:12:29,Himachal Pradesh,Solan,Kasauli,15.9,43.0,Zone 2,Zone 4
+2026-03-29 12:16:32,Himachal Pradesh,Solan,Kasauli,15.6,66.0,Zone 3,Zone 4
+2026-03-29 12:30:45,Himachal Pradesh,Solan,Kasauli,15.6,66.0,Zone 3,Zone 4
+2026-03-29 18:19:18,Himachal Pradesh,Solan,Kasauli,15.8,69.0,Zone 3,Zone 4
+2026-03-29 19:22:33,Himachal Pradesh,Solan,Kasauli,16.1,60.0,Zone 3,Zone 4
+2026-03-29 19:38:37,Himachal Pradesh,Solan,Kasauli,,60.0,,
+2026-03-29 21:14:53,Himachal Pradesh,Solan,Kasauli,16.0,70.0,Zone 3,Zone 4
+2026-03-29 22:58:30,Himachal Pradesh,Solan,Kasauli,16.4,70.0,Zone 3,Zone 4
+2026-03-29 23:12:51,Himachal Pradesh,Solan,Kasauli,16.4,70.0,Zone 3,Zone 4
+2026-03-30 01:01:31,Himachal Pradesh,Solan,Kasauli,16.8,68.0,Zone 3,Zone 4
+2026-03-30 01:11:13,Himachal Pradesh,Solan,Kasauli,16.8,68.0,Zone 3,Zone 4
+2026-03-30 02:17:40,Himachal Pradesh,Solan,Kasauli,16.1,70.0,Zone 3,Zone 4
+2026-03-30 03:13:24,Himachal Pradesh,Solan,Kasauli,16.6,69.0,Zone 3,Zone 4
+2026-03-30 04:15:03,Himachal Pradesh,Solan,Kasauli,16.0,72.0,Zone 3,Zone 4
+2026-03-30 05:14:42,Himachal Pradesh,Solan,Kasauli,16.0,73.0,Zone 3,Zone 4
+2026-03-30 13:28:56,Himachal Pradesh,Solan,Kasauli,19.7,65.0,Zone 3,Zone 4
+2026-03-30 14:39:25,Himachal Pradesh,Solan,Kasauli,,70.0,,
+2026-03-30 16:30:49,Himachal Pradesh,Solan,Kasauli,16.7,73.0,Zone 3,Zone 4
+2026-03-30 17:28:16,Himachal Pradesh,Solan,Kasauli,16.1,72.0,Zone 3,Zone 4
+2026-03-30 17:33:58,Himachal Pradesh,Solan,Kasauli,,72.0,,
+2026-03-30 19:30:10,Himachal Pradesh,Solan,Kasauli,15.1,72.0,Zone 3,Zone 4
+2026-03-30 22:07:33,Himachal Pradesh,Solan,Kasauli,16.0,56.0,Zone 3,Zone 4
+2026-03-30 22:24:21,Himachal Pradesh,Solan,Kasauli,16.0,56.0,Zone 3,Zone 4
+2026-03-31 01:26:21,Himachal Pradesh,Solan,Kasauli,15.8,52.0,Zone 2,Zone 4
+2026-03-31 02:13:18,Himachal Pradesh,Solan,Kasauli,15.0,60.0,Zone 2,Zone 4
+2026-03-31 02:29:13,Himachal Pradesh,Solan,Kasauli,15.0,60.0,Zone 2,Zone 4
+2026-03-31 03:10:24,Himachal Pradesh,Solan,Kasauli,14.9,65.0,Zone 2,Zone 4
+2026-03-31 03:24:57,Himachal Pradesh,Solan,Kasauli,14.9,65.0,Zone 2,Zone 4
+2026-03-31 05:03:43,Himachal Pradesh,Solan,Kasauli,13.6,75.0,Zone 2,Zone 4
+2026-03-31 05:18:56,Himachal Pradesh,Solan,Kasauli,13.6,75.0,Zone 2,Zone 4
+2026-03-31 10:38:02,Himachal Pradesh,Solan,Kasauli,,57.0,,
+2026-03-31 12:23:42,Himachal Pradesh,Solan,Kasauli,22.2,52.0,Zone 3,Zone 4
+2026-03-31 12:39:25,Himachal Pradesh,Solan,Kasauli,,52.0,,
+2026-03-31 14:25:54,Himachal Pradesh,Solan,Kasauli,21.4,49.0,Zone 3,Zone 4
+2026-03-31 15:35:23,Himachal Pradesh,Solan,Kasauli,,51.0,,
+2026-03-31 16:37:19,Himachal Pradesh,Solan,Kasauli,,47.0,,
+2026-03-31 17:30:22,Himachal Pradesh,Solan,Kasauli,20.1,39.0,Zone 3,Zone 4
+2026-03-31 19:27:59,Himachal Pradesh,Solan,Kasauli,15.6,60.0,Zone 3,Zone 4
+2026-03-31 20:31:03,Himachal Pradesh,Solan,Kasauli,15.2,26.0,Zone 2,Zone 4
+2026-03-31 21:41:25,Himachal Pradesh,Solan,Kasauli,,52.0,,
+2026-04-01 01:27:07,Himachal Pradesh,Solan,Kasauli,11.7,72.0,Zone 2,Zone 4
+2026-04-01 01:38:56,Himachal Pradesh,Solan,Kasauli,,72.0,,
+2026-04-01 02:38:27,Himachal Pradesh,Solan,Kasauli,,64.0,,
+2026-04-01 03:07:22,Himachal Pradesh,Solan,Kasauli,12.8,57.0,Zone 2,Zone 4
+2026-04-01 03:37:41,Himachal Pradesh,Solan,Kasauli,,57.0,,
+2026-04-01 04:21:43,Himachal Pradesh,Solan,Kasauli,13.7,49.0,Zone 2,Zone 4
+2026-04-01 09:08:46,Himachal Pradesh,Solan,Kasauli,16.4,44.0,Zone 3,Zone 4
+2026-04-01 11:33:27,Himachal Pradesh,Solan,Kasauli,,52.0,,
+2026-04-02 13:35:48,Himachal Pradesh,Solan,Kasauli,,33.0,,
+2026-04-02 15:31:23,Himachal Pradesh,Solan,Kasauli,,34.0,,
+2026-04-02 16:35:35,Himachal Pradesh,Solan,Kasauli,,33.0,,
+2026-04-02 17:14:50,Himachal Pradesh,Solan,Kasauli,22.6,34.0,Zone 3,Zone 4
+2026-04-02 17:26:42,Himachal Pradesh,Solan,Kasauli,22.6,34.0,Zone 3,Zone 4
+2026-04-02 18:36:38,Himachal Pradesh,Solan,Kasauli,,43.0,,
+2026-04-02 23:24:50,Himachal Pradesh,Solan,Kasauli,18.4,31.0,Zone 3,Zone 4
+2026-04-03 02:04:37,Himachal Pradesh,Solan,Kasauli,18.5,34.0,Zone 3,Zone 4
+2026-04-03 02:22:37,Himachal Pradesh,Solan,Kasauli,18.5,34.0,Zone 3,Zone 4
+2026-04-03 05:03:41,Himachal Pradesh,Solan,Kasauli,18.8,42.0,Zone 3,Zone 4
+2026-04-03 05:17:45,Himachal Pradesh,Solan,Kasauli,18.8,42.0,Zone 3,Zone 4
+2026-04-03 07:32:01,Himachal Pradesh,Solan,Kasauli,,39.0,,
+2026-04-03 12:21:13,Himachal Pradesh,Solan,Kasauli,14.5,69.0,Zone 2,Zone 4
+2026-04-03 13:32:27,Himachal Pradesh,Solan,Kasauli,,77.0,,
+2026-04-03 13:38:21,Himachal Pradesh,Solan,Kasauli,,77.0,,
+2026-04-03 14:38:07,Himachal Pradesh,Solan,Kasauli,,56.0,,
+2026-04-03 15:04:16,Himachal Pradesh,Solan,Kasauli,20.1,56.0,Zone 3,Zone 4
+2026-04-03 17:06:56,Himachal Pradesh,Solan,Kasauli,18.1,65.0,Zone 3,Zone 4
+2026-04-03 17:35:02,Himachal Pradesh,Solan,Kasauli,,65.0,,
+2026-04-03 18:28:27,Himachal Pradesh,Solan,Kasauli,16.9,64.0,Zone 3,Zone 4
+2026-04-03 23:03:18,Himachal Pradesh,Solan,Kasauli,14.2,64.0,Zone 2,Zone 4
+2026-04-03 23:19:12,Himachal Pradesh,Solan,Kasauli,14.2,64.0,Zone 2,Zone 4
+2026-04-04 02:03:49,Himachal Pradesh,Solan,Kasauli,13.5,66.0,Zone 2,Zone 4
+2026-04-04 02:21:26,Himachal Pradesh,Solan,Kasauli,13.5,66.0,Zone 2,Zone 4
+2026-04-04 04:18:40,Himachal Pradesh,Solan,Kasauli,14.0,62.0,Zone 2,Zone 4
+2026-04-04 07:24:58,Himachal Pradesh,Solan,Kasauli,14.0,65.0,Zone 2,Zone 4
+2026-04-04 08:25:40,Himachal Pradesh,Solan,Kasauli,13.8,69.0,Zone 2,Zone 4
+2026-04-04 11:26:18,Himachal Pradesh,Solan,Kasauli,16.3,62.0,Zone 3,Zone 4
+2026-04-04 11:36:35,Himachal Pradesh,Solan,Kasauli,,62.0,,
+2026-04-04 12:28:08,Himachal Pradesh,Solan,Kasauli,15.3,72.0,Zone 3,Zone 4
+2026-04-04 14:27:38,Himachal Pradesh,Solan,Kasauli,16.3,73.0,Zone 3,Zone 4
+2026-04-04 15:22:19,Himachal Pradesh,Solan,Kasauli,17.6,73.0,Zone 3,Zone 4
+2026-04-04 18:18:26,Himachal Pradesh,Solan,Kasauli,15.6,82.0,Zone 3,Zone 4
+2026-04-06 11:21:19,Himachal Pradesh,Solan,Kasauli,15.4,64.0,Zone 3,Zone 4
+2026-04-06 14:36:41,Himachal Pradesh,Solan,Kasauli,,53.0,,
+2026-04-06 16:24:45,Himachal Pradesh,Solan,Kasauli,17.8,53.0,Zone 3,Zone 4
+2026-04-06 17:16:54,Himachal Pradesh,Solan,Kasauli,16.9,53.0,Zone 3,Zone 4
+2026-04-06 17:27:55,Himachal Pradesh,Solan,Kasauli,16.9,53.0,Zone 3,Zone 4
+2026-04-06 18:34:12,Himachal Pradesh,Solan,Kasauli,,52.0,,
+2026-04-06 21:15:15,Himachal Pradesh,Solan,Kasauli,13.1,62.0,Zone 2,Zone 4
+2026-04-06 21:30:32,Himachal Pradesh,Solan,Kasauli,,62.0,,
+2026-04-07 00:26:26,Himachal Pradesh,Solan,Kasauli,12.6,65.0,Zone 2,Zone 4
+2026-04-07 02:06:39,Himachal Pradesh,Solan,Kasauli,10.8,73.0,Zone 2,Zone 3
+2026-04-07 02:39:58,Himachal Pradesh,Solan,Kasauli,,73.0,,
+2026-04-07 03:06:37,Himachal Pradesh,Solan,Kasauli,11.2,70.0,Zone 2,Zone 3
+2026-04-07 03:34:26,Himachal Pradesh,Solan,Kasauli,,70.0,,
+2026-04-07 05:03:54,Himachal Pradesh,Solan,Kasauli,12.0,65.0,Zone 2,Zone 4
+2026-04-07 05:20:46,Himachal Pradesh,Solan,Kasauli,12.0,65.0,Zone 2,Zone 4
+2026-04-07 10:38:06,Himachal Pradesh,Solan,Kasauli,,61.0,,
+2026-04-07 12:27:50,Himachal Pradesh,Solan,Kasauli,12.7,68.0,Zone 2,Zone 4
+2026-04-08 12:29:31,Himachal Pradesh,Solan,Kasauli,8.0,87.0,Zone 2,Zone 3
+2026-04-08 14:29:01,Himachal Pradesh,Solan,Kasauli,10.6,82.0,Zone 2,Zone 3
+2026-04-08 17:25:11,Himachal Pradesh,Solan,Kasauli,11.5,83.0,Zone 2,Zone 4
+2026-04-09 10:05:39,Himachal Pradesh,Solan,Kasauli,10.3,74.0,Zone 2,Zone 3
+2026-04-09 12:34:23,Himachal Pradesh,Solan,Kasauli,,79.0,,
+2026-04-09 15:26:14,Himachal Pradesh,Solan,Kasauli,14.7,60.0,Zone 2,Zone 4
+2026-04-14 15:30:56,Himachal Pradesh,Solan,Kasauli,,30.0,,
+2026-04-15 15:18:35,Himachal Pradesh,Solan,Kasauli,25.6,31.0,Zone 3,Zone 4

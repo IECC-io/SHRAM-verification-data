@@ -1,0 +1,5791 @@
+{
+  "start_date": "2026-01-26",
+  "end_date": "2026-04-26",
+  "n_districts": 723,
+  "districts": [
+    {
+      "state": "Andhra_Pradesh",
+      "district": "Anantapur",
+      "lat": 14.6819,
+      "lon": 77.6006,
+      "slug": "andhra_pradesh__anantapur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Andhra_Pradesh",
+      "district": "Chittoor",
+      "lat": 13.2172,
+      "lon": 79.1003,
+      "slug": "andhra_pradesh__chittoor",
+      "n_rows": 2184
+    },
+    {
+      "state": "Andhra_Pradesh",
+      "district": "East_Godavari",
+      "lat": 17.0,
+      "lon": 82.0,
+      "slug": "andhra_pradesh__east_godavari",
+      "n_rows": 2184
+    },
+    {
+      "state": "Andhra_Pradesh",
+      "district": "Guntur",
+      "lat": 16.3067,
+      "lon": 80.4365,
+      "slug": "andhra_pradesh__guntur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Andhra_Pradesh",
+      "district": "Krishna",
+      "lat": 16.61,
+      "lon": 80.7214,
+      "slug": "andhra_pradesh__krishna",
+      "n_rows": 2184
+    },
+    {
+      "state": "Andhra_Pradesh",
+      "district": "Kurnool",
+      "lat": 15.8281,
+      "lon": 78.0373,
+      "slug": "andhra_pradesh__kurnool",
+      "n_rows": 2184
+    },
+    {
+      "state": "Andhra_Pradesh",
+      "district": "Nellore",
+      "lat": 14.4426,
+      "lon": 79.9865,
+      "slug": "andhra_pradesh__nellore",
+      "n_rows": 2184
+    },
+    {
+      "state": "Andhra_Pradesh",
+      "district": "Prakasam",
+      "lat": 15.5,
+      "lon": 79.5,
+      "slug": "andhra_pradesh__prakasam",
+      "n_rows": 2184
+    },
+    {
+      "state": "Andhra_Pradesh",
+      "district": "Srikakulam",
+      "lat": 18.2949,
+      "lon": 83.8938,
+      "slug": "andhra_pradesh__srikakulam",
+      "n_rows": 2184
+    },
+    {
+      "state": "Andhra_Pradesh",
+      "district": "Visakhapatnam",
+      "lat": 17.6868,
+      "lon": 83.2185,
+      "slug": "andhra_pradesh__visakhapatnam",
+      "n_rows": 2184
+    },
+    {
+      "state": "Andhra_Pradesh",
+      "district": "Vizianagaram",
+      "lat": 18.1067,
+      "lon": 83.3956,
+      "slug": "andhra_pradesh__vizianagaram",
+      "n_rows": 2184
+    },
+    {
+      "state": "Andhra_Pradesh",
+      "district": "West_Godavari",
+      "lat": 16.9174,
+      "lon": 81.3399,
+      "slug": "andhra_pradesh__west_godavari",
+      "n_rows": 2184
+    },
+    {
+      "state": "Andhra_Pradesh",
+      "district": "YSR_Kadapa",
+      "lat": 14.4673,
+      "lon": 78.8242,
+      "slug": "andhra_pradesh__ysr_kadapa",
+      "n_rows": 2184
+    },
+    {
+      "state": "Arunachal_Pradesh",
+      "district": "Anjaw",
+      "lat": 28.0667,
+      "lon": 96.8333,
+      "slug": "arunachal_pradesh__anjaw",
+      "n_rows": 2184
+    },
+    {
+      "state": "Arunachal_Pradesh",
+      "district": "Changlang",
+      "lat": 27.1333,
+      "lon": 95.7333,
+      "slug": "arunachal_pradesh__changlang",
+      "n_rows": 2184
+    },
+    {
+      "state": "Arunachal_Pradesh",
+      "district": "Dibang_Valley",
+      "lat": 28.7,
+      "lon": 95.7,
+      "slug": "arunachal_pradesh__dibang_valley",
+      "n_rows": 2184
+    },
+    {
+      "state": "Arunachal_Pradesh",
+      "district": "East_Kameng",
+      "lat": 27.3167,
+      "lon": 93.0333,
+      "slug": "arunachal_pradesh__east_kameng",
+      "n_rows": 2184
+    },
+    {
+      "state": "Arunachal_Pradesh",
+      "district": "East_Siang",
+      "lat": 28.1,
+      "lon": 95.3,
+      "slug": "arunachal_pradesh__east_siang",
+      "n_rows": 2184
+    },
+    {
+      "state": "Arunachal_Pradesh",
+      "district": "Kurung_Kumey",
+      "lat": 27.9833,
+      "lon": 93.4,
+      "slug": "arunachal_pradesh__kurung_kumey",
+      "n_rows": 2184
+    },
+    {
+      "state": "Arunachal_Pradesh",
+      "district": "Lohit",
+      "lat": 27.85,
+      "lon": 96.2,
+      "slug": "arunachal_pradesh__lohit",
+      "n_rows": 2184
+    },
+    {
+      "state": "Arunachal_Pradesh",
+      "district": "Longding",
+      "lat": 26.9,
+      "lon": 95.3,
+      "slug": "arunachal_pradesh__longding",
+      "n_rows": 2184
+    },
+    {
+      "state": "Arunachal_Pradesh",
+      "district": "Lower_Dibang_Valley",
+      "lat": 28.0,
+      "lon": 95.8,
+      "slug": "arunachal_pradesh__lower_dibang_valley",
+      "n_rows": 2184
+    },
+    {
+      "state": "Arunachal_Pradesh",
+      "district": "Lower_Subansiri",
+      "lat": 27.6333,
+      "lon": 93.8833,
+      "slug": "arunachal_pradesh__lower_subansiri",
+      "n_rows": 2184
+    },
+    {
+      "state": "Arunachal_Pradesh",
+      "district": "Namsai",
+      "lat": 27.7,
+      "lon": 95.8,
+      "slug": "arunachal_pradesh__namsai",
+      "n_rows": 2184
+    },
+    {
+      "state": "Arunachal_Pradesh",
+      "district": "Papum_Pare",
+      "lat": 27.0844,
+      "lon": 93.6053,
+      "slug": "arunachal_pradesh__papum_pare",
+      "n_rows": 2184
+    },
+    {
+      "state": "Arunachal_Pradesh",
+      "district": "Tawang",
+      "lat": 27.5859,
+      "lon": 91.8687,
+      "slug": "arunachal_pradesh__tawang",
+      "n_rows": 2184
+    },
+    {
+      "state": "Arunachal_Pradesh",
+      "district": "Tirap",
+      "lat": 27.0167,
+      "lon": 95.5167,
+      "slug": "arunachal_pradesh__tirap",
+      "n_rows": 2184
+    },
+    {
+      "state": "Arunachal_Pradesh",
+      "district": "Upper_Siang",
+      "lat": 28.8,
+      "lon": 94.9,
+      "slug": "arunachal_pradesh__upper_siang",
+      "n_rows": 2184
+    },
+    {
+      "state": "Arunachal_Pradesh",
+      "district": "Upper_Subansiri",
+      "lat": 28.35,
+      "lon": 94.15,
+      "slug": "arunachal_pradesh__upper_subansiri",
+      "n_rows": 2184
+    },
+    {
+      "state": "Arunachal_Pradesh",
+      "district": "West_Kameng",
+      "lat": 27.3333,
+      "lon": 92.4,
+      "slug": "arunachal_pradesh__west_kameng",
+      "n_rows": 2184
+    },
+    {
+      "state": "Arunachal_Pradesh",
+      "district": "West_Siang",
+      "lat": 28.1,
+      "lon": 94.3,
+      "slug": "arunachal_pradesh__west_siang",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Baksa",
+      "lat": 26.7,
+      "lon": 91.25,
+      "slug": "assam__baksa",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Barpeta",
+      "lat": 26.3215,
+      "lon": 91.0064,
+      "slug": "assam__barpeta",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Biswanath",
+      "lat": 26.7,
+      "lon": 93.15,
+      "slug": "assam__biswanath",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Bongaigaon",
+      "lat": 26.4769,
+      "lon": 90.5583,
+      "slug": "assam__bongaigaon",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Cachar",
+      "lat": 24.7964,
+      "lon": 92.8156,
+      "slug": "assam__cachar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Charaideo",
+      "lat": 27.0,
+      "lon": 94.9,
+      "slug": "assam__charaideo",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Chirang",
+      "lat": 26.5,
+      "lon": 90.5,
+      "slug": "assam__chirang",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Darrang",
+      "lat": 26.45,
+      "lon": 92.0333,
+      "slug": "assam__darrang",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Dhemaji",
+      "lat": 27.4833,
+      "lon": 94.5667,
+      "slug": "assam__dhemaji",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Dhubri",
+      "lat": 26.0217,
+      "lon": 90.0015,
+      "slug": "assam__dhubri",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Dibrugarh",
+      "lat": 27.4728,
+      "lon": 94.912,
+      "slug": "assam__dibrugarh",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Dima_Hasao",
+      "lat": 25.5,
+      "lon": 93.0,
+      "slug": "assam__dima_hasao",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Goalpara",
+      "lat": 26.1697,
+      "lon": 90.6252,
+      "slug": "assam__goalpara",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Golaghat",
+      "lat": 26.5183,
+      "lon": 93.9619,
+      "slug": "assam__golaghat",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Hailakandi",
+      "lat": 24.6833,
+      "lon": 92.5667,
+      "slug": "assam__hailakandi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Hojai",
+      "lat": 26.0,
+      "lon": 92.85,
+      "slug": "assam__hojai",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Jorhat",
+      "lat": 26.7509,
+      "lon": 94.2037,
+      "slug": "assam__jorhat",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Kamrup",
+      "lat": 26.2,
+      "lon": 91.7,
+      "slug": "assam__kamrup",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Kamrup_Metropolitan",
+      "lat": 26.1445,
+      "lon": 91.7362,
+      "slug": "assam__kamrup_metropolitan",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Karbi_Anglong",
+      "lat": 26.0,
+      "lon": 93.5,
+      "slug": "assam__karbi_anglong",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Karimganj",
+      "lat": 24.8649,
+      "lon": 92.359,
+      "slug": "assam__karimganj",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Kokrajhar",
+      "lat": 26.4,
+      "lon": 90.27,
+      "slug": "assam__kokrajhar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Lakhimpur",
+      "lat": 27.2352,
+      "lon": 94.1068,
+      "slug": "assam__lakhimpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Majuli",
+      "lat": 26.95,
+      "lon": 94.17,
+      "slug": "assam__majuli",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Morigaon",
+      "lat": 26.2517,
+      "lon": 92.3417,
+      "slug": "assam__morigaon",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Nagaon",
+      "lat": 26.3498,
+      "lon": 92.6837,
+      "slug": "assam__nagaon",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Nalbari",
+      "lat": 26.45,
+      "lon": 91.4333,
+      "slug": "assam__nalbari",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Sivasagar",
+      "lat": 26.9833,
+      "lon": 94.6333,
+      "slug": "assam__sivasagar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Sonitpur",
+      "lat": 26.65,
+      "lon": 92.8,
+      "slug": "assam__sonitpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "South_Salmara_Mankachar",
+      "lat": 25.95,
+      "lon": 89.85,
+      "slug": "assam__south_salmara_mankachar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Tinsukia",
+      "lat": 27.4833,
+      "lon": 95.3667,
+      "slug": "assam__tinsukia",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "Udalguri",
+      "lat": 26.75,
+      "lon": 92.1,
+      "slug": "assam__udalguri",
+      "n_rows": 2184
+    },
+    {
+      "state": "Assam",
+      "district": "West_Karbi_Anglong",
+      "lat": 26.1,
+      "lon": 93.1,
+      "slug": "assam__west_karbi_anglong",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Araria",
+      "lat": 26.1497,
+      "lon": 87.4619,
+      "slug": "bihar__araria",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Arwal",
+      "lat": 25.2442,
+      "lon": 84.6903,
+      "slug": "bihar__arwal",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Aurangabad",
+      "lat": 24.752,
+      "lon": 84.374,
+      "slug": "bihar__aurangabad",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Banka",
+      "lat": 24.8833,
+      "lon": 86.9167,
+      "slug": "bihar__banka",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Begusarai",
+      "lat": 25.4181,
+      "lon": 86.1272,
+      "slug": "bihar__begusarai",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Bhagalpur",
+      "lat": 25.2425,
+      "lon": 86.9842,
+      "slug": "bihar__bhagalpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Bhojpur",
+      "lat": 25.5,
+      "lon": 84.5,
+      "slug": "bihar__bhojpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Buxar",
+      "lat": 25.5667,
+      "lon": 83.9833,
+      "slug": "bihar__buxar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Darbhanga",
+      "lat": 26.1542,
+      "lon": 85.8918,
+      "slug": "bihar__darbhanga",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "East_Champaran",
+      "lat": 26.65,
+      "lon": 84.85,
+      "slug": "bihar__east_champaran",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Gaya",
+      "lat": 24.7964,
+      "lon": 84.9993,
+      "slug": "bihar__gaya",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Gopalganj",
+      "lat": 26.4711,
+      "lon": 84.4363,
+      "slug": "bihar__gopalganj",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Jamui",
+      "lat": 24.9333,
+      "lon": 86.2333,
+      "slug": "bihar__jamui",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Jehanabad",
+      "lat": 25.2123,
+      "lon": 84.9893,
+      "slug": "bihar__jehanabad",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Kaimur",
+      "lat": 25.05,
+      "lon": 83.6,
+      "slug": "bihar__kaimur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Katihar",
+      "lat": 25.5392,
+      "lon": 87.5719,
+      "slug": "bihar__katihar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Khagaria",
+      "lat": 25.5,
+      "lon": 86.4667,
+      "slug": "bihar__khagaria",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Kishanganj",
+      "lat": 26.0914,
+      "lon": 87.9497,
+      "slug": "bihar__kishanganj",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Lakhisarai",
+      "lat": 25.1563,
+      "lon": 86.0948,
+      "slug": "bihar__lakhisarai",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Madhepura",
+      "lat": 25.9167,
+      "lon": 86.7833,
+      "slug": "bihar__madhepura",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Madhubani",
+      "lat": 26.3542,
+      "lon": 86.0718,
+      "slug": "bihar__madhubani",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Munger",
+      "lat": 25.3708,
+      "lon": 86.4734,
+      "slug": "bihar__munger",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Muzaffarpur",
+      "lat": 26.1225,
+      "lon": 85.3906,
+      "slug": "bihar__muzaffarpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Nalanda",
+      "lat": 25.2,
+      "lon": 85.5,
+      "slug": "bihar__nalanda",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Nawada",
+      "lat": 24.8833,
+      "lon": 85.5333,
+      "slug": "bihar__nawada",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Patna",
+      "lat": 25.5941,
+      "lon": 85.1376,
+      "slug": "bihar__patna",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Purnia",
+      "lat": 25.7771,
+      "lon": 87.4753,
+      "slug": "bihar__purnia",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Rohtas",
+      "lat": 24.9667,
+      "lon": 84.0167,
+      "slug": "bihar__rohtas",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Saharsa",
+      "lat": 25.8833,
+      "lon": 86.6,
+      "slug": "bihar__saharsa",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Samastipur",
+      "lat": 25.8608,
+      "lon": 85.7811,
+      "slug": "bihar__samastipur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Saran",
+      "lat": 25.9167,
+      "lon": 84.75,
+      "slug": "bihar__saran",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Sheikhpura",
+      "lat": 25.1378,
+      "lon": 85.8411,
+      "slug": "bihar__sheikhpura",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Sheohar",
+      "lat": 26.5167,
+      "lon": 85.3,
+      "slug": "bihar__sheohar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Sitamarhi",
+      "lat": 26.5833,
+      "lon": 85.4833,
+      "slug": "bihar__sitamarhi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Siwan",
+      "lat": 26.2167,
+      "lon": 84.3667,
+      "slug": "bihar__siwan",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Supaul",
+      "lat": 26.1167,
+      "lon": 86.6,
+      "slug": "bihar__supaul",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "Vaishali",
+      "lat": 25.6833,
+      "lon": 85.2167,
+      "slug": "bihar__vaishali",
+      "n_rows": 2184
+    },
+    {
+      "state": "Bihar",
+      "district": "West_Champaran",
+      "lat": 27.0,
+      "lon": 84.5,
+      "slug": "bihar__west_champaran",
+      "n_rows": 2184
+    },
+    {
+      "state": "Chhattisgarh",
+      "district": "Balod",
+      "lat": 20.7333,
+      "lon": 81.2,
+      "slug": "chhattisgarh__balod",
+      "n_rows": 2184
+    },
+    {
+      "state": "Chhattisgarh",
+      "district": "Baloda_Bazar",
+      "lat": 21.65,
+      "lon": 82.15,
+      "slug": "chhattisgarh__baloda_bazar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Chhattisgarh",
+      "district": "Balrampur",
+      "lat": 23.1667,
+      "lon": 83.5333,
+      "slug": "chhattisgarh__balrampur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Chhattisgarh",
+      "district": "Bastar",
+      "lat": 19.0667,
+      "lon": 81.95,
+      "slug": "chhattisgarh__bastar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Chhattisgarh",
+      "district": "Bemetara",
+      "lat": 21.7167,
+      "lon": 81.5333,
+      "slug": "chhattisgarh__bemetara",
+      "n_rows": 2184
+    },
+    {
+      "state": "Chhattisgarh",
+      "district": "Bijapur",
+      "lat": 18.8333,
+      "lon": 80.7833,
+      "slug": "chhattisgarh__bijapur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Chhattisgarh",
+      "district": "Bilaspur",
+      "lat": 22.0796,
+      "lon": 82.1391,
+      "slug": "chhattisgarh__bilaspur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Chhattisgarh",
+      "district": "Dantewada",
+      "lat": 18.9,
+      "lon": 81.35,
+      "slug": "chhattisgarh__dantewada",
+      "n_rows": 2184
+    },
+    {
+      "state": "Chhattisgarh",
+      "district": "Dhamtari",
+      "lat": 20.7067,
+      "lon": 81.5497,
+      "slug": "chhattisgarh__dhamtari",
+      "n_rows": 2184
+    },
+    {
+      "state": "Chhattisgarh",
+      "district": "Durg",
+      "lat": 21.1904,
+      "lon": 81.2849,
+      "slug": "chhattisgarh__durg",
+      "n_rows": 2184
+    },
+    {
+      "state": "Chhattisgarh",
+      "district": "Gariaband",
+      "lat": 20.6333,
+      "lon": 82.0667,
+      "slug": "chhattisgarh__gariaband",
+      "n_rows": 2184
+    },
+    {
+      "state": "Chhattisgarh",
+      "district": "Janjgir_Champa",
+      "lat": 21.8833,
+      "lon": 82.5833,
+      "slug": "chhattisgarh__janjgir_champa",
+      "n_rows": 2184
+    },
+    {
+      "state": "Chhattisgarh",
+      "district": "Jashpur",
+      "lat": 22.9,
+      "lon": 84.1333,
+      "slug": "chhattisgarh__jashpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Chhattisgarh",
+      "district": "Kabirdham",
+      "lat": 22.1,
+      "lon": 81.25,
+      "slug": "chhattisgarh__kabirdham",
+      "n_rows": 2184
+    },
+    {
+      "state": "Chhattisgarh",
+      "district": "Kanker",
+      "lat": 20.2667,
+      "lon": 81.4833,
+      "slug": "chhattisgarh__kanker",
+      "n_rows": 2184
+    },
+    {
+      "state": "Chhattisgarh",
+      "district": "Kondagaon",
+      "lat": 19.6,
+      "lon": 81.65,
+      "slug": "chhattisgarh__kondagaon",
+      "n_rows": 2184
+    },
+    {
+      "state": "Chhattisgarh",
+      "district": "Korba",
+      "lat": 22.35,
+      "lon": 82.7,
+      "slug": "chhattisgarh__korba",
+      "n_rows": 2184
+    },
+    {
+      "state": "Chhattisgarh",
+      "district": "Koriya",
+      "lat": 23.2,
+      "lon": 82.55,
+      "slug": "chhattisgarh__koriya",
+      "n_rows": 2184
+    },
+    {
+      "state": "Chhattisgarh",
+      "district": "Mahasamund",
+      "lat": 21.1167,
+      "lon": 82.1,
+      "slug": "chhattisgarh__mahasamund",
+      "n_rows": 2184
+    },
+    {
+      "state": "Chhattisgarh",
+      "district": "Mungeli",
+      "lat": 22.0667,
+      "lon": 81.6833,
+      "slug": "chhattisgarh__mungeli",
+      "n_rows": 2184
+    },
+    {
+      "state": "Chhattisgarh",
+      "district": "Narayanpur",
+      "lat": 19.7167,
+      "lon": 81.25,
+      "slug": "chhattisgarh__narayanpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Chhattisgarh",
+      "district": "Raigarh",
+      "lat": 21.8974,
+      "lon": 83.395,
+      "slug": "chhattisgarh__raigarh",
+      "n_rows": 2184
+    },
+    {
+      "state": "Chhattisgarh",
+      "district": "Raipur",
+      "lat": 21.2514,
+      "lon": 81.6296,
+      "slug": "chhattisgarh__raipur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Chhattisgarh",
+      "district": "Rajnandgaon",
+      "lat": 21.0972,
+      "lon": 81.0289,
+      "slug": "chhattisgarh__rajnandgaon",
+      "n_rows": 2184
+    },
+    {
+      "state": "Chhattisgarh",
+      "district": "Sukma",
+      "lat": 18.3833,
+      "lon": 81.65,
+      "slug": "chhattisgarh__sukma",
+      "n_rows": 2184
+    },
+    {
+      "state": "Chhattisgarh",
+      "district": "Surajpur",
+      "lat": 23.2167,
+      "lon": 82.8667,
+      "slug": "chhattisgarh__surajpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Chhattisgarh",
+      "district": "Surguja",
+      "lat": 23.1167,
+      "lon": 83.1833,
+      "slug": "chhattisgarh__surguja",
+      "n_rows": 2184
+    },
+    {
+      "state": "Delhi",
+      "district": "Central_Delhi",
+      "lat": 28.6508,
+      "lon": 77.2219,
+      "slug": "delhi__central_delhi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Delhi",
+      "district": "East_Delhi",
+      "lat": 28.628,
+      "lon": 77.295,
+      "slug": "delhi__east_delhi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Delhi",
+      "district": "New_Delhi",
+      "lat": 28.6139,
+      "lon": 77.209,
+      "slug": "delhi__new_delhi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Delhi",
+      "district": "North_Delhi",
+      "lat": 28.7167,
+      "lon": 77.2,
+      "slug": "delhi__north_delhi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Delhi",
+      "district": "North_East_Delhi",
+      "lat": 28.6833,
+      "lon": 77.2667,
+      "slug": "delhi__north_east_delhi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Delhi",
+      "district": "North_West_Delhi",
+      "lat": 28.7,
+      "lon": 77.1,
+      "slug": "delhi__north_west_delhi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Delhi",
+      "district": "Shahdara",
+      "lat": 28.6833,
+      "lon": 77.2833,
+      "slug": "delhi__shahdara",
+      "n_rows": 2184
+    },
+    {
+      "state": "Delhi",
+      "district": "South_Delhi",
+      "lat": 28.53,
+      "lon": 77.25,
+      "slug": "delhi__south_delhi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Delhi",
+      "district": "South_East_Delhi",
+      "lat": 28.55,
+      "lon": 77.2833,
+      "slug": "delhi__south_east_delhi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Delhi",
+      "district": "South_West_Delhi",
+      "lat": 28.55,
+      "lon": 77.05,
+      "slug": "delhi__south_west_delhi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Delhi",
+      "district": "West_Delhi",
+      "lat": 28.65,
+      "lon": 77.05,
+      "slug": "delhi__west_delhi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Goa",
+      "district": "North_Goa",
+      "lat": 15.5333,
+      "lon": 73.95,
+      "slug": "goa__north_goa",
+      "n_rows": 2184
+    },
+    {
+      "state": "Goa",
+      "district": "South_Goa",
+      "lat": 15.2,
+      "lon": 74.0,
+      "slug": "goa__south_goa",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Ahmedabad",
+      "lat": 23.0225,
+      "lon": 72.5714,
+      "slug": "gujarat__ahmedabad",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Amreli",
+      "lat": 21.6,
+      "lon": 71.2167,
+      "slug": "gujarat__amreli",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Anand",
+      "lat": 22.5645,
+      "lon": 72.9289,
+      "slug": "gujarat__anand",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Aravalli",
+      "lat": 23.5,
+      "lon": 73.3,
+      "slug": "gujarat__aravalli",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Banaskantha",
+      "lat": 24.1833,
+      "lon": 72.4333,
+      "slug": "gujarat__banaskantha",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Bharuch",
+      "lat": 21.7051,
+      "lon": 72.9959,
+      "slug": "gujarat__bharuch",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Bhavnagar",
+      "lat": 21.7645,
+      "lon": 72.1519,
+      "slug": "gujarat__bhavnagar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Botad",
+      "lat": 22.1667,
+      "lon": 71.6667,
+      "slug": "gujarat__botad",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Chhota_Udaipur",
+      "lat": 22.3,
+      "lon": 74.0167,
+      "slug": "gujarat__chhota_udaipur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Dahod",
+      "lat": 22.8333,
+      "lon": 74.25,
+      "slug": "gujarat__dahod",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Dang",
+      "lat": 20.75,
+      "lon": 73.7,
+      "slug": "gujarat__dang",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Devbhoomi_Dwarka",
+      "lat": 22.2417,
+      "lon": 68.9685,
+      "slug": "gujarat__devbhoomi_dwarka",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Gandhinagar",
+      "lat": 23.2156,
+      "lon": 72.6369,
+      "slug": "gujarat__gandhinagar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Gir_Somnath",
+      "lat": 20.9,
+      "lon": 70.4,
+      "slug": "gujarat__gir_somnath",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Jamnagar",
+      "lat": 22.4707,
+      "lon": 70.0577,
+      "slug": "gujarat__jamnagar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Junagadh",
+      "lat": 21.5222,
+      "lon": 70.4579,
+      "slug": "gujarat__junagadh",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Kheda",
+      "lat": 22.75,
+      "lon": 72.6833,
+      "slug": "gujarat__kheda",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Kutch",
+      "lat": 23.7333,
+      "lon": 69.8597,
+      "slug": "gujarat__kutch",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Mahisagar",
+      "lat": 23.15,
+      "lon": 73.65,
+      "slug": "gujarat__mahisagar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Mehsana",
+      "lat": 23.5879,
+      "lon": 72.3693,
+      "slug": "gujarat__mehsana",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Morbi",
+      "lat": 22.8167,
+      "lon": 70.8333,
+      "slug": "gujarat__morbi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Narmada",
+      "lat": 21.8667,
+      "lon": 73.5,
+      "slug": "gujarat__narmada",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Navsari",
+      "lat": 20.8504,
+      "lon": 72.952,
+      "slug": "gujarat__navsari",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Panchmahal",
+      "lat": 22.75,
+      "lon": 73.6,
+      "slug": "gujarat__panchmahal",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Patan",
+      "lat": 23.85,
+      "lon": 72.1167,
+      "slug": "gujarat__patan",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Porbandar",
+      "lat": 21.6417,
+      "lon": 69.6293,
+      "slug": "gujarat__porbandar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Rajkot",
+      "lat": 22.3039,
+      "lon": 70.8022,
+      "slug": "gujarat__rajkot",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Sabarkantha",
+      "lat": 23.6,
+      "lon": 73.0,
+      "slug": "gujarat__sabarkantha",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Surat",
+      "lat": 21.1702,
+      "lon": 72.8311,
+      "slug": "gujarat__surat",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Surendranagar",
+      "lat": 22.7333,
+      "lon": 71.6833,
+      "slug": "gujarat__surendranagar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Tapi",
+      "lat": 21.1,
+      "lon": 73.4,
+      "slug": "gujarat__tapi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Vadodara",
+      "lat": 22.3072,
+      "lon": 73.1812,
+      "slug": "gujarat__vadodara",
+      "n_rows": 2184
+    },
+    {
+      "state": "Gujarat",
+      "district": "Valsad",
+      "lat": 20.5992,
+      "lon": 72.9342,
+      "slug": "gujarat__valsad",
+      "n_rows": 2184
+    },
+    {
+      "state": "Haryana",
+      "district": "Ambala",
+      "lat": 30.3782,
+      "lon": 76.7767,
+      "slug": "haryana__ambala",
+      "n_rows": 2184
+    },
+    {
+      "state": "Haryana",
+      "district": "Bhiwani",
+      "lat": 28.7977,
+      "lon": 76.1322,
+      "slug": "haryana__bhiwani",
+      "n_rows": 2184
+    },
+    {
+      "state": "Haryana",
+      "district": "Charkhi_Dadri",
+      "lat": 28.5917,
+      "lon": 76.2708,
+      "slug": "haryana__charkhi_dadri",
+      "n_rows": 2184
+    },
+    {
+      "state": "Haryana",
+      "district": "Faridabad",
+      "lat": 28.4089,
+      "lon": 77.3178,
+      "slug": "haryana__faridabad",
+      "n_rows": 2184
+    },
+    {
+      "state": "Haryana",
+      "district": "Fatehabad",
+      "lat": 29.5167,
+      "lon": 75.45,
+      "slug": "haryana__fatehabad",
+      "n_rows": 2184
+    },
+    {
+      "state": "Haryana",
+      "district": "Gurugram",
+      "lat": 28.4595,
+      "lon": 77.0266,
+      "slug": "haryana__gurugram",
+      "n_rows": 2184
+    },
+    {
+      "state": "Haryana",
+      "district": "Hisar",
+      "lat": 29.1492,
+      "lon": 75.7217,
+      "slug": "haryana__hisar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Haryana",
+      "district": "Jhajjar",
+      "lat": 28.6167,
+      "lon": 76.6556,
+      "slug": "haryana__jhajjar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Haryana",
+      "district": "Jind",
+      "lat": 29.3167,
+      "lon": 76.3167,
+      "slug": "haryana__jind",
+      "n_rows": 2184
+    },
+    {
+      "state": "Haryana",
+      "district": "Kaithal",
+      "lat": 29.8015,
+      "lon": 76.3998,
+      "slug": "haryana__kaithal",
+      "n_rows": 2184
+    },
+    {
+      "state": "Haryana",
+      "district": "Karnal",
+      "lat": 29.6857,
+      "lon": 76.9905,
+      "slug": "haryana__karnal",
+      "n_rows": 2184
+    },
+    {
+      "state": "Haryana",
+      "district": "Kurukshetra",
+      "lat": 29.9695,
+      "lon": 76.8783,
+      "slug": "haryana__kurukshetra",
+      "n_rows": 2184
+    },
+    {
+      "state": "Haryana",
+      "district": "Mahendragarh",
+      "lat": 28.2833,
+      "lon": 76.15,
+      "slug": "haryana__mahendragarh",
+      "n_rows": 2184
+    },
+    {
+      "state": "Haryana",
+      "district": "Nuh",
+      "lat": 28.1,
+      "lon": 77.0,
+      "slug": "haryana__nuh",
+      "n_rows": 2184
+    },
+    {
+      "state": "Haryana",
+      "district": "Palwal",
+      "lat": 28.1447,
+      "lon": 77.332,
+      "slug": "haryana__palwal",
+      "n_rows": 2184
+    },
+    {
+      "state": "Haryana",
+      "district": "Panchkula",
+      "lat": 30.6942,
+      "lon": 76.8606,
+      "slug": "haryana__panchkula",
+      "n_rows": 2184
+    },
+    {
+      "state": "Haryana",
+      "district": "Panipat",
+      "lat": 29.3909,
+      "lon": 76.9635,
+      "slug": "haryana__panipat",
+      "n_rows": 2184
+    },
+    {
+      "state": "Haryana",
+      "district": "Rewari",
+      "lat": 28.1833,
+      "lon": 76.6167,
+      "slug": "haryana__rewari",
+      "n_rows": 2184
+    },
+    {
+      "state": "Haryana",
+      "district": "Rohtak",
+      "lat": 28.8955,
+      "lon": 76.5893,
+      "slug": "haryana__rohtak",
+      "n_rows": 2184
+    },
+    {
+      "state": "Haryana",
+      "district": "Sirsa",
+      "lat": 29.5331,
+      "lon": 75.0286,
+      "slug": "haryana__sirsa",
+      "n_rows": 2184
+    },
+    {
+      "state": "Haryana",
+      "district": "Sonipat",
+      "lat": 28.9288,
+      "lon": 77.0913,
+      "slug": "haryana__sonipat",
+      "n_rows": 2184
+    },
+    {
+      "state": "Haryana",
+      "district": "Yamunanagar",
+      "lat": 30.129,
+      "lon": 77.2674,
+      "slug": "haryana__yamunanagar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Himachal_Pradesh",
+      "district": "Bilaspur",
+      "lat": 31.3333,
+      "lon": 76.7667,
+      "slug": "himachal_pradesh__bilaspur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Himachal_Pradesh",
+      "district": "Chamba",
+      "lat": 32.5534,
+      "lon": 76.1258,
+      "slug": "himachal_pradesh__chamba",
+      "n_rows": 2184
+    },
+    {
+      "state": "Himachal_Pradesh",
+      "district": "Hamirpur",
+      "lat": 31.6862,
+      "lon": 76.5213,
+      "slug": "himachal_pradesh__hamirpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Himachal_Pradesh",
+      "district": "Kangra",
+      "lat": 32.0998,
+      "lon": 76.2691,
+      "slug": "himachal_pradesh__kangra",
+      "n_rows": 2184
+    },
+    {
+      "state": "Himachal_Pradesh",
+      "district": "Kinnaur",
+      "lat": 31.5833,
+      "lon": 78.4167,
+      "slug": "himachal_pradesh__kinnaur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Himachal_Pradesh",
+      "district": "Kullu",
+      "lat": 31.9579,
+      "lon": 77.1095,
+      "slug": "himachal_pradesh__kullu",
+      "n_rows": 2184
+    },
+    {
+      "state": "Himachal_Pradesh",
+      "district": "Lahaul_Spiti",
+      "lat": 32.5,
+      "lon": 77.5,
+      "slug": "himachal_pradesh__lahaul_spiti",
+      "n_rows": 2184
+    },
+    {
+      "state": "Himachal_Pradesh",
+      "district": "Mandi",
+      "lat": 31.7167,
+      "lon": 76.9167,
+      "slug": "himachal_pradesh__mandi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Himachal_Pradesh",
+      "district": "Shimla",
+      "lat": 31.1048,
+      "lon": 77.1734,
+      "slug": "himachal_pradesh__shimla",
+      "n_rows": 2184
+    },
+    {
+      "state": "Himachal_Pradesh",
+      "district": "Sirmaur",
+      "lat": 30.5667,
+      "lon": 77.3,
+      "slug": "himachal_pradesh__sirmaur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Himachal_Pradesh",
+      "district": "Solan",
+      "lat": 30.9045,
+      "lon": 77.0967,
+      "slug": "himachal_pradesh__solan",
+      "n_rows": 2184
+    },
+    {
+      "state": "Himachal_Pradesh",
+      "district": "Una",
+      "lat": 31.4685,
+      "lon": 76.2708,
+      "slug": "himachal_pradesh__una",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jharkhand",
+      "district": "Bokaro",
+      "lat": 23.6693,
+      "lon": 86.1511,
+      "slug": "jharkhand__bokaro",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jharkhand",
+      "district": "Chatra",
+      "lat": 24.2,
+      "lon": 84.85,
+      "slug": "jharkhand__chatra",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jharkhand",
+      "district": "Deoghar",
+      "lat": 24.4833,
+      "lon": 86.7,
+      "slug": "jharkhand__deoghar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jharkhand",
+      "district": "Dhanbad",
+      "lat": 23.7957,
+      "lon": 86.4304,
+      "slug": "jharkhand__dhanbad",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jharkhand",
+      "district": "Dumka",
+      "lat": 24.2667,
+      "lon": 87.25,
+      "slug": "jharkhand__dumka",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jharkhand",
+      "district": "East_Singhbhum",
+      "lat": 22.8,
+      "lon": 86.2,
+      "slug": "jharkhand__east_singhbhum",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jharkhand",
+      "district": "Garhwa",
+      "lat": 24.1667,
+      "lon": 83.8,
+      "slug": "jharkhand__garhwa",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jharkhand",
+      "district": "Giridih",
+      "lat": 24.1833,
+      "lon": 86.3,
+      "slug": "jharkhand__giridih",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jharkhand",
+      "district": "Godda",
+      "lat": 24.8333,
+      "lon": 87.2167,
+      "slug": "jharkhand__godda",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jharkhand",
+      "district": "Gumla",
+      "lat": 23.0833,
+      "lon": 84.55,
+      "slug": "jharkhand__gumla",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jharkhand",
+      "district": "Hazaribagh",
+      "lat": 23.9925,
+      "lon": 85.3637,
+      "slug": "jharkhand__hazaribagh",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jharkhand",
+      "district": "Jamtara",
+      "lat": 23.95,
+      "lon": 86.8,
+      "slug": "jharkhand__jamtara",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jharkhand",
+      "district": "Khunti",
+      "lat": 23.0667,
+      "lon": 85.2833,
+      "slug": "jharkhand__khunti",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jharkhand",
+      "district": "Koderma",
+      "lat": 24.4667,
+      "lon": 85.5833,
+      "slug": "jharkhand__koderma",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jharkhand",
+      "district": "Latehar",
+      "lat": 23.7333,
+      "lon": 84.5,
+      "slug": "jharkhand__latehar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jharkhand",
+      "district": "Lohardaga",
+      "lat": 23.4333,
+      "lon": 84.6833,
+      "slug": "jharkhand__lohardaga",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jharkhand",
+      "district": "Pakur",
+      "lat": 24.6333,
+      "lon": 87.8333,
+      "slug": "jharkhand__pakur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jharkhand",
+      "district": "Palamu",
+      "lat": 24.0167,
+      "lon": 84.05,
+      "slug": "jharkhand__palamu",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jharkhand",
+      "district": "Ramgarh",
+      "lat": 23.6333,
+      "lon": 85.5167,
+      "slug": "jharkhand__ramgarh",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jharkhand",
+      "district": "Ranchi",
+      "lat": 23.3441,
+      "lon": 85.3096,
+      "slug": "jharkhand__ranchi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jharkhand",
+      "district": "Sahebganj",
+      "lat": 25.2667,
+      "lon": 87.6333,
+      "slug": "jharkhand__sahebganj",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jharkhand",
+      "district": "Seraikela_Kharsawan",
+      "lat": 22.7,
+      "lon": 85.8333,
+      "slug": "jharkhand__seraikela_kharsawan",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jharkhand",
+      "district": "Simdega",
+      "lat": 22.6167,
+      "lon": 84.5,
+      "slug": "jharkhand__simdega",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jharkhand",
+      "district": "West_Singhbhum",
+      "lat": 22.4167,
+      "lon": 85.6167,
+      "slug": "jharkhand__west_singhbhum",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Bagalkot",
+      "lat": 16.1807,
+      "lon": 75.6962,
+      "slug": "karnataka__bagalkot",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Ballari",
+      "lat": 15.1394,
+      "lon": 76.9214,
+      "slug": "karnataka__ballari",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Belagavi",
+      "lat": 15.8497,
+      "lon": 74.4977,
+      "slug": "karnataka__belagavi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Bengaluru_Rural",
+      "lat": 13.1333,
+      "lon": 77.5667,
+      "slug": "karnataka__bengaluru_rural",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Bengaluru_Urban",
+      "lat": 12.9716,
+      "lon": 77.5946,
+      "slug": "karnataka__bengaluru_urban",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Bidar",
+      "lat": 17.9133,
+      "lon": 77.5301,
+      "slug": "karnataka__bidar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Chamarajanagar",
+      "lat": 11.9167,
+      "lon": 76.95,
+      "slug": "karnataka__chamarajanagar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Chikballapur",
+      "lat": 13.4333,
+      "lon": 77.7167,
+      "slug": "karnataka__chikballapur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Chikkamagaluru",
+      "lat": 13.3161,
+      "lon": 75.772,
+      "slug": "karnataka__chikkamagaluru",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Chitradurga",
+      "lat": 14.2308,
+      "lon": 76.4006,
+      "slug": "karnataka__chitradurga",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Dakshina_Kannada",
+      "lat": 12.8438,
+      "lon": 75.2479,
+      "slug": "karnataka__dakshina_kannada",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Davanagere",
+      "lat": 14.4644,
+      "lon": 75.9218,
+      "slug": "karnataka__davanagere",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Dharwad",
+      "lat": 15.4589,
+      "lon": 75.0078,
+      "slug": "karnataka__dharwad",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Gadag",
+      "lat": 15.4167,
+      "lon": 75.6333,
+      "slug": "karnataka__gadag",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Hassan",
+      "lat": 13.0,
+      "lon": 76.1,
+      "slug": "karnataka__hassan",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Haveri",
+      "lat": 14.7951,
+      "lon": 75.3991,
+      "slug": "karnataka__haveri",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Kalaburagi",
+      "lat": 17.3297,
+      "lon": 76.8343,
+      "slug": "karnataka__kalaburagi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Kodagu",
+      "lat": 12.4167,
+      "lon": 75.75,
+      "slug": "karnataka__kodagu",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Kolar",
+      "lat": 13.1333,
+      "lon": 78.1333,
+      "slug": "karnataka__kolar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Koppal",
+      "lat": 15.35,
+      "lon": 76.15,
+      "slug": "karnataka__koppal",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Mandya",
+      "lat": 12.5222,
+      "lon": 76.8952,
+      "slug": "karnataka__mandya",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Mysuru",
+      "lat": 12.2958,
+      "lon": 76.6394,
+      "slug": "karnataka__mysuru",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Raichur",
+      "lat": 16.2076,
+      "lon": 77.3463,
+      "slug": "karnataka__raichur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Ramanagara",
+      "lat": 12.7167,
+      "lon": 77.2833,
+      "slug": "karnataka__ramanagara",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Shivamogga",
+      "lat": 13.9299,
+      "lon": 75.5681,
+      "slug": "karnataka__shivamogga",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Tumakuru",
+      "lat": 13.3409,
+      "lon": 77.101,
+      "slug": "karnataka__tumakuru",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Udupi",
+      "lat": 13.3389,
+      "lon": 74.7451,
+      "slug": "karnataka__udupi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Uttara_Kannada",
+      "lat": 14.6667,
+      "lon": 74.5,
+      "slug": "karnataka__uttara_kannada",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Vijayapura",
+      "lat": 16.8302,
+      "lon": 75.71,
+      "slug": "karnataka__vijayapura",
+      "n_rows": 2184
+    },
+    {
+      "state": "Karnataka",
+      "district": "Yadgir",
+      "lat": 16.7667,
+      "lon": 77.1333,
+      "slug": "karnataka__yadgir",
+      "n_rows": 2184
+    },
+    {
+      "state": "Kerala",
+      "district": "Alappuzha",
+      "lat": 9.4981,
+      "lon": 76.3388,
+      "slug": "kerala__alappuzha",
+      "n_rows": 2184
+    },
+    {
+      "state": "Kerala",
+      "district": "Ernakulam",
+      "lat": 9.9816,
+      "lon": 76.2999,
+      "slug": "kerala__ernakulam",
+      "n_rows": 2184
+    },
+    {
+      "state": "Kerala",
+      "district": "Idukki",
+      "lat": 9.85,
+      "lon": 77.0,
+      "slug": "kerala__idukki",
+      "n_rows": 2184
+    },
+    {
+      "state": "Kerala",
+      "district": "Kannur",
+      "lat": 11.8745,
+      "lon": 75.3704,
+      "slug": "kerala__kannur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Kerala",
+      "district": "Kasaragod",
+      "lat": 12.5,
+      "lon": 75.0,
+      "slug": "kerala__kasaragod",
+      "n_rows": 2184
+    },
+    {
+      "state": "Kerala",
+      "district": "Kollam",
+      "lat": 8.8932,
+      "lon": 76.6141,
+      "slug": "kerala__kollam",
+      "n_rows": 2184
+    },
+    {
+      "state": "Kerala",
+      "district": "Kottayam",
+      "lat": 9.5916,
+      "lon": 76.5222,
+      "slug": "kerala__kottayam",
+      "n_rows": 2184
+    },
+    {
+      "state": "Kerala",
+      "district": "Kozhikode",
+      "lat": 11.2588,
+      "lon": 75.7804,
+      "slug": "kerala__kozhikode",
+      "n_rows": 2184
+    },
+    {
+      "state": "Kerala",
+      "district": "Malappuram",
+      "lat": 11.051,
+      "lon": 76.0711,
+      "slug": "kerala__malappuram",
+      "n_rows": 2184
+    },
+    {
+      "state": "Kerala",
+      "district": "Palakkad",
+      "lat": 10.7867,
+      "lon": 76.6548,
+      "slug": "kerala__palakkad",
+      "n_rows": 2184
+    },
+    {
+      "state": "Kerala",
+      "district": "Pathanamthitta",
+      "lat": 9.2667,
+      "lon": 76.7833,
+      "slug": "kerala__pathanamthitta",
+      "n_rows": 2184
+    },
+    {
+      "state": "Kerala",
+      "district": "Thiruvananthapuram",
+      "lat": 8.5241,
+      "lon": 76.9366,
+      "slug": "kerala__thiruvananthapuram",
+      "n_rows": 2184
+    },
+    {
+      "state": "Kerala",
+      "district": "Thrissur",
+      "lat": 10.5276,
+      "lon": 76.2144,
+      "slug": "kerala__thrissur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Kerala",
+      "district": "Wayanad",
+      "lat": 11.6854,
+      "lon": 76.132,
+      "slug": "kerala__wayanad",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Agar_Malwa",
+      "lat": 23.7167,
+      "lon": 76.0167,
+      "slug": "madhya_pradesh__agar_malwa",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Alirajpur",
+      "lat": 22.3,
+      "lon": 74.35,
+      "slug": "madhya_pradesh__alirajpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Anuppur",
+      "lat": 23.1,
+      "lon": 81.7,
+      "slug": "madhya_pradesh__anuppur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Ashoknagar",
+      "lat": 24.5833,
+      "lon": 77.7333,
+      "slug": "madhya_pradesh__ashoknagar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Balaghat",
+      "lat": 21.8167,
+      "lon": 80.1833,
+      "slug": "madhya_pradesh__balaghat",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Barwani",
+      "lat": 22.0333,
+      "lon": 74.9,
+      "slug": "madhya_pradesh__barwani",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Betul",
+      "lat": 21.9,
+      "lon": 77.9,
+      "slug": "madhya_pradesh__betul",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Bhind",
+      "lat": 26.5667,
+      "lon": 78.7833,
+      "slug": "madhya_pradesh__bhind",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "slug": "madhya_pradesh__bhopal",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Burhanpur",
+      "lat": 21.3,
+      "lon": 76.2333,
+      "slug": "madhya_pradesh__burhanpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Chhatarpur",
+      "lat": 24.9167,
+      "lon": 79.5833,
+      "slug": "madhya_pradesh__chhatarpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Chhindwara",
+      "lat": 22.0667,
+      "lon": 78.9333,
+      "slug": "madhya_pradesh__chhindwara",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Damoh",
+      "lat": 23.8333,
+      "lon": 79.45,
+      "slug": "madhya_pradesh__damoh",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Datia",
+      "lat": 25.6667,
+      "lon": 78.4667,
+      "slug": "madhya_pradesh__datia",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Dewas",
+      "lat": 22.9676,
+      "lon": 76.0534,
+      "slug": "madhya_pradesh__dewas",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Dhar",
+      "lat": 22.6,
+      "lon": 75.3,
+      "slug": "madhya_pradesh__dhar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Dindori",
+      "lat": 22.95,
+      "lon": 81.0833,
+      "slug": "madhya_pradesh__dindori",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Guna",
+      "lat": 24.65,
+      "lon": 77.3167,
+      "slug": "madhya_pradesh__guna",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Gwalior",
+      "lat": 26.2183,
+      "lon": 78.1828,
+      "slug": "madhya_pradesh__gwalior",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Harda",
+      "lat": 22.35,
+      "lon": 77.1,
+      "slug": "madhya_pradesh__harda",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Hoshangabad",
+      "lat": 22.75,
+      "lon": 77.7333,
+      "slug": "madhya_pradesh__hoshangabad",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Indore",
+      "lat": 22.7196,
+      "lon": 75.8577,
+      "slug": "madhya_pradesh__indore",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Jabalpur",
+      "lat": 23.1815,
+      "lon": 79.9864,
+      "slug": "madhya_pradesh__jabalpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Jhabua",
+      "lat": 22.7667,
+      "lon": 74.6,
+      "slug": "madhya_pradesh__jhabua",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Katni",
+      "lat": 23.8333,
+      "lon": 80.4,
+      "slug": "madhya_pradesh__katni",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Khandwa",
+      "lat": 21.8167,
+      "lon": 76.35,
+      "slug": "madhya_pradesh__khandwa",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Khargone",
+      "lat": 21.8167,
+      "lon": 75.6167,
+      "slug": "madhya_pradesh__khargone",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Mandla",
+      "lat": 22.6,
+      "lon": 80.3833,
+      "slug": "madhya_pradesh__mandla",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Mandsaur",
+      "lat": 24.0667,
+      "lon": 75.0667,
+      "slug": "madhya_pradesh__mandsaur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Morena",
+      "lat": 26.5,
+      "lon": 78.0,
+      "slug": "madhya_pradesh__morena",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Narsinghpur",
+      "lat": 22.95,
+      "lon": 79.2,
+      "slug": "madhya_pradesh__narsinghpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Neemuch",
+      "lat": 24.4667,
+      "lon": 74.8667,
+      "slug": "madhya_pradesh__neemuch",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Panna",
+      "lat": 24.7167,
+      "lon": 80.1833,
+      "slug": "madhya_pradesh__panna",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Raisen",
+      "lat": 23.3333,
+      "lon": 77.8,
+      "slug": "madhya_pradesh__raisen",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Rajgarh",
+      "lat": 24.0,
+      "lon": 76.7333,
+      "slug": "madhya_pradesh__rajgarh",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Ratlam",
+      "lat": 23.3167,
+      "lon": 75.05,
+      "slug": "madhya_pradesh__ratlam",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Rewa",
+      "lat": 24.5333,
+      "lon": 81.3,
+      "slug": "madhya_pradesh__rewa",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Sagar",
+      "lat": 23.8333,
+      "lon": 78.7333,
+      "slug": "madhya_pradesh__sagar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Satna",
+      "lat": 24.5833,
+      "lon": 80.8333,
+      "slug": "madhya_pradesh__satna",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Sehore",
+      "lat": 23.2,
+      "lon": 77.0833,
+      "slug": "madhya_pradesh__sehore",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Seoni",
+      "lat": 22.0833,
+      "lon": 79.55,
+      "slug": "madhya_pradesh__seoni",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Shahdol",
+      "lat": 23.3,
+      "lon": 81.35,
+      "slug": "madhya_pradesh__shahdol",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Shajapur",
+      "lat": 23.4167,
+      "lon": 76.2667,
+      "slug": "madhya_pradesh__shajapur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Sheopur",
+      "lat": 25.6667,
+      "lon": 76.7,
+      "slug": "madhya_pradesh__sheopur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Shivpuri",
+      "lat": 25.4333,
+      "lon": 77.65,
+      "slug": "madhya_pradesh__shivpuri",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Sidhi",
+      "lat": 24.4167,
+      "lon": 81.8833,
+      "slug": "madhya_pradesh__sidhi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Singrauli",
+      "lat": 24.2,
+      "lon": 82.65,
+      "slug": "madhya_pradesh__singrauli",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Tikamgarh",
+      "lat": 24.7333,
+      "lon": 78.8333,
+      "slug": "madhya_pradesh__tikamgarh",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Ujjain",
+      "lat": 23.1793,
+      "lon": 75.7849,
+      "slug": "madhya_pradesh__ujjain",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Umaria",
+      "lat": 23.5167,
+      "lon": 80.8333,
+      "slug": "madhya_pradesh__umaria",
+      "n_rows": 2184
+    },
+    {
+      "state": "Madhya_Pradesh",
+      "district": "Vidisha",
+      "lat": 23.5167,
+      "lon": 77.8167,
+      "slug": "madhya_pradesh__vidisha",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Ahmednagar",
+      "lat": 19.0948,
+      "lon": 74.748,
+      "slug": "maharashtra__ahmednagar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Akola",
+      "lat": 20.7059,
+      "lon": 77.0038,
+      "slug": "maharashtra__akola",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Amravati",
+      "lat": 20.9374,
+      "lon": 77.7796,
+      "slug": "maharashtra__amravati",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Aurangabad",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "slug": "maharashtra__aurangabad",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Beed",
+      "lat": 18.9833,
+      "lon": 75.75,
+      "slug": "maharashtra__beed",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Bhandara",
+      "lat": 21.1667,
+      "lon": 79.65,
+      "slug": "maharashtra__bhandara",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Buldhana",
+      "lat": 20.5333,
+      "lon": 76.1833,
+      "slug": "maharashtra__buldhana",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Chandrapur",
+      "lat": 19.95,
+      "lon": 79.3,
+      "slug": "maharashtra__chandrapur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Dhule",
+      "lat": 20.9,
+      "lon": 74.7833,
+      "slug": "maharashtra__dhule",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Gadchiroli",
+      "lat": 20.1,
+      "lon": 80.0,
+      "slug": "maharashtra__gadchiroli",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Gondia",
+      "lat": 21.45,
+      "lon": 80.2,
+      "slug": "maharashtra__gondia",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Hingoli",
+      "lat": 19.7167,
+      "lon": 77.1333,
+      "slug": "maharashtra__hingoli",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Jalgaon",
+      "lat": 21.0077,
+      "lon": 75.5626,
+      "slug": "maharashtra__jalgaon",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Jalna",
+      "lat": 19.8333,
+      "lon": 75.8833,
+      "slug": "maharashtra__jalna",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Kolhapur",
+      "lat": 16.705,
+      "lon": 74.2433,
+      "slug": "maharashtra__kolhapur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Latur",
+      "lat": 18.4,
+      "lon": 76.5667,
+      "slug": "maharashtra__latur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Mumbai",
+      "lat": 19.076,
+      "lon": 72.8777,
+      "slug": "maharashtra__mumbai",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Mumbai_Suburban",
+      "lat": 19.1,
+      "lon": 72.9,
+      "slug": "maharashtra__mumbai_suburban",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "slug": "maharashtra__nagpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Nanded",
+      "lat": 19.1667,
+      "lon": 77.3,
+      "slug": "maharashtra__nanded",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Nandurbar",
+      "lat": 21.3667,
+      "lon": 74.25,
+      "slug": "maharashtra__nandurbar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "slug": "maharashtra__nashik",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Osmanabad",
+      "lat": 18.1833,
+      "lon": 76.05,
+      "slug": "maharashtra__osmanabad",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Palghar",
+      "lat": 19.6967,
+      "lon": 72.765,
+      "slug": "maharashtra__palghar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Parbhani",
+      "lat": 19.2667,
+      "lon": 76.7667,
+      "slug": "maharashtra__parbhani",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Pune",
+      "lat": 18.5204,
+      "lon": 73.8567,
+      "slug": "maharashtra__pune",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Raigad",
+      "lat": 18.5167,
+      "lon": 73.1833,
+      "slug": "maharashtra__raigad",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Ratnagiri",
+      "lat": 16.9833,
+      "lon": 73.3,
+      "slug": "maharashtra__ratnagiri",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Sangli",
+      "lat": 16.8667,
+      "lon": 74.5667,
+      "slug": "maharashtra__sangli",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Satara",
+      "lat": 17.6833,
+      "lon": 74.0,
+      "slug": "maharashtra__satara",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Sindhudurg",
+      "lat": 16.35,
+      "lon": 73.75,
+      "slug": "maharashtra__sindhudurg",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Solapur",
+      "lat": 17.6599,
+      "lon": 75.9064,
+      "slug": "maharashtra__solapur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Thane",
+      "lat": 19.2183,
+      "lon": 72.9781,
+      "slug": "maharashtra__thane",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Wardha",
+      "lat": 20.75,
+      "lon": 78.6,
+      "slug": "maharashtra__wardha",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Washim",
+      "lat": 20.1167,
+      "lon": 77.15,
+      "slug": "maharashtra__washim",
+      "n_rows": 2184
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Yavatmal",
+      "lat": 20.4,
+      "lon": 78.1333,
+      "slug": "maharashtra__yavatmal",
+      "n_rows": 2184
+    },
+    {
+      "state": "Manipur",
+      "district": "Bishnupur",
+      "lat": 24.6333,
+      "lon": 93.7667,
+      "slug": "manipur__bishnupur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Manipur",
+      "district": "Chandel",
+      "lat": 24.3333,
+      "lon": 94.0,
+      "slug": "manipur__chandel",
+      "n_rows": 2184
+    },
+    {
+      "state": "Manipur",
+      "district": "Churachandpur",
+      "lat": 24.3333,
+      "lon": 93.6833,
+      "slug": "manipur__churachandpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Manipur",
+      "district": "Imphal_East",
+      "lat": 24.817,
+      "lon": 93.9368,
+      "slug": "manipur__imphal_east",
+      "n_rows": 2184
+    },
+    {
+      "state": "Manipur",
+      "district": "Imphal_West",
+      "lat": 24.8,
+      "lon": 93.9,
+      "slug": "manipur__imphal_west",
+      "n_rows": 2184
+    },
+    {
+      "state": "Manipur",
+      "district": "Jiribam",
+      "lat": 24.8,
+      "lon": 93.1167,
+      "slug": "manipur__jiribam",
+      "n_rows": 2184
+    },
+    {
+      "state": "Manipur",
+      "district": "Kakching",
+      "lat": 24.5,
+      "lon": 93.9833,
+      "slug": "manipur__kakching",
+      "n_rows": 2184
+    },
+    {
+      "state": "Manipur",
+      "district": "Kamjong",
+      "lat": 25.0833,
+      "lon": 94.4833,
+      "slug": "manipur__kamjong",
+      "n_rows": 2184
+    },
+    {
+      "state": "Manipur",
+      "district": "Kangpokpi",
+      "lat": 25.1333,
+      "lon": 93.9667,
+      "slug": "manipur__kangpokpi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Manipur",
+      "district": "Noney",
+      "lat": 24.9,
+      "lon": 93.55,
+      "slug": "manipur__noney",
+      "n_rows": 2184
+    },
+    {
+      "state": "Manipur",
+      "district": "Pherzawl",
+      "lat": 24.35,
+      "lon": 93.2833,
+      "slug": "manipur__pherzawl",
+      "n_rows": 2184
+    },
+    {
+      "state": "Manipur",
+      "district": "Senapati",
+      "lat": 25.2667,
+      "lon": 94.0167,
+      "slug": "manipur__senapati",
+      "n_rows": 2184
+    },
+    {
+      "state": "Manipur",
+      "district": "Tamenglong",
+      "lat": 24.9833,
+      "lon": 93.5,
+      "slug": "manipur__tamenglong",
+      "n_rows": 2184
+    },
+    {
+      "state": "Manipur",
+      "district": "Tengnoupal",
+      "lat": 24.2667,
+      "lon": 94.2333,
+      "slug": "manipur__tengnoupal",
+      "n_rows": 2184
+    },
+    {
+      "state": "Manipur",
+      "district": "Thoubal",
+      "lat": 24.6333,
+      "lon": 94.0167,
+      "slug": "manipur__thoubal",
+      "n_rows": 2184
+    },
+    {
+      "state": "Manipur",
+      "district": "Ukhrul",
+      "lat": 25.1167,
+      "lon": 94.35,
+      "slug": "manipur__ukhrul",
+      "n_rows": 2184
+    },
+    {
+      "state": "Meghalaya",
+      "district": "East_Garo_Hills",
+      "lat": 25.5,
+      "lon": 90.6167,
+      "slug": "meghalaya__east_garo_hills",
+      "n_rows": 2184
+    },
+    {
+      "state": "Meghalaya",
+      "district": "East_Jaintia_Hills",
+      "lat": 25.3333,
+      "lon": 92.4,
+      "slug": "meghalaya__east_jaintia_hills",
+      "n_rows": 2184
+    },
+    {
+      "state": "Meghalaya",
+      "district": "East_Khasi_Hills",
+      "lat": 25.5,
+      "lon": 91.8833,
+      "slug": "meghalaya__east_khasi_hills",
+      "n_rows": 2184
+    },
+    {
+      "state": "Meghalaya",
+      "district": "North_Garo_Hills",
+      "lat": 25.7,
+      "lon": 90.4667,
+      "slug": "meghalaya__north_garo_hills",
+      "n_rows": 2184
+    },
+    {
+      "state": "Meghalaya",
+      "district": "Ri_Bhoi",
+      "lat": 25.8833,
+      "lon": 91.9,
+      "slug": "meghalaya__ri_bhoi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Meghalaya",
+      "district": "South_Garo_Hills",
+      "lat": 25.3,
+      "lon": 90.6333,
+      "slug": "meghalaya__south_garo_hills",
+      "n_rows": 2184
+    },
+    {
+      "state": "Meghalaya",
+      "district": "South_West_Garo_Hills",
+      "lat": 25.3833,
+      "lon": 90.2333,
+      "slug": "meghalaya__south_west_garo_hills",
+      "n_rows": 2184
+    },
+    {
+      "state": "Meghalaya",
+      "district": "South_West_Khasi_Hills",
+      "lat": 25.3333,
+      "lon": 91.2333,
+      "slug": "meghalaya__south_west_khasi_hills",
+      "n_rows": 2184
+    },
+    {
+      "state": "Meghalaya",
+      "district": "West_Garo_Hills",
+      "lat": 25.5333,
+      "lon": 90.2167,
+      "slug": "meghalaya__west_garo_hills",
+      "n_rows": 2184
+    },
+    {
+      "state": "Meghalaya",
+      "district": "West_Jaintia_Hills",
+      "lat": 25.4167,
+      "lon": 92.2,
+      "slug": "meghalaya__west_jaintia_hills",
+      "n_rows": 2184
+    },
+    {
+      "state": "Meghalaya",
+      "district": "West_Khasi_Hills",
+      "lat": 25.5167,
+      "lon": 91.2833,
+      "slug": "meghalaya__west_khasi_hills",
+      "n_rows": 2184
+    },
+    {
+      "state": "Mizoram",
+      "district": "Aizawl",
+      "lat": 23.7271,
+      "lon": 92.7176,
+      "slug": "mizoram__aizawl",
+      "n_rows": 2184
+    },
+    {
+      "state": "Mizoram",
+      "district": "Champhai",
+      "lat": 23.4667,
+      "lon": 93.3333,
+      "slug": "mizoram__champhai",
+      "n_rows": 2184
+    },
+    {
+      "state": "Mizoram",
+      "district": "Kolasib",
+      "lat": 24.2167,
+      "lon": 92.6833,
+      "slug": "mizoram__kolasib",
+      "n_rows": 2184
+    },
+    {
+      "state": "Mizoram",
+      "district": "Lawngtlai",
+      "lat": 22.5167,
+      "lon": 92.9,
+      "slug": "mizoram__lawngtlai",
+      "n_rows": 2184
+    },
+    {
+      "state": "Mizoram",
+      "district": "Lunglei",
+      "lat": 22.8833,
+      "lon": 92.7333,
+      "slug": "mizoram__lunglei",
+      "n_rows": 2184
+    },
+    {
+      "state": "Mizoram",
+      "district": "Mamit",
+      "lat": 23.9333,
+      "lon": 92.4833,
+      "slug": "mizoram__mamit",
+      "n_rows": 2184
+    },
+    {
+      "state": "Mizoram",
+      "district": "Saiha",
+      "lat": 22.4833,
+      "lon": 92.9833,
+      "slug": "mizoram__saiha",
+      "n_rows": 2184
+    },
+    {
+      "state": "Mizoram",
+      "district": "Serchhip",
+      "lat": 23.3,
+      "lon": 92.8333,
+      "slug": "mizoram__serchhip",
+      "n_rows": 2184
+    },
+    {
+      "state": "Nagaland",
+      "district": "Dimapur",
+      "lat": 25.9,
+      "lon": 93.7333,
+      "slug": "nagaland__dimapur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Nagaland",
+      "district": "Kiphire",
+      "lat": 25.9667,
+      "lon": 94.9667,
+      "slug": "nagaland__kiphire",
+      "n_rows": 2184
+    },
+    {
+      "state": "Nagaland",
+      "district": "Kohima",
+      "lat": 25.6751,
+      "lon": 94.1086,
+      "slug": "nagaland__kohima",
+      "n_rows": 2184
+    },
+    {
+      "state": "Nagaland",
+      "district": "Longleng",
+      "lat": 26.2667,
+      "lon": 94.8833,
+      "slug": "nagaland__longleng",
+      "n_rows": 2184
+    },
+    {
+      "state": "Nagaland",
+      "district": "Mokokchung",
+      "lat": 26.3167,
+      "lon": 94.5167,
+      "slug": "nagaland__mokokchung",
+      "n_rows": 2184
+    },
+    {
+      "state": "Nagaland",
+      "district": "Mon",
+      "lat": 26.7167,
+      "lon": 94.85,
+      "slug": "nagaland__mon",
+      "n_rows": 2184
+    },
+    {
+      "state": "Nagaland",
+      "district": "Peren",
+      "lat": 25.5167,
+      "lon": 93.7333,
+      "slug": "nagaland__peren",
+      "n_rows": 2184
+    },
+    {
+      "state": "Nagaland",
+      "district": "Phek",
+      "lat": 25.6667,
+      "lon": 94.4667,
+      "slug": "nagaland__phek",
+      "n_rows": 2184
+    },
+    {
+      "state": "Nagaland",
+      "district": "Tuensang",
+      "lat": 26.2667,
+      "lon": 94.8333,
+      "slug": "nagaland__tuensang",
+      "n_rows": 2184
+    },
+    {
+      "state": "Nagaland",
+      "district": "Wokha",
+      "lat": 26.1,
+      "lon": 94.2667,
+      "slug": "nagaland__wokha",
+      "n_rows": 2184
+    },
+    {
+      "state": "Nagaland",
+      "district": "Zunheboto",
+      "lat": 25.9667,
+      "lon": 94.5167,
+      "slug": "nagaland__zunheboto",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Angul",
+      "lat": 20.85,
+      "lon": 85.1,
+      "slug": "odisha__angul",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Balangir",
+      "lat": 20.7167,
+      "lon": 83.4833,
+      "slug": "odisha__balangir",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Balasore",
+      "lat": 21.5,
+      "lon": 86.9333,
+      "slug": "odisha__balasore",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Bargarh",
+      "lat": 21.3333,
+      "lon": 83.6167,
+      "slug": "odisha__bargarh",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Bhadrak",
+      "lat": 21.0667,
+      "lon": 86.5,
+      "slug": "odisha__bhadrak",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Boudh",
+      "lat": 20.8333,
+      "lon": 84.3333,
+      "slug": "odisha__boudh",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Cuttack",
+      "lat": 20.4625,
+      "lon": 85.883,
+      "slug": "odisha__cuttack",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Deogarh",
+      "lat": 21.5333,
+      "lon": 84.7333,
+      "slug": "odisha__deogarh",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Dhenkanal",
+      "lat": 20.65,
+      "lon": 85.6,
+      "slug": "odisha__dhenkanal",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Gajapati",
+      "lat": 19.2,
+      "lon": 84.0667,
+      "slug": "odisha__gajapati",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Ganjam",
+      "lat": 19.3833,
+      "lon": 84.4333,
+      "slug": "odisha__ganjam",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Jagatsinghpur",
+      "lat": 20.25,
+      "lon": 86.1667,
+      "slug": "odisha__jagatsinghpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Jajpur",
+      "lat": 20.85,
+      "lon": 86.3333,
+      "slug": "odisha__jajpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Jharsuguda",
+      "lat": 21.85,
+      "lon": 84.0167,
+      "slug": "odisha__jharsuguda",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Kalahandi",
+      "lat": 19.9167,
+      "lon": 83.1667,
+      "slug": "odisha__kalahandi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Kandhamal",
+      "lat": 20.1333,
+      "lon": 84.0667,
+      "slug": "odisha__kandhamal",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Kendrapara",
+      "lat": 20.5,
+      "lon": 86.4167,
+      "slug": "odisha__kendrapara",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Kendujhar",
+      "lat": 21.6333,
+      "lon": 85.5833,
+      "slug": "odisha__kendujhar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Khordha",
+      "lat": 20.1833,
+      "lon": 85.6167,
+      "slug": "odisha__khordha",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Koraput",
+      "lat": 18.8167,
+      "lon": 82.7167,
+      "slug": "odisha__koraput",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Malkangiri",
+      "lat": 18.35,
+      "lon": 81.9,
+      "slug": "odisha__malkangiri",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Mayurbhanj",
+      "lat": 21.9333,
+      "lon": 86.7333,
+      "slug": "odisha__mayurbhanj",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Nabarangpur",
+      "lat": 19.2333,
+      "lon": 82.55,
+      "slug": "odisha__nabarangpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Nayagarh",
+      "lat": 20.1333,
+      "lon": 85.1,
+      "slug": "odisha__nayagarh",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Nuapada",
+      "lat": 20.8167,
+      "lon": 82.55,
+      "slug": "odisha__nuapada",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Puri",
+      "lat": 19.8,
+      "lon": 85.8167,
+      "slug": "odisha__puri",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Rayagada",
+      "lat": 19.1667,
+      "lon": 83.4167,
+      "slug": "odisha__rayagada",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Sambalpur",
+      "lat": 21.4667,
+      "lon": 83.9667,
+      "slug": "odisha__sambalpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Subarnapur",
+      "lat": 20.8333,
+      "lon": 83.9167,
+      "slug": "odisha__subarnapur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Odisha",
+      "district": "Sundargarh",
+      "lat": 22.1167,
+      "lon": 84.0333,
+      "slug": "odisha__sundargarh",
+      "n_rows": 2184
+    },
+    {
+      "state": "Punjab",
+      "district": "Amritsar",
+      "lat": 31.634,
+      "lon": 74.8723,
+      "slug": "punjab__amritsar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Punjab",
+      "district": "Barnala",
+      "lat": 30.3833,
+      "lon": 75.55,
+      "slug": "punjab__barnala",
+      "n_rows": 2184
+    },
+    {
+      "state": "Punjab",
+      "district": "Bathinda",
+      "lat": 30.211,
+      "lon": 74.9455,
+      "slug": "punjab__bathinda",
+      "n_rows": 2184
+    },
+    {
+      "state": "Punjab",
+      "district": "Faridkot",
+      "lat": 30.6833,
+      "lon": 74.75,
+      "slug": "punjab__faridkot",
+      "n_rows": 2184
+    },
+    {
+      "state": "Punjab",
+      "district": "Fatehgarh_Sahib",
+      "lat": 30.65,
+      "lon": 76.4,
+      "slug": "punjab__fatehgarh_sahib",
+      "n_rows": 2184
+    },
+    {
+      "state": "Punjab",
+      "district": "Fazilka",
+      "lat": 30.4,
+      "lon": 74.0167,
+      "slug": "punjab__fazilka",
+      "n_rows": 2184
+    },
+    {
+      "state": "Punjab",
+      "district": "Ferozepur",
+      "lat": 30.9333,
+      "lon": 74.6,
+      "slug": "punjab__ferozepur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Punjab",
+      "district": "Gurdaspur",
+      "lat": 32.0333,
+      "lon": 75.4,
+      "slug": "punjab__gurdaspur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Punjab",
+      "district": "Hoshiarpur",
+      "lat": 31.5333,
+      "lon": 75.9167,
+      "slug": "punjab__hoshiarpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Punjab",
+      "district": "Jalandhar",
+      "lat": 31.326,
+      "lon": 75.5762,
+      "slug": "punjab__jalandhar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Punjab",
+      "district": "Kapurthala",
+      "lat": 31.3833,
+      "lon": 75.3833,
+      "slug": "punjab__kapurthala",
+      "n_rows": 2184
+    },
+    {
+      "state": "Punjab",
+      "district": "Ludhiana",
+      "lat": 30.901,
+      "lon": 75.8573,
+      "slug": "punjab__ludhiana",
+      "n_rows": 2184
+    },
+    {
+      "state": "Punjab",
+      "district": "Mansa",
+      "lat": 29.9833,
+      "lon": 75.4,
+      "slug": "punjab__mansa",
+      "n_rows": 2184
+    },
+    {
+      "state": "Punjab",
+      "district": "Moga",
+      "lat": 30.8167,
+      "lon": 75.1667,
+      "slug": "punjab__moga",
+      "n_rows": 2184
+    },
+    {
+      "state": "Punjab",
+      "district": "Muktsar",
+      "lat": 30.4833,
+      "lon": 74.5167,
+      "slug": "punjab__muktsar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Punjab",
+      "district": "Pathankot",
+      "lat": 32.2833,
+      "lon": 75.65,
+      "slug": "punjab__pathankot",
+      "n_rows": 2184
+    },
+    {
+      "state": "Punjab",
+      "district": "Patiala",
+      "lat": 30.3398,
+      "lon": 76.3869,
+      "slug": "punjab__patiala",
+      "n_rows": 2184
+    },
+    {
+      "state": "Punjab",
+      "district": "Rupnagar",
+      "lat": 31.05,
+      "lon": 76.5333,
+      "slug": "punjab__rupnagar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Punjab",
+      "district": "SAS_Nagar",
+      "lat": 30.65,
+      "lon": 76.7167,
+      "slug": "punjab__sas_nagar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Punjab",
+      "district": "Sangrur",
+      "lat": 30.25,
+      "lon": 75.85,
+      "slug": "punjab__sangrur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Punjab",
+      "district": "Shaheed_Bhagat_Singh_Nagar",
+      "lat": 31.1,
+      "lon": 76.1167,
+      "slug": "punjab__shaheed_bhagat_singh_nagar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Punjab",
+      "district": "Tarn_Taran",
+      "lat": 31.45,
+      "lon": 74.9333,
+      "slug": "punjab__tarn_taran",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Ajmer",
+      "lat": 26.4499,
+      "lon": 74.6399,
+      "slug": "rajasthan__ajmer",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Alwar",
+      "lat": 27.55,
+      "lon": 76.6333,
+      "slug": "rajasthan__alwar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Banswara",
+      "lat": 23.55,
+      "lon": 74.45,
+      "slug": "rajasthan__banswara",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Baran",
+      "lat": 25.1,
+      "lon": 76.5167,
+      "slug": "rajasthan__baran",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Barmer",
+      "lat": 25.75,
+      "lon": 71.3833,
+      "slug": "rajasthan__barmer",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Bharatpur",
+      "lat": 27.2167,
+      "lon": 77.5,
+      "slug": "rajasthan__bharatpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Bhilwara",
+      "lat": 25.35,
+      "lon": 74.6333,
+      "slug": "rajasthan__bhilwara",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Bikaner",
+      "lat": 28.0167,
+      "lon": 73.3167,
+      "slug": "rajasthan__bikaner",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Bundi",
+      "lat": 25.45,
+      "lon": 75.6333,
+      "slug": "rajasthan__bundi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Chittorgarh",
+      "lat": 24.8833,
+      "lon": 74.6167,
+      "slug": "rajasthan__chittorgarh",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Churu",
+      "lat": 28.3,
+      "lon": 74.9667,
+      "slug": "rajasthan__churu",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Dausa",
+      "lat": 26.9,
+      "lon": 76.35,
+      "slug": "rajasthan__dausa",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Dholpur",
+      "lat": 26.7,
+      "lon": 77.9,
+      "slug": "rajasthan__dholpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Dungarpur",
+      "lat": 23.85,
+      "lon": 73.7167,
+      "slug": "rajasthan__dungarpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Hanumangarh",
+      "lat": 29.5833,
+      "lon": 74.3333,
+      "slug": "rajasthan__hanumangarh",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Jaipur",
+      "lat": 26.9124,
+      "lon": 75.7873,
+      "slug": "rajasthan__jaipur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Jaisalmer",
+      "lat": 26.9167,
+      "lon": 70.9,
+      "slug": "rajasthan__jaisalmer",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Jalore",
+      "lat": 25.35,
+      "lon": 72.6167,
+      "slug": "rajasthan__jalore",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Jhalawar",
+      "lat": 24.6,
+      "lon": 76.1667,
+      "slug": "rajasthan__jhalawar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Jhunjhunu",
+      "lat": 28.1333,
+      "lon": 75.4,
+      "slug": "rajasthan__jhunjhunu",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Jodhpur",
+      "lat": 26.2389,
+      "lon": 73.0243,
+      "slug": "rajasthan__jodhpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Karauli",
+      "lat": 26.5,
+      "lon": 77.0167,
+      "slug": "rajasthan__karauli",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Kota",
+      "lat": 25.1833,
+      "lon": 75.85,
+      "slug": "rajasthan__kota",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Nagaur",
+      "lat": 27.2,
+      "lon": 73.7333,
+      "slug": "rajasthan__nagaur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Pali",
+      "lat": 25.7667,
+      "lon": 73.3333,
+      "slug": "rajasthan__pali",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Pratapgarh",
+      "lat": 24.0333,
+      "lon": 74.7833,
+      "slug": "rajasthan__pratapgarh",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Rajsamand",
+      "lat": 25.0667,
+      "lon": 73.8833,
+      "slug": "rajasthan__rajsamand",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Sawai_Madhopur",
+      "lat": 26.0167,
+      "lon": 76.35,
+      "slug": "rajasthan__sawai_madhopur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Sikar",
+      "lat": 27.6167,
+      "lon": 75.15,
+      "slug": "rajasthan__sikar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Sirohi",
+      "lat": 24.8833,
+      "lon": 72.8667,
+      "slug": "rajasthan__sirohi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Sri_Ganganagar",
+      "lat": 29.9167,
+      "lon": 73.8833,
+      "slug": "rajasthan__sri_ganganagar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Tonk",
+      "lat": 26.1667,
+      "lon": 75.7833,
+      "slug": "rajasthan__tonk",
+      "n_rows": 2184
+    },
+    {
+      "state": "Rajasthan",
+      "district": "Udaipur",
+      "lat": 24.5854,
+      "lon": 73.7125,
+      "slug": "rajasthan__udaipur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Sikkim",
+      "district": "East_Sikkim",
+      "lat": 27.3333,
+      "lon": 88.6167,
+      "slug": "sikkim__east_sikkim",
+      "n_rows": 2184
+    },
+    {
+      "state": "Sikkim",
+      "district": "North_Sikkim",
+      "lat": 27.9667,
+      "lon": 88.5333,
+      "slug": "sikkim__north_sikkim",
+      "n_rows": 2184
+    },
+    {
+      "state": "Sikkim",
+      "district": "South_Sikkim",
+      "lat": 27.15,
+      "lon": 88.3667,
+      "slug": "sikkim__south_sikkim",
+      "n_rows": 2184
+    },
+    {
+      "state": "Sikkim",
+      "district": "West_Sikkim",
+      "lat": 27.3,
+      "lon": 88.2167,
+      "slug": "sikkim__west_sikkim",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Ariyalur",
+      "lat": 11.15,
+      "lon": 79.0833,
+      "slug": "tamil_nadu__ariyalur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Chengalpattu",
+      "lat": 12.6833,
+      "lon": 79.9833,
+      "slug": "tamil_nadu__chengalpattu",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Chennai",
+      "lat": 13.0827,
+      "lon": 80.2707,
+      "slug": "tamil_nadu__chennai",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Coimbatore",
+      "lat": 11.0168,
+      "lon": 76.9558,
+      "slug": "tamil_nadu__coimbatore",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Cuddalore",
+      "lat": 11.75,
+      "lon": 79.75,
+      "slug": "tamil_nadu__cuddalore",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Dharmapuri",
+      "lat": 12.1333,
+      "lon": 78.1667,
+      "slug": "tamil_nadu__dharmapuri",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Dindigul",
+      "lat": 10.3667,
+      "lon": 77.9833,
+      "slug": "tamil_nadu__dindigul",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Erode",
+      "lat": 11.341,
+      "lon": 77.7172,
+      "slug": "tamil_nadu__erode",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Kallakurichi",
+      "lat": 11.7333,
+      "lon": 78.9667,
+      "slug": "tamil_nadu__kallakurichi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Kancheepuram",
+      "lat": 12.8333,
+      "lon": 79.7,
+      "slug": "tamil_nadu__kancheepuram",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Kanniyakumari",
+      "lat": 8.0833,
+      "lon": 77.55,
+      "slug": "tamil_nadu__kanniyakumari",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Karur",
+      "lat": 10.95,
+      "lon": 78.0833,
+      "slug": "tamil_nadu__karur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Krishnagiri",
+      "lat": 12.5167,
+      "lon": 78.2167,
+      "slug": "tamil_nadu__krishnagiri",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Madurai",
+      "lat": 9.9252,
+      "lon": 78.1198,
+      "slug": "tamil_nadu__madurai",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Mayiladuthurai",
+      "lat": 11.1,
+      "lon": 79.65,
+      "slug": "tamil_nadu__mayiladuthurai",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Nagapattinam",
+      "lat": 10.7667,
+      "lon": 79.85,
+      "slug": "tamil_nadu__nagapattinam",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Namakkal",
+      "lat": 11.2167,
+      "lon": 78.1667,
+      "slug": "tamil_nadu__namakkal",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Nilgiris",
+      "lat": 11.4,
+      "lon": 76.7333,
+      "slug": "tamil_nadu__nilgiris",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Perambalur",
+      "lat": 11.2333,
+      "lon": 78.8833,
+      "slug": "tamil_nadu__perambalur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Pudukkottai",
+      "lat": 10.3833,
+      "lon": 78.8167,
+      "slug": "tamil_nadu__pudukkottai",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Ramanathapuram",
+      "lat": 9.3667,
+      "lon": 78.8333,
+      "slug": "tamil_nadu__ramanathapuram",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Ranipet",
+      "lat": 12.9333,
+      "lon": 79.3333,
+      "slug": "tamil_nadu__ranipet",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Salem",
+      "lat": 11.6643,
+      "lon": 78.146,
+      "slug": "tamil_nadu__salem",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Sivaganga",
+      "lat": 9.85,
+      "lon": 78.4833,
+      "slug": "tamil_nadu__sivaganga",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Tenkasi",
+      "lat": 8.9667,
+      "lon": 77.3167,
+      "slug": "tamil_nadu__tenkasi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Thanjavur",
+      "lat": 10.787,
+      "lon": 79.1378,
+      "slug": "tamil_nadu__thanjavur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Theni",
+      "lat": 10.0167,
+      "lon": 77.4833,
+      "slug": "tamil_nadu__theni",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Thoothukudi",
+      "lat": 8.7642,
+      "lon": 78.1348,
+      "slug": "tamil_nadu__thoothukudi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Tiruchirappalli",
+      "lat": 10.7905,
+      "lon": 78.7047,
+      "slug": "tamil_nadu__tiruchirappalli",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Tirunelveli",
+      "lat": 8.7289,
+      "lon": 77.6917,
+      "slug": "tamil_nadu__tirunelveli",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Tirupathur",
+      "lat": 12.5,
+      "lon": 78.5667,
+      "slug": "tamil_nadu__tirupathur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Tiruppur",
+      "lat": 11.1075,
+      "lon": 77.3398,
+      "slug": "tamil_nadu__tiruppur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Tiruvallur",
+      "lat": 13.1333,
+      "lon": 79.9,
+      "slug": "tamil_nadu__tiruvallur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Tiruvannamalai",
+      "lat": 12.2333,
+      "lon": 79.0833,
+      "slug": "tamil_nadu__tiruvannamalai",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Tiruvarur",
+      "lat": 10.7667,
+      "lon": 79.6333,
+      "slug": "tamil_nadu__tiruvarur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Vellore",
+      "lat": 12.9165,
+      "lon": 79.1325,
+      "slug": "tamil_nadu__vellore",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Viluppuram",
+      "lat": 11.9333,
+      "lon": 79.5,
+      "slug": "tamil_nadu__viluppuram",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tamil_Nadu",
+      "district": "Virudhunagar",
+      "lat": 9.5833,
+      "lon": 77.95,
+      "slug": "tamil_nadu__virudhunagar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Adilabad",
+      "lat": 19.6667,
+      "lon": 78.5333,
+      "slug": "telangana__adilabad",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Bhadradri_Kothagudem",
+      "lat": 17.55,
+      "lon": 80.6167,
+      "slug": "telangana__bhadradri_kothagudem",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "slug": "telangana__hyderabad",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Jagtial",
+      "lat": 18.7833,
+      "lon": 78.9167,
+      "slug": "telangana__jagtial",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Jangaon",
+      "lat": 17.7333,
+      "lon": 79.15,
+      "slug": "telangana__jangaon",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Jayashankar_Bhupalpally",
+      "lat": 18.4333,
+      "lon": 79.9667,
+      "slug": "telangana__jayashankar_bhupalpally",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Jogulamba_Gadwal",
+      "lat": 16.2333,
+      "lon": 77.8,
+      "slug": "telangana__jogulamba_gadwal",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Kamareddy",
+      "lat": 18.3167,
+      "lon": 78.3333,
+      "slug": "telangana__kamareddy",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Karimnagar",
+      "lat": 18.4386,
+      "lon": 79.1288,
+      "slug": "telangana__karimnagar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Khammam",
+      "lat": 17.2473,
+      "lon": 80.1514,
+      "slug": "telangana__khammam",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Komaram_Bheem",
+      "lat": 19.3333,
+      "lon": 79.4667,
+      "slug": "telangana__komaram_bheem",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Mahabubnagar",
+      "lat": 16.7333,
+      "lon": 77.9833,
+      "slug": "telangana__mahabubnagar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Mahabubabad",
+      "lat": 17.6,
+      "lon": 80.0,
+      "slug": "telangana__mahabubabad",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Mancherial",
+      "lat": 18.8667,
+      "lon": 79.4333,
+      "slug": "telangana__mancherial",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Medak",
+      "lat": 18.05,
+      "lon": 78.2667,
+      "slug": "telangana__medak",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Medchal_Malkajgiri",
+      "lat": 17.5333,
+      "lon": 78.5167,
+      "slug": "telangana__medchal_malkajgiri",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Mulugu",
+      "lat": 18.1833,
+      "lon": 79.95,
+      "slug": "telangana__mulugu",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Nagarkurnool",
+      "lat": 16.4833,
+      "lon": 78.3167,
+      "slug": "telangana__nagarkurnool",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Nalgonda",
+      "lat": 17.05,
+      "lon": 79.2667,
+      "slug": "telangana__nalgonda",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Narayanpet",
+      "lat": 16.7333,
+      "lon": 77.5,
+      "slug": "telangana__narayanpet",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Nirmal",
+      "lat": 19.1,
+      "lon": 78.35,
+      "slug": "telangana__nirmal",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Nizamabad",
+      "lat": 18.6833,
+      "lon": 78.1,
+      "slug": "telangana__nizamabad",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Peddapalli",
+      "lat": 18.6167,
+      "lon": 79.3833,
+      "slug": "telangana__peddapalli",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Rajanna_Sircilla",
+      "lat": 18.3833,
+      "lon": 78.8333,
+      "slug": "telangana__rajanna_sircilla",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Ranga_Reddy",
+      "lat": 17.3333,
+      "lon": 78.1333,
+      "slug": "telangana__ranga_reddy",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Sangareddy",
+      "lat": 17.6167,
+      "lon": 78.0833,
+      "slug": "telangana__sangareddy",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Siddipet",
+      "lat": 18.1017,
+      "lon": 78.8517,
+      "slug": "telangana__siddipet",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Suryapet",
+      "lat": 17.15,
+      "lon": 79.6167,
+      "slug": "telangana__suryapet",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Vikarabad",
+      "lat": 17.3333,
+      "lon": 77.9,
+      "slug": "telangana__vikarabad",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Wanaparthy",
+      "lat": 16.3667,
+      "lon": 78.0667,
+      "slug": "telangana__wanaparthy",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Warangal_Rural",
+      "lat": 18.0,
+      "lon": 79.6,
+      "slug": "telangana__warangal_rural",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Warangal_Urban",
+      "lat": 17.9784,
+      "lon": 79.6,
+      "slug": "telangana__warangal_urban",
+      "n_rows": 2184
+    },
+    {
+      "state": "Telangana",
+      "district": "Yadadri_Bhuvanagiri",
+      "lat": 17.65,
+      "lon": 78.95,
+      "slug": "telangana__yadadri_bhuvanagiri",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tripura",
+      "district": "Dhalai",
+      "lat": 23.85,
+      "lon": 91.9833,
+      "slug": "tripura__dhalai",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tripura",
+      "district": "Gomati",
+      "lat": 23.5333,
+      "lon": 91.5,
+      "slug": "tripura__gomati",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tripura",
+      "district": "Khowai",
+      "lat": 24.0667,
+      "lon": 91.6,
+      "slug": "tripura__khowai",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tripura",
+      "district": "North_Tripura",
+      "lat": 24.25,
+      "lon": 92.0667,
+      "slug": "tripura__north_tripura",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tripura",
+      "district": "Sepahijala",
+      "lat": 23.6333,
+      "lon": 91.2,
+      "slug": "tripura__sepahijala",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tripura",
+      "district": "South_Tripura",
+      "lat": 23.3333,
+      "lon": 91.5,
+      "slug": "tripura__south_tripura",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tripura",
+      "district": "Unakoti",
+      "lat": 24.35,
+      "lon": 92.0833,
+      "slug": "tripura__unakoti",
+      "n_rows": 2184
+    },
+    {
+      "state": "Tripura",
+      "district": "West_Tripura",
+      "lat": 23.8315,
+      "lon": 91.2868,
+      "slug": "tripura__west_tripura",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Agra",
+      "lat": 27.1767,
+      "lon": 78.0081,
+      "slug": "uttar_pradesh__agra",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Aligarh",
+      "lat": 27.8833,
+      "lon": 78.0833,
+      "slug": "uttar_pradesh__aligarh",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Ambedkar_Nagar",
+      "lat": 26.45,
+      "lon": 82.7,
+      "slug": "uttar_pradesh__ambedkar_nagar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Amethi",
+      "lat": 26.15,
+      "lon": 81.8,
+      "slug": "uttar_pradesh__amethi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Amroha",
+      "lat": 28.9,
+      "lon": 78.4667,
+      "slug": "uttar_pradesh__amroha",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Auraiya",
+      "lat": 26.4667,
+      "lon": 79.5167,
+      "slug": "uttar_pradesh__auraiya",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Ayodhya",
+      "lat": 26.7833,
+      "lon": 82.2,
+      "slug": "uttar_pradesh__ayodhya",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Azamgarh",
+      "lat": 26.0667,
+      "lon": 83.1833,
+      "slug": "uttar_pradesh__azamgarh",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Baghpat",
+      "lat": 28.95,
+      "lon": 77.2167,
+      "slug": "uttar_pradesh__baghpat",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Bahraich",
+      "lat": 27.5833,
+      "lon": 81.6,
+      "slug": "uttar_pradesh__bahraich",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Ballia",
+      "lat": 25.8,
+      "lon": 84.1667,
+      "slug": "uttar_pradesh__ballia",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Balrampur",
+      "lat": 27.4333,
+      "lon": 82.1833,
+      "slug": "uttar_pradesh__balrampur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Banda",
+      "lat": 25.4833,
+      "lon": 80.3333,
+      "slug": "uttar_pradesh__banda",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Barabanki",
+      "lat": 26.9333,
+      "lon": 81.1833,
+      "slug": "uttar_pradesh__barabanki",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Bareilly",
+      "lat": 28.367,
+      "lon": 79.4304,
+      "slug": "uttar_pradesh__bareilly",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Basti",
+      "lat": 26.8,
+      "lon": 82.7333,
+      "slug": "uttar_pradesh__basti",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Bhadohi",
+      "lat": 25.4,
+      "lon": 82.5667,
+      "slug": "uttar_pradesh__bhadohi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Bijnor",
+      "lat": 29.3667,
+      "lon": 78.1333,
+      "slug": "uttar_pradesh__bijnor",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Budaun",
+      "lat": 28.05,
+      "lon": 79.1167,
+      "slug": "uttar_pradesh__budaun",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Bulandshahr",
+      "lat": 28.4,
+      "lon": 77.85,
+      "slug": "uttar_pradesh__bulandshahr",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Chandauli",
+      "lat": 25.2667,
+      "lon": 83.2667,
+      "slug": "uttar_pradesh__chandauli",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Chitrakoot",
+      "lat": 25.2,
+      "lon": 80.9,
+      "slug": "uttar_pradesh__chitrakoot",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Deoria",
+      "lat": 26.5,
+      "lon": 83.7833,
+      "slug": "uttar_pradesh__deoria",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Etah",
+      "lat": 27.5667,
+      "lon": 78.6667,
+      "slug": "uttar_pradesh__etah",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Etawah",
+      "lat": 26.7833,
+      "lon": 79.0167,
+      "slug": "uttar_pradesh__etawah",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Farrukhabad",
+      "lat": 27.4,
+      "lon": 79.5833,
+      "slug": "uttar_pradesh__farrukhabad",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Fatehpur",
+      "lat": 25.9333,
+      "lon": 80.8,
+      "slug": "uttar_pradesh__fatehpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Firozabad",
+      "lat": 27.15,
+      "lon": 78.4,
+      "slug": "uttar_pradesh__firozabad",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Gautam_Buddha_Nagar",
+      "lat": 28.5,
+      "lon": 77.5333,
+      "slug": "uttar_pradesh__gautam_buddha_nagar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Ghaziabad",
+      "lat": 28.6667,
+      "lon": 77.4167,
+      "slug": "uttar_pradesh__ghaziabad",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Ghazipur",
+      "lat": 25.5833,
+      "lon": 83.5667,
+      "slug": "uttar_pradesh__ghazipur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Gonda",
+      "lat": 27.1333,
+      "lon": 81.9667,
+      "slug": "uttar_pradesh__gonda",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Gorakhpur",
+      "lat": 26.7588,
+      "lon": 83.3697,
+      "slug": "uttar_pradesh__gorakhpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Hamirpur",
+      "lat": 25.95,
+      "lon": 80.15,
+      "slug": "uttar_pradesh__hamirpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Hapur",
+      "lat": 28.7167,
+      "lon": 77.7667,
+      "slug": "uttar_pradesh__hapur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Hardoi",
+      "lat": 27.4,
+      "lon": 80.1333,
+      "slug": "uttar_pradesh__hardoi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Hathras",
+      "lat": 27.6,
+      "lon": 78.05,
+      "slug": "uttar_pradesh__hathras",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Jalaun",
+      "lat": 26.15,
+      "lon": 79.35,
+      "slug": "uttar_pradesh__jalaun",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Jaunpur",
+      "lat": 25.75,
+      "lon": 82.7,
+      "slug": "uttar_pradesh__jaunpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Jhansi",
+      "lat": 25.4486,
+      "lon": 78.5696,
+      "slug": "uttar_pradesh__jhansi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Kannauj",
+      "lat": 27.0667,
+      "lon": 79.9167,
+      "slug": "uttar_pradesh__kannauj",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Kanpur_Dehat",
+      "lat": 26.4667,
+      "lon": 79.9667,
+      "slug": "uttar_pradesh__kanpur_dehat",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Kanpur_Nagar",
+      "lat": 26.4499,
+      "lon": 80.3319,
+      "slug": "uttar_pradesh__kanpur_nagar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Kasganj",
+      "lat": 27.8,
+      "lon": 78.65,
+      "slug": "uttar_pradesh__kasganj",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Kaushambi",
+      "lat": 25.5333,
+      "lon": 81.3667,
+      "slug": "uttar_pradesh__kaushambi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Kushinagar",
+      "lat": 26.7333,
+      "lon": 83.8833,
+      "slug": "uttar_pradesh__kushinagar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Lakhimpur_Kheri",
+      "lat": 27.9333,
+      "lon": 80.7833,
+      "slug": "uttar_pradesh__lakhimpur_kheri",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Lalitpur",
+      "lat": 24.6833,
+      "lon": 78.4167,
+      "slug": "uttar_pradesh__lalitpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Lucknow",
+      "lat": 26.8467,
+      "lon": 80.9462,
+      "slug": "uttar_pradesh__lucknow",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Maharajganj",
+      "lat": 27.15,
+      "lon": 83.5667,
+      "slug": "uttar_pradesh__maharajganj",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Mahoba",
+      "lat": 25.2833,
+      "lon": 79.8667,
+      "slug": "uttar_pradesh__mahoba",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Mainpuri",
+      "lat": 27.2333,
+      "lon": 79.0167,
+      "slug": "uttar_pradesh__mainpuri",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Mathura",
+      "lat": 27.4924,
+      "lon": 77.6737,
+      "slug": "uttar_pradesh__mathura",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Mau",
+      "lat": 25.95,
+      "lon": 83.5667,
+      "slug": "uttar_pradesh__mau",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Meerut",
+      "lat": 28.9845,
+      "lon": 77.7064,
+      "slug": "uttar_pradesh__meerut",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Mirzapur",
+      "lat": 25.15,
+      "lon": 82.5667,
+      "slug": "uttar_pradesh__mirzapur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Moradabad",
+      "lat": 28.838,
+      "lon": 78.7769,
+      "slug": "uttar_pradesh__moradabad",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Muzaffarnagar",
+      "lat": 29.4667,
+      "lon": 77.7,
+      "slug": "uttar_pradesh__muzaffarnagar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Pilibhit",
+      "lat": 28.6333,
+      "lon": 79.8,
+      "slug": "uttar_pradesh__pilibhit",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Pratapgarh",
+      "lat": 25.9,
+      "lon": 81.95,
+      "slug": "uttar_pradesh__pratapgarh",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Prayagraj",
+      "lat": 25.4358,
+      "lon": 81.8463,
+      "slug": "uttar_pradesh__prayagraj",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Raebareli",
+      "lat": 26.2333,
+      "lon": 81.2333,
+      "slug": "uttar_pradesh__raebareli",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Rampur",
+      "lat": 28.8,
+      "lon": 79.0167,
+      "slug": "uttar_pradesh__rampur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Saharanpur",
+      "lat": 29.9667,
+      "lon": 77.55,
+      "slug": "uttar_pradesh__saharanpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Sambhal",
+      "lat": 28.5833,
+      "lon": 78.5667,
+      "slug": "uttar_pradesh__sambhal",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Sant_Kabir_Nagar",
+      "lat": 26.7833,
+      "lon": 83.05,
+      "slug": "uttar_pradesh__sant_kabir_nagar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Shahjahanpur",
+      "lat": 27.8833,
+      "lon": 79.9167,
+      "slug": "uttar_pradesh__shahjahanpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Shamli",
+      "lat": 29.45,
+      "lon": 77.3167,
+      "slug": "uttar_pradesh__shamli",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Shravasti",
+      "lat": 27.5,
+      "lon": 82.0,
+      "slug": "uttar_pradesh__shravasti",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Siddharthnagar",
+      "lat": 27.2667,
+      "lon": 83.0833,
+      "slug": "uttar_pradesh__siddharthnagar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Sitapur",
+      "lat": 27.5667,
+      "lon": 80.6833,
+      "slug": "uttar_pradesh__sitapur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Sonbhadra",
+      "lat": 24.6833,
+      "lon": 83.0667,
+      "slug": "uttar_pradesh__sonbhadra",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Sultanpur",
+      "lat": 26.2667,
+      "lon": 82.0667,
+      "slug": "uttar_pradesh__sultanpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Unnao",
+      "lat": 26.55,
+      "lon": 80.5,
+      "slug": "uttar_pradesh__unnao",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttar_Pradesh",
+      "district": "Varanasi",
+      "lat": 25.3176,
+      "lon": 82.9739,
+      "slug": "uttar_pradesh__varanasi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttarakhand",
+      "district": "Almora",
+      "lat": 29.6,
+      "lon": 79.6667,
+      "slug": "uttarakhand__almora",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttarakhand",
+      "district": "Bageshwar",
+      "lat": 29.85,
+      "lon": 79.7667,
+      "slug": "uttarakhand__bageshwar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttarakhand",
+      "district": "Chamoli",
+      "lat": 30.4167,
+      "lon": 79.3333,
+      "slug": "uttarakhand__chamoli",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttarakhand",
+      "district": "Champawat",
+      "lat": 29.3333,
+      "lon": 80.1,
+      "slug": "uttarakhand__champawat",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttarakhand",
+      "district": "Dehradun",
+      "lat": 30.3165,
+      "lon": 78.0322,
+      "slug": "uttarakhand__dehradun",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttarakhand",
+      "district": "Haridwar",
+      "lat": 29.9457,
+      "lon": 78.1642,
+      "slug": "uttarakhand__haridwar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttarakhand",
+      "district": "Nainital",
+      "lat": 29.3919,
+      "lon": 79.4542,
+      "slug": "uttarakhand__nainital",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttarakhand",
+      "district": "Pauri_Garhwal",
+      "lat": 30.15,
+      "lon": 78.7667,
+      "slug": "uttarakhand__pauri_garhwal",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttarakhand",
+      "district": "Pithoragarh",
+      "lat": 29.5833,
+      "lon": 80.2167,
+      "slug": "uttarakhand__pithoragarh",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttarakhand",
+      "district": "Rudraprayag",
+      "lat": 30.2833,
+      "lon": 78.9833,
+      "slug": "uttarakhand__rudraprayag",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttarakhand",
+      "district": "Tehri_Garhwal",
+      "lat": 30.3833,
+      "lon": 78.4833,
+      "slug": "uttarakhand__tehri_garhwal",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttarakhand",
+      "district": "Udham_Singh_Nagar",
+      "lat": 29.0333,
+      "lon": 79.4,
+      "slug": "uttarakhand__udham_singh_nagar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Uttarakhand",
+      "district": "Uttarkashi",
+      "lat": 30.7333,
+      "lon": 78.45,
+      "slug": "uttarakhand__uttarkashi",
+      "n_rows": 2184
+    },
+    {
+      "state": "West_Bengal",
+      "district": "Alipurduar",
+      "lat": 26.4833,
+      "lon": 89.5167,
+      "slug": "west_bengal__alipurduar",
+      "n_rows": 2184
+    },
+    {
+      "state": "West_Bengal",
+      "district": "Bankura",
+      "lat": 23.25,
+      "lon": 87.0667,
+      "slug": "west_bengal__bankura",
+      "n_rows": 2184
+    },
+    {
+      "state": "West_Bengal",
+      "district": "Birbhum",
+      "lat": 23.85,
+      "lon": 87.5667,
+      "slug": "west_bengal__birbhum",
+      "n_rows": 2184
+    },
+    {
+      "state": "West_Bengal",
+      "district": "Cooch_Behar",
+      "lat": 26.3167,
+      "lon": 89.4333,
+      "slug": "west_bengal__cooch_behar",
+      "n_rows": 2184
+    },
+    {
+      "state": "West_Bengal",
+      "district": "Dakshin_Dinajpur",
+      "lat": 25.5167,
+      "lon": 88.7667,
+      "slug": "west_bengal__dakshin_dinajpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "West_Bengal",
+      "district": "Darjeeling",
+      "lat": 27.05,
+      "lon": 88.2667,
+      "slug": "west_bengal__darjeeling",
+      "n_rows": 2184
+    },
+    {
+      "state": "West_Bengal",
+      "district": "Hooghly",
+      "lat": 22.9,
+      "lon": 88.3833,
+      "slug": "west_bengal__hooghly",
+      "n_rows": 2184
+    },
+    {
+      "state": "West_Bengal",
+      "district": "Howrah",
+      "lat": 22.5958,
+      "lon": 88.2636,
+      "slug": "west_bengal__howrah",
+      "n_rows": 2184
+    },
+    {
+      "state": "West_Bengal",
+      "district": "Jalpaiguri",
+      "lat": 26.5167,
+      "lon": 88.7333,
+      "slug": "west_bengal__jalpaiguri",
+      "n_rows": 2184
+    },
+    {
+      "state": "West_Bengal",
+      "district": "Jhargram",
+      "lat": 22.45,
+      "lon": 86.9833,
+      "slug": "west_bengal__jhargram",
+      "n_rows": 2184
+    },
+    {
+      "state": "West_Bengal",
+      "district": "Kalimpong",
+      "lat": 27.0667,
+      "lon": 88.4667,
+      "slug": "west_bengal__kalimpong",
+      "n_rows": 2184
+    },
+    {
+      "state": "West_Bengal",
+      "district": "Kolkata",
+      "lat": 22.5726,
+      "lon": 88.3639,
+      "slug": "west_bengal__kolkata",
+      "n_rows": 2184
+    },
+    {
+      "state": "West_Bengal",
+      "district": "Malda",
+      "lat": 25.0167,
+      "lon": 88.1333,
+      "slug": "west_bengal__malda",
+      "n_rows": 2184
+    },
+    {
+      "state": "West_Bengal",
+      "district": "Murshidabad",
+      "lat": 24.1833,
+      "lon": 88.2667,
+      "slug": "west_bengal__murshidabad",
+      "n_rows": 2184
+    },
+    {
+      "state": "West_Bengal",
+      "district": "Nadia",
+      "lat": 23.4667,
+      "lon": 88.5667,
+      "slug": "west_bengal__nadia",
+      "n_rows": 2184
+    },
+    {
+      "state": "West_Bengal",
+      "district": "North_24_Parganas",
+      "lat": 22.85,
+      "lon": 88.75,
+      "slug": "west_bengal__north_24_parganas",
+      "n_rows": 2184
+    },
+    {
+      "state": "West_Bengal",
+      "district": "Paschim_Bardhaman",
+      "lat": 23.5167,
+      "lon": 87.3167,
+      "slug": "west_bengal__paschim_bardhaman",
+      "n_rows": 2184
+    },
+    {
+      "state": "West_Bengal",
+      "district": "Paschim_Medinipur",
+      "lat": 22.4333,
+      "lon": 87.3167,
+      "slug": "west_bengal__paschim_medinipur",
+      "n_rows": 2184
+    },
+    {
+      "state": "West_Bengal",
+      "district": "Purba_Bardhaman",
+      "lat": 23.25,
+      "lon": 87.8667,
+      "slug": "west_bengal__purba_bardhaman",
+      "n_rows": 2184
+    },
+    {
+      "state": "West_Bengal",
+      "district": "Purba_Medinipur",
+      "lat": 22.2667,
+      "lon": 87.9167,
+      "slug": "west_bengal__purba_medinipur",
+      "n_rows": 2184
+    },
+    {
+      "state": "West_Bengal",
+      "district": "Purulia",
+      "lat": 23.3333,
+      "lon": 86.3667,
+      "slug": "west_bengal__purulia",
+      "n_rows": 2184
+    },
+    {
+      "state": "West_Bengal",
+      "district": "South_24_Parganas",
+      "lat": 22.1667,
+      "lon": 88.4333,
+      "slug": "west_bengal__south_24_parganas",
+      "n_rows": 2184
+    },
+    {
+      "state": "West_Bengal",
+      "district": "Uttar_Dinajpur",
+      "lat": 26.2167,
+      "lon": 88.1,
+      "slug": "west_bengal__uttar_dinajpur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Andaman_and_Nicobar_Islands",
+      "district": "Nicobar",
+      "lat": 7.1167,
+      "lon": 93.7833,
+      "slug": "andaman_and_nicobar_islands__nicobar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Andaman_and_Nicobar_Islands",
+      "district": "North_and_Middle_Andaman",
+      "lat": 12.8,
+      "lon": 92.9333,
+      "slug": "andaman_and_nicobar_islands__north_and_middle_andaman",
+      "n_rows": 2184
+    },
+    {
+      "state": "Andaman_and_Nicobar_Islands",
+      "district": "South_Andaman",
+      "lat": 11.6234,
+      "lon": 92.7265,
+      "slug": "andaman_and_nicobar_islands__south_andaman",
+      "n_rows": 2184
+    },
+    {
+      "state": "Chandigarh",
+      "district": "Chandigarh",
+      "lat": 30.7333,
+      "lon": 76.7794,
+      "slug": "chandigarh__chandigarh",
+      "n_rows": 2184
+    },
+    {
+      "state": "Dadra_and_Nagar_Haveli_and_Daman_and_Diu",
+      "district": "Dadra_and_Nagar_Haveli",
+      "lat": 20.1809,
+      "lon": 73.0169,
+      "slug": "dadra_and_nagar_haveli_and_daman_and_diu__dadra_and_nagar_haveli",
+      "n_rows": 2184
+    },
+    {
+      "state": "Dadra_and_Nagar_Haveli_and_Daman_and_Diu",
+      "district": "Daman",
+      "lat": 20.3974,
+      "lon": 72.8328,
+      "slug": "dadra_and_nagar_haveli_and_daman_and_diu__daman",
+      "n_rows": 2184
+    },
+    {
+      "state": "Dadra_and_Nagar_Haveli_and_Daman_and_Diu",
+      "district": "Diu",
+      "lat": 20.7141,
+      "lon": 70.9875,
+      "slug": "dadra_and_nagar_haveli_and_daman_and_diu__diu",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jammu_and_Kashmir",
+      "district": "Anantnag",
+      "lat": 33.7333,
+      "lon": 75.15,
+      "slug": "jammu_and_kashmir__anantnag",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jammu_and_Kashmir",
+      "district": "Bandipora",
+      "lat": 34.4167,
+      "lon": 74.65,
+      "slug": "jammu_and_kashmir__bandipora",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jammu_and_Kashmir",
+      "district": "Baramulla",
+      "lat": 34.2,
+      "lon": 74.35,
+      "slug": "jammu_and_kashmir__baramulla",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jammu_and_Kashmir",
+      "district": "Budgam",
+      "lat": 33.9333,
+      "lon": 74.7333,
+      "slug": "jammu_and_kashmir__budgam",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jammu_and_Kashmir",
+      "district": "Doda",
+      "lat": 33.15,
+      "lon": 75.55,
+      "slug": "jammu_and_kashmir__doda",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jammu_and_Kashmir",
+      "district": "Ganderbal",
+      "lat": 34.2333,
+      "lon": 74.7833,
+      "slug": "jammu_and_kashmir__ganderbal",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jammu_and_Kashmir",
+      "district": "Jammu",
+      "lat": 32.7266,
+      "lon": 74.857,
+      "slug": "jammu_and_kashmir__jammu",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jammu_and_Kashmir",
+      "district": "Kathua",
+      "lat": 32.3833,
+      "lon": 75.5167,
+      "slug": "jammu_and_kashmir__kathua",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jammu_and_Kashmir",
+      "district": "Kishtwar",
+      "lat": 33.3167,
+      "lon": 75.7667,
+      "slug": "jammu_and_kashmir__kishtwar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jammu_and_Kashmir",
+      "district": "Kulgam",
+      "lat": 33.65,
+      "lon": 75.0167,
+      "slug": "jammu_and_kashmir__kulgam",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jammu_and_Kashmir",
+      "district": "Kupwara",
+      "lat": 34.5167,
+      "lon": 74.2667,
+      "slug": "jammu_and_kashmir__kupwara",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jammu_and_Kashmir",
+      "district": "Poonch",
+      "lat": 33.7667,
+      "lon": 74.1,
+      "slug": "jammu_and_kashmir__poonch",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jammu_and_Kashmir",
+      "district": "Pulwama",
+      "lat": 33.8667,
+      "lon": 74.9,
+      "slug": "jammu_and_kashmir__pulwama",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jammu_and_Kashmir",
+      "district": "Rajouri",
+      "lat": 33.3833,
+      "lon": 74.3,
+      "slug": "jammu_and_kashmir__rajouri",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jammu_and_Kashmir",
+      "district": "Ramban",
+      "lat": 33.25,
+      "lon": 75.25,
+      "slug": "jammu_and_kashmir__ramban",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jammu_and_Kashmir",
+      "district": "Reasi",
+      "lat": 33.0833,
+      "lon": 74.8333,
+      "slug": "jammu_and_kashmir__reasi",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jammu_and_Kashmir",
+      "district": "Samba",
+      "lat": 32.5667,
+      "lon": 75.1167,
+      "slug": "jammu_and_kashmir__samba",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jammu_and_Kashmir",
+      "district": "Shopian",
+      "lat": 33.7167,
+      "lon": 74.8333,
+      "slug": "jammu_and_kashmir__shopian",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jammu_and_Kashmir",
+      "district": "Srinagar",
+      "lat": 34.0837,
+      "lon": 74.7973,
+      "slug": "jammu_and_kashmir__srinagar",
+      "n_rows": 2184
+    },
+    {
+      "state": "Jammu_and_Kashmir",
+      "district": "Udhampur",
+      "lat": 32.9333,
+      "lon": 75.1333,
+      "slug": "jammu_and_kashmir__udhampur",
+      "n_rows": 2184
+    },
+    {
+      "state": "Ladakh",
+      "district": "Kargil",
+      "lat": 34.55,
+      "lon": 76.1333,
+      "slug": "ladakh__kargil",
+      "n_rows": 2184
+    },
+    {
+      "state": "Ladakh",
+      "district": "Leh",
+      "lat": 34.1526,
+      "lon": 77.5771,
+      "slug": "ladakh__leh",
+      "n_rows": 2184
+    },
+    {
+      "state": "Lakshadweep",
+      "district": "Lakshadweep",
+      "lat": 10.5593,
+      "lon": 72.6358,
+      "slug": "lakshadweep__lakshadweep",
+      "n_rows": 2184
+    },
+    {
+      "state": "Puducherry",
+      "district": "Karaikal",
+      "lat": 10.9254,
+      "lon": 79.838,
+      "slug": "puducherry__karaikal",
+      "n_rows": 2184
+    },
+    {
+      "state": "Puducherry",
+      "district": "Mahe",
+      "lat": 11.7,
+      "lon": 75.5333,
+      "slug": "puducherry__mahe",
+      "n_rows": 2184
+    },
+    {
+      "state": "Puducherry",
+      "district": "Puducherry",
+      "lat": 11.9416,
+      "lon": 79.8083,
+      "slug": "puducherry__puducherry",
+      "n_rows": 2184
+    },
+    {
+      "state": "Puducherry",
+      "district": "Yanam",
+      "lat": 16.7333,
+      "lon": 82.2167,
+      "slug": "puducherry__yanam",
+      "n_rows": 2184
+    }
+  ]
+}

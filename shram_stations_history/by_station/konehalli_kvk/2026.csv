@@ -1,0 +1,156 @@
+logged_at_ist,state,district,station,Ta_C,RH_pct,zone_light,zone_hard
+2026-01-21 03:34:30,Karnataka,Tumkur,Konehalli Kvk,13.5,68.0,Zone 2,Zone 4
+2026-01-21 03:39:30,Karnataka,Tumkur,Konehalli Kvk,13.1,68.0,Zone 2,Zone 4
+2026-01-21 04:34:10,Karnataka,Tumkur,Konehalli Kvk,12.9,69.0,Zone 2,Zone 4
+2026-01-21 04:39:01,Karnataka,Tumkur,Konehalli Kvk,13.0,69.0,Zone 2,Zone 4
+2026-01-21 07:02:47,Karnataka,Tumkur,Konehalli Kvk,11.4,87.0,Zone 2,Zone 4
+2026-01-21 07:08:27,Karnataka,Tumkur,Konehalli Kvk,11.3,88.0,Zone 2,Zone 4
+2026-01-21 08:10:40,Karnataka,Tumkur,Konehalli Kvk,13.9,80.0,Zone 2,Zone 4
+2026-01-21 08:17:18,Karnataka,Tumkur,Konehalli Kvk,13.9,80.0,Zone 2,Zone 4
+2026-01-21 09:02:51,Karnataka,Tumkur,Konehalli Kvk,,65.0,,
+2026-01-21 09:08:28,Karnataka,Tumkur,Konehalli Kvk,18.4,62.0,Zone 3,Zone 4
+2026-01-21 09:50:12,Karnataka,Tumkur,Konehalli Kvk,19.9,48.0,Zone 3,Zone 4
+2026-01-21 09:56:03,Karnataka,Tumkur,Konehalli Kvk,9.1,43.0,Zone 2,Zone 3
+2026-01-21 10:39:37,Karnataka,Tumkur,Konehalli Kvk,23.2,36.0,Zone 3,Zone 4
+2026-01-21 10:44:59,Karnataka,Tumkur,Konehalli Kvk,23.2,36.0,Zone 3,Zone 4
+2026-01-21 11:35:32,Karnataka,Tumkur,Konehalli Kvk,25.0,31.0,Zone 3,Zone 4
+2026-01-21 11:44:04,Karnataka,Tumkur,Konehalli Kvk,25.1,28.0,Zone 3,Zone 4
+2026-01-21 12:39:37,Karnataka,Tumkur,Konehalli Kvk,25.9,25.0,Zone 3,Zone 4
+2026-01-21 12:44:48,Karnataka,Tumkur,Konehalli Kvk,25.9,,,
+2026-01-21 13:35:03,Karnataka,Tumkur,Konehalli Kvk,26.9,24.0,Zone 4,Zone 4
+2026-01-21 13:42:41,Karnataka,Tumkur,Konehalli Kvk,27.2,23.0,Zone 4,Zone 4
+2026-01-21 14:38:36,Karnataka,Tumkur,Konehalli Kvk,26.8,22.0,Zone 4,Zone 4
+2026-01-21 14:45:04,Karnataka,Tumkur,Konehalli Kvk,26.8,22.0,Zone 4,Zone 4
+2026-01-21 15:35:54,Karnataka,Tumkur,Konehalli Kvk,27.3,22.0,Zone 4,Zone 4
+2026-01-21 15:41:30,Karnataka,Tumkur,Konehalli Kvk,27.8,21.0,Zone 4,Zone 4
+2026-01-21 16:35:49,Karnataka,Tumkur,Konehalli Kvk,27.4,21.0,Zone 4,Zone 4
+2026-01-21 16:40:44,Karnataka,Tumkur,Konehalli Kvk,27.6,20.0,Zone 4,Zone 4
+2026-01-21 17:35:20,Karnataka,Tumkur,Konehalli Kvk,27.2,20.0,Zone 4,Zone 4
+2026-01-21 17:45:32,Karnataka,Tumkur,Konehalli Kvk,26.5,22.0,Zone 4,Zone 4
+2026-01-21 18:48:41,Karnataka,Tumkur,Konehalli Kvk,21.7,34.0,Zone 3,Zone 4
+2026-01-21 18:53:23,Karnataka,Tumkur,Konehalli Kvk,,36.0,,
+2026-01-21 19:39:21,Karnataka,Tumkur,Konehalli Kvk,,37.0,,
+2026-01-21 19:45:39,Karnataka,Tumkur,Konehalli Kvk,,37.0,,
+2026-01-21 20:38:20,Karnataka,Tumkur,Konehalli Kvk,18.6,39.0,Zone 3,Zone 4
+2026-01-21 20:43:45,Karnataka,Tumkur,Konehalli Kvk,18.6,39.0,Zone 3,Zone 4
+2026-01-21 21:38:05,Karnataka,Tumkur,Konehalli Kvk,18.6,39.0,Zone 3,Zone 4
+2026-01-21 21:45:18,Karnataka,Tumkur,Konehalli Kvk,18.6,39.0,Zone 3,Zone 4
+2026-01-21 22:52:55,Karnataka,Tumkur,Konehalli Kvk,16.5,44.0,Zone 3,Zone 4
+2026-01-21 22:59:29,Karnataka,Tumkur,Konehalli Kvk,16.5,44.0,Zone 3,Zone 4
+2026-01-21 23:43:45,Karnataka,Tumkur,Konehalli Kvk,,51.0,,
+2026-01-21 23:50:07,Karnataka,Tumkur,Konehalli Kvk,,51.0,,
+2026-01-22 00:41:10,Karnataka,Tumkur,Konehalli Kvk,,61.0,,
+2026-01-22 00:45:21,Karnataka,Tumkur,Konehalli Kvk,,61.0,,
+2026-01-22 01:37:18,Karnataka,Tumkur,Konehalli Kvk,,65.0,,
+2026-01-22 01:43:44,Karnataka,Tumkur,Konehalli Kvk,,65.0,,
+2026-01-22 02:37:50,Karnataka,Tumkur,Konehalli Kvk,,68.0,,
+2026-01-22 02:43:36,Karnataka,Tumkur,Konehalli Kvk,,68.0,,
+2026-01-22 03:35:38,Karnataka,Tumkur,Konehalli Kvk,11.6,72.0,Zone 2,Zone 4
+2026-01-22 03:40:28,Karnataka,Tumkur,Konehalli Kvk,13.0,73.0,Zone 2,Zone 4
+2026-01-22 04:36:04,Karnataka,Tumkur,Konehalli Kvk,,78.0,,
+2026-01-22 04:40:52,Karnataka,Tumkur,Konehalli Kvk,13.2,79.0,Zone 2,Zone 4
+2026-01-22 07:02:57,Karnataka,Tumkur,Konehalli Kvk,12.2,87.0,Zone 2,Zone 4
+2026-01-22 07:07:59,Karnataka,Tumkur,Konehalli Kvk,12.1,88.0,Zone 2,Zone 4
+2026-01-22 08:13:53,Karnataka,Tumkur,Konehalli Kvk,9.0,81.0,Zone 2,Zone 3
+2026-01-22 08:21:39,Karnataka,Tumkur,Konehalli Kvk,9.0,81.0,Zone 2,Zone 3
+2026-01-22 09:03:32,Karnataka,Tumkur,Konehalli Kvk,18.5,63.0,Zone 3,Zone 4
+2026-01-22 09:09:51,Karnataka,Tumkur,Konehalli Kvk,19.2,57.0,Zone 3,Zone 4
+2026-01-22 09:52:39,Karnataka,Tumkur,Konehalli Kvk,4.3,35.0,Zone 2,Zone 3
+2026-01-22 09:57:44,Karnataka,Tumkur,Konehalli Kvk,4.3,35.0,Zone 2,Zone 3
+2026-01-22 10:40:02,Karnataka,Tumkur,Konehalli Kvk,22.0,30.0,Zone 3,Zone 4
+2026-01-22 10:45:26,Karnataka,Tumkur,Konehalli Kvk,22.0,30.0,Zone 3,Zone 4
+2026-01-22 11:35:11,Karnataka,Tumkur,Konehalli Kvk,24.2,24.0,Zone 3,Zone 4
+2026-01-22 11:43:29,Karnataka,Tumkur,Konehalli Kvk,7.5,24.0,Zone 2,Zone 3
+2026-01-22 12:38:31,Karnataka,Tumkur,Konehalli Kvk,,23.0,,
+2026-01-22 12:44:22,Karnataka,Tumkur,Konehalli Kvk,,23.0,,
+2026-01-22 13:34:52,Karnataka,Tumkur,Konehalli Kvk,,19.0,,
+2026-01-22 13:42:34,Karnataka,Tumkur,Konehalli Kvk,,20.0,,
+2026-01-22 14:39:04,Karnataka,Tumkur,Konehalli Kvk,,18.0,,
+2026-01-22 14:45:07,Karnataka,Tumkur,Konehalli Kvk,,18.0,,
+2026-01-22 15:42:04,Karnataka,Tumkur,Konehalli Kvk,,16.0,,
+2026-01-22 16:36:05,Karnataka,Tumkur,Konehalli Kvk,,16.0,,
+2026-01-23 00:38:15,Karnataka,Tumkur,Konehalli Kvk,,49.0,,
+2026-01-23 00:42:02,Karnataka,Tumkur,Konehalli Kvk,,49.0,,
+2026-01-23 01:34:34,Karnataka,Tumkur,Konehalli Kvk,14.4,56.0,Zone 2,Zone 4
+2026-01-23 01:40:32,Karnataka,Tumkur,Konehalli Kvk,12.9,58.0,Zone 2,Zone 4
+2026-01-23 02:35:20,Karnataka,Tumkur,Konehalli Kvk,14.2,64.0,Zone 2,Zone 4
+2026-01-23 02:40:03,Karnataka,Tumkur,Konehalli Kvk,14.0,66.0,Zone 2,Zone 4
+2026-01-23 03:34:28,Karnataka,Tumkur,Konehalli Kvk,12.6,73.0,Zone 2,Zone 4
+2026-01-23 03:39:22,Karnataka,Tumkur,Konehalli Kvk,12.6,73.0,Zone 2,Zone 4
+2026-01-23 04:34:47,Karnataka,Tumkur,Konehalli Kvk,10.3,81.0,Zone 2,Zone 3
+2026-01-23 04:39:54,Karnataka,Tumkur,Konehalli Kvk,11.0,82.0,Zone 2,Zone 4
+2026-01-23 07:02:38,Karnataka,Tumkur,Konehalli Kvk,11.9,90.0,Zone 2,Zone 4
+2026-01-23 07:08:03,Karnataka,Tumkur,Konehalli Kvk,11.6,90.0,Zone 2,Zone 4
+2026-01-23 08:10:25,Karnataka,Tumkur,Konehalli Kvk,13.8,83.0,Zone 2,Zone 4
+2026-01-23 08:18:21,Karnataka,Tumkur,Konehalli Kvk,13.8,83.0,Zone 2,Zone 4
+2026-01-23 09:02:46,Karnataka,Tumkur,Konehalli Kvk,16.9,65.0,Zone 3,Zone 4
+2026-01-23 09:07:57,Karnataka,Tumkur,Konehalli Kvk,16.9,65.0,Zone 3,Zone 4
+2026-01-23 09:49:09,Karnataka,Tumkur,Konehalli Kvk,19.1,51.0,Zone 3,Zone 4
+2026-01-23 09:55:00,Karnataka,Tumkur,Konehalli Kvk,19.1,51.0,Zone 3,Zone 4
+2026-01-23 10:38:57,Karnataka,Tumkur,Konehalli Kvk,,46.0,,
+2026-01-23 10:44:04,Karnataka,Tumkur,Konehalli Kvk,22.9,43.0,Zone 3,Zone 4
+2026-01-23 11:35:01,Karnataka,Tumkur,Konehalli Kvk,19.1,38.0,Zone 3,Zone 4
+2026-01-23 11:43:02,Karnataka,Tumkur,Konehalli Kvk,11.4,37.0,Zone 2,Zone 3
+2026-01-23 12:37:38,Karnataka,Tumkur,Konehalli Kvk,,31.0,,
+2026-01-23 12:42:24,Karnataka,Tumkur,Konehalli Kvk,,31.0,,
+2026-01-23 13:34:39,Karnataka,Tumkur,Konehalli Kvk,,28.0,,
+2026-01-23 13:41:53,Karnataka,Tumkur,Konehalli Kvk,,28.0,,
+2026-01-23 14:37:11,Karnataka,Tumkur,Konehalli Kvk,,25.0,,
+2026-01-23 14:43:22,Karnataka,Tumkur,Konehalli Kvk,,25.0,,
+2026-01-23 15:34:41,Karnataka,Tumkur,Konehalli Kvk,,23.0,,
+2026-01-23 15:40:25,Karnataka,Tumkur,Konehalli Kvk,,24.0,,
+2026-01-23 16:35:32,Karnataka,Tumkur,Konehalli Kvk,,25.0,,
+2026-01-23 16:39:46,Karnataka,Tumkur,Konehalli Kvk,,24.0,,
+2026-01-23 17:35:40,Karnataka,Tumkur,Konehalli Kvk,,25.0,,
+2026-01-24 00:37:35,Karnataka,Tumkur,Konehalli Kvk,,55.0,,
+2026-01-24 00:42:23,Karnataka,Tumkur,Konehalli Kvk,,55.0,,
+2026-01-24 01:34:30,Karnataka,Tumkur,Konehalli Kvk,12.9,57.0,Zone 2,Zone 4
+2026-01-24 01:39:53,Karnataka,Tumkur,Konehalli Kvk,12.9,57.0,Zone 2,Zone 4
+2026-01-24 02:34:32,Karnataka,Tumkur,Konehalli Kvk,12.9,62.0,Zone 2,Zone 4
+2026-01-24 02:38:42,Karnataka,Tumkur,Konehalli Kvk,12.4,64.0,Zone 2,Zone 4
+2026-01-24 03:34:11,Karnataka,Tumkur,Konehalli Kvk,12.4,66.0,Zone 2,Zone 4
+2026-01-24 03:38:11,Karnataka,Tumkur,Konehalli Kvk,,67.0,,
+2026-01-24 04:34:34,Karnataka,Tumkur,Konehalli Kvk,,73.0,,
+2026-01-24 04:39:17,Karnataka,Tumkur,Konehalli Kvk,,73.0,,
+2026-01-24 07:02:16,Karnataka,Tumkur,Konehalli Kvk,13.0,89.0,Zone 2,Zone 4
+2026-01-24 07:07:37,Karnataka,Tumkur,Konehalli Kvk,13.4,89.0,Zone 2,Zone 4
+2026-01-24 08:07:20,Karnataka,Tumkur,Konehalli Kvk,14.3,91.0,Zone 2,Zone 4
+2026-01-24 08:14:18,Karnataka,Tumkur,Konehalli Kvk,,91.0,,
+2026-01-24 09:01:37,Karnataka,Tumkur,Konehalli Kvk,,86.0,,
+2026-01-24 09:06:56,Karnataka,Tumkur,Konehalli Kvk,18.2,81.0,Zone 3,Zone 4
+2026-01-24 09:44:59,Karnataka,Tumkur,Konehalli Kvk,,77.0,,
+2026-01-24 09:49:47,Karnataka,Tumkur,Konehalli Kvk,,77.0,,
+2026-01-24 10:35:34,Karnataka,Tumkur,Konehalli Kvk,22.5,65.0,Zone 3,Zone 4
+2026-01-24 10:39:57,Karnataka,Tumkur,Konehalli Kvk,23.1,61.0,Zone 3,Zone 4
+2026-01-24 11:34:21,Karnataka,Tumkur,Konehalli Kvk,,48.0,,
+2026-01-24 11:42:08,Karnataka,Tumkur,Konehalli Kvk,,47.0,,
+2026-01-24 12:35:07,Karnataka,Tumkur,Konehalli Kvk,,40.0,,
+2026-01-24 12:39:01,Karnataka,Tumkur,Konehalli Kvk,,42.0,,
+2026-01-24 13:34:39,Karnataka,Tumkur,Konehalli Kvk,,41.0,,
+2026-01-24 13:40:44,Karnataka,Tumkur,Konehalli Kvk,,41.0,,
+2026-01-24 14:33:59,Karnataka,Tumkur,Konehalli Kvk,,38.0,,
+2026-01-24 14:38:51,Karnataka,Tumkur,Konehalli Kvk,,39.0,,
+2026-01-24 15:34:14,Karnataka,Tumkur,Konehalli Kvk,,41.0,,
+2026-01-24 15:38:46,Karnataka,Tumkur,Konehalli Kvk,,39.0,,
+2026-01-24 16:34:19,Karnataka,Tumkur,Konehalli Kvk,,38.0,,
+2026-01-24 16:37:51,Karnataka,Tumkur,Konehalli Kvk,,39.0,,
+2026-01-24 17:34:48,Karnataka,Tumkur,Konehalli Kvk,,42.0,,
+2026-01-24 17:42:45,Karnataka,Tumkur,Konehalli Kvk,21.4,43.0,Zone 3,Zone 4
+2026-01-24 18:43:00,Karnataka,Tumkur,Konehalli Kvk,,50.0,,
+2026-01-24 18:46:54,Karnataka,Tumkur,Konehalli Kvk,,50.0,,
+2026-01-24 19:34:16,Karnataka,Tumkur,Konehalli Kvk,10.3,53.0,Zone 2,Zone 3
+2026-01-24 19:38:06,Karnataka,Tumkur,Konehalli Kvk,21.8,54.0,Zone 3,Zone 4
+2026-01-24 20:34:23,Karnataka,Tumkur,Konehalli Kvk,21.5,55.0,Zone 3,Zone 4
+2026-01-24 20:37:58,Karnataka,Tumkur,Konehalli Kvk,20.8,56.0,Zone 3,Zone 4
+2026-01-24 21:34:17,Karnataka,Tumkur,Konehalli Kvk,21.9,59.0,Zone 3,Zone 4
+2026-01-24 21:44:13,Karnataka,Tumkur,Konehalli Kvk,21.8,59.0,Zone 3,Zone 4
+2026-01-24 22:34:16,Karnataka,Tumkur,Konehalli Kvk,20.8,63.0,Zone 3,Zone 4
+2026-01-24 22:38:03,Karnataka,Tumkur,Konehalli Kvk,20.6,66.0,Zone 3,Zone 4
+2026-01-24 23:34:48,Karnataka,Tumkur,Konehalli Kvk,20.2,68.0,Zone 3,Zone 4
+2026-01-24 23:41:35,Karnataka,Tumkur,Konehalli Kvk,19.9,69.0,Zone 3,Zone 4
+2026-01-25 00:33:57,Karnataka,Tumkur,Konehalli Kvk,18.5,75.0,Zone 3,Zone 4
+2026-01-25 00:37:40,Karnataka,Tumkur,Konehalli Kvk,,76.0,,
+2026-01-25 01:34:44,Karnataka,Tumkur,Konehalli Kvk,17.7,78.0,Zone 3,Zone 4
+2026-01-25 01:38:53,Karnataka,Tumkur,Konehalli Kvk,17.7,78.0,Zone 3,Zone 4
+2026-01-25 19:34:22,Karnataka,Tumkur,Konehalli Kvk,23.1,65.0,Zone 3,Zone 4
+2026-01-25 19:38:18,Karnataka,Tumkur,Konehalli Kvk,23.1,65.0,Zone 3,Zone 4

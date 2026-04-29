@@ -1,0 +1,281 @@
+logged_at_ist,state,district,station,Ta_C,RH_pct,zone_light,zone_hard
+2026-01-21 03:34:30,Meghalaya,Jaintia Hills,Khleriat,9.3,,,
+2026-01-21 03:39:30,Meghalaya,Jaintia Hills,Khleriat,9.2,,,
+2026-01-21 04:34:10,Meghalaya,Jaintia Hills,Khleriat,9.1,,,
+2026-01-21 04:39:01,Meghalaya,Jaintia Hills,Khleriat,9.5,,,
+2026-01-21 07:02:47,Meghalaya,Jaintia Hills,Khleriat,10.5,,,
+2026-01-21 07:08:27,Meghalaya,Jaintia Hills,Khleriat,11.0,,,
+2026-01-21 08:10:40,Meghalaya,Jaintia Hills,Khleriat,13.3,,,
+2026-01-21 08:17:18,Meghalaya,Jaintia Hills,Khleriat,13.3,,,
+2026-01-21 09:02:51,Meghalaya,Jaintia Hills,Khleriat,15.9,,,
+2026-01-21 09:08:28,Meghalaya,Jaintia Hills,Khleriat,16.4,,,
+2026-01-21 09:50:12,Meghalaya,Jaintia Hills,Khleriat,17.6,80.0,Zone 3,Zone 4
+2026-01-21 09:56:03,Meghalaya,Jaintia Hills,Khleriat,19.5,63.0,Zone 3,Zone 4
+2026-01-21 10:39:37,Meghalaya,Jaintia Hills,Khleriat,22.0,48.0,Zone 3,Zone 4
+2026-01-21 10:44:59,Meghalaya,Jaintia Hills,Khleriat,22.0,48.0,Zone 3,Zone 4
+2026-01-21 11:35:32,Meghalaya,Jaintia Hills,Khleriat,22.8,44.0,Zone 3,Zone 4
+2026-01-21 11:44:04,Meghalaya,Jaintia Hills,Khleriat,24.3,41.0,Zone 3,Zone 4
+2026-01-21 12:39:37,Meghalaya,Jaintia Hills,Khleriat,24.5,41.0,Zone 3,Zone 4
+2026-01-21 12:44:48,Meghalaya,Jaintia Hills,Khleriat,24.5,41.0,Zone 3,Zone 4
+2026-01-21 13:35:03,Meghalaya,Jaintia Hills,Khleriat,29.2,32.0,Zone 4,Zone 4
+2026-01-21 13:42:41,Meghalaya,Jaintia Hills,Khleriat,28.5,32.0,Zone 4,Zone 4
+2026-01-21 14:38:36,Meghalaya,Jaintia Hills,Khleriat,23.7,46.0,Zone 3,Zone 4
+2026-01-21 14:45:04,Meghalaya,Jaintia Hills,Khleriat,23.7,46.0,Zone 3,Zone 4
+2026-01-21 15:35:54,Meghalaya,Jaintia Hills,Khleriat,20.6,57.0,Zone 3,Zone 4
+2026-01-21 15:41:30,Meghalaya,Jaintia Hills,Khleriat,20.3,58.0,Zone 3,Zone 4
+2026-01-21 16:35:49,Meghalaya,Jaintia Hills,Khleriat,19.1,60.0,Zone 3,Zone 4
+2026-01-21 16:40:44,Meghalaya,Jaintia Hills,Khleriat,18.3,68.0,Zone 3,Zone 4
+2026-01-21 17:35:20,Meghalaya,Jaintia Hills,Khleriat,16.2,80.0,Zone 3,Zone 4
+2026-01-21 17:45:32,Meghalaya,Jaintia Hills,Khleriat,15.4,85.0,Zone 3,Zone 4
+2026-01-21 18:48:41,Meghalaya,Jaintia Hills,Khleriat,13.8,94.0,Zone 2,Zone 4
+2026-01-21 18:53:23,Meghalaya,Jaintia Hills,Khleriat,13.3,96.0,Zone 2,Zone 4
+2026-01-21 19:39:21,Meghalaya,Jaintia Hills,Khleriat,12.8,98.0,Zone 2,Zone 4
+2026-01-21 19:45:39,Meghalaya,Jaintia Hills,Khleriat,12.8,98.0,Zone 2,Zone 4
+2026-01-21 20:38:20,Meghalaya,Jaintia Hills,Khleriat,12.9,99.0,Zone 2,Zone 4
+2026-01-21 20:43:45,Meghalaya,Jaintia Hills,Khleriat,12.9,99.0,Zone 2,Zone 4
+2026-01-21 21:38:05,Meghalaya,Jaintia Hills,Khleriat,12.8,94.0,Zone 2,Zone 4
+2026-01-21 21:45:18,Meghalaya,Jaintia Hills,Khleriat,12.8,94.0,Zone 2,Zone 4
+2026-01-21 22:52:55,Meghalaya,Jaintia Hills,Khleriat,13.0,97.0,Zone 2,Zone 4
+2026-01-21 22:59:29,Meghalaya,Jaintia Hills,Khleriat,13.0,97.0,Zone 2,Zone 4
+2026-01-21 23:43:45,Meghalaya,Jaintia Hills,Khleriat,13.2,95.0,Zone 2,Zone 4
+2026-01-21 23:50:07,Meghalaya,Jaintia Hills,Khleriat,13.2,95.0,Zone 2,Zone 4
+2026-01-22 00:41:10,Meghalaya,Jaintia Hills,Khleriat,13.5,91.0,Zone 2,Zone 4
+2026-01-22 00:45:21,Meghalaya,Jaintia Hills,Khleriat,13.5,91.0,Zone 2,Zone 4
+2026-01-22 01:37:18,Meghalaya,Jaintia Hills,Khleriat,12.5,96.0,Zone 2,Zone 4
+2026-01-22 01:43:44,Meghalaya,Jaintia Hills,Khleriat,12.5,96.0,Zone 2,Zone 4
+2026-01-22 02:37:50,Meghalaya,Jaintia Hills,Khleriat,11.9,100.0,Zone 2,Zone 4
+2026-01-22 02:43:36,Meghalaya,Jaintia Hills,Khleriat,11.9,100.0,Zone 2,Zone 4
+2026-01-22 03:35:38,Meghalaya,Jaintia Hills,Khleriat,11.3,,,
+2026-01-22 03:40:28,Meghalaya,Jaintia Hills,Khleriat,11.3,,,
+2026-01-22 04:36:04,Meghalaya,Jaintia Hills,Khleriat,11.1,,,
+2026-01-22 04:40:52,Meghalaya,Jaintia Hills,Khleriat,11.1,,,
+2026-01-22 07:02:57,Meghalaya,Jaintia Hills,Khleriat,10.9,,,
+2026-01-22 07:07:59,Meghalaya,Jaintia Hills,Khleriat,11.3,,,
+2026-01-22 08:13:53,Meghalaya,Jaintia Hills,Khleriat,13.4,,,
+2026-01-22 08:21:39,Meghalaya,Jaintia Hills,Khleriat,13.4,,,
+2026-01-22 09:03:32,Meghalaya,Jaintia Hills,Khleriat,16.0,,,
+2026-01-22 09:09:51,Meghalaya,Jaintia Hills,Khleriat,16.8,,,
+2026-01-22 09:52:39,Meghalaya,Jaintia Hills,Khleriat,20.1,71.0,Zone 3,Zone 4
+2026-01-22 09:57:44,Meghalaya,Jaintia Hills,Khleriat,20.1,71.0,Zone 3,Zone 4
+2026-01-22 10:40:02,Meghalaya,Jaintia Hills,Khleriat,23.2,46.0,Zone 3,Zone 4
+2026-01-22 10:45:26,Meghalaya,Jaintia Hills,Khleriat,23.2,46.0,Zone 3,Zone 4
+2026-01-22 11:35:11,Meghalaya,Jaintia Hills,Khleriat,26.0,39.0,Zone 4,Zone 4
+2026-01-22 11:43:29,Meghalaya,Jaintia Hills,Khleriat,27.1,35.0,Zone 4,Zone 4
+2026-01-22 12:38:31,Meghalaya,Jaintia Hills,Khleriat,30.0,29.0,Zone 4,Zone 4
+2026-01-22 12:44:22,Meghalaya,Jaintia Hills,Khleriat,30.0,29.0,Zone 4,Zone 4
+2026-01-22 13:34:52,Meghalaya,Jaintia Hills,Khleriat,34.5,23.0,Zone 4,Zone 4
+2026-01-22 13:42:34,Meghalaya,Jaintia Hills,Khleriat,31.4,26.0,Zone 4,Zone 4
+2026-01-22 14:39:04,Meghalaya,Jaintia Hills,Khleriat,25.8,45.0,Zone 4,Zone 4
+2026-01-22 14:45:07,Meghalaya,Jaintia Hills,Khleriat,25.8,45.0,Zone 4,Zone 4
+2026-01-22 15:42:04,Meghalaya,Jaintia Hills,Khleriat,24.2,48.0,Zone 3,Zone 4
+2026-01-22 16:36:05,Meghalaya,Jaintia Hills,Khleriat,21.1,55.0,Zone 3,Zone 4
+2026-01-22 16:41:08,Meghalaya,Jaintia Hills,Khleriat,19.7,58.0,Zone 3,Zone 4
+2026-01-22 17:35:22,Meghalaya,Jaintia Hills,Khleriat,16.3,73.0,Zone 3,Zone 4
+2026-01-22 17:46:08,Meghalaya,Jaintia Hills,Khleriat,16.1,73.0,Zone 3,Zone 4
+2026-01-22 18:48:50,Meghalaya,Jaintia Hills,Khleriat,15.1,78.0,Zone 3,Zone 4
+2026-01-22 18:54:01,Meghalaya,Jaintia Hills,Khleriat,14.6,80.0,Zone 2,Zone 4
+2026-01-22 19:40:03,Meghalaya,Jaintia Hills,Khleriat,14.0,86.0,Zone 2,Zone 4
+2026-01-22 20:38:12,Meghalaya,Jaintia Hills,Khleriat,12.8,92.0,Zone 2,Zone 4
+2026-01-22 20:43:51,Meghalaya,Jaintia Hills,Khleriat,12.8,92.0,Zone 2,Zone 4
+2026-01-22 21:37:02,Meghalaya,Jaintia Hills,Khleriat,11.9,96.0,Zone 2,Zone 4
+2026-01-22 21:43:32,Meghalaya,Jaintia Hills,Khleriat,11.9,96.0,Zone 2,Zone 4
+2026-01-22 22:38:56,Meghalaya,Jaintia Hills,Khleriat,11.5,99.0,Zone 2,Zone 4
+2026-01-22 22:43:38,Meghalaya,Jaintia Hills,Khleriat,11.5,99.0,Zone 2,Zone 4
+2026-01-22 23:35:34,Meghalaya,Jaintia Hills,Khleriat,11.2,100.0,Zone 2,Zone 4
+2026-01-22 23:41:53,Meghalaya,Jaintia Hills,Khleriat,11.1,100.0,Zone 2,Zone 4
+2026-01-23 00:38:15,Meghalaya,Jaintia Hills,Khleriat,11.1,,,
+2026-01-23 00:42:02,Meghalaya,Jaintia Hills,Khleriat,11.1,,,
+2026-01-23 01:34:34,Meghalaya,Jaintia Hills,Khleriat,11.0,,,
+2026-01-23 01:40:32,Meghalaya,Jaintia Hills,Khleriat,11.0,,,
+2026-01-23 02:35:20,Meghalaya,Jaintia Hills,Khleriat,10.9,,,
+2026-01-23 02:40:03,Meghalaya,Jaintia Hills,Khleriat,10.8,,,
+2026-01-23 03:34:28,Meghalaya,Jaintia Hills,Khleriat,10.6,,,
+2026-01-23 03:39:22,Meghalaya,Jaintia Hills,Khleriat,10.5,,,
+2026-01-23 04:34:47,Meghalaya,Jaintia Hills,Khleriat,10.5,,,
+2026-01-23 04:39:54,Meghalaya,Jaintia Hills,Khleriat,10.5,,,
+2026-01-23 07:02:38,Meghalaya,Jaintia Hills,Khleriat,10.3,,,
+2026-01-23 07:08:03,Meghalaya,Jaintia Hills,Khleriat,10.6,,,
+2026-01-23 08:10:25,Meghalaya,Jaintia Hills,Khleriat,12.8,,,
+2026-01-23 08:18:21,Meghalaya,Jaintia Hills,Khleriat,12.8,,,
+2026-01-23 09:02:46,Meghalaya,Jaintia Hills,Khleriat,16.0,,,
+2026-01-23 09:07:57,Meghalaya,Jaintia Hills,Khleriat,16.2,,,
+2026-01-23 09:49:09,Meghalaya,Jaintia Hills,Khleriat,16.3,96.0,Zone 3,Zone 4
+2026-01-23 09:55:00,Meghalaya,Jaintia Hills,Khleriat,16.3,96.0,Zone 3,Zone 4
+2026-01-23 10:38:57,Meghalaya,Jaintia Hills,Khleriat,21.1,46.0,Zone 3,Zone 4
+2026-01-23 10:44:04,Meghalaya,Jaintia Hills,Khleriat,21.1,46.0,Zone 3,Zone 4
+2026-01-23 11:35:01,Meghalaya,Jaintia Hills,Khleriat,23.6,36.0,Zone 3,Zone 4
+2026-01-23 11:43:02,Meghalaya,Jaintia Hills,Khleriat,23.8,34.0,Zone 3,Zone 4
+2026-01-23 12:37:38,Meghalaya,Jaintia Hills,Khleriat,28.1,25.0,Zone 4,Zone 4
+2026-01-23 12:42:24,Meghalaya,Jaintia Hills,Khleriat,28.1,25.0,Zone 4,Zone 4
+2026-01-23 13:34:39,Meghalaya,Jaintia Hills,Khleriat,33.8,15.0,Zone 4,Zone 4
+2026-01-23 13:41:53,Meghalaya,Jaintia Hills,Khleriat,35.1,14.0,Zone 4,Zone 4
+2026-01-23 14:37:11,Meghalaya,Jaintia Hills,Khleriat,31.7,20.0,Zone 4,Zone 4
+2026-01-23 14:43:22,Meghalaya,Jaintia Hills,Khleriat,31.7,20.0,Zone 4,Zone 4
+2026-01-23 15:34:41,Meghalaya,Jaintia Hills,Khleriat,30.5,21.0,Zone 4,Zone 4
+2026-01-23 15:40:25,Meghalaya,Jaintia Hills,Khleriat,30.2,20.0,Zone 4,Zone 4
+2026-01-23 16:35:32,Meghalaya,Jaintia Hills,Khleriat,26.9,30.0,Zone 4,Zone 4
+2026-01-23 16:39:46,Meghalaya,Jaintia Hills,Khleriat,25.4,32.0,Zone 3,Zone 4
+2026-01-23 17:35:40,Meghalaya,Jaintia Hills,Khleriat,18.1,55.0,Zone 3,Zone 4
+2026-01-23 17:45:31,Meghalaya,Jaintia Hills,Khleriat,16.5,62.0,Zone 3,Zone 4
+2026-01-23 18:47:42,Meghalaya,Jaintia Hills,Khleriat,13.7,74.0,Zone 2,Zone 4
+2026-01-23 18:52:44,Meghalaya,Jaintia Hills,Khleriat,13.7,74.0,Zone 2,Zone 4
+2026-01-23 19:36:45,Meghalaya,Jaintia Hills,Khleriat,13.3,76.0,Zone 2,Zone 4
+2026-01-23 19:41:23,Meghalaya,Jaintia Hills,Khleriat,13.2,76.0,Zone 2,Zone 4
+2026-01-23 20:35:52,Meghalaya,Jaintia Hills,Khleriat,12.5,80.0,Zone 2,Zone 4
+2026-01-23 20:41:36,Meghalaya,Jaintia Hills,Khleriat,12.3,81.0,Zone 2,Zone 4
+2026-01-23 21:35:42,Meghalaya,Jaintia Hills,Khleriat,12.2,80.0,Zone 2,Zone 4
+2026-01-23 21:41:54,Meghalaya,Jaintia Hills,Khleriat,12.2,80.0,Zone 2,Zone 4
+2026-01-23 22:37:30,Meghalaya,Jaintia Hills,Khleriat,11.6,80.0,Zone 2,Zone 4
+2026-01-23 22:42:32,Meghalaya,Jaintia Hills,Khleriat,11.6,80.0,Zone 2,Zone 4
+2026-01-23 23:35:04,Meghalaya,Jaintia Hills,Khleriat,10.8,83.0,Zone 2,Zone 4
+2026-01-23 23:42:45,Meghalaya,Jaintia Hills,Khleriat,10.9,84.0,Zone 2,Zone 4
+2026-01-24 00:37:35,Meghalaya,Jaintia Hills,Khleriat,10.4,87.0,Zone 2,Zone 3
+2026-01-24 00:42:23,Meghalaya,Jaintia Hills,Khleriat,10.4,87.0,Zone 2,Zone 3
+2026-01-24 01:34:30,Meghalaya,Jaintia Hills,Khleriat,9.8,91.0,Zone 2,Zone 3
+2026-01-24 01:39:53,Meghalaya,Jaintia Hills,Khleriat,9.7,92.0,Zone 2,Zone 3
+2026-01-24 02:34:32,Meghalaya,Jaintia Hills,Khleriat,9.5,93.0,Zone 2,Zone 3
+2026-01-24 02:38:42,Meghalaya,Jaintia Hills,Khleriat,9.5,94.0,Zone 2,Zone 3
+2026-01-24 03:34:11,Meghalaya,Jaintia Hills,Khleriat,9.4,97.0,Zone 2,Zone 3
+2026-01-24 03:38:11,Meghalaya,Jaintia Hills,Khleriat,9.4,97.0,Zone 2,Zone 3
+2026-01-24 04:34:34,Meghalaya,Jaintia Hills,Khleriat,9.8,99.0,Zone 2,Zone 3
+2026-01-24 04:39:17,Meghalaya,Jaintia Hills,Khleriat,10.0,98.0,Zone 2,Zone 3
+2026-01-24 07:02:16,Meghalaya,Jaintia Hills,Khleriat,9.9,100.0,Zone 2,Zone 3
+2026-01-24 07:07:37,Meghalaya,Jaintia Hills,Khleriat,10.4,,,
+2026-01-24 08:07:20,Meghalaya,Jaintia Hills,Khleriat,13.3,90.0,Zone 2,Zone 4
+2026-01-24 08:14:18,Meghalaya,Jaintia Hills,Khleriat,13.3,90.0,Zone 2,Zone 4
+2026-01-24 09:01:37,Meghalaya,Jaintia Hills,Khleriat,18.1,52.0,Zone 3,Zone 4
+2026-01-24 09:06:56,Meghalaya,Jaintia Hills,Khleriat,19.7,47.0,Zone 3,Zone 4
+2026-01-24 09:44:59,Meghalaya,Jaintia Hills,Khleriat,21.0,40.0,Zone 3,Zone 4
+2026-01-24 09:49:47,Meghalaya,Jaintia Hills,Khleriat,21.0,40.0,Zone 3,Zone 4
+2026-01-24 10:35:34,Meghalaya,Jaintia Hills,Khleriat,22.1,38.0,Zone 3,Zone 4
+2026-01-24 10:39:57,Meghalaya,Jaintia Hills,Khleriat,22.5,37.0,Zone 3,Zone 4
+2026-01-24 11:34:21,Meghalaya,Jaintia Hills,Khleriat,23.5,36.0,Zone 3,Zone 4
+2026-01-24 11:42:08,Meghalaya,Jaintia Hills,Khleriat,23.0,35.0,Zone 3,Zone 4
+2026-01-24 12:35:07,Meghalaya,Jaintia Hills,Khleriat,23.4,33.0,Zone 3,Zone 4
+2026-01-24 12:39:01,Meghalaya,Jaintia Hills,Khleriat,25.6,29.0,Zone 3,Zone 4
+2026-01-24 13:34:39,Meghalaya,Jaintia Hills,Khleriat,28.0,23.0,Zone 4,Zone 4
+2026-01-24 13:40:44,Meghalaya,Jaintia Hills,Khleriat,28.1,23.0,Zone 4,Zone 4
+2026-01-24 14:33:59,Meghalaya,Jaintia Hills,Khleriat,29.9,24.0,Zone 4,Zone 4
+2026-01-24 14:38:51,Meghalaya,Jaintia Hills,Khleriat,29.1,25.0,Zone 4,Zone 4
+2026-01-24 15:34:14,Meghalaya,Jaintia Hills,Khleriat,27.5,30.0,Zone 4,Zone 4
+2026-01-24 15:38:46,Meghalaya,Jaintia Hills,Khleriat,26.9,31.0,Zone 4,Zone 4
+2026-01-24 16:34:19,Meghalaya,Jaintia Hills,Khleriat,24.0,35.0,Zone 3,Zone 4
+2026-01-24 16:37:51,Meghalaya,Jaintia Hills,Khleriat,22.5,41.0,Zone 3,Zone 4
+2026-01-24 17:34:48,Meghalaya,Jaintia Hills,Khleriat,17.0,59.0,Zone 3,Zone 4
+2026-01-24 17:42:45,Meghalaya,Jaintia Hills,Khleriat,16.1,65.0,Zone 3,Zone 4
+2026-01-24 18:43:00,Meghalaya,Jaintia Hills,Khleriat,13.1,75.0,Zone 2,Zone 4
+2026-01-24 18:46:54,Meghalaya,Jaintia Hills,Khleriat,13.1,75.0,Zone 2,Zone 4
+2026-01-24 19:34:16,Meghalaya,Jaintia Hills,Khleriat,13.0,78.0,Zone 2,Zone 4
+2026-01-24 19:38:06,Meghalaya,Jaintia Hills,Khleriat,13.2,77.0,Zone 2,Zone 4
+2026-01-24 20:34:23,Meghalaya,Jaintia Hills,Khleriat,12.8,82.0,Zone 2,Zone 4
+2026-01-24 20:37:58,Meghalaya,Jaintia Hills,Khleriat,12.3,83.0,Zone 2,Zone 4
+2026-01-24 21:34:17,Meghalaya,Jaintia Hills,Khleriat,11.8,87.0,Zone 2,Zone 4
+2026-01-24 21:44:13,Meghalaya,Jaintia Hills,Khleriat,11.6,87.0,Zone 2,Zone 4
+2026-01-24 22:34:16,Meghalaya,Jaintia Hills,Khleriat,11.7,86.0,Zone 2,Zone 4
+2026-01-24 22:38:03,Meghalaya,Jaintia Hills,Khleriat,11.5,85.0,Zone 2,Zone 4
+2026-01-24 23:34:48,Meghalaya,Jaintia Hills,Khleriat,11.5,84.0,Zone 2,Zone 4
+2026-01-24 23:41:35,Meghalaya,Jaintia Hills,Khleriat,11.2,83.0,Zone 2,Zone 4
+2026-01-25 00:33:57,Meghalaya,Jaintia Hills,Khleriat,11.0,80.0,Zone 2,Zone 4
+2026-01-25 00:37:40,Meghalaya,Jaintia Hills,Khleriat,10.8,79.0,Zone 2,Zone 4
+2026-01-25 01:34:44,Meghalaya,Jaintia Hills,Khleriat,10.6,76.0,Zone 2,Zone 3
+2026-01-25 01:38:53,Meghalaya,Jaintia Hills,Khleriat,10.5,76.0,Zone 2,Zone 3
+2026-01-25 02:34:22,Meghalaya,Jaintia Hills,Khleriat,10.6,82.0,Zone 2,Zone 3
+2026-01-25 02:38:10,Meghalaya,Jaintia Hills,Khleriat,10.9,85.0,Zone 2,Zone 4
+2026-01-25 03:34:23,Meghalaya,Jaintia Hills,Khleriat,11.0,87.0,Zone 2,Zone 4
+2026-01-25 03:38:41,Meghalaya,Jaintia Hills,Khleriat,10.8,87.0,Zone 2,Zone 4
+2026-01-25 04:34:20,Meghalaya,Jaintia Hills,Khleriat,10.4,87.0,Zone 2,Zone 3
+2026-01-25 04:38:30,Meghalaya,Jaintia Hills,Khleriat,10.3,87.0,Zone 2,Zone 3
+2026-01-25 07:02:57,Meghalaya,Jaintia Hills,Khleriat,10.0,84.0,Zone 2,Zone 3
+2026-01-25 07:08:10,Meghalaya,Jaintia Hills,Khleriat,10.4,84.0,Zone 2,Zone 3
+2026-01-25 08:18:22,Meghalaya,Jaintia Hills,Khleriat,13.4,77.0,Zone 2,Zone 4
+2026-01-25 08:26:30,Meghalaya,Jaintia Hills,Khleriat,14.3,74.0,Zone 2,Zone 4
+2026-01-25 09:06:32,Meghalaya,Jaintia Hills,Khleriat,16.6,62.0,Zone 3,Zone 4
+2026-01-25 09:11:47,Meghalaya,Jaintia Hills,Khleriat,18.2,61.0,Zone 3,Zone 4
+2026-01-25 09:55:20,Meghalaya,Jaintia Hills,Khleriat,21.4,44.0,Zone 3,Zone 4
+2026-01-25 10:00:12,Meghalaya,Jaintia Hills,Khleriat,21.4,44.0,Zone 3,Zone 4
+2026-01-25 10:41:03,Meghalaya,Jaintia Hills,Khleriat,22.7,41.0,Zone 3,Zone 4
+2026-01-25 10:45:10,Meghalaya,Jaintia Hills,Khleriat,22.7,41.0,Zone 3,Zone 4
+2026-01-25 11:34:42,Meghalaya,Jaintia Hills,Khleriat,23.0,41.0,Zone 3,Zone 4
+2026-01-25 11:42:25,Meghalaya,Jaintia Hills,Khleriat,23.5,39.0,Zone 3,Zone 4
+2026-01-25 12:35:31,Meghalaya,Jaintia Hills,Khleriat,24.0,38.0,Zone 3,Zone 4
+2026-01-25 12:40:18,Meghalaya,Jaintia Hills,Khleriat,26.5,34.0,Zone 4,Zone 4
+2026-01-25 13:34:25,Meghalaya,Jaintia Hills,Khleriat,31.9,25.0,Zone 4,Zone 4
+2026-01-25 13:41:00,Meghalaya,Jaintia Hills,Khleriat,31.2,25.0,Zone 4,Zone 4
+2026-01-25 14:34:18,Meghalaya,Jaintia Hills,Khleriat,29.1,30.0,Zone 4,Zone 4
+2026-01-25 14:39:23,Meghalaya,Jaintia Hills,Khleriat,29.3,28.0,Zone 4,Zone 4
+2026-01-25 15:34:17,Meghalaya,Jaintia Hills,Khleriat,28.7,31.0,Zone 4,Zone 4
+2026-01-25 15:38:51,Meghalaya,Jaintia Hills,Khleriat,28.5,31.0,Zone 4,Zone 4
+2026-01-25 16:33:55,Meghalaya,Jaintia Hills,Khleriat,24.9,39.0,Zone 3,Zone 4
+2026-01-25 16:37:50,Meghalaya,Jaintia Hills,Khleriat,22.9,43.0,Zone 3,Zone 4
+2026-01-25 17:35:08,Meghalaya,Jaintia Hills,Khleriat,16.9,66.0,Zone 3,Zone 4
+2026-01-25 17:44:02,Meghalaya,Jaintia Hills,Khleriat,15.9,72.0,Zone 3,Zone 4
+2026-01-25 18:47:56,Meghalaya,Jaintia Hills,Khleriat,14.2,86.0,Zone 2,Zone 4
+2026-01-25 19:34:22,Meghalaya,Jaintia Hills,Khleriat,14.0,88.0,Zone 2,Zone 4
+2026-01-25 19:38:18,Meghalaya,Jaintia Hills,Khleriat,13.7,90.0,Zone 2,Zone 4
+2026-01-25 20:34:29,Meghalaya,Jaintia Hills,Khleriat,12.5,94.0,Zone 2,Zone 4
+2026-01-25 20:38:10,Meghalaya,Jaintia Hills,Khleriat,12.2,95.0,Zone 2,Zone 4
+2026-01-25 21:34:23,Meghalaya,Jaintia Hills,Khleriat,11.2,97.0,Zone 2,Zone 4
+2026-01-25 21:39:38,Meghalaya,Jaintia Hills,Khleriat,11.4,98.0,Zone 2,Zone 4
+2026-01-25 22:34:10,Meghalaya,Jaintia Hills,Khleriat,11.3,99.0,Zone 2,Zone 4
+2026-01-25 22:38:00,Meghalaya,Jaintia Hills,Khleriat,11.2,99.0,Zone 2,Zone 4
+2026-01-25 23:34:30,Meghalaya,Jaintia Hills,Khleriat,11.3,,,
+2026-01-25 23:41:43,Meghalaya,Jaintia Hills,Khleriat,11.5,,,
+2026-01-26 00:34:02,Meghalaya,Jaintia Hills,Khleriat,11.7,,,
+2026-01-26 00:37:40,Meghalaya,Jaintia Hills,Khleriat,11.6,,,
+2026-01-26 01:34:37,Meghalaya,Jaintia Hills,Khleriat,11.5,,,
+2026-01-26 01:39:52,Meghalaya,Jaintia Hills,Khleriat,11.2,,,
+2026-01-26 02:34:16,Meghalaya,Jaintia Hills,Khleriat,10.3,,,
+2026-01-26 02:38:16,Meghalaya,Jaintia Hills,Khleriat,10.4,,,
+2026-01-26 03:34:12,Meghalaya,Jaintia Hills,Khleriat,10.2,,,
+2026-01-26 03:38:49,Meghalaya,Jaintia Hills,Khleriat,10.0,,,
+2026-01-26 04:34:21,Meghalaya,Jaintia Hills,Khleriat,9.5,,,
+2026-01-26 04:38:25,Meghalaya,Jaintia Hills,Khleriat,9.5,,,
+2026-01-26 07:03:05,Meghalaya,Jaintia Hills,Khleriat,10.4,,,
+2026-01-26 07:09:20,Meghalaya,Jaintia Hills,Khleriat,10.8,,,
+2026-01-26 08:26:58,Meghalaya,Jaintia Hills,Khleriat,12.5,,,
+2026-01-26 09:08:22,Meghalaya,Jaintia Hills,Khleriat,15.8,78.0,Zone 3,Zone 4
+2026-01-26 09:14:29,Meghalaya,Jaintia Hills,Khleriat,15.8,78.0,Zone 3,Zone 4
+2026-01-26 09:56:39,Meghalaya,Jaintia Hills,Khleriat,19.5,48.0,Zone 3,Zone 4
+2026-01-26 10:02:15,Meghalaya,Jaintia Hills,Khleriat,19.5,48.0,Zone 3,Zone 4
+2026-01-26 10:43:15,Meghalaya,Jaintia Hills,Khleriat,21.6,41.0,Zone 3,Zone 4
+2026-01-26 10:47:49,Meghalaya,Jaintia Hills,Khleriat,21.6,41.0,Zone 3,Zone 4
+2026-01-26 11:36:08,Meghalaya,Jaintia Hills,Khleriat,22.5,42.0,Zone 3,Zone 4
+2026-01-26 11:45:19,Meghalaya,Jaintia Hills,Khleriat,22.8,39.0,Zone 3,Zone 4
+2026-01-26 12:39:21,Meghalaya,Jaintia Hills,Khleriat,25.8,33.0,Zone 3,Zone 4
+2026-01-26 12:45:13,Meghalaya,Jaintia Hills,Khleriat,25.8,33.0,Zone 3,Zone 4
+2026-01-26 13:34:37,Meghalaya,Jaintia Hills,Khleriat,31.9,24.0,Zone 4,Zone 4
+2026-01-26 13:43:10,Meghalaya,Jaintia Hills,Khleriat,29.9,27.0,Zone 4,Zone 4
+2026-01-26 14:39:22,Meghalaya,Jaintia Hills,Khleriat,31.3,26.0,Zone 4,Zone 4
+2026-01-26 14:46:06,Meghalaya,Jaintia Hills,Khleriat,31.3,26.0,Zone 4,Zone 4
+2026-01-26 15:36:17,Meghalaya,Jaintia Hills,Khleriat,27.8,31.0,Zone 4,Zone 4
+2026-01-26 15:41:15,Meghalaya,Jaintia Hills,Khleriat,26.7,33.0,Zone 4,Zone 4
+2026-01-26 16:35:12,Meghalaya,Jaintia Hills,Khleriat,23.0,41.0,Zone 3,Zone 4
+2026-01-26 16:39:48,Meghalaya,Jaintia Hills,Khleriat,21.1,45.0,Zone 3,Zone 4
+2026-01-26 17:35:21,Meghalaya,Jaintia Hills,Khleriat,15.7,69.0,Zone 3,Zone 4
+2026-01-26 17:46:09,Meghalaya,Jaintia Hills,Khleriat,14.5,77.0,Zone 2,Zone 4
+2026-01-26 18:48:20,Meghalaya,Jaintia Hills,Khleriat,13.0,86.0,Zone 2,Zone 4
+2026-01-26 18:53:36,Meghalaya,Jaintia Hills,Khleriat,12.8,90.0,Zone 2,Zone 4
+2026-01-26 19:38:06,Meghalaya,Jaintia Hills,Khleriat,12.6,95.0,Zone 2,Zone 4
+2026-01-26 19:43:57,Meghalaya,Jaintia Hills,Khleriat,12.6,95.0,Zone 2,Zone 4
+2026-01-26 20:37:05,Meghalaya,Jaintia Hills,Khleriat,12.2,97.0,Zone 2,Zone 4
+2026-01-26 20:42:30,Meghalaya,Jaintia Hills,Khleriat,12.2,97.0,Zone 2,Zone 4
+2026-01-26 21:36:21,Meghalaya,Jaintia Hills,Khleriat,11.9,98.0,Zone 2,Zone 4
+2026-01-26 21:43:15,Meghalaya,Jaintia Hills,Khleriat,11.9,97.0,Zone 2,Zone 4
+2026-01-26 22:38:49,Meghalaya,Jaintia Hills,Khleriat,11.7,98.0,Zone 2,Zone 4
+2026-01-26 22:44:10,Meghalaya,Jaintia Hills,Khleriat,11.7,98.0,Zone 2,Zone 4
+2026-01-27 00:34:20,Meghalaya,Jaintia Hills,Khleriat,11.3,100.0,Zone 2,Zone 4
+2026-01-27 00:36:14,Meghalaya,Jaintia Hills,Khleriat,11.3,100.0,Zone 2,Zone 4
+2026-01-27 02:24:36,Meghalaya,Jaintia Hills,Khleriat,10.3,,,
+2026-01-27 02:25:20,Meghalaya,Jaintia Hills,Khleriat,10.3,,,
+2026-01-27 03:17:48,Meghalaya,Jaintia Hills,Khleriat,10.0,,,
+2026-01-27 03:19:54,Meghalaya,Jaintia Hills,Khleriat,10.0,,,
+2026-01-27 04:19:55,Meghalaya,Jaintia Hills,Khleriat,10.2,,,
+2026-01-27 04:22:01,Meghalaya,Jaintia Hills,Khleriat,10.2,,,
+2026-01-27 05:13:01,Meghalaya,Jaintia Hills,Khleriat,10.2,,,
+2026-01-27 05:17:17,Meghalaya,Jaintia Hills,Khleriat,10.2,,,
+2026-01-27 09:44:17,Meghalaya,Jaintia Hills,Khleriat,18.5,70.0,Zone 3,Zone 4
+2026-01-27 09:45:23,Meghalaya,Jaintia Hills,Khleriat,18.5,70.0,Zone 3,Zone 4
+2026-01-27 12:34:06,Meghalaya,Jaintia Hills,Khleriat,25.7,39.0,Zone 3,Zone 4
+2026-01-27 12:35:37,Meghalaya,Jaintia Hills,Khleriat,25.7,39.0,Zone 3,Zone 4
+2026-01-28 11:25:13,Meghalaya,Jaintia Hills,Khleriat,22.2,41.0,Zone 3,Zone 4
+2026-01-28 11:26:16,Meghalaya,Jaintia Hills,Khleriat,22.2,41.0,Zone 3,Zone 4

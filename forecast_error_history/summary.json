@@ -1,0 +1,226 @@
+{
+  "generated_at_utc": "2026-04-26T04:55:43+00:00",
+  "start_date": "2026-01-26",
+  "end_date": "2026-04-26",
+  "lead_time": "nowcast (most recent forecast available)",
+  "forecast_model": "ecmwf_ifs025",
+  "truth_source": "ERA5 (Open-Meteo archive API)",
+  "cities": {
+    "Angul": {
+      "Ta": {
+        "n": 2184,
+        "bias": -0.217,
+        "mae": 0.831,
+        "rmse": 1.112,
+        "pct_over_2C": 7.88,
+        "pct_over_3C": 1.69
+      },
+      "RH": {
+        "n": 2184,
+        "bias": 2.707,
+        "mae": 5.277,
+        "rmse": 6.915,
+        "pct_over_10": 11.72,
+        "pct_over_20": 0.87
+      }
+    },
+    "Bhubaneshwar": {
+      "Ta": {
+        "n": 2184,
+        "bias": -0.258,
+        "mae": 0.535,
+        "rmse": 0.736,
+        "pct_over_2C": 1.37,
+        "pct_over_3C": 0.14
+      },
+      "RH": {
+        "n": 2184,
+        "bias": 1.117,
+        "mae": 3.066,
+        "rmse": 4.387,
+        "pct_over_10": 3.02,
+        "pct_over_20": 0.18
+      }
+    },
+    "Cuttack": {
+      "Ta": {
+        "n": 2184,
+        "bias": -0.605,
+        "mae": 0.718,
+        "rmse": 0.937,
+        "pct_over_2C": 3.21,
+        "pct_over_3C": 0.82
+      },
+      "RH": {
+        "n": 2184,
+        "bias": 2.504,
+        "mae": 3.567,
+        "rmse": 5.044,
+        "pct_over_10": 4.62,
+        "pct_over_20": 0.55
+      }
+    },
+    "Sambalpur": {
+      "Ta": {
+        "n": 2184,
+        "bias": -0.338,
+        "mae": 0.55,
+        "rmse": 0.732,
+        "pct_over_2C": 0.69,
+        "pct_over_3C": 0.05
+      },
+      "RH": {
+        "n": 2184,
+        "bias": -0.312,
+        "mae": 3.289,
+        "rmse": 4.675,
+        "pct_over_10": 4.72,
+        "pct_over_20": 0.18
+      }
+    },
+    "Delhi": {
+      "Ta": {
+        "n": 2184,
+        "bias": -0.221,
+        "mae": 0.518,
+        "rmse": 0.704,
+        "pct_over_2C": 1.05,
+        "pct_over_3C": 0.18
+      },
+      "RH": {
+        "n": 2184,
+        "bias": 1.533,
+        "mae": 2.984,
+        "rmse": 4.188,
+        "pct_over_10": 2.47,
+        "pct_over_20": 0.05
+      }
+    },
+    "Lucknow": {
+      "Ta": {
+        "n": 2184,
+        "bias": -1.045,
+        "mae": 1.147,
+        "rmse": 1.403,
+        "pct_over_2C": 15.93,
+        "pct_over_3C": 0.82
+      },
+      "RH": {
+        "n": 2184,
+        "bias": 4.418,
+        "mae": 4.898,
+        "rmse": 6.343,
+        "pct_over_10": 9.71,
+        "pct_over_20": 0.37
+      }
+    },
+    "Kolkata": {
+      "Ta": {
+        "n": 2184,
+        "bias": -0.723,
+        "mae": 0.868,
+        "rmse": 1.11,
+        "pct_over_2C": 5.68,
+        "pct_over_3C": 1.05
+      },
+      "RH": {
+        "n": 2184,
+        "bias": 4.474,
+        "mae": 4.988,
+        "rmse": 6.432,
+        "pct_over_10": 8.61,
+        "pct_over_20": 1.01
+      }
+    },
+    "Mumbai": {
+      "Ta": {
+        "n": 2184,
+        "bias": 0.468,
+        "mae": 0.763,
+        "rmse": 1.041,
+        "pct_over_2C": 6.91,
+        "pct_over_3C": 0.78
+      },
+      "RH": {
+        "n": 2184,
+        "bias": -1.237,
+        "mae": 5.602,
+        "rmse": 7.294,
+        "pct_over_10": 13.37,
+        "pct_over_20": 1.05
+      }
+    },
+    "Chennai": {
+      "Ta": {
+        "n": 2184,
+        "bias": -0.192,
+        "mae": 0.364,
+        "rmse": 0.483,
+        "pct_over_2C": 0.0,
+        "pct_over_3C": 0.0
+      },
+      "RH": {
+        "n": 2184,
+        "bias": 1.52,
+        "mae": 2.682,
+        "rmse": 3.588,
+        "pct_over_10": 1.24,
+        "pct_over_20": 0.0
+      }
+    },
+    "Ahmedabad": {
+      "Ta": {
+        "n": 2184,
+        "bias": -1.026,
+        "mae": 1.099,
+        "rmse": 1.447,
+        "pct_over_2C": 19.18,
+        "pct_over_3C": 3.25
+      },
+      "RH": {
+        "n": 2184,
+        "bias": 3.593,
+        "mae": 3.942,
+        "rmse": 5.062,
+        "pct_over_10": 3.89,
+        "pct_over_20": 0.05
+      }
+    },
+    "Nagpur": {
+      "Ta": {
+        "n": 2184,
+        "bias": -1.501,
+        "mae": 1.562,
+        "rmse": 1.96,
+        "pct_over_2C": 31.55,
+        "pct_over_3C": 14.93
+      },
+      "RH": {
+        "n": 2184,
+        "bias": 5.257,
+        "mae": 5.667,
+        "rmse": 7.158,
+        "pct_over_10": 15.06,
+        "pct_over_20": 0.18
+      }
+    },
+    "Bengaluru": {
+      "Ta": {
+        "n": 2184,
+        "bias": -0.088,
+        "mae": 0.428,
+        "rmse": 0.568,
+        "pct_over_2C": 0.23,
+        "pct_over_3C": 0.0
+      },
+      "RH": {
+        "n": 2184,
+        "bias": 0.053,
+        "mae": 2.339,
+        "rmse": 3.377,
+        "pct_over_10": 1.1,
+        "pct_over_20": 0.05
+      }
+    }
+  }
+}

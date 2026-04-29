@@ -1,0 +1,1542 @@
+logged_at_ist,state,district,station,Ta_C,RH_pct,zone_light,zone_hard
+2026-01-21 04:34:10,Gujarat,Dwarka,Dwarka,20.0,82.0,Zone 3,Zone 4
+2026-01-21 04:39:01,Gujarat,Dwarka,Dwarka,20.0,82.0,Zone 3,Zone 4
+2026-01-21 07:02:47,Gujarat,Dwarka,Dwarka,18.6,84.0,Zone 3,Zone 4
+2026-01-21 07:08:27,Gujarat,Dwarka,Dwarka,18.6,84.0,Zone 3,Zone 4
+2026-01-21 09:50:12,Gujarat,Dwarka,Dwarka,21.1,,,
+2026-01-21 09:56:03,Gujarat,Dwarka,Dwarka,21.1,,,
+2026-01-21 12:39:37,Gujarat,Dwarka,Dwarka,25.2,49.0,Zone 3,Zone 4
+2026-01-21 12:44:48,Gujarat,Dwarka,Dwarka,25.2,,,
+2026-01-21 14:38:36,Gujarat,Dwarka,Dwarka,25.0,50.0,Zone 3,Zone 4
+2026-01-21 14:45:04,Gujarat,Dwarka,Dwarka,25.0,50.0,Zone 3,Zone 4
+2026-01-21 15:35:54,Gujarat,Dwarka,Dwarka,25.0,54.0,Zone 3,Zone 4
+2026-01-21 15:41:30,Gujarat,Dwarka,Dwarka,25.0,54.0,Zone 3,Zone 4
+2026-01-21 16:35:49,Gujarat,Dwarka,Dwarka,24.6,59.0,Zone 3,Zone 4
+2026-01-21 16:40:44,Gujarat,Dwarka,Dwarka,24.6,59.0,Zone 3,Zone 4
+2026-01-21 17:35:20,Gujarat,Dwarka,Dwarka,23.8,63.0,Zone 3,Zone 4
+2026-01-21 17:45:32,Gujarat,Dwarka,Dwarka,23.8,63.0,Zone 3,Zone 4
+2026-01-21 18:48:41,Gujarat,Dwarka,Dwarka,22.4,69.0,Zone 3,Zone 4
+2026-01-21 18:53:23,Gujarat,Dwarka,Dwarka,22.1,70.0,Zone 3,Zone 4
+2026-01-21 19:39:21,Gujarat,Dwarka,Dwarka,21.9,75.0,Zone 3,Zone 4
+2026-01-21 19:45:39,Gujarat,Dwarka,Dwarka,21.9,75.0,Zone 3,Zone 4
+2026-01-21 20:38:20,Gujarat,Dwarka,Dwarka,22.0,74.0,Zone 3,Zone 4
+2026-01-21 20:43:45,Gujarat,Dwarka,Dwarka,22.0,74.0,Zone 3,Zone 4
+2026-01-21 21:38:05,Gujarat,Dwarka,Dwarka,21.8,73.0,Zone 3,Zone 4
+2026-01-21 21:45:18,Gujarat,Dwarka,Dwarka,21.8,73.0,Zone 3,Zone 4
+2026-01-21 22:52:55,Gujarat,Dwarka,Dwarka,21.3,79.0,Zone 3,Zone 4
+2026-01-21 22:59:29,Gujarat,Dwarka,Dwarka,21.3,79.0,Zone 3,Zone 4
+2026-01-21 23:43:45,Gujarat,Dwarka,Dwarka,20.9,75.0,Zone 3,Zone 4
+2026-01-21 23:50:07,Gujarat,Dwarka,Dwarka,21.0,75.0,Zone 3,Zone 4
+2026-01-22 00:41:10,Gujarat,Dwarka,Dwarka,21.1,73.0,Zone 3,Zone 4
+2026-01-22 00:45:21,Gujarat,Dwarka,Dwarka,21.1,73.0,Zone 3,Zone 4
+2026-01-22 01:37:18,Gujarat,Dwarka,Dwarka,21.4,77.0,Zone 3,Zone 4
+2026-01-22 01:43:44,Gujarat,Dwarka,Dwarka,21.4,77.0,Zone 3,Zone 4
+2026-01-22 02:37:50,Gujarat,Dwarka,Dwarka,20.8,79.0,Zone 3,Zone 4
+2026-01-22 02:43:36,Gujarat,Dwarka,Dwarka,20.8,79.0,Zone 3,Zone 4
+2026-01-22 03:35:38,Gujarat,Dwarka,Dwarka,20.0,84.0,Zone 3,Zone 4
+2026-01-22 03:40:28,Gujarat,Dwarka,Dwarka,20.0,84.0,Zone 3,Zone 4
+2026-01-22 04:36:04,Gujarat,Dwarka,Dwarka,19.5,86.0,Zone 3,Zone 4
+2026-01-22 04:40:52,Gujarat,Dwarka,Dwarka,19.5,86.0,Zone 3,Zone 4
+2026-01-22 07:02:57,Gujarat,Dwarka,Dwarka,19.0,96.0,Zone 3,Zone 4
+2026-01-22 07:07:59,Gujarat,Dwarka,Dwarka,18.8,96.0,Zone 3,Zone 4
+2026-01-22 08:13:53,Gujarat,Dwarka,Dwarka,17.9,97.0,Zone 3,Zone 4
+2026-01-22 08:21:39,Gujarat,Dwarka,Dwarka,18.1,97.0,Zone 3,Zone 4
+2026-01-22 09:03:32,Gujarat,Dwarka,Dwarka,19.4,92.0,Zone 3,Zone 4
+2026-01-22 09:09:51,Gujarat,Dwarka,Dwarka,20.3,87.0,Zone 3,Zone 4
+2026-01-22 09:52:39,Gujarat,Dwarka,Dwarka,22.4,78.0,Zone 3,Zone 4
+2026-01-22 09:57:44,Gujarat,Dwarka,Dwarka,22.4,78.0,Zone 3,Zone 4
+2026-01-22 10:40:02,Gujarat,Dwarka,Dwarka,22.3,77.0,Zone 3,Zone 4
+2026-01-22 10:45:26,Gujarat,Dwarka,Dwarka,22.3,,,
+2026-01-22 11:35:11,Gujarat,Dwarka,Dwarka,22.9,75.0,Zone 3,Zone 4
+2026-01-22 11:43:29,Gujarat,Dwarka,Dwarka,22.9,75.0,Zone 3,Zone 4
+2026-01-22 12:38:31,Gujarat,Dwarka,Dwarka,23.3,75.0,Zone 3,Zone 5
+2026-01-22 12:44:22,Gujarat,Dwarka,Dwarka,23.3,75.0,Zone 3,Zone 5
+2026-01-22 13:34:52,Gujarat,Dwarka,Dwarka,23.1,70.0,Zone 3,Zone 4
+2026-01-22 13:42:34,Gujarat,Dwarka,Dwarka,23.3,70.0,Zone 3,Zone 4
+2026-01-22 14:39:04,Gujarat,Dwarka,Dwarka,24.4,65.0,Zone 3,Zone 4
+2026-01-22 14:45:07,Gujarat,Dwarka,Dwarka,24.4,65.0,Zone 3,Zone 4
+2026-01-22 15:42:04,Gujarat,Dwarka,Dwarka,24.8,63.0,Zone 4,Zone 4
+2026-01-22 16:36:05,Gujarat,Dwarka,Dwarka,24.2,67.0,Zone 3,Zone 4
+2026-01-22 16:41:08,Gujarat,Dwarka,Dwarka,24.2,67.0,Zone 3,Zone 4
+2026-01-22 17:35:22,Gujarat,Dwarka,Dwarka,23.6,67.0,Zone 3,Zone 4
+2026-01-22 17:46:08,Gujarat,Dwarka,Dwarka,23.6,67.0,Zone 3,Zone 4
+2026-01-22 18:48:50,Gujarat,Dwarka,Dwarka,23.1,,,
+2026-01-22 18:54:01,Gujarat,Dwarka,Dwarka,23.1,,,
+2026-01-22 19:40:03,Gujarat,Dwarka,Dwarka,22.9,74.0,Zone 3,Zone 4
+2026-01-22 20:38:12,Gujarat,Dwarka,Dwarka,22.6,77.0,Zone 3,Zone 4
+2026-01-22 20:43:51,Gujarat,Dwarka,Dwarka,22.6,77.0,Zone 3,Zone 4
+2026-01-22 21:37:02,Gujarat,Dwarka,Dwarka,22.8,80.0,Zone 3,Zone 5
+2026-01-22 21:43:32,Gujarat,Dwarka,Dwarka,22.8,80.0,Zone 3,Zone 5
+2026-01-22 22:38:56,Gujarat,Dwarka,Dwarka,22.8,82.0,Zone 3,Zone 5
+2026-01-22 22:43:38,Gujarat,Dwarka,Dwarka,22.8,82.0,Zone 3,Zone 5
+2026-01-22 23:35:34,Gujarat,Dwarka,Dwarka,22.9,82.0,Zone 3,Zone 5
+2026-01-22 23:41:53,Gujarat,Dwarka,Dwarka,22.9,82.0,Zone 3,Zone 5
+2026-01-23 00:38:15,Gujarat,Dwarka,Dwarka,23.0,84.0,Zone 3,Zone 5
+2026-01-23 00:42:02,Gujarat,Dwarka,Dwarka,23.0,84.0,Zone 3,Zone 5
+2026-01-23 01:34:34,Gujarat,Dwarka,Dwarka,22.1,89.0,Zone 3,Zone 5
+2026-01-23 01:40:32,Gujarat,Dwarka,Dwarka,21.7,89.0,Zone 3,Zone 5
+2026-01-23 02:35:20,Gujarat,Dwarka,Dwarka,22.0,66.0,Zone 3,Zone 4
+2026-01-23 02:40:03,Gujarat,Dwarka,Dwarka,22.0,66.0,Zone 3,Zone 4
+2026-01-23 03:34:28,Gujarat,Dwarka,Dwarka,21.0,68.0,Zone 3,Zone 4
+2026-01-23 03:39:22,Gujarat,Dwarka,Dwarka,21.0,63.0,Zone 3,Zone 4
+2026-01-23 04:34:47,Gujarat,Dwarka,Dwarka,20.7,63.0,Zone 3,Zone 4
+2026-01-23 04:39:54,Gujarat,Dwarka,Dwarka,20.5,63.0,Zone 3,Zone 4
+2026-01-23 07:02:38,Gujarat,Dwarka,Dwarka,18.7,67.0,Zone 3,Zone 4
+2026-01-23 07:08:03,Gujarat,Dwarka,Dwarka,18.5,62.0,Zone 3,Zone 4
+2026-01-23 08:10:25,Gujarat,Dwarka,Dwarka,17.6,68.0,Zone 3,Zone 4
+2026-01-23 08:18:21,Gujarat,Dwarka,Dwarka,17.6,68.0,Zone 3,Zone 4
+2026-01-23 09:02:46,Gujarat,Dwarka,Dwarka,18.3,60.0,Zone 3,Zone 4
+2026-01-23 09:07:57,Gujarat,Dwarka,Dwarka,18.6,58.0,Zone 3,Zone 4
+2026-01-23 09:49:09,Gujarat,Dwarka,Dwarka,18.8,58.0,Zone 3,Zone 4
+2026-01-23 09:55:00,Gujarat,Dwarka,Dwarka,18.8,58.0,Zone 3,Zone 4
+2026-01-23 10:38:57,Gujarat,Dwarka,Dwarka,19.4,60.0,Zone 3,Zone 4
+2026-01-23 10:44:04,Gujarat,Dwarka,Dwarka,19.4,60.0,Zone 3,Zone 4
+2026-01-23 11:35:01,Gujarat,Dwarka,Dwarka,21.3,48.0,Zone 3,Zone 4
+2026-01-23 11:43:02,Gujarat,Dwarka,Dwarka,21.3,48.0,Zone 3,Zone 4
+2026-01-23 12:37:38,Gujarat,Dwarka,Dwarka,20.3,52.0,Zone 3,Zone 4
+2026-01-23 12:42:24,Gujarat,Dwarka,Dwarka,20.3,52.0,Zone 3,Zone 4
+2026-01-23 13:34:39,Gujarat,Dwarka,Dwarka,20.2,50.0,Zone 3,Zone 4
+2026-01-23 13:41:53,Gujarat,Dwarka,Dwarka,21.5,39.0,Zone 3,Zone 4
+2026-01-23 14:37:11,Gujarat,Dwarka,Dwarka,20.9,35.0,Zone 3,Zone 4
+2026-01-23 14:43:22,Gujarat,Dwarka,Dwarka,20.9,35.0,Zone 3,Zone 4
+2026-01-23 15:34:41,Gujarat,Dwarka,Dwarka,21.0,35.0,Zone 3,Zone 4
+2026-01-23 15:40:25,Gujarat,Dwarka,Dwarka,21.3,38.0,Zone 3,Zone 4
+2026-01-23 16:35:32,Gujarat,Dwarka,Dwarka,20.9,35.0,Zone 3,Zone 4
+2026-01-23 16:39:46,Gujarat,Dwarka,Dwarka,20.9,35.0,Zone 3,Zone 4
+2026-01-23 17:35:40,Gujarat,Dwarka,Dwarka,19.9,43.0,Zone 3,Zone 4
+2026-01-23 17:45:31,Gujarat,Dwarka,Dwarka,19.9,43.0,Zone 3,Zone 4
+2026-01-23 18:47:42,Gujarat,Dwarka,Dwarka,18.6,53.0,Zone 3,Zone 4
+2026-01-23 18:52:44,Gujarat,Dwarka,Dwarka,18.5,48.0,Zone 3,Zone 4
+2026-01-23 19:36:45,Gujarat,Dwarka,Dwarka,18.3,49.0,Zone 3,Zone 4
+2026-01-23 19:41:23,Gujarat,Dwarka,Dwarka,18.3,49.0,Zone 3,Zone 4
+2026-01-23 20:35:52,Gujarat,Dwarka,Dwarka,17.9,50.0,Zone 3,Zone 4
+2026-01-23 20:41:36,Gujarat,Dwarka,Dwarka,17.9,50.0,Zone 3,Zone 4
+2026-01-23 21:35:42,Gujarat,Dwarka,Dwarka,17.5,52.0,Zone 3,Zone 4
+2026-01-23 21:41:54,Gujarat,Dwarka,Dwarka,17.5,52.0,Zone 3,Zone 4
+2026-01-23 22:37:30,Gujarat,Dwarka,Dwarka,17.1,56.0,Zone 3,Zone 4
+2026-01-23 22:42:32,Gujarat,Dwarka,Dwarka,17.1,56.0,Zone 3,Zone 4
+2026-01-23 23:35:04,Gujarat,Dwarka,Dwarka,16.8,55.0,Zone 3,Zone 4
+2026-01-23 23:42:45,Gujarat,Dwarka,Dwarka,16.8,55.0,Zone 3,Zone 4
+2026-01-24 00:37:35,Gujarat,Dwarka,Dwarka,15.0,62.0,Zone 2,Zone 4
+2026-01-24 00:42:23,Gujarat,Dwarka,Dwarka,15.0,62.0,Zone 2,Zone 4
+2026-01-24 01:34:30,Gujarat,Dwarka,Dwarka,14.5,68.0,Zone 2,Zone 4
+2026-01-24 01:39:53,Gujarat,Dwarka,Dwarka,14.3,69.0,Zone 2,Zone 4
+2026-01-24 02:34:32,Gujarat,Dwarka,Dwarka,14.6,61.0,Zone 2,Zone 4
+2026-01-24 02:38:42,Gujarat,Dwarka,Dwarka,14.5,62.0,Zone 2,Zone 4
+2026-01-24 03:34:11,Gujarat,Dwarka,Dwarka,13.8,64.0,Zone 2,Zone 4
+2026-01-24 03:38:11,Gujarat,Dwarka,Dwarka,14.0,61.0,Zone 2,Zone 4
+2026-01-24 04:34:34,Gujarat,Dwarka,Dwarka,13.6,60.0,Zone 2,Zone 4
+2026-01-24 04:39:17,Gujarat,Dwarka,Dwarka,13.7,59.0,Zone 2,Zone 4
+2026-01-24 07:02:16,Gujarat,Dwarka,Dwarka,12.6,66.0,Zone 2,Zone 4
+2026-01-24 07:07:37,Gujarat,Dwarka,Dwarka,13.2,62.0,Zone 2,Zone 4
+2026-01-24 08:07:20,Gujarat,Dwarka,Dwarka,13.5,68.0,Zone 2,Zone 4
+2026-01-24 08:14:18,Gujarat,Dwarka,Dwarka,13.5,68.0,Zone 2,Zone 4
+2026-01-24 09:01:37,Gujarat,Dwarka,Dwarka,15.4,61.0,Zone 2,Zone 4
+2026-01-24 09:06:56,Gujarat,Dwarka,Dwarka,16.3,57.0,Zone 3,Zone 4
+2026-01-24 09:44:59,Gujarat,Dwarka,Dwarka,18.5,42.0,Zone 3,Zone 4
+2026-01-24 09:49:47,Gujarat,Dwarka,Dwarka,19.0,41.0,Zone 3,Zone 4
+2026-01-24 10:35:34,Gujarat,Dwarka,Dwarka,20.1,34.0,Zone 3,Zone 4
+2026-01-24 10:39:57,Gujarat,Dwarka,Dwarka,20.1,34.0,Zone 3,Zone 4
+2026-01-24 11:34:21,Gujarat,Dwarka,Dwarka,20.7,31.0,Zone 3,Zone 4
+2026-01-24 11:42:08,Gujarat,Dwarka,Dwarka,20.5,29.0,Zone 3,Zone 4
+2026-01-24 12:35:07,Gujarat,Dwarka,Dwarka,21.3,28.0,Zone 3,Zone 4
+2026-01-24 12:39:01,Gujarat,Dwarka,Dwarka,21.3,28.0,Zone 3,Zone 4
+2026-01-24 13:34:39,Gujarat,Dwarka,Dwarka,21.8,26.0,Zone 3,Zone 4
+2026-01-24 13:40:44,Gujarat,Dwarka,Dwarka,21.9,25.0,Zone 3,Zone 4
+2026-01-24 14:33:59,Gujarat,Dwarka,Dwarka,21.9,24.0,Zone 3,Zone 4
+2026-01-24 14:38:51,Gujarat,Dwarka,Dwarka,22.0,25.0,Zone 3,Zone 4
+2026-01-24 15:34:14,Gujarat,Dwarka,Dwarka,22.0,25.0,Zone 3,Zone 4
+2026-01-24 15:38:46,Gujarat,Dwarka,Dwarka,21.9,25.0,Zone 3,Zone 4
+2026-01-24 16:34:19,Gujarat,Dwarka,Dwarka,21.8,22.0,Zone 3,Zone 4
+2026-01-24 16:37:51,Gujarat,Dwarka,Dwarka,22.3,20.0,Zone 3,Zone 4
+2026-01-24 17:34:48,Gujarat,Dwarka,Dwarka,21.7,22.0,Zone 3,Zone 4
+2026-01-24 17:42:45,Gujarat,Dwarka,Dwarka,21.9,22.0,Zone 3,Zone 4
+2026-01-24 18:43:00,Gujarat,Dwarka,Dwarka,20.2,30.0,Zone 3,Zone 4
+2026-01-24 18:46:54,Gujarat,Dwarka,Dwarka,20.2,30.0,Zone 3,Zone 4
+2026-01-24 19:34:16,Gujarat,Dwarka,Dwarka,18.7,39.0,Zone 3,Zone 4
+2026-01-24 19:38:06,Gujarat,Dwarka,Dwarka,18.4,41.0,Zone 3,Zone 4
+2026-01-24 20:34:23,Gujarat,Dwarka,Dwarka,17.7,32.0,Zone 3,Zone 4
+2026-01-24 20:37:58,Gujarat,Dwarka,Dwarka,17.4,32.0,Zone 3,Zone 4
+2026-01-24 21:34:17,Gujarat,Dwarka,Dwarka,16.8,37.0,Zone 3,Zone 4
+2026-01-24 21:44:13,Gujarat,Dwarka,Dwarka,16.8,35.0,Zone 3,Zone 4
+2026-01-24 22:34:16,Gujarat,Dwarka,Dwarka,16.3,36.0,Zone 2,Zone 4
+2026-01-24 22:38:03,Gujarat,Dwarka,Dwarka,16.5,36.0,Zone 2,Zone 4
+2026-01-24 23:34:48,Gujarat,Dwarka,Dwarka,15.4,42.0,Zone 2,Zone 4
+2026-01-24 23:41:35,Gujarat,Dwarka,Dwarka,15.3,41.0,Zone 2,Zone 4
+2026-01-25 00:33:57,Gujarat,Dwarka,Dwarka,15.6,39.0,Zone 2,Zone 4
+2026-01-25 00:37:40,Gujarat,Dwarka,Dwarka,15.9,36.0,Zone 2,Zone 4
+2026-01-25 01:34:44,Gujarat,Dwarka,Dwarka,15.5,38.0,Zone 2,Zone 4
+2026-01-25 01:38:53,Gujarat,Dwarka,Dwarka,15.8,37.0,Zone 2,Zone 4
+2026-01-25 02:34:22,Gujarat,Dwarka,Dwarka,15.1,42.0,Zone 2,Zone 4
+2026-01-25 02:38:10,Gujarat,Dwarka,Dwarka,15.1,43.0,Zone 2,Zone 4
+2026-01-25 03:34:23,Gujarat,Dwarka,Dwarka,15.0,44.0,Zone 2,Zone 4
+2026-01-25 03:38:41,Gujarat,Dwarka,Dwarka,15.2,44.0,Zone 2,Zone 4
+2026-01-25 04:34:20,Gujarat,Dwarka,Dwarka,15.7,46.0,Zone 2,Zone 4
+2026-01-25 04:38:30,Gujarat,Dwarka,Dwarka,15.7,45.0,Zone 2,Zone 4
+2026-01-25 07:02:57,Gujarat,Dwarka,Dwarka,14.8,50.0,Zone 2,Zone 4
+2026-01-25 07:08:10,Gujarat,Dwarka,Dwarka,14.7,50.0,Zone 2,Zone 4
+2026-01-25 08:18:22,Gujarat,Dwarka,Dwarka,14.6,51.0,Zone 2,Zone 4
+2026-01-25 08:26:30,Gujarat,Dwarka,Dwarka,14.8,52.0,Zone 2,Zone 4
+2026-01-25 09:06:32,Gujarat,Dwarka,Dwarka,15.9,49.0,Zone 2,Zone 4
+2026-01-25 09:11:47,Gujarat,Dwarka,Dwarka,15.9,49.0,Zone 2,Zone 4
+2026-01-25 09:55:20,Gujarat,Dwarka,Dwarka,17.1,48.0,Zone 3,Zone 4
+2026-01-25 10:00:12,Gujarat,Dwarka,Dwarka,17.1,48.0,Zone 3,Zone 4
+2026-01-25 10:41:03,Gujarat,Dwarka,Dwarka,18.4,41.0,Zone 3,Zone 4
+2026-01-25 10:45:10,Gujarat,Dwarka,Dwarka,18.4,41.0,Zone 3,Zone 4
+2026-01-25 11:34:42,Gujarat,Dwarka,Dwarka,19.9,42.0,Zone 3,Zone 4
+2026-01-25 11:42:25,Gujarat,Dwarka,Dwarka,20.1,42.0,Zone 3,Zone 4
+2026-01-25 12:35:31,Gujarat,Dwarka,Dwarka,20.9,37.0,Zone 3,Zone 4
+2026-01-25 12:40:18,Gujarat,Dwarka,Dwarka,20.9,37.0,Zone 3,Zone 4
+2026-01-25 13:34:25,Gujarat,Dwarka,Dwarka,21.8,35.0,Zone 3,Zone 4
+2026-01-25 13:41:00,Gujarat,Dwarka,Dwarka,22.3,35.0,Zone 3,Zone 4
+2026-01-25 14:34:18,Gujarat,Dwarka,Dwarka,21.7,32.0,Zone 3,Zone 4
+2026-01-25 14:39:23,Gujarat,Dwarka,Dwarka,22.7,30.0,Zone 3,Zone 4
+2026-01-25 15:34:17,Gujarat,Dwarka,Dwarka,22.9,27.0,Zone 3,Zone 4
+2026-01-25 15:38:51,Gujarat,Dwarka,Dwarka,22.7,28.0,Zone 3,Zone 4
+2026-01-25 16:33:55,Gujarat,Dwarka,Dwarka,22.9,31.0,Zone 3,Zone 4
+2026-01-25 16:37:50,Gujarat,Dwarka,Dwarka,22.7,31.0,Zone 3,Zone 4
+2026-01-25 17:35:08,Gujarat,Dwarka,Dwarka,22.0,34.0,Zone 3,Zone 4
+2026-01-25 17:44:02,Gujarat,Dwarka,Dwarka,22.0,34.0,Zone 3,Zone 4
+2026-01-25 18:47:56,Gujarat,Dwarka,Dwarka,20.6,38.0,Zone 3,Zone 4
+2026-01-25 19:34:22,Gujarat,Dwarka,Dwarka,19.1,46.0,Zone 3,Zone 4
+2026-01-25 19:38:18,Gujarat,Dwarka,Dwarka,18.9,48.0,Zone 3,Zone 4
+2026-01-25 20:34:29,Gujarat,Dwarka,Dwarka,18.3,54.0,Zone 3,Zone 4
+2026-01-25 20:38:10,Gujarat,Dwarka,Dwarka,18.4,53.0,Zone 3,Zone 4
+2026-01-25 21:34:23,Gujarat,Dwarka,Dwarka,17.8,49.0,Zone 3,Zone 4
+2026-01-25 21:39:38,Gujarat,Dwarka,Dwarka,17.8,49.0,Zone 3,Zone 4
+2026-01-25 22:34:10,Gujarat,Dwarka,Dwarka,17.8,46.0,Zone 3,Zone 4
+2026-01-25 22:38:00,Gujarat,Dwarka,Dwarka,17.7,47.0,Zone 3,Zone 4
+2026-01-25 23:34:30,Gujarat,Dwarka,Dwarka,17.1,52.0,Zone 3,Zone 4
+2026-01-25 23:41:43,Gujarat,Dwarka,Dwarka,17.1,50.0,Zone 3,Zone 4
+2026-01-26 00:34:02,Gujarat,Dwarka,Dwarka,17.0,46.0,Zone 3,Zone 4
+2026-01-26 00:37:40,Gujarat,Dwarka,Dwarka,16.8,47.0,Zone 3,Zone 4
+2026-01-26 01:34:37,Gujarat,Dwarka,Dwarka,16.4,47.0,Zone 3,Zone 4
+2026-01-26 01:39:52,Gujarat,Dwarka,Dwarka,16.6,46.0,Zone 3,Zone 4
+2026-01-26 02:34:16,Gujarat,Dwarka,Dwarka,17.2,45.0,Zone 3,Zone 4
+2026-01-26 02:38:16,Gujarat,Dwarka,Dwarka,17.2,44.0,Zone 3,Zone 4
+2026-01-26 03:34:12,Gujarat,Dwarka,Dwarka,17.2,45.0,Zone 3,Zone 4
+2026-01-26 03:38:49,Gujarat,Dwarka,Dwarka,16.9,48.0,Zone 3,Zone 4
+2026-01-26 04:34:21,Gujarat,Dwarka,Dwarka,16.5,49.0,Zone 3,Zone 4
+2026-01-26 04:38:25,Gujarat,Dwarka,Dwarka,16.5,48.0,Zone 3,Zone 4
+2026-01-26 07:03:05,Gujarat,Dwarka,Dwarka,16.6,59.0,Zone 3,Zone 4
+2026-01-26 07:09:20,Gujarat,Dwarka,Dwarka,16.7,58.0,Zone 3,Zone 4
+2026-01-26 08:26:58,Gujarat,Dwarka,Dwarka,17.0,54.0,Zone 3,Zone 4
+2026-01-26 09:08:22,Gujarat,Dwarka,Dwarka,18.1,52.0,Zone 3,Zone 4
+2026-01-26 09:14:29,Gujarat,Dwarka,Dwarka,18.1,52.0,Zone 3,Zone 4
+2026-01-26 09:56:39,Gujarat,Dwarka,Dwarka,19.8,53.0,Zone 3,Zone 4
+2026-01-26 10:02:15,Gujarat,Dwarka,Dwarka,19.8,53.0,Zone 3,Zone 4
+2026-01-26 10:43:15,Gujarat,Dwarka,Dwarka,22.0,49.0,Zone 3,Zone 4
+2026-01-26 10:47:49,Gujarat,Dwarka,Dwarka,22.0,49.0,Zone 3,Zone 4
+2026-01-26 11:36:08,Gujarat,Dwarka,Dwarka,24.3,42.0,Zone 3,Zone 4
+2026-01-26 11:45:19,Gujarat,Dwarka,Dwarka,24.3,42.0,Zone 3,Zone 4
+2026-01-26 12:39:21,Gujarat,Dwarka,Dwarka,25.7,40.0,Zone 4,Zone 4
+2026-01-26 12:45:13,Gujarat,Dwarka,Dwarka,25.7,40.0,Zone 4,Zone 4
+2026-01-26 13:34:37,Gujarat,Dwarka,Dwarka,23.0,60.0,Zone 3,Zone 4
+2026-01-26 13:43:10,Gujarat,Dwarka,Dwarka,23.1,57.0,Zone 3,Zone 4
+2026-01-26 14:39:22,Gujarat,Dwarka,Dwarka,22.4,59.0,Zone 3,Zone 4
+2026-01-26 14:46:06,Gujarat,Dwarka,Dwarka,22.4,59.0,Zone 3,Zone 4
+2026-01-26 15:36:17,Gujarat,Dwarka,Dwarka,22.6,58.0,Zone 3,Zone 4
+2026-01-26 15:41:15,Gujarat,Dwarka,Dwarka,22.6,58.0,Zone 3,Zone 4
+2026-01-26 16:35:12,Gujarat,Dwarka,Dwarka,22.2,58.0,Zone 3,Zone 4
+2026-01-26 16:39:48,Gujarat,Dwarka,Dwarka,22.2,58.0,Zone 3,Zone 4
+2026-01-26 17:35:21,Gujarat,Dwarka,Dwarka,21.4,62.0,Zone 3,Zone 4
+2026-01-26 17:46:09,Gujarat,Dwarka,Dwarka,21.4,62.0,Zone 3,Zone 4
+2026-01-26 18:48:20,Gujarat,Dwarka,Dwarka,20.4,67.0,Zone 3,Zone 4
+2026-01-26 18:53:36,Gujarat,Dwarka,Dwarka,20.2,68.0,Zone 3,Zone 4
+2026-01-26 19:38:06,Gujarat,Dwarka,Dwarka,20.0,70.0,Zone 3,Zone 4
+2026-01-26 19:43:57,Gujarat,Dwarka,Dwarka,20.0,70.0,Zone 3,Zone 4
+2026-01-26 20:37:05,Gujarat,Dwarka,Dwarka,19.9,71.0,Zone 3,Zone 4
+2026-01-26 20:42:30,Gujarat,Dwarka,Dwarka,19.9,71.0,Zone 3,Zone 4
+2026-01-26 21:36:21,Gujarat,Dwarka,Dwarka,20.2,69.0,Zone 3,Zone 4
+2026-01-26 21:43:15,Gujarat,Dwarka,Dwarka,20.2,69.0,Zone 3,Zone 4
+2026-01-26 22:38:49,Gujarat,Dwarka,Dwarka,20.1,69.0,Zone 3,Zone 4
+2026-01-26 22:44:10,Gujarat,Dwarka,Dwarka,20.1,69.0,Zone 3,Zone 4
+2026-01-27 00:34:20,Gujarat,Dwarka,Dwarka,19.5,59.0,Zone 3,Zone 4
+2026-01-27 00:36:14,Gujarat,Dwarka,Dwarka,19.4,55.0,Zone 3,Zone 4
+2026-01-27 02:24:36,Gujarat,Dwarka,Dwarka,17.8,60.0,Zone 3,Zone 4
+2026-01-27 02:25:20,Gujarat,Dwarka,Dwarka,17.8,60.0,Zone 3,Zone 4
+2026-01-27 03:17:48,Gujarat,Dwarka,Dwarka,16.9,65.0,Zone 3,Zone 4
+2026-01-27 03:19:54,Gujarat,Dwarka,Dwarka,16.8,64.0,Zone 3,Zone 4
+2026-01-27 04:19:55,Gujarat,Dwarka,Dwarka,15.9,65.0,Zone 3,Zone 4
+2026-01-27 04:22:01,Gujarat,Dwarka,Dwarka,15.9,65.0,Zone 3,Zone 4
+2026-01-27 05:13:01,Gujarat,Dwarka,Dwarka,16.2,62.0,Zone 3,Zone 4
+2026-01-27 05:17:17,Gujarat,Dwarka,Dwarka,16.2,62.0,Zone 3,Zone 4
+2026-01-27 09:44:17,Gujarat,Dwarka,Dwarka,19.3,57.0,Zone 3,Zone 4
+2026-01-27 09:45:23,Gujarat,Dwarka,Dwarka,19.3,57.0,Zone 3,Zone 4
+2026-01-27 11:23:41,Gujarat,Dwarka,Dwarka,21.2,48.0,Zone 3,Zone 4
+2026-01-27 11:25:03,Gujarat,Dwarka,Dwarka,21.2,48.0,Zone 3,Zone 4
+2026-01-27 12:34:06,Gujarat,Dwarka,Dwarka,22.1,44.0,Zone 3,Zone 4
+2026-01-27 12:35:37,Gujarat,Dwarka,Dwarka,21.9,45.0,Zone 3,Zone 4
+2026-01-27 14:33:16,Gujarat,Dwarka,Dwarka,22.7,36.0,Zone 3,Zone 4
+2026-01-27 14:35:07,Gujarat,Dwarka,Dwarka,22.4,41.0,Zone 3,Zone 4
+2026-01-27 16:29:35,Gujarat,Dwarka,Dwarka,22.7,41.0,Zone 3,Zone 4
+2026-01-27 16:31:08,Gujarat,Dwarka,Dwarka,22.7,41.0,Zone 3,Zone 4
+2026-01-27 17:16:32,Gujarat,Dwarka,Dwarka,22.3,47.0,Zone 3,Zone 4
+2026-01-27 17:19:21,Gujarat,Dwarka,Dwarka,22.3,46.0,Zone 3,Zone 4
+2026-01-27 19:30:25,Gujarat,Dwarka,Dwarka,20.5,55.0,Zone 3,Zone 4
+2026-01-27 19:31:59,Gujarat,Dwarka,Dwarka,20.5,55.0,Zone 3,Zone 4
+2026-01-27 20:34:38,Gujarat,Dwarka,Dwarka,20.3,58.0,Zone 3,Zone 4
+2026-01-27 21:26:29,Gujarat,Dwarka,Dwarka,19.7,63.0,Zone 3,Zone 4
+2026-01-27 22:32:58,Gujarat,Dwarka,Dwarka,18.8,55.0,Zone 3,Zone 4
+2026-01-27 22:34:12,Gujarat,Dwarka,Dwarka,18.8,55.0,Zone 3,Zone 4
+2026-01-28 00:47:52,Gujarat,Dwarka,Dwarka,18.0,53.0,Zone 3,Zone 4
+2026-01-28 00:49:10,Gujarat,Dwarka,Dwarka,17.8,55.0,Zone 3,Zone 4
+2026-01-28 02:19:16,Gujarat,Dwarka,Dwarka,16.6,63.0,Zone 3,Zone 4
+2026-01-28 02:21:14,Gujarat,Dwarka,Dwarka,16.6,63.0,Zone 3,Zone 4
+2026-01-28 03:08:35,Gujarat,Dwarka,Dwarka,16.4,66.0,Zone 3,Zone 4
+2026-01-28 03:10:36,Gujarat,Dwarka,Dwarka,16.4,66.0,Zone 3,Zone 4
+2026-01-28 04:16:41,Gujarat,Dwarka,Dwarka,15.6,67.0,Zone 3,Zone 4
+2026-01-28 04:19:51,Gujarat,Dwarka,Dwarka,15.7,67.0,Zone 3,Zone 4
+2026-01-28 05:11:46,Gujarat,Dwarka,Dwarka,15.3,70.0,Zone 3,Zone 4
+2026-01-28 05:15:03,Gujarat,Dwarka,Dwarka,15.3,70.0,Zone 3,Zone 4
+2026-01-28 09:36:33,Gujarat,Dwarka,Dwarka,19.8,56.0,Zone 3,Zone 4
+2026-01-28 09:43:01,Gujarat,Dwarka,Dwarka,19.8,56.0,Zone 3,Zone 4
+2026-01-28 11:25:13,Gujarat,Dwarka,Dwarka,22.7,37.0,Zone 3,Zone 4
+2026-01-28 11:26:16,Gujarat,Dwarka,Dwarka,22.7,37.0,Zone 3,Zone 4
+2026-01-28 12:33:49,Gujarat,Dwarka,Dwarka,23.2,36.0,Zone 3,Zone 4
+2026-01-28 12:35:12,Gujarat,Dwarka,Dwarka,23.5,35.0,Zone 3,Zone 4
+2026-01-28 14:34:33,Gujarat,Dwarka,Dwarka,24.4,33.0,Zone 3,Zone 4
+2026-01-28 14:36:07,Gujarat,Dwarka,Dwarka,24.4,33.0,Zone 3,Zone 4
+2026-01-28 17:14:33,Gujarat,Dwarka,Dwarka,24.1,31.0,Zone 3,Zone 4
+2026-01-28 17:17:59,Gujarat,Dwarka,Dwarka,24.1,31.0,Zone 3,Zone 4
+2026-01-28 19:30:15,Gujarat,Dwarka,Dwarka,21.9,38.0,Zone 3,Zone 4
+2026-01-28 19:31:49,Gujarat,Dwarka,Dwarka,,38.0,,
+2026-01-28 20:33:14,Gujarat,Dwarka,Dwarka,20.0,64.0,Zone 3,Zone 4
+2026-01-29 00:35:06,Gujarat,Dwarka,Dwarka,18.2,64.0,Zone 3,Zone 4
+2026-01-29 02:32:46,Gujarat,Dwarka,Dwarka,16.4,68.0,Zone 3,Zone 4
+2026-01-29 02:33:56,Gujarat,Dwarka,Dwarka,16.4,68.0,Zone 3,Zone 4
+2026-01-29 04:28:40,Gujarat,Dwarka,Dwarka,15.9,73.0,Zone 3,Zone 4
+2026-01-29 04:30:07,Gujarat,Dwarka,Dwarka,15.9,73.0,Zone 3,Zone 4
+2026-01-29 05:21:59,Gujarat,Dwarka,Dwarka,15.2,75.0,Zone 3,Zone 4
+2026-01-29 05:23:54,Gujarat,Dwarka,Dwarka,15.2,75.0,Zone 3,Zone 4
+2026-01-29 15:35:50,Gujarat,Dwarka,Dwarka,26.1,27.0,Zone 3,Zone 4
+2026-01-29 17:27:37,Gujarat,Dwarka,Dwarka,24.9,28.0,Zone 3,Zone 4
+2026-01-29 17:28:41,Gujarat,Dwarka,Dwarka,24.9,28.0,Zone 3,Zone 4
+2026-01-29 19:41:52,Gujarat,Dwarka,Dwarka,21.6,,,
+2026-01-29 19:58:21,Gujarat,Dwarka,Dwarka,21.6,,,
+2026-01-30 01:11:53,Gujarat,Dwarka,Dwarka,18.4,64.0,Zone 3,Zone 4
+2026-01-30 01:15:20,Gujarat,Dwarka,Dwarka,18.4,64.0,Zone 3,Zone 4
+2026-01-30 03:25:31,Gujarat,Dwarka,Dwarka,17.7,67.0,Zone 3,Zone 4
+2026-01-30 03:27:15,Gujarat,Dwarka,Dwarka,17.7,67.0,Zone 3,Zone 4
+2026-01-30 05:22:10,Gujarat,Dwarka,Dwarka,17.9,67.0,Zone 3,Zone 4
+2026-01-30 05:24:12,Gujarat,Dwarka,Dwarka,17.9,67.0,Zone 3,Zone 4
+2026-01-30 13:00:28,Gujarat,Dwarka,Dwarka,24.6,,,
+2026-01-30 13:01:35,Gujarat,Dwarka,Dwarka,24.6,,,
+2026-01-30 15:28:11,Gujarat,Dwarka,Dwarka,26.6,49.0,Zone 4,Zone 4
+2026-01-30 15:30:23,Gujarat,Dwarka,Dwarka,26.6,49.0,Zone 4,Zone 4
+2026-01-31 14:30:03,Gujarat,Dwarka,Dwarka,28.2,35.0,Zone 4,Zone 4
+2026-01-31 14:31:12,Gujarat,Dwarka,Dwarka,28.2,35.0,Zone 4,Zone 4
+2026-01-31 15:24:00,Gujarat,Dwarka,Dwarka,28.1,37.0,Zone 4,Zone 4
+2026-01-31 15:25:17,Gujarat,Dwarka,Dwarka,28.1,37.0,Zone 4,Zone 4
+2026-01-31 20:23:35,Gujarat,Dwarka,Dwarka,22.0,73.0,Zone 3,Zone 4
+2026-01-31 20:25:44,Gujarat,Dwarka,Dwarka,22.0,73.0,Zone 3,Zone 4
+2026-01-31 22:28:38,Gujarat,Dwarka,Dwarka,21.8,71.0,Zone 3,Zone 4
+2026-01-31 22:30:10,Gujarat,Dwarka,Dwarka,21.8,71.0,Zone 3,Zone 4
+2026-02-01 00:30:37,Gujarat,Dwarka,Dwarka,21.0,77.0,Zone 3,Zone 4
+2026-02-01 00:32:15,Gujarat,Dwarka,Dwarka,21.0,77.0,Zone 3,Zone 4
+2026-02-01 02:21:25,Gujarat,Dwarka,Dwarka,19.3,83.0,Zone 3,Zone 4
+2026-02-01 02:23:30,Gujarat,Dwarka,Dwarka,19.3,83.0,Zone 3,Zone 4
+2026-02-01 03:11:55,Gujarat,Dwarka,Dwarka,19.3,,,
+2026-02-01 03:15:15,Gujarat,Dwarka,Dwarka,19.3,,,
+2026-02-01 04:21:41,Gujarat,Dwarka,Dwarka,18.7,80.0,Zone 3,Zone 4
+2026-02-01 04:23:58,Gujarat,Dwarka,Dwarka,18.7,80.0,Zone 3,Zone 4
+2026-02-01 05:14:05,Gujarat,Dwarka,Dwarka,18.7,,,
+2026-02-01 14:32:38,Gujarat,Dwarka,Dwarka,28.1,29.0,Zone 4,Zone 4
+2026-02-01 14:33:46,Gujarat,Dwarka,Dwarka,28.1,29.0,Zone 4,Zone 4
+2026-02-01 20:26:20,Gujarat,Dwarka,Dwarka,22.5,77.0,Zone 3,Zone 4
+2026-02-01 20:27:26,Gujarat,Dwarka,Dwarka,22.5,77.0,Zone 3,Zone 4
+2026-02-01 21:20:33,Gujarat,Dwarka,Dwarka,22.2,71.0,Zone 3,Zone 4
+2026-02-01 21:22:38,Gujarat,Dwarka,Dwarka,22.2,71.0,Zone 3,Zone 4
+2026-02-01 23:23:49,Gujarat,Dwarka,Dwarka,21.3,72.0,Zone 3,Zone 4
+2026-02-01 23:25:27,Gujarat,Dwarka,Dwarka,21.3,72.0,Zone 3,Zone 4
+2026-02-02 00:35:16,Gujarat,Dwarka,Dwarka,21.2,87.0,Zone 3,Zone 4
+2026-02-02 00:36:17,Gujarat,Dwarka,Dwarka,21.2,87.0,Zone 3,Zone 4
+2026-02-02 03:15:45,Gujarat,Dwarka,Dwarka,20.5,91.0,Zone 3,Zone 4
+2026-02-02 03:18:53,Gujarat,Dwarka,Dwarka,20.5,91.0,Zone 3,Zone 4
+2026-02-02 05:21:26,Gujarat,Dwarka,Dwarka,19.7,86.0,Zone 3,Zone 4
+2026-02-02 05:23:36,Gujarat,Dwarka,Dwarka,19.7,86.0,Zone 3,Zone 4
+2026-02-02 13:31:57,Gujarat,Dwarka,Dwarka,28.2,29.0,Zone 4,Zone 4
+2026-02-02 13:32:41,Gujarat,Dwarka,Dwarka,28.2,29.0,Zone 4,Zone 4
+2026-02-03 04:45:08,Gujarat,Dwarka,Dwarka,18.8,,,
+2026-02-03 10:38:03,Gujarat,Dwarka,Dwarka,,64.0,,
+2026-02-03 10:39:24,Gujarat,Dwarka,Dwarka,,64.0,,
+2026-02-03 13:28:20,Gujarat,Dwarka,Dwarka,27.9,31.0,Zone 4,Zone 4
+2026-02-03 13:29:24,Gujarat,Dwarka,Dwarka,27.9,31.0,Zone 4,Zone 4
+2026-02-03 15:36:35,Gujarat,Dwarka,Dwarka,28.8,31.0,Zone 4,Zone 4
+2026-02-03 15:39:02,Gujarat,Dwarka,Dwarka,28.8,31.0,Zone 4,Zone 4
+2026-02-03 21:05:56,Gujarat,Dwarka,Dwarka,23.0,,,
+2026-02-03 21:07:10,Gujarat,Dwarka,Dwarka,23.0,,,
+2026-02-04 15:40:33,Gujarat,Dwarka,Dwarka,,51.0,,
+2026-02-04 17:29:35,Gujarat,Dwarka,Dwarka,28.2,45.0,Zone 4,Zone 4
+2026-02-04 17:30:33,Gujarat,Dwarka,Dwarka,28.2,45.0,Zone 4,Zone 4
+2026-02-04 20:02:08,Gujarat,Dwarka,Dwarka,25.3,56.0,Zone 4,Zone 4
+2026-02-04 20:04:18,Gujarat,Dwarka,Dwarka,25.3,56.0,Zone 4,Zone 4
+2026-02-05 02:35:46,Gujarat,Dwarka,Dwarka,21.9,62.0,Zone 3,Zone 4
+2026-02-05 04:26:09,Gujarat,Dwarka,Dwarka,21.1,74.0,Zone 3,Zone 4
+2026-02-05 04:27:41,Gujarat,Dwarka,Dwarka,21.1,74.0,Zone 3,Zone 4
+2026-02-05 05:25:12,Gujarat,Dwarka,Dwarka,20.8,75.0,Zone 3,Zone 4
+2026-02-05 05:26:46,Gujarat,Dwarka,Dwarka,20.8,75.0,Zone 3,Zone 4
+2026-02-05 10:39:23,Gujarat,Dwarka,Dwarka,25.1,62.0,Zone 4,Zone 4
+2026-02-05 10:41:01,Gujarat,Dwarka,Dwarka,25.1,62.0,Zone 4,Zone 4
+2026-02-05 20:04:28,Gujarat,Dwarka,Dwarka,24.6,,,
+2026-02-05 20:05:52,Gujarat,Dwarka,Dwarka,24.6,,,
+2026-02-06 02:34:54,Gujarat,Dwarka,Dwarka,,91.0,,
+2026-02-06 02:36:23,Gujarat,Dwarka,Dwarka,,91.0,,
+2026-02-06 04:29:55,Gujarat,Dwarka,Dwarka,19.8,91.0,Zone 3,Zone 4
+2026-02-06 04:31:41,Gujarat,Dwarka,Dwarka,,91.0,,
+2026-02-06 16:39:47,Gujarat,Dwarka,Dwarka,30.9,36.0,Zone 4,Zone 4
+2026-02-07 02:34:42,Gujarat,Dwarka,Dwarka,21.9,81.0,Zone 3,Zone 4
+2026-02-07 04:25:33,Gujarat,Dwarka,Dwarka,20.9,88.0,Zone 3,Zone 4
+2026-02-07 10:25:26,Gujarat,Dwarka,Dwarka,25.6,49.0,Zone 4,Zone 4
+2026-02-07 12:41:27,Gujarat,Dwarka,Dwarka,27.2,,,
+2026-02-07 13:00:42,Gujarat,Dwarka,Dwarka,27.2,,,
+2026-02-07 19:25:20,Gujarat,Dwarka,Dwarka,23.5,75.0,Zone 3,Zone 5
+2026-02-07 19:26:54,Gujarat,Dwarka,Dwarka,23.5,75.0,Zone 3,Zone 5
+2026-02-07 21:21:13,Gujarat,Dwarka,Dwarka,22.6,74.0,Zone 3,Zone 4
+2026-02-07 21:22:41,Gujarat,Dwarka,Dwarka,22.6,74.0,Zone 3,Zone 4
+2026-02-08 00:35:09,Gujarat,Dwarka,Dwarka,,74.0,,
+2026-02-08 00:36:58,Gujarat,Dwarka,Dwarka,,74.0,,
+2026-02-08 02:26:36,Gujarat,Dwarka,Dwarka,21.3,72.0,Zone 3,Zone 4
+2026-02-08 02:28:20,Gujarat,Dwarka,Dwarka,21.3,72.0,Zone 3,Zone 4
+2026-02-08 03:52:00,Gujarat,Dwarka,Dwarka,20.0,83.0,Zone 3,Zone 4
+2026-02-08 04:31:45,Gujarat,Dwarka,Dwarka,,83.0,,
+2026-02-08 09:00:13,Gujarat,Dwarka,Dwarka,19.3,,,
+2026-02-08 11:34:55,Gujarat,Dwarka,Dwarka,28.6,31.0,Zone 4,Zone 4
+2026-02-08 14:15:59,Gujarat,Dwarka,Dwarka,25.7,66.0,Zone 4,Zone 5
+2026-02-08 14:57:51,Gujarat,Dwarka,Dwarka,25.7,,,
+2026-02-08 15:53:25,Gujarat,Dwarka,Dwarka,26.0,65.0,Zone 4,Zone 5
+2026-02-08 16:09:55,Gujarat,Dwarka,Dwarka,26.0,65.0,Zone 4,Zone 5
+2026-02-08 18:40:32,Gujarat,Dwarka,Dwarka,25.4,69.0,Zone 4,Zone 5
+2026-02-08 19:12:34,Gujarat,Dwarka,Dwarka,25.4,,,
+2026-02-08 20:52:49,Gujarat,Dwarka,Dwarka,22.6,,,
+2026-02-08 21:06:41,Gujarat,Dwarka,Dwarka,22.6,,,
+2026-02-08 22:53:50,Gujarat,Dwarka,Dwarka,22.3,,,
+2026-02-08 23:07:15,Gujarat,Dwarka,Dwarka,22.3,,,
+2026-02-09 00:22:10,Gujarat,Dwarka,Dwarka,21.9,91.0,Zone 3,Zone 5
+2026-02-09 00:52:47,Gujarat,Dwarka,Dwarka,21.9,,,
+2026-02-09 02:09:36,Gujarat,Dwarka,Dwarka,21.4,93.0,Zone 3,Zone 5
+2026-02-09 02:53:50,Gujarat,Dwarka,Dwarka,21.4,,,
+2026-02-09 04:09:49,Gujarat,Dwarka,Dwarka,21.0,91.0,Zone 3,Zone 4
+2026-02-09 04:58:03,Gujarat,Dwarka,Dwarka,21.0,,,
+2026-02-09 08:45:09,Gujarat,Dwarka,Dwarka,19.3,,,
+2026-02-09 10:49:12,Gujarat,Dwarka,Dwarka,23.9,73.0,Zone 3,Zone 5
+2026-02-09 11:36:03,Gujarat,Dwarka,Dwarka,,73.0,,
+2026-02-09 13:25:45,Gujarat,Dwarka,Dwarka,25.0,67.0,Zone 4,Zone 5
+2026-02-09 13:31:55,Gujarat,Dwarka,Dwarka,25.0,67.0,Zone 4,Zone 5
+2026-02-09 14:36:14,Gujarat,Dwarka,Dwarka,24.5,71.0,Zone 4,Zone 5
+2026-02-09 15:29:27,Gujarat,Dwarka,Dwarka,24.4,72.0,Zone 3,Zone 5
+2026-02-09 16:07:38,Gujarat,Dwarka,Dwarka,24.4,,,
+2026-02-09 18:31:49,Gujarat,Dwarka,Dwarka,24.0,65.0,Zone 3,Zone 4
+2026-02-09 20:18:58,Gujarat,Dwarka,Dwarka,22.9,80.0,Zone 3,Zone 5
+2026-02-09 20:34:17,Gujarat,Dwarka,Dwarka,22.9,80.0,Zone 3,Zone 5
+2026-02-09 21:38:09,Gujarat,Dwarka,Dwarka,22.3,91.0,Zone 3,Zone 5
+2026-02-10 00:00:46,Gujarat,Dwarka,Dwarka,22.1,92.0,Zone 3,Zone 5
+2026-02-10 01:32:15,Gujarat,Dwarka,Dwarka,21.5,97.0,Zone 3,Zone 5
+2026-02-10 03:21:43,Gujarat,Dwarka,Dwarka,20.9,99.0,Zone 3,Zone 5
+2026-02-10 04:03:28,Gujarat,Dwarka,Dwarka,20.9,,,
+2026-02-10 05:19:58,Gujarat,Dwarka,Dwarka,20.3,100.0,Zone 3,Zone 5
+2026-02-10 12:15:48,Gujarat,Dwarka,Dwarka,24.8,81.0,Zone 4,Zone 5
+2026-02-10 12:30:31,Gujarat,Dwarka,Dwarka,24.8,81.0,Zone 4,Zone 5
+2026-02-10 14:39:29,Gujarat,Dwarka,Dwarka,25.1,80.0,Zone 4,Zone 5
+2026-02-10 17:02:55,Gujarat,Dwarka,Dwarka,24.8,83.0,Zone 4,Zone 5
+2026-02-10 17:21:02,Gujarat,Dwarka,Dwarka,24.8,83.0,Zone 4,Zone 5
+2026-02-10 17:39:47,Gujarat,Dwarka,Dwarka,,83.0,,
+2026-02-10 19:33:48,Gujarat,Dwarka,Dwarka,23.2,90.0,Zone 3,Zone 5
+2026-02-10 21:34:37,Gujarat,Dwarka,Dwarka,22.9,94.0,Zone 3,Zone 5
+2026-02-10 22:11:47,Gujarat,Dwarka,Dwarka,22.9,,,
+2026-02-10 23:38:56,Gujarat,Dwarka,Dwarka,22.2,97.0,Zone 3,Zone 5
+2026-02-11 02:10:31,Gujarat,Dwarka,Dwarka,21.4,98.0,Zone 3,Zone 5
+2026-02-11 02:28:00,Gujarat,Dwarka,Dwarka,21.4,98.0,Zone 3,Zone 5
+2026-02-11 04:07:01,Gujarat,Dwarka,Dwarka,21.2,98.0,Zone 3,Zone 5
+2026-02-11 04:24:57,Gujarat,Dwarka,Dwarka,21.2,98.0,Zone 3,Zone 5
+2026-02-11 11:41:43,Gujarat,Dwarka,Dwarka,27.7,50.0,Zone 4,Zone 4
+2026-02-11 12:12:21,Gujarat,Dwarka,Dwarka,27.7,50.0,Zone 4,Zone 4
+2026-02-11 15:20:48,Gujarat,Dwarka,Dwarka,30.8,31.0,Zone 4,Zone 4
+2026-02-11 15:34:40,Gujarat,Dwarka,Dwarka,,31.0,,
+2026-02-11 16:15:58,Gujarat,Dwarka,Dwarka,28.2,52.0,Zone 4,Zone 5
+2026-02-11 16:35:25,Gujarat,Dwarka,Dwarka,28.2,52.0,Zone 4,Zone 5
+2026-02-11 18:32:06,Gujarat,Dwarka,Dwarka,25.1,77.0,Zone 4,Zone 5
+2026-02-11 20:20:06,Gujarat,Dwarka,Dwarka,23.2,81.0,Zone 3,Zone 5
+2026-02-11 20:36:06,Gujarat,Dwarka,Dwarka,23.2,81.0,Zone 3,Zone 5
+2026-02-11 22:37:57,Gujarat,Dwarka,Dwarka,21.6,81.0,Zone 3,Zone 4
+2026-02-12 00:48:45,Gujarat,Dwarka,Dwarka,22.1,73.0,Zone 3,Zone 4
+2026-02-12 01:26:46,Gujarat,Dwarka,Dwarka,22.1,73.0,Zone 3,Zone 4
+2026-02-12 01:34:48,Gujarat,Dwarka,Dwarka,,73.0,,
+2026-02-12 03:01:14,Gujarat,Dwarka,Dwarka,21.2,75.0,Zone 3,Zone 4
+2026-02-12 03:12:26,Gujarat,Dwarka,Dwarka,21.2,75.0,Zone 3,Zone 4
+2026-02-12 04:59:03,Gujarat,Dwarka,Dwarka,20.2,82.0,Zone 3,Zone 4
+2026-02-12 05:12:26,Gujarat,Dwarka,Dwarka,20.2,82.0,Zone 3,Zone 4
+2026-02-12 09:53:15,Gujarat,Dwarka,Dwarka,23.7,60.0,Zone 3,Zone 4
+2026-02-12 10:45:43,Gujarat,Dwarka,Dwarka,25.4,,,
+2026-02-12 13:19:55,Gujarat,Dwarka,Dwarka,29.3,36.0,Zone 4,Zone 4
+2026-02-12 13:28:12,Gujarat,Dwarka,Dwarka,29.3,36.0,Zone 4,Zone 4
+2026-02-12 16:12:04,Gujarat,Dwarka,Dwarka,25.9,67.0,Zone 4,Zone 5
+2026-02-12 16:29:28,Gujarat,Dwarka,Dwarka,25.9,67.0,Zone 4,Zone 5
+2026-02-12 18:30:40,Gujarat,Dwarka,Dwarka,24.8,75.0,Zone 4,Zone 5
+2026-02-12 20:29:42,Gujarat,Dwarka,Dwarka,23.5,81.0,Zone 3,Zone 5
+2026-02-12 22:43:11,Gujarat,Dwarka,Dwarka,22.7,86.0,Zone 3,Zone 5
+2026-02-12 23:25:45,Gujarat,Dwarka,Dwarka,22.7,86.0,Zone 3,Zone 5
+2026-02-13 01:06:21,Gujarat,Dwarka,Dwarka,22.3,60.0,Zone 3,Zone 4
+2026-02-13 01:23:58,Gujarat,Dwarka,Dwarka,22.3,60.0,Zone 3,Zone 4
+2026-02-13 03:00:20,Gujarat,Dwarka,Dwarka,21.4,63.0,Zone 3,Zone 4
+2026-02-13 03:15:08,Gujarat,Dwarka,Dwarka,21.4,63.0,Zone 3,Zone 4
+2026-02-13 04:55:51,Gujarat,Dwarka,Dwarka,20.0,67.0,Zone 3,Zone 4
+2026-02-13 05:09:49,Gujarat,Dwarka,Dwarka,20.0,67.0,Zone 3,Zone 4
+2026-02-13 07:27:30,Gujarat,Dwarka,Dwarka,19.8,73.0,Zone 3,Zone 4
+2026-02-13 08:46:52,Gujarat,Dwarka,Dwarka,20.5,73.0,Zone 3,Zone 4
+2026-02-13 12:08:04,Gujarat,Dwarka,Dwarka,27.5,50.0,Zone 4,Zone 4
+2026-02-13 12:32:05,Gujarat,Dwarka,Dwarka,,50.0,,
+2026-02-13 14:08:49,Gujarat,Dwarka,Dwarka,26.0,63.0,Zone 4,Zone 5
+2026-02-13 14:26:50,Gujarat,Dwarka,Dwarka,25.9,63.0,Zone 4,Zone 5
+2026-02-13 15:10:12,Gujarat,Dwarka,Dwarka,27.2,56.0,Zone 4,Zone 5
+2026-02-13 15:27:51,Gujarat,Dwarka,Dwarka,27.2,56.0,Zone 4,Zone 5
+2026-02-13 18:22:45,Gujarat,Dwarka,Dwarka,26.1,58.0,Zone 4,Zone 4
+2026-02-13 20:23:26,Gujarat,Dwarka,Dwarka,23.3,74.0,Zone 3,Zone 4
+2026-02-13 20:54:02,Gujarat,Dwarka,Dwarka,23.3,,,
+2026-02-13 22:11:36,Gujarat,Dwarka,Dwarka,23.0,72.0,Zone 3,Zone 4
+2026-02-13 22:56:58,Gujarat,Dwarka,Dwarka,23.0,,,
+2026-02-14 00:13:09,Gujarat,Dwarka,Dwarka,22.8,77.0,Zone 3,Zone 4
+2026-02-14 02:04:59,Gujarat,Dwarka,Dwarka,21.9,79.0,Zone 3,Zone 4
+2026-02-14 02:23:36,Gujarat,Dwarka,Dwarka,21.9,79.0,Zone 3,Zone 4
+2026-02-14 03:59:43,Gujarat,Dwarka,Dwarka,21.1,91.0,Zone 3,Zone 4
+2026-02-14 04:14:50,Gujarat,Dwarka,Dwarka,21.1,91.0,Zone 3,Zone 4
+2026-02-14 05:10:05,Gujarat,Dwarka,Dwarka,20.6,93.0,Zone 3,Zone 4
+2026-02-14 07:17:30,Gujarat,Dwarka,Dwarka,19.8,88.0,Zone 3,Zone 4
+2026-02-14 09:38:18,Gujarat,Dwarka,Dwarka,24.1,66.0,Zone 3,Zone 4
+2026-02-14 10:19:23,Gujarat,Dwarka,Dwarka,24.1,66.0,Zone 3,Zone 4
+2026-02-14 13:02:34,Gujarat,Dwarka,Dwarka,29.2,33.0,Zone 4,Zone 4
+2026-02-14 13:11:11,Gujarat,Dwarka,Dwarka,29.2,33.0,Zone 4,Zone 4
+2026-02-14 15:53:46,Gujarat,Dwarka,Dwarka,28.1,53.0,Zone 4,Zone 5
+2026-02-14 16:09:12,Gujarat,Dwarka,Dwarka,28.1,53.0,Zone 4,Zone 5
+2026-02-14 18:39:32,Gujarat,Dwarka,Dwarka,25.4,67.0,Zone 4,Zone 5
+2026-02-14 19:12:13,Gujarat,Dwarka,Dwarka,25.4,,,
+2026-02-14 20:52:23,Gujarat,Dwarka,Dwarka,23.0,85.0,Zone 3,Zone 5
+2026-02-14 21:05:51,Gujarat,Dwarka,Dwarka,23.0,85.0,Zone 3,Zone 5
+2026-02-14 21:24:27,Gujarat,Dwarka,Dwarka,23.0,85.0,Zone 3,Zone 5
+2026-02-14 22:53:23,Gujarat,Dwarka,Dwarka,22.7,89.0,Zone 3,Zone 5
+2026-02-14 23:05:21,Gujarat,Dwarka,Dwarka,22.7,89.0,Zone 3,Zone 5
+2026-02-14 23:24:46,Gujarat,Dwarka,Dwarka,22.7,89.0,Zone 3,Zone 5
+2026-02-15 00:00:07,Gujarat,Dwarka,Dwarka,22.3,88.0,Zone 3,Zone 5
+2026-02-15 00:20:29,Gujarat,Dwarka,Dwarka,22.3,88.0,Zone 3,Zone 5
+2026-02-15 01:52:09,Gujarat,Dwarka,Dwarka,21.3,88.0,Zone 3,Zone 4
+2026-02-15 02:08:03,Gujarat,Dwarka,Dwarka,21.3,88.0,Zone 3,Zone 4
+2026-02-15 04:50:58,Gujarat,Dwarka,Dwarka,20.3,,,
+2026-02-15 05:04:43,Gujarat,Dwarka,Dwarka,20.3,,,
+2026-02-15 07:26:59,Gujarat,Dwarka,Dwarka,19.2,95.0,Zone 3,Zone 4
+2026-02-15 09:53:09,Gujarat,Dwarka,Dwarka,24.5,66.0,Zone 3,Zone 4
+2026-02-15 10:40:38,Gujarat,Dwarka,Dwarka,,66.0,,
+2026-02-15 12:17:18,Gujarat,Dwarka,Dwarka,23.0,91.0,Zone 3,Zone 5
+2026-02-15 12:54:20,Gujarat,Dwarka,Dwarka,23.0,,,
+2026-02-15 14:59:11,Gujarat,Dwarka,Dwarka,24.9,80.0,Zone 4,Zone 5
+2026-02-15 15:12:06,Gujarat,Dwarka,Dwarka,24.9,80.0,Zone 4,Zone 5
+2026-02-15 15:52:42,Gujarat,Dwarka,Dwarka,25.2,80.0,Zone 4,Zone 5
+2026-02-15 16:09:23,Gujarat,Dwarka,Dwarka,25.2,80.0,Zone 4,Zone 5
+2026-02-15 16:50:17,Gujarat,Dwarka,Dwarka,25.0,80.0,Zone 4,Zone 5
+2026-02-15 17:02:25,Gujarat,Dwarka,Dwarka,25.0,80.0,Zone 4,Zone 5
+2026-02-15 17:20:46,Gujarat,Dwarka,Dwarka,25.0,80.0,Zone 4,Zone 5
+2026-02-15 19:12:54,Gujarat,Dwarka,Dwarka,23.1,87.0,Zone 3,Zone 5
+2026-02-15 19:33:11,Gujarat,Dwarka,Dwarka,23.1,87.0,Zone 3,Zone 5
+2026-02-15 19:54:27,Gujarat,Dwarka,Dwarka,23.1,,,
+2026-02-15 21:05:29,Gujarat,Dwarka,Dwarka,22.1,92.0,Zone 3,Zone 5
+2026-02-15 21:24:35,Gujarat,Dwarka,Dwarka,22.1,92.0,Zone 3,Zone 5
+2026-02-15 21:55:51,Gujarat,Dwarka,Dwarka,22.1,,,
+2026-02-15 23:05:43,Gujarat,Dwarka,Dwarka,22.0,96.0,Zone 3,Zone 5
+2026-02-15 23:26:21,Gujarat,Dwarka,Dwarka,22.0,96.0,Zone 3,Zone 5
+2026-02-16 00:01:24,Gujarat,Dwarka,Dwarka,22.0,,,
+2026-02-16 01:22:18,Gujarat,Dwarka,Dwarka,21.8,97.0,Zone 3,Zone 5
+2026-02-16 01:52:27,Gujarat,Dwarka,Dwarka,21.8,,,
+2026-02-16 02:09:06,Gujarat,Dwarka,Dwarka,21.8,,,
+2026-02-16 03:24:20,Gujarat,Dwarka,Dwarka,20.7,96.0,Zone 3,Zone 5
+2026-02-16 03:50:44,Gujarat,Dwarka,Dwarka,20.7,,,
+2026-02-16 04:06:53,Gujarat,Dwarka,Dwarka,20.7,,,
+2026-02-16 08:26:33,Gujarat,Dwarka,Dwarka,18.9,100.0,Zone 3,Zone 4
+2026-02-16 11:34:39,Gujarat,Dwarka,Dwarka,24.4,80.0,Zone 4,Zone 5
+2026-02-16 13:22:10,Gujarat,Dwarka,Dwarka,24.5,74.0,Zone 4,Zone 5
+2026-02-16 13:29:31,Gujarat,Dwarka,Dwarka,24.5,74.0,Zone 4,Zone 5
+2026-02-16 14:13:04,Gujarat,Dwarka,Dwarka,24.5,,,
+2026-02-16 16:15:36,Gujarat,Dwarka,Dwarka,25.2,64.0,Zone 4,Zone 4
+2026-02-16 16:34:30,Gujarat,Dwarka,Dwarka,25.2,64.0,Zone 4,Zone 4
+2026-02-16 18:54:27,Gujarat,Dwarka,Dwarka,23.5,72.0,Zone 3,Zone 4
+2026-02-16 19:35:04,Gujarat,Dwarka,Dwarka,,72.0,,
+2026-02-16 21:08:17,Gujarat,Dwarka,Dwarka,22.1,85.0,Zone 3,Zone 5
+2026-02-16 21:39:29,Gujarat,Dwarka,Dwarka,22.1,85.0,Zone 3,Zone 5
+2026-02-16 23:06:05,Gujarat,Dwarka,Dwarka,22.9,68.0,Zone 3,Zone 4
+2026-02-16 23:35:30,Gujarat,Dwarka,Dwarka,22.9,68.0,Zone 3,Zone 4
+2026-02-17 00:08:36,Gujarat,Dwarka,Dwarka,22.7,66.0,Zone 3,Zone 4
+2026-02-17 00:31:22,Gujarat,Dwarka,Dwarka,22.7,66.0,Zone 3,Zone 4
+2026-02-17 01:01:02,Gujarat,Dwarka,Dwarka,22.7,,,
+2026-02-17 02:12:27,Gujarat,Dwarka,Dwarka,22.3,69.0,Zone 3,Zone 4
+2026-02-17 02:56:19,Gujarat,Dwarka,Dwarka,22.3,,,
+2026-02-17 04:10:59,Gujarat,Dwarka,Dwarka,21.8,72.0,Zone 3,Zone 4
+2026-02-17 04:56:30,Gujarat,Dwarka,Dwarka,21.8,,,
+2026-02-17 10:31:34,Gujarat,Dwarka,Dwarka,23.7,59.0,Zone 3,Zone 4
+2026-02-17 11:26:17,Gujarat,Dwarka,Dwarka,24.7,54.0,Zone 3,Zone 4
+2026-02-17 11:34:32,Gujarat,Dwarka,Dwarka,24.7,54.0,Zone 3,Zone 4
+2026-02-17 14:11:01,Gujarat,Dwarka,Dwarka,24.4,58.0,Zone 3,Zone 4
+2026-02-17 16:56:17,Gujarat,Dwarka,Dwarka,25.1,57.0,Zone 4,Zone 4
+2026-02-17 17:07:46,Gujarat,Dwarka,Dwarka,25.1,57.0,Zone 4,Zone 4
+2026-02-17 17:33:20,Gujarat,Dwarka,Dwarka,25.1,57.0,Zone 4,Zone 4
+2026-02-17 19:07:03,Gujarat,Dwarka,Dwarka,23.3,70.0,Zone 3,Zone 4
+2026-02-17 19:36:45,Gujarat,Dwarka,Dwarka,23.3,70.0,Zone 3,Zone 4
+2026-02-17 22:25:07,Gujarat,Dwarka,Dwarka,22.7,81.0,Zone 3,Zone 4
+2026-02-18 00:01:38,Gujarat,Dwarka,Dwarka,22.3,81.0,Zone 3,Zone 4
+2026-02-18 00:23:47,Gujarat,Dwarka,Dwarka,22.3,81.0,Zone 3,Zone 4
+2026-02-18 02:03:34,Gujarat,Dwarka,Dwarka,21.8,91.0,Zone 3,Zone 5
+2026-02-18 02:22:39,Gujarat,Dwarka,Dwarka,21.2,93.0,Zone 3,Zone 5
+2026-02-18 03:02:40,Gujarat,Dwarka,Dwarka,21.2,,,
+2026-02-18 03:15:08,Gujarat,Dwarka,Dwarka,21.2,,,
+2026-02-18 04:56:05,Gujarat,Dwarka,Dwarka,20.3,,,
+2026-02-18 05:09:44,Gujarat,Dwarka,Dwarka,20.3,,,
+2026-02-18 08:25:53,Gujarat,Dwarka,Dwarka,20.2,85.0,Zone 3,Zone 4
+2026-02-18 11:28:47,Gujarat,Dwarka,Dwarka,25.7,62.0,Zone 4,Zone 4
+2026-02-18 11:40:47,Gujarat,Dwarka,Dwarka,25.7,62.0,Zone 4,Zone 4
+2026-02-18 14:57:55,Gujarat,Dwarka,Dwarka,25.2,,,
+2026-02-18 15:13:37,Gujarat,Dwarka,Dwarka,25.2,,,
+2026-02-18 17:33:28,Gujarat,Dwarka,Dwarka,25.1,73.0,Zone 4,Zone 5
+2026-02-18 19:37:52,Gujarat,Dwarka,Dwarka,23.4,75.0,Zone 3,Zone 5
+2026-02-18 20:27:20,Gujarat,Dwarka,Dwarka,23.4,75.0,Zone 3,Zone 5
+2026-02-18 22:29:58,Gujarat,Dwarka,Dwarka,23.5,75.0,Zone 3,Zone 5
+2026-02-18 22:45:58,Gujarat,Dwarka,Dwarka,23.5,,,
+2026-02-18 23:25:29,Gujarat,Dwarka,Dwarka,23.4,77.0,Zone 3,Zone 5
+2026-02-18 23:39:38,Gujarat,Dwarka,Dwarka,23.4,77.0,Zone 3,Zone 5
+2026-02-19 01:02:01,Gujarat,Dwarka,Dwarka,22.5,88.0,Zone 3,Zone 5
+2026-02-19 01:15:21,Gujarat,Dwarka,Dwarka,22.5,88.0,Zone 3,Zone 5
+2026-02-19 01:36:35,Gujarat,Dwarka,Dwarka,22.5,88.0,Zone 3,Zone 5
+2026-02-19 03:30:59,Gujarat,Dwarka,Dwarka,21.5,90.0,Zone 3,Zone 5
+2026-02-19 03:59:39,Gujarat,Dwarka,Dwarka,21.5,,,
+2026-02-19 04:15:33,Gujarat,Dwarka,Dwarka,21.5,,,
+2026-02-19 08:24:58,Gujarat,Dwarka,Dwarka,19.3,91.0,Zone 3,Zone 4
+2026-02-19 10:32:17,Gujarat,Dwarka,Dwarka,25.8,56.0,Zone 4,Zone 4
+2026-02-19 13:04:44,Gujarat,Dwarka,Dwarka,,25.0,,
+2026-02-19 13:25:12,Gujarat,Dwarka,Dwarka,31.4,25.0,Zone 4,Zone 4
+2026-02-19 13:37:30,Gujarat,Dwarka,Dwarka,31.4,25.0,Zone 4,Zone 4
+2026-02-19 16:09:53,Gujarat,Dwarka,Dwarka,26.9,62.0,Zone 4,Zone 5
+2026-02-19 16:54:52,Gujarat,Dwarka,Dwarka,26.9,,,
+2026-02-19 19:10:35,Gujarat,Dwarka,Dwarka,24.7,78.0,Zone 4,Zone 5
+2026-02-19 19:40:28,Gujarat,Dwarka,Dwarka,24.7,78.0,Zone 4,Zone 5
+2026-02-19 21:14:46,Gujarat,Dwarka,Dwarka,23.3,77.0,Zone 3,Zone 5
+2026-02-19 21:29:30,Gujarat,Dwarka,Dwarka,23.3,77.0,Zone 3,Zone 5
+2026-02-19 23:18:11,Gujarat,Dwarka,Dwarka,22.3,75.0,Zone 3,Zone 4
+2026-02-20 00:00:38,Gujarat,Dwarka,Dwarka,22.3,,,
+2026-02-20 01:31:40,Gujarat,Dwarka,Dwarka,22.1,70.0,Zone 3,Zone 4
+2026-02-20 01:59:11,Gujarat,Dwarka,Dwarka,22.1,,,
+2026-02-20 02:15:35,Gujarat,Dwarka,Dwarka,22.1,,,
+2026-02-20 03:58:37,Gujarat,Dwarka,Dwarka,21.8,68.0,Zone 3,Zone 4
+2026-02-20 04:13:54,Gujarat,Dwarka,Dwarka,21.8,68.0,Zone 3,Zone 4
+2026-02-20 08:20:03,Gujarat,Dwarka,Dwarka,20.3,82.0,Zone 3,Zone 4
+2026-02-20 10:25:36,Gujarat,Dwarka,Dwarka,26.7,47.0,Zone 4,Zone 4
+2026-02-20 13:35:41,Gujarat,Dwarka,Dwarka,31.2,28.0,Zone 4,Zone 4
+2026-02-20 14:07:20,Gujarat,Dwarka,Dwarka,31.2,,,
+2026-02-20 16:22:02,Gujarat,Dwarka,Dwarka,31.8,21.0,Zone 4,Zone 4
+2026-02-20 17:00:05,Gujarat,Dwarka,Dwarka,31.8,,,
+2026-02-20 17:10:45,Gujarat,Dwarka,Dwarka,31.8,,,
+2026-02-20 18:50:20,Gujarat,Dwarka,Dwarka,28.5,28.0,Zone 4,Zone 4
+2026-02-20 19:29:25,Gujarat,Dwarka,Dwarka,28.5,28.0,Zone 4,Zone 4
+2026-02-20 21:05:30,Gujarat,Dwarka,Dwarka,24.1,66.0,Zone 3,Zone 4
+2026-02-20 21:36:06,Gujarat,Dwarka,Dwarka,24.1,66.0,Zone 3,Zone 4
+2026-02-20 23:05:19,Gujarat,Dwarka,Dwarka,23.2,61.0,Zone 3,Zone 4
+2026-02-20 23:19:34,Gujarat,Dwarka,Dwarka,23.2,61.0,Zone 3,Zone 4
+2026-02-21 01:05:31,Gujarat,Dwarka,Dwarka,22.7,61.0,Zone 3,Zone 4
+2026-02-21 01:11:48,Gujarat,Dwarka,Dwarka,22.7,61.0,Zone 3,Zone 4
+2026-02-21 01:57:58,Gujarat,Dwarka,Dwarka,22.7,,,
+2026-02-21 03:05:44,Gujarat,Dwarka,Dwarka,22.3,59.0,Zone 3,Zone 4
+2026-02-21 03:25:17,Gujarat,Dwarka,Dwarka,22.3,59.0,Zone 3,Zone 4
+2026-02-21 03:52:23,Gujarat,Dwarka,Dwarka,22.3,,,
+2026-02-21 05:08:12,Gujarat,Dwarka,Dwarka,14.3,64.0,Zone 2,Zone 4
+2026-02-21 08:14:09,Gujarat,Dwarka,Dwarka,20.8,,,
+2026-02-21 10:14:46,Gujarat,Dwarka,Dwarka,26.6,52.0,Zone 4,Zone 4
+2026-02-21 12:27:08,Gujarat,Dwarka,Dwarka,31.8,30.0,Zone 4,Zone 4
+2026-02-21 13:00:39,Gujarat,Dwarka,Dwarka,31.8,,,
+2026-02-21 13:10:21,Gujarat,Dwarka,Dwarka,31.8,,,
+2026-02-21 15:52:31,Gujarat,Dwarka,Dwarka,28.1,,,
+2026-02-21 16:07:50,Gujarat,Dwarka,Dwarka,28.1,,,
+2026-02-21 18:38:32,Gujarat,Dwarka,Dwarka,26.3,74.0,Zone 4,Zone 5
+2026-02-21 19:10:29,Gujarat,Dwarka,Dwarka,26.3,,,
+2026-02-21 20:51:54,Gujarat,Dwarka,Dwarka,24.0,76.0,Zone 3,Zone 5
+2026-02-21 21:06:02,Gujarat,Dwarka,Dwarka,24.0,76.0,Zone 3,Zone 5
+2026-02-21 23:05:50,Gujarat,Dwarka,Dwarka,21.9,79.0,Zone 3,Zone 4
+2026-02-21 23:25:30,Gujarat,Dwarka,Dwarka,21.9,79.0,Zone 3,Zone 4
+2026-02-22 00:00:11,Gujarat,Dwarka,Dwarka,21.9,,,
+2026-02-22 01:22:00,Gujarat,Dwarka,Dwarka,21.6,74.0,Zone 3,Zone 4
+2026-02-22 01:51:05,Gujarat,Dwarka,Dwarka,21.6,,,
+2026-02-22 02:06:46,Gujarat,Dwarka,Dwarka,21.6,,,
+2026-02-22 03:50:09,Gujarat,Dwarka,Dwarka,21.4,77.0,Zone 3,Zone 4
+2026-02-22 04:05:40,Gujarat,Dwarka,Dwarka,21.4,77.0,Zone 3,Zone 4
+2026-02-22 04:26:40,Gujarat,Dwarka,Dwarka,21.4,77.0,Zone 3,Zone 4
+2026-02-22 08:26:48,Gujarat,Dwarka,Dwarka,19.6,96.0,Zone 3,Zone 4
+2026-02-22 11:19:06,Gujarat,Dwarka,Dwarka,25.7,62.0,Zone 4,Zone 4
+2026-02-22 11:30:25,Gujarat,Dwarka,Dwarka,25.7,62.0,Zone 4,Zone 4
+2026-02-22 13:58:35,Gujarat,Dwarka,Dwarka,27.8,50.0,Zone 4,Zone 4
+2026-02-22 14:15:53,Gujarat,Dwarka,Dwarka,27.8,50.0,Zone 4,Zone 4
+2026-02-22 16:49:15,Gujarat,Dwarka,Dwarka,27.5,51.0,Zone 4,Zone 4
+2026-02-22 17:01:38,Gujarat,Dwarka,Dwarka,27.5,51.0,Zone 4,Zone 4
+2026-02-22 17:18:56,Gujarat,Dwarka,Dwarka,27.5,51.0,Zone 4,Zone 4
+2026-02-22 19:11:45,Gujarat,Dwarka,Dwarka,25.2,60.0,Zone 4,Zone 4
+2026-02-22 19:31:44,Gujarat,Dwarka,Dwarka,25.2,60.0,Zone 4,Zone 4
+2026-02-22 19:53:18,Gujarat,Dwarka,Dwarka,25.2,,,
+2026-02-22 21:06:19,Gujarat,Dwarka,Dwarka,24.3,66.0,Zone 3,Zone 4
+2026-02-22 21:56:09,Gujarat,Dwarka,Dwarka,24.3,,,
+2026-02-22 23:25:52,Gujarat,Dwarka,Dwarka,24.1,71.0,Zone 3,Zone 4
+2026-02-23 00:00:52,Gujarat,Dwarka,Dwarka,24.1,,,
+2026-02-23 01:52:55,Gujarat,Dwarka,Dwarka,22.3,74.0,Zone 3,Zone 4
+2026-02-23 02:08:48,Gujarat,Dwarka,Dwarka,22.3,74.0,Zone 3,Zone 4
+2026-02-23 03:50:31,Gujarat,Dwarka,Dwarka,22.0,72.0,Zone 3,Zone 4
+2026-02-23 04:07:26,Gujarat,Dwarka,Dwarka,22.0,72.0,Zone 3,Zone 4
+2026-02-23 07:23:31,Gujarat,Dwarka,Dwarka,20.5,87.0,Zone 3,Zone 4
+2026-02-23 09:52:46,Gujarat,Dwarka,Dwarka,26.4,41.0,Zone 4,Zone 4
+2026-02-23 10:38:10,Gujarat,Dwarka,Dwarka,26.4,41.0,Zone 4,Zone 4
+2026-02-23 15:22:33,Gujarat,Dwarka,Dwarka,27.2,53.0,Zone 4,Zone 4
+2026-02-23 15:37:21,Gujarat,Dwarka,Dwarka,27.2,53.0,Zone 4,Zone 4
+2026-02-23 18:27:31,Gujarat,Dwarka,Dwarka,26.4,60.0,Zone 4,Zone 5
+2026-02-23 20:29:51,Gujarat,Dwarka,Dwarka,24.7,73.0,Zone 4,Zone 5
+2026-02-23 22:23:51,Gujarat,Dwarka,Dwarka,24.1,73.0,Zone 3,Zone 5
+2026-02-23 22:42:18,Gujarat,Dwarka,Dwarka,24.1,,,
+2026-02-24 00:07:56,Gujarat,Dwarka,Dwarka,23.4,82.0,Zone 3,Zone 5
+2026-02-24 00:42:35,Gujarat,Dwarka,Dwarka,23.4,,,
+2026-02-24 02:11:48,Gujarat,Dwarka,Dwarka,23.1,85.0,Zone 3,Zone 5
+2026-02-24 02:28:13,Gujarat,Dwarka,Dwarka,23.1,85.0,Zone 3,Zone 5
+2026-02-24 04:08:13,Gujarat,Dwarka,Dwarka,22.9,86.0,Zone 3,Zone 5
+2026-02-24 04:25:00,Gujarat,Dwarka,Dwarka,22.9,86.0,Zone 3,Zone 5
+2026-02-24 08:23:55,Gujarat,Dwarka,Dwarka,22.9,96.0,Zone 3,Zone 5
+2026-02-24 09:46:33,Gujarat,Dwarka,Dwarka,25.2,82.0,Zone 4,Zone 5
+2026-02-24 10:31:02,Gujarat,Dwarka,Dwarka,25.2,82.0,Zone 4,Zone 5
+2026-02-24 12:29:57,Gujarat,Dwarka,Dwarka,25.4,82.0,Zone 4,Zone 5
+2026-02-24 13:05:01,Gujarat,Dwarka,Dwarka,25.4,,,
+2026-02-24 15:19:18,Gujarat,Dwarka,Dwarka,26.1,80.0,Zone 4,Zone 5
+2026-02-24 15:59:43,Gujarat,Dwarka,Dwarka,26.1,,,
+2026-02-24 16:14:55,Gujarat,Dwarka,Dwarka,26.1,,,
+2026-02-24 18:28:38,Gujarat,Dwarka,Dwarka,25.5,82.0,Zone 4,Zone 5
+2026-02-24 22:32:56,Gujarat,Dwarka,Dwarka,24.1,91.0,Zone 4,Zone 5
+2026-02-25 00:27:36,Gujarat,Dwarka,Dwarka,23.4,94.0,Zone 3,Zone 5
+2026-02-25 00:45:23,Gujarat,Dwarka,Dwarka,23.4,,,
+2026-02-25 02:01:38,Gujarat,Dwarka,Dwarka,22.3,100.0,Zone 3,Zone 5
+2026-02-25 02:20:00,Gujarat,Dwarka,Dwarka,22.3,100.0,Zone 3,Zone 5
+2026-02-25 04:00:07,Gujarat,Dwarka,Dwarka,22.7,100.0,Zone 3,Zone 5
+2026-02-25 04:15:46,Gujarat,Dwarka,Dwarka,22.7,100.0,Zone 3,Zone 5
+2026-02-25 04:58:57,Gujarat,Dwarka,Dwarka,22.7,,,
+2026-02-25 05:11:56,Gujarat,Dwarka,Dwarka,22.7,,,
+2026-02-25 07:23:44,Gujarat,Dwarka,Dwarka,22.5,100.0,Zone 3,Zone 5
+2026-02-25 09:49:03,Gujarat,Dwarka,Dwarka,24.3,,,
+2026-02-25 12:38:57,Gujarat,Dwarka,Dwarka,25.6,85.0,Zone 4,Zone 5
+2026-02-25 15:22:06,Gujarat,Dwarka,Dwarka,25.7,85.0,Zone 4,Zone 5
+2026-02-25 15:35:32,Gujarat,Dwarka,Dwarka,,85.0,,
+2026-02-25 17:08:55,Gujarat,Dwarka,Dwarka,25.9,79.0,Zone 4,Zone 5
+2026-02-25 17:21:33,Gujarat,Dwarka,Dwarka,25.9,79.0,Zone 4,Zone 5
+2026-02-25 19:41:01,Gujarat,Dwarka,Dwarka,25.2,74.0,Zone 4,Zone 5
+2026-02-25 20:32:44,Gujarat,Dwarka,Dwarka,,74.0,,
+2026-02-25 21:29:44,Gujarat,Dwarka,Dwarka,25.1,74.0,Zone 4,Zone 5
+2026-02-25 21:46:07,Gujarat,Dwarka,Dwarka,25.1,,,
+2026-02-25 23:09:36,Gujarat,Dwarka,Dwarka,24.6,80.0,Zone 4,Zone 5
+2026-02-26 01:32:06,Gujarat,Dwarka,Dwarka,24.3,78.0,Zone 4,Zone 5
+2026-02-26 02:02:23,Gujarat,Dwarka,Dwarka,24.3,,,
+2026-02-26 04:00:06,Gujarat,Dwarka,Dwarka,23.7,81.0,Zone 3,Zone 5
+2026-02-26 04:16:24,Gujarat,Dwarka,Dwarka,23.7,81.0,Zone 3,Zone 5
+2026-02-26 07:19:19,Gujarat,Dwarka,Dwarka,23.1,84.0,Zone 3,Zone 5
+2026-02-26 10:29:38,Gujarat,Dwarka,Dwarka,25.2,75.0,Zone 4,Zone 5
+2026-02-26 13:05:07,Gujarat,Dwarka,Dwarka,26.6,63.0,Zone 4,Zone 5
+2026-02-26 13:21:50,Gujarat,Dwarka,Dwarka,26.6,63.0,Zone 4,Zone 5
+2026-02-26 13:39:02,Gujarat,Dwarka,Dwarka,26.6,63.0,Zone 4,Zone 5
+2026-02-26 15:57:39,Gujarat,Dwarka,Dwarka,26.6,60.0,Zone 4,Zone 5
+2026-02-26 16:12:19,Gujarat,Dwarka,Dwarka,26.6,60.0,Zone 4,Zone 5
+2026-02-26 19:11:58,Gujarat,Dwarka,Dwarka,25.0,69.0,Zone 4,Zone 5
+2026-02-26 21:21:47,Gujarat,Dwarka,Dwarka,24.8,73.0,Zone 4,Zone 5
+2026-02-26 21:32:35,Gujarat,Dwarka,Dwarka,24.8,73.0,Zone 4,Zone 5
+2026-02-26 23:25:50,Gujarat,Dwarka,Dwarka,24.5,78.0,Zone 4,Zone 5
+2026-02-26 23:41:27,Gujarat,Dwarka,Dwarka,24.5,,,
+2026-02-27 00:18:50,Gujarat,Dwarka,Dwarka,24.5,79.0,Zone 4,Zone 5
+2026-02-27 02:23:38,Gujarat,Dwarka,Dwarka,24.2,81.0,Zone 4,Zone 5
+2026-02-27 03:00:04,Gujarat,Dwarka,Dwarka,24.2,,,
+2026-02-27 03:11:43,Gujarat,Dwarka,Dwarka,24.2,,,
+2026-02-27 04:56:41,Gujarat,Dwarka,Dwarka,23.8,86.0,Zone 3,Zone 5
+2026-02-27 05:10:32,Gujarat,Dwarka,Dwarka,23.8,86.0,Zone 3,Zone 5
+2026-02-27 07:18:05,Gujarat,Dwarka,Dwarka,23.8,88.0,Zone 3,Zone 5
+2026-02-27 09:41:06,Gujarat,Dwarka,Dwarka,25.4,82.0,Zone 4,Zone 5
+2026-02-27 10:23:47,Gujarat,Dwarka,Dwarka,25.4,82.0,Zone 4,Zone 5
+2026-02-27 11:20:01,Gujarat,Dwarka,Dwarka,26.4,77.0,Zone 4,Zone 5
+2026-02-27 11:31:20,Gujarat,Dwarka,Dwarka,26.4,77.0,Zone 4,Zone 5
+2026-02-27 13:13:43,Gujarat,Dwarka,Dwarka,26.9,72.0,Zone 4,Zone 5
+2026-02-27 13:34:59,Gujarat,Dwarka,Dwarka,26.9,72.0,Zone 4,Zone 5
+2026-02-27 16:23:37,Gujarat,Dwarka,Dwarka,26.9,69.0,Zone 4,Zone 5
+2026-02-27 17:00:21,Gujarat,Dwarka,Dwarka,26.9,,,
+2026-02-27 18:49:55,Gujarat,Dwarka,Dwarka,25.5,74.0,Zone 4,Zone 5
+2026-02-27 19:29:00,Gujarat,Dwarka,Dwarka,25.5,74.0,Zone 4,Zone 5
+2026-02-27 21:05:35,Gujarat,Dwarka,Dwarka,25.2,74.0,Zone 4,Zone 5
+2026-02-27 21:34:42,Gujarat,Dwarka,Dwarka,25.2,74.0,Zone 4,Zone 5
+2026-02-28 00:07:31,Gujarat,Dwarka,Dwarka,24.8,76.0,Zone 4,Zone 5
+2026-02-28 00:29:24,Gujarat,Dwarka,Dwarka,24.8,76.0,Zone 4,Zone 5
+2026-02-28 01:54:56,Gujarat,Dwarka,Dwarka,24.4,75.0,Zone 4,Zone 5
+2026-02-28 02:09:38,Gujarat,Dwarka,Dwarka,24.4,75.0,Zone 4,Zone 5
+2026-02-28 03:50:17,Gujarat,Dwarka,Dwarka,23.8,83.0,Zone 3,Zone 5
+2026-02-28 04:05:44,Gujarat,Dwarka,Dwarka,23.8,83.0,Zone 3,Zone 5
+2026-02-28 04:26:30,Gujarat,Dwarka,Dwarka,23.8,83.0,Zone 3,Zone 5
+2026-02-28 05:05:12,Gujarat,Dwarka,Dwarka,23.5,86.0,Zone 3,Zone 5
+2026-02-28 05:24:23,Gujarat,Dwarka,Dwarka,23.5,86.0,Zone 3,Zone 5
+2026-02-28 09:52:08,Gujarat,Dwarka,Dwarka,24.7,81.0,Zone 4,Zone 5
+2026-02-28 10:23:29,Gujarat,Dwarka,Dwarka,24.7,81.0,Zone 4,Zone 5
+2026-02-28 10:40:22,Gujarat,Dwarka,Dwarka,,81.0,,
+2026-02-28 12:24:11,Gujarat,Dwarka,Dwarka,26.2,74.0,Zone 4,Zone 5
+2026-02-28 12:54:15,Gujarat,Dwarka,Dwarka,26.2,,,
+2026-02-28 13:05:58,Gujarat,Dwarka,Dwarka,26.2,,,
+2026-02-28 15:06:30,Gujarat,Dwarka,Dwarka,26.4,74.0,Zone 4,Zone 5
+2026-02-28 15:50:33,Gujarat,Dwarka,Dwarka,26.4,,,
+2026-02-28 18:08:34,Gujarat,Dwarka,Dwarka,25.8,76.0,Zone 4,Zone 5
+2026-02-28 18:34:40,Gujarat,Dwarka,Dwarka,25.7,78.0,Zone 4,Zone 5
+2026-02-28 19:04:58,Gujarat,Dwarka,Dwarka,25.7,,,
+2026-02-28 19:15:59,Gujarat,Dwarka,Dwarka,25.7,,,
+2026-02-28 20:49:27,Gujarat,Dwarka,Dwarka,24.4,86.0,Zone 4,Zone 5
+2026-02-28 21:03:16,Gujarat,Dwarka,Dwarka,24.4,86.0,Zone 4,Zone 5
+2026-02-28 21:20:36,Gujarat,Dwarka,Dwarka,24.4,86.0,Zone 4,Zone 5
+2026-02-28 22:48:28,Gujarat,Dwarka,Dwarka,24.4,86.0,Zone 4,Zone 5
+2026-02-28 23:01:04,Gujarat,Dwarka,Dwarka,24.4,86.0,Zone 4,Zone 5
+2026-02-28 23:18:48,Gujarat,Dwarka,Dwarka,24.4,86.0,Zone 4,Zone 5
+2026-03-01 00:49:17,Gujarat,Dwarka,Dwarka,24.1,86.0,Zone 4,Zone 5
+2026-03-01 00:59:39,Gujarat,Dwarka,Dwarka,24.1,86.0,Zone 4,Zone 5
+2026-03-01 01:16:07,Gujarat,Dwarka,Dwarka,24.1,86.0,Zone 4,Zone 5
+2026-03-01 03:18:19,Gujarat,Dwarka,Dwarka,23.9,84.0,Zone 3,Zone 5
+2026-03-01 03:49:47,Gujarat,Dwarka,Dwarka,23.9,,,
+2026-03-01 11:19:45,Gujarat,Dwarka,Dwarka,26.1,73.0,Zone 4,Zone 5
+2026-03-01 11:39:49,Gujarat,Dwarka,Dwarka,26.1,73.0,Zone 4,Zone 5
+2026-03-01 12:11:55,Gujarat,Dwarka,Dwarka,26.5,70.0,Zone 4,Zone 5
+2026-03-01 12:42:15,Gujarat,Dwarka,Dwarka,26.5,,,
+2026-03-01 14:57:15,Gujarat,Dwarka,Dwarka,26.3,73.0,Zone 4,Zone 5
+2026-03-01 15:10:01,Gujarat,Dwarka,Dwarka,26.3,73.0,Zone 4,Zone 5
+2026-03-01 18:11:07,Gujarat,Dwarka,Dwarka,25.8,77.0,Zone 4,Zone 5
+2026-03-01 18:38:13,Gujarat,Dwarka,Dwarka,,77.0,,
+2026-03-01 19:52:13,Gujarat,Dwarka,Dwarka,24.0,88.0,Zone 4,Zone 5
+2026-03-01 20:05:16,Gujarat,Dwarka,Dwarka,24.0,88.0,Zone 4,Zone 5
+2026-03-01 20:25:03,Gujarat,Dwarka,Dwarka,24.0,88.0,Zone 4,Zone 5
+2026-03-01 22:11:15,Gujarat,Dwarka,Dwarka,23.9,87.0,Zone 3,Zone 5
+2026-03-01 22:50:42,Gujarat,Dwarka,Dwarka,23.9,,,
+2026-03-02 00:19:30,Gujarat,Dwarka,Dwarka,23.6,89.0,Zone 3,Zone 5
+2026-03-02 00:51:12,Gujarat,Dwarka,Dwarka,23.4,89.0,Zone 3,Zone 5
+2026-03-02 01:01:33,Gujarat,Dwarka,Dwarka,23.4,89.0,Zone 3,Zone 5
+2026-03-02 01:18:18,Gujarat,Dwarka,Dwarka,23.4,89.0,Zone 3,Zone 5
+2026-03-02 03:20:28,Gujarat,Dwarka,Dwarka,23.0,93.0,Zone 3,Zone 5
+2026-03-02 03:51:25,Gujarat,Dwarka,Dwarka,23.0,,,
+2026-03-02 05:23:45,Gujarat,Dwarka,Dwarka,22.6,91.0,Zone 3,Zone 5
+2026-03-02 10:26:47,Gujarat,Dwarka,Dwarka,24.9,78.0,Zone 4,Zone 5
+2026-03-02 12:24:09,Gujarat,Dwarka,Dwarka,25.6,77.0,Zone 4,Zone 5
+2026-03-02 12:42:08,Gujarat,Dwarka,Dwarka,25.6,,,
+2026-03-02 14:11:10,Gujarat,Dwarka,Dwarka,26.1,76.0,Zone 4,Zone 5
+2026-03-02 14:30:37,Gujarat,Dwarka,Dwarka,26.1,76.0,Zone 4,Zone 5
+2026-03-02 15:14:45,Gujarat,Dwarka,Dwarka,26.0,77.0,Zone 4,Zone 5
+2026-03-02 15:33:02,Gujarat,Dwarka,Dwarka,26.0,77.0,Zone 4,Zone 5
+2026-03-02 16:11:16,Gujarat,Dwarka,Dwarka,26.2,78.0,Zone 4,Zone 5
+2026-03-02 16:27:49,Gujarat,Dwarka,Dwarka,26.2,78.0,Zone 4,Zone 5
+2026-03-02 18:22:49,Gujarat,Dwarka,Dwarka,25.4,82.0,Zone 4,Zone 5
+2026-03-02 19:56:58,Gujarat,Dwarka,Dwarka,23.9,91.0,Zone 4,Zone 5
+2026-03-02 20:19:23,Gujarat,Dwarka,Dwarka,23.9,91.0,Zone 4,Zone 5
+2026-03-02 20:41:03,Gujarat,Dwarka,Dwarka,23.9,91.0,Zone 4,Zone 5
+2026-03-02 22:11:39,Gujarat,Dwarka,Dwarka,22.8,96.0,Zone 3,Zone 5
+2026-03-02 22:56:51,Gujarat,Dwarka,Dwarka,22.8,,,
+2026-03-03 00:54:00,Gujarat,Dwarka,Dwarka,22.5,,,
+2026-03-03 01:07:45,Gujarat,Dwarka,Dwarka,22.5,,,
+2026-03-03 03:00:01,Gujarat,Dwarka,Dwarka,22.7,97.0,Zone 3,Zone 5
+2026-03-03 03:16:10,Gujarat,Dwarka,Dwarka,22.7,97.0,Zone 3,Zone 5
+2026-03-03 04:52:57,Gujarat,Dwarka,Dwarka,22.6,95.0,Zone 3,Zone 5
+2026-03-03 05:07:51,Gujarat,Dwarka,Dwarka,22.6,95.0,Zone 3,Zone 5
+2026-03-03 07:23:29,Gujarat,Dwarka,Dwarka,22.3,95.0,Zone 3,Zone 5
+2026-03-03 09:43:01,Gujarat,Dwarka,Dwarka,24.4,,,
+2026-03-03 12:16:04,Gujarat,Dwarka,Dwarka,25.8,76.0,Zone 4,Zone 5
+2026-03-03 12:36:25,Gujarat,Dwarka,Dwarka,25.8,76.0,Zone 4,Zone 5
+2026-03-03 15:08:39,Gujarat,Dwarka,Dwarka,26.5,78.0,Zone 4,Zone 5
+2026-03-03 15:27:18,Gujarat,Dwarka,Dwarka,26.5,78.0,Zone 4,Zone 5
+2026-03-03 19:55:47,Gujarat,Dwarka,Dwarka,24.5,92.0,Zone 4,Zone 5
+2026-03-03 20:16:29,Gujarat,Dwarka,Dwarka,24.5,92.0,Zone 4,Zone 5
+2026-03-03 21:41:13,Gujarat,Dwarka,Dwarka,24.5,85.0,Zone 4,Zone 5
+2026-03-03 22:15:29,Gujarat,Dwarka,Dwarka,24.5,85.0,Zone 4,Zone 5
+2026-03-03 22:56:19,Gujarat,Dwarka,Dwarka,24.4,,,
+2026-03-03 23:11:56,Gujarat,Dwarka,Dwarka,24.4,,,
+2026-03-04 00:56:58,Gujarat,Dwarka,Dwarka,23.9,,,
+2026-03-04 03:01:28,Gujarat,Dwarka,Dwarka,23.8,86.0,Zone 3,Zone 5
+2026-03-04 03:14:14,Gujarat,Dwarka,Dwarka,23.8,86.0,Zone 3,Zone 5
+2026-03-04 05:07:52,Gujarat,Dwarka,Dwarka,23.4,86.0,Zone 3,Zone 5
+2026-03-04 07:17:46,Gujarat,Dwarka,Dwarka,23.0,90.0,Zone 3,Zone 5
+2026-03-04 10:19:23,Gujarat,Dwarka,Dwarka,26.1,81.0,Zone 4,Zone 5
+2026-03-04 13:06:42,Gujarat,Dwarka,Dwarka,25.8,85.0,Zone 4,Zone 5
+2026-03-04 13:18:27,Gujarat,Dwarka,Dwarka,25.8,85.0,Zone 4,Zone 5
+2026-03-04 16:21:39,Gujarat,Dwarka,Dwarka,27.2,71.0,Zone 4,Zone 5
+2026-03-04 16:58:45,Gujarat,Dwarka,Dwarka,27.2,,,
+2026-03-04 18:19:36,Gujarat,Dwarka,Dwarka,25.2,83.0,Zone 4,Zone 5
+2026-03-04 18:48:47,Gujarat,Dwarka,Dwarka,25.2,,,
+2026-03-04 19:26:27,Gujarat,Dwarka,Dwarka,24.3,88.0,Zone 4,Zone 5
+2026-03-04 19:42:05,Gujarat,Dwarka,Dwarka,24.3,,,
+2026-03-04 20:07:27,Gujarat,Dwarka,Dwarka,24.3,,,
+2026-03-04 21:37:53,Gujarat,Dwarka,Dwarka,24.0,78.0,Zone 3,Zone 5
+2026-03-04 22:10:19,Gujarat,Dwarka,Dwarka,24.0,,,
+2026-03-04 23:37:04,Gujarat,Dwarka,Dwarka,24.3,79.0,Zone 4,Zone 5
+2026-03-05 00:13:56,Gujarat,Dwarka,Dwarka,24.3,79.0,Zone 4,Zone 5
+2026-03-05 02:13:58,Gujarat,Dwarka,Dwarka,23.5,91.0,Zone 3,Zone 5
+2026-03-05 03:15:50,Gujarat,Dwarka,Dwarka,23.3,95.0,Zone 3,Zone 5
+2026-03-05 03:58:30,Gujarat,Dwarka,Dwarka,23.3,,,
+2026-03-05 04:13:45,Gujarat,Dwarka,Dwarka,23.3,,,
+2026-03-05 07:20:27,Gujarat,Dwarka,Dwarka,22.5,99.0,Zone 3,Zone 5
+2026-03-05 09:40:27,Gujarat,Dwarka,Dwarka,25.1,89.0,Zone 4,Zone 5
+2026-03-05 10:23:50,Gujarat,Dwarka,Dwarka,25.1,89.0,Zone 4,Zone 5
+2026-03-05 12:17:08,Gujarat,Dwarka,Dwarka,26.0,85.0,Zone 4,Zone 5
+2026-03-05 12:36:20,Gujarat,Dwarka,Dwarka,,85.0,,
+2026-03-05 15:09:52,Gujarat,Dwarka,Dwarka,26.9,83.0,Zone 4,Zone 5
+2026-03-05 15:28:32,Gujarat,Dwarka,Dwarka,26.9,83.0,Zone 4,Zone 5
+2026-03-05 18:24:03,Gujarat,Dwarka,Dwarka,26.0,87.0,Zone 4,Zone 5
+2026-03-05 19:57:26,Gujarat,Dwarka,Dwarka,24.3,94.0,Zone 4,Zone 5
+2026-03-05 20:25:49,Gujarat,Dwarka,Dwarka,24.3,94.0,Zone 4,Zone 5
+2026-03-06 00:59:40,Gujarat,Dwarka,Dwarka,23.8,,,
+2026-03-06 01:37:04,Gujarat,Dwarka,Dwarka,23.5,96.0,Zone 3,Zone 5
+2026-03-06 02:04:52,Gujarat,Dwarka,Dwarka,23.5,,,
+2026-03-06 03:20:31,Gujarat,Dwarka,Dwarka,23.3,97.0,Zone 3,Zone 5
+2026-03-06 03:58:41,Gujarat,Dwarka,Dwarka,23.3,,,
+2026-03-06 04:43:14,Gujarat,Dwarka,Dwarka,23.2,,,
+2026-03-06 07:21:27,Gujarat,Dwarka,Dwarka,23.5,90.0,Zone 3,Zone 5
+2026-03-06 09:38:15,Gujarat,Dwarka,Dwarka,24.6,85.0,Zone 4,Zone 5
+2026-03-06 12:13:05,Gujarat,Dwarka,Dwarka,26.2,80.0,Zone 4,Zone 5
+2026-03-06 12:34:29,Gujarat,Dwarka,Dwarka,26.2,80.0,Zone 4,Zone 5
+2026-03-06 15:05:43,Gujarat,Dwarka,Dwarka,26.9,80.0,Zone 4,Zone 5
+2026-03-06 15:23:50,Gujarat,Dwarka,Dwarka,26.9,80.0,Zone 4,Zone 5
+2026-03-06 18:18:13,Gujarat,Dwarka,Dwarka,26.1,86.0,Zone 4,Zone 5
+2026-03-06 20:38:12,Gujarat,Dwarka,Dwarka,25.0,93.0,Zone 4,Zone 5
+2026-03-06 21:05:20,Gujarat,Dwarka,Dwarka,25.0,,,
+2026-03-06 22:07:12,Gujarat,Dwarka,Dwarka,24.4,93.0,Zone 4,Zone 5
+2026-03-06 22:28:17,Gujarat,Dwarka,Dwarka,24.4,93.0,Zone 4,Zone 5
+2026-03-07 01:02:35,Gujarat,Dwarka,Dwarka,24.4,93.0,Zone 4,Zone 5
+2026-03-07 01:11:15,Gujarat,Dwarka,Dwarka,24.4,93.0,Zone 4,Zone 5
+2026-03-07 02:57:08,Gujarat,Dwarka,Dwarka,24.0,92.0,Zone 4,Zone 5
+2026-03-07 03:09:19,Gujarat,Dwarka,Dwarka,24.0,92.0,Zone 4,Zone 5
+2026-03-07 08:11:05,Gujarat,Dwarka,Dwarka,23.8,89.0,Zone 3,Zone 5
+2026-03-07 10:32:02,Gujarat,Dwarka,Dwarka,25.8,82.0,Zone 4,Zone 5
+2026-03-07 13:08:10,Gujarat,Dwarka,Dwarka,26.4,80.0,Zone 4,Zone 5
+2026-03-07 13:57:44,Gujarat,Dwarka,Dwarka,26.4,,,
+2026-03-07 16:06:26,Gujarat,Dwarka,Dwarka,27.2,79.0,Zone 4,Zone 5
+2026-03-07 16:24:42,Gujarat,Dwarka,Dwarka,27.3,78.0,Zone 4,Zone 5
+2026-03-07 16:47:59,Gujarat,Dwarka,Dwarka,27.3,,,
+2026-03-07 17:00:55,Gujarat,Dwarka,Dwarka,27.3,,,
+2026-03-07 17:18:04,Gujarat,Dwarka,Dwarka,27.3,79.0,Zone 4,Zone 5
+2026-03-07 19:51:51,Gujarat,Dwarka,Dwarka,25.3,90.0,Zone 4,Zone 5
+2026-03-07 20:05:28,Gujarat,Dwarka,Dwarka,25.3,90.0,Zone 4,Zone 5
+2026-03-07 20:25:34,Gujarat,Dwarka,Dwarka,25.3,90.0,Zone 4,Zone 5
+2026-03-07 22:10:16,Gujarat,Dwarka,Dwarka,24.7,95.0,Zone 4,Zone 5
+2026-03-07 22:49:14,Gujarat,Dwarka,Dwarka,24.7,,,
+2026-03-08 00:50:05,Gujarat,Dwarka,Dwarka,23.9,98.0,Zone 4,Zone 5
+2026-03-08 01:00:53,Gujarat,Dwarka,Dwarka,23.9,98.0,Zone 4,Zone 5
+2026-03-08 01:17:53,Gujarat,Dwarka,Dwarka,23.9,98.0,Zone 4,Zone 5
+2026-03-08 02:48:49,Gujarat,Dwarka,Dwarka,,100.0,,
+2026-03-08 03:01:49,Gujarat,Dwarka,Dwarka,23.6,100.0,Zone 4,Zone 5
+2026-03-08 03:18:47,Gujarat,Dwarka,Dwarka,23.6,100.0,Zone 4,Zone 5
+2026-03-08 04:49:52,Gujarat,Dwarka,Dwarka,23.4,96.0,Zone 3,Zone 5
+2026-03-08 05:03:35,Gujarat,Dwarka,Dwarka,23.4,96.0,Zone 3,Zone 5
+2026-03-08 05:21:16,Gujarat,Dwarka,Dwarka,23.2,96.0,Zone 3,Zone 5
+2026-03-08 08:23:50,Gujarat,Dwarka,Dwarka,22.9,97.0,Zone 3,Zone 5
+2026-03-08 11:24:03,Gujarat,Dwarka,Dwarka,26.6,79.0,Zone 4,Zone 5
+2026-03-08 12:09:11,Gujarat,Dwarka,Dwarka,26.6,,,
+2026-03-09 13:36:38,Gujarat,Dwarka,Dwarka,26.6,87.0,Zone 4,Zone 5
+2026-03-09 14:10:55,Gujarat,Dwarka,Dwarka,26.6,87.0,Zone 4,Zone 5
+2026-03-09 16:42:36,Gujarat,Dwarka,Dwarka,27.2,88.0,Zone 4,Zone 5
+2026-03-09 17:03:37,Gujarat,Dwarka,Dwarka,27.2,88.0,Zone 4,Zone 5
+2026-03-09 17:29:53,Gujarat,Dwarka,Dwarka,27.2,88.0,Zone 4,Zone 5
+2026-03-09 19:35:57,Gujarat,Dwarka,Dwarka,26.0,90.0,Zone 4,Zone 5
+2026-03-09 21:06:26,Gujarat,Dwarka,Dwarka,25.2,95.0,Zone 4,Zone 5
+2026-03-09 21:26:45,Gujarat,Dwarka,Dwarka,25.2,95.0,Zone 4,Zone 5
+2026-03-10 00:17:58,Gujarat,Dwarka,Dwarka,25.3,82.0,Zone 4,Zone 5
+2026-03-10 00:35:59,Gujarat,Dwarka,Dwarka,,82.0,,
+2026-03-10 02:17:29,Gujarat,Dwarka,Dwarka,24.7,75.0,Zone 4,Zone 5
+2026-03-10 03:00:38,Gujarat,Dwarka,Dwarka,24.7,,,
+2026-03-10 04:11:11,Gujarat,Dwarka,Dwarka,24.1,89.0,Zone 4,Zone 5
+2026-03-10 04:55:44,Gujarat,Dwarka,Dwarka,24.1,,,
+2026-03-10 07:16:01,Gujarat,Dwarka,Dwarka,23.0,91.0,Zone 3,Zone 5
+2026-03-10 09:37:41,Gujarat,Dwarka,Dwarka,,75.0,,
+2026-03-10 12:14:02,Gujarat,Dwarka,Dwarka,29.1,49.0,Zone 4,Zone 5
+2026-03-10 12:34:39,Gujarat,Dwarka,Dwarka,29.1,49.0,Zone 4,Zone 5
+2026-03-10 15:11:10,Gujarat,Dwarka,Dwarka,,40.0,,
+2026-03-10 15:27:24,Gujarat,Dwarka,Dwarka,,40.0,,
+2026-03-10 18:24:42,Gujarat,Dwarka,Dwarka,28.9,49.0,Zone 4,Zone 5
+2026-03-10 18:53:30,Gujarat,Dwarka,Dwarka,28.9,,,
+2026-03-10 21:09:12,Gujarat,Dwarka,Dwarka,25.9,83.0,Zone 4,Zone 5
+2026-03-10 21:36:36,Gujarat,Dwarka,Dwarka,25.9,83.0,Zone 4,Zone 5
+2026-03-10 23:14:11,Gujarat,Dwarka,Dwarka,25.6,72.0,Zone 4,Zone 5
+2026-03-10 23:28:48,Gujarat,Dwarka,Dwarka,25.6,72.0,Zone 4,Zone 5
+2026-03-11 02:00:41,Gujarat,Dwarka,Dwarka,25.6,,,
+2026-03-11 02:16:29,Gujarat,Dwarka,Dwarka,25.6,66.0,Zone 4,Zone 5
+2026-03-11 02:57:20,Gujarat,Dwarka,Dwarka,25.6,,,
+2026-03-11 04:55:16,Gujarat,Dwarka,Dwarka,24.5,83.0,Zone 4,Zone 5
+2026-03-11 05:08:09,Gujarat,Dwarka,Dwarka,24.5,83.0,Zone 4,Zone 5
+2026-03-11 07:15:53,Gujarat,Dwarka,Dwarka,22.7,94.0,Zone 3,Zone 5
+2026-03-11 09:38:10,Gujarat,Dwarka,Dwarka,,89.0,,
+2026-03-11 11:29:24,Gujarat,Dwarka,Dwarka,29.4,62.0,Zone 4,Zone 5
+2026-03-11 14:28:45,Gujarat,Dwarka,Dwarka,28.6,71.0,Zone 4,Zone 5
+2026-03-11 15:09:49,Gujarat,Dwarka,Dwarka,28.6,,,
+2026-03-11 17:12:30,Gujarat,Dwarka,Dwarka,28.6,63.0,Zone 4,Zone 5
+2026-03-11 20:00:30,Gujarat,Dwarka,Dwarka,25.3,90.0,Zone 4,Zone 5
+2026-03-11 22:01:03,Gujarat,Dwarka,Dwarka,24.9,89.0,Zone 4,Zone 5
+2026-03-11 22:18:01,Gujarat,Dwarka,Dwarka,24.9,89.0,Zone 4,Zone 5
+2026-03-12 00:21:06,Gujarat,Dwarka,Dwarka,24.5,96.0,Zone 4,Zone 5
+2026-03-12 00:58:11,Gujarat,Dwarka,Dwarka,24.5,,,
+2026-03-12 03:00:35,Gujarat,Dwarka,Dwarka,24.2,98.0,Zone 4,Zone 5
+2026-03-12 03:13:41,Gujarat,Dwarka,Dwarka,24.2,98.0,Zone 4,Zone 5
+2026-03-12 04:53:12,Gujarat,Dwarka,Dwarka,24.1,99.0,Zone 4,Zone 5
+2026-03-12 05:07:29,Gujarat,Dwarka,Dwarka,24.1,99.0,Zone 4,Zone 5
+2026-03-12 07:17:44,Gujarat,Dwarka,Dwarka,23.9,96.0,Zone 4,Zone 5
+2026-03-12 10:26:40,Gujarat,Dwarka,Dwarka,26.6,83.0,Zone 4,Zone 5
+2026-03-12 13:34:50,Gujarat,Dwarka,Dwarka,27.7,80.0,Zone 4,Zone 5
+2026-03-12 14:09:16,Gujarat,Dwarka,Dwarka,27.7,,,
+2026-03-12 16:24:56,Gujarat,Dwarka,Dwarka,28.0,80.0,Zone 4,Zone 5
+2026-03-12 17:00:26,Gujarat,Dwarka,Dwarka,28.0,,,
+2026-03-12 17:09:45,Gujarat,Dwarka,Dwarka,28.0,,,
+2026-03-12 18:23:48,Gujarat,Dwarka,Dwarka,26.5,92.0,Zone 4,Zone 5
+2026-03-12 18:53:45,Gujarat,Dwarka,Dwarka,26.5,,,
+2026-03-12 20:00:57,Gujarat,Dwarka,Dwarka,25.7,97.0,Zone 4,Zone 5
+2026-03-12 21:26:50,Gujarat,Dwarka,Dwarka,25.3,99.0,Zone 4,Zone 5
+2026-03-13 00:20:55,Gujarat,Dwarka,Dwarka,24.7,100.0,Zone 4,Zone 5
+2026-03-13 00:37:19,Gujarat,Dwarka,Dwarka,,100.0,,
+2026-03-13 02:20:06,Gujarat,Dwarka,Dwarka,24.6,100.0,Zone 4,Zone 5
+2026-03-13 03:00:44,Gujarat,Dwarka,Dwarka,24.4,100.0,Zone 4,Zone 5
+2026-03-13 03:14:29,Gujarat,Dwarka,Dwarka,24.4,100.0,Zone 4,Zone 5
+2026-03-13 05:09:02,Gujarat,Dwarka,Dwarka,24.0,100.0,Zone 4,Zone 5
+2026-03-13 10:24:01,Gujarat,Dwarka,Dwarka,26.4,87.0,Zone 4,Zone 5
+2026-03-13 11:16:51,Gujarat,Dwarka,Dwarka,26.5,85.0,Zone 4,Zone 5
+2026-03-13 11:29:46,Gujarat,Dwarka,Dwarka,26.5,85.0,Zone 4,Zone 5
+2026-03-13 12:38:53,Gujarat,Dwarka,Dwarka,27.5,79.0,Zone 4,Zone 5
+2026-03-13 13:13:47,Gujarat,Dwarka,Dwarka,27.5,,,
+2026-03-13 16:04:16,Gujarat,Dwarka,Dwarka,28.0,77.0,Zone 4,Zone 5
+2026-03-13 16:22:21,Gujarat,Dwarka,Dwarka,28.0,77.0,Zone 4,Zone 5
+2026-03-13 18:51:44,Gujarat,Dwarka,Dwarka,27.1,83.0,Zone 4,Zone 5
+2026-03-13 19:29:40,Gujarat,Dwarka,Dwarka,27.1,83.0,Zone 4,Zone 5
+2026-03-13 21:37:05,Gujarat,Dwarka,Dwarka,25.6,96.0,Zone 4,Zone 5
+2026-03-13 23:34:00,Gujarat,Dwarka,Dwarka,25.2,97.0,Zone 4,Zone 5
+2026-03-14 00:07:48,Gujarat,Dwarka,Dwarka,25.2,,,
+2026-03-14 00:29:57,Gujarat,Dwarka,Dwarka,25.0,97.0,Zone 4,Zone 5
+2026-03-14 01:00:00,Gujarat,Dwarka,Dwarka,25.0,,,
+2026-03-14 01:10:51,Gujarat,Dwarka,Dwarka,25.0,,,
+2026-03-14 03:00:31,Gujarat,Dwarka,Dwarka,24.8,93.0,Zone 4,Zone 5
+2026-03-14 03:14:38,Gujarat,Dwarka,Dwarka,24.8,93.0,Zone 4,Zone 5
+2026-03-14 04:09:17,Gujarat,Dwarka,Dwarka,24.7,92.0,Zone 4,Zone 5
+2026-03-14 04:56:04,Gujarat,Dwarka,Dwarka,24.7,,,
+2026-03-14 09:38:57,Gujarat,Dwarka,Dwarka,25.7,91.0,Zone 4,Zone 5
+2026-03-14 12:11:43,Gujarat,Dwarka,Dwarka,27.9,80.0,Zone 4,Zone 5
+2026-03-14 12:33:27,Gujarat,Dwarka,Dwarka,27.9,80.0,Zone 4,Zone 5
+2026-03-14 15:00:35,Gujarat,Dwarka,Dwarka,28.0,80.0,Zone 4,Zone 5
+2026-03-14 15:16:18,Gujarat,Dwarka,Dwarka,28.2,79.0,Zone 4,Zone 5
+2026-03-14 15:55:53,Gujarat,Dwarka,Dwarka,28.2,,,
+2026-03-14 18:13:32,Gujarat,Dwarka,Dwarka,27.1,87.0,Zone 4,Zone 5
+2026-03-14 18:43:16,Gujarat,Dwarka,Dwarka,27.0,,,
+2026-03-14 19:13:54,Gujarat,Dwarka,Dwarka,27.0,,,
+2026-03-14 20:55:03,Gujarat,Dwarka,Dwarka,25.8,92.0,Zone 4,Zone 5
+2026-03-14 21:08:28,Gujarat,Dwarka,Dwarka,25.8,92.0,Zone 4,Zone 5
+2026-03-14 23:08:20,Gujarat,Dwarka,Dwarka,25.6,95.0,Zone 4,Zone 5
+2026-03-15 00:04:04,Gujarat,Dwarka,Dwarka,25.6,,,
+2026-03-15 01:55:08,Gujarat,Dwarka,Dwarka,25.3,99.0,Zone 4,Zone 5
+2026-03-15 02:10:57,Gujarat,Dwarka,Dwarka,25.3,99.0,Zone 4,Zone 5
+2026-03-15 04:55:30,Gujarat,Dwarka,Dwarka,25.1,,,
+2026-03-15 05:08:14,Gujarat,Dwarka,Dwarka,25.1,100.0,Zone 4,Zone 5
+2026-03-15 14:03:42,Gujarat,Dwarka,Dwarka,28.7,80.0,Zone 4,Zone 5
+2026-03-15 14:22:49,Gujarat,Dwarka,Dwarka,28.7,80.0,Zone 4,Zone 5
+2026-03-15 16:54:26,Gujarat,Dwarka,Dwarka,27.7,86.0,Zone 4,Zone 5
+2026-03-15 17:06:15,Gujarat,Dwarka,Dwarka,27.7,86.0,Zone 4,Zone 5
+2026-03-15 17:24:49,Gujarat,Dwarka,Dwarka,27.7,86.0,Zone 4,Zone 5
+2026-03-15 19:15:09,Gujarat,Dwarka,Dwarka,26.3,94.0,Zone 4,Zone 5
+2026-03-15 19:35:29,Gujarat,Dwarka,Dwarka,26.3,94.0,Zone 4,Zone 5
+2026-03-15 19:58:37,Gujarat,Dwarka,Dwarka,26.3,,,
+2026-03-15 22:55:39,Gujarat,Dwarka,Dwarka,25.4,,,
+2026-03-15 23:09:47,Gujarat,Dwarka,Dwarka,25.4,,,
+2026-03-16 00:56:46,Gujarat,Dwarka,Dwarka,25.2,100.0,Zone 4,Zone 5
+2026-03-16 01:07:45,Gujarat,Dwarka,Dwarka,25.2,100.0,Zone 4,Zone 5
+2026-03-16 03:54:28,Gujarat,Dwarka,Dwarka,24.9,,,
+2026-03-16 04:10:00,Gujarat,Dwarka,Dwarka,24.9,,,
+2026-03-16 09:00:00,Gujarat,Dwarka,Dwarka,24.2,,,
+2026-03-16 14:23:51,Gujarat,Dwarka,Dwarka,28.4,69.0,Zone 4,Zone 5
+2026-03-16 17:14:24,Gujarat,Dwarka,Dwarka,28.0,78.0,Zone 4,Zone 5
+2026-03-16 17:38:26,Gujarat,Dwarka,Dwarka,28.0,78.0,Zone 4,Zone 5
+2026-03-16 20:27:57,Gujarat,Dwarka,Dwarka,26.1,92.0,Zone 4,Zone 5
+2026-03-16 22:11:37,Gujarat,Dwarka,Dwarka,25.6,95.0,Zone 4,Zone 5
+2026-03-17 00:50:02,Gujarat,Dwarka,Dwarka,25.4,97.0,Zone 4,Zone 5
+2026-03-17 01:33:05,Gujarat,Dwarka,Dwarka,25.4,97.0,Zone 4,Zone 5
+2026-03-17 03:22:06,Gujarat,Dwarka,Dwarka,24.9,94.0,Zone 4,Zone 5
+2026-03-17 04:00:17,Gujarat,Dwarka,Dwarka,24.9,,,
+2026-03-17 08:22:10,Gujarat,Dwarka,Dwarka,24.9,95.0,Zone 4,Zone 5
+2026-03-17 11:28:07,Gujarat,Dwarka,Dwarka,27.2,83.0,Zone 4,Zone 5
+2026-03-17 11:38:28,Gujarat,Dwarka,Dwarka,27.2,83.0,Zone 4,Zone 5
+2026-03-17 14:20:44,Gujarat,Dwarka,Dwarka,28.0,77.0,Zone 4,Zone 5
+2026-03-17 14:34:19,Gujarat,Dwarka,Dwarka,28.0,77.0,Zone 4,Zone 5
+2026-03-17 17:12:41,Gujarat,Dwarka,Dwarka,28.1,77.0,Zone 4,Zone 5
+2026-03-17 17:24:06,Gujarat,Dwarka,Dwarka,28.1,77.0,Zone 4,Zone 5
+2026-03-17 19:16:45,Gujarat,Dwarka,Dwarka,26.6,86.0,Zone 4,Zone 5
+2026-03-17 21:34:32,Gujarat,Dwarka,Dwarka,25.6,93.0,Zone 4,Zone 5
+2026-03-17 22:14:16,Gujarat,Dwarka,Dwarka,25.6,,,
+2026-03-18 00:30:45,Gujarat,Dwarka,Dwarka,25.4,95.0,Zone 4,Zone 5
+2026-03-18 02:25:28,Gujarat,Dwarka,Dwarka,25.3,92.0,Zone 4,Zone 5
+2026-03-18 03:06:13,Gujarat,Dwarka,Dwarka,25.2,92.0,Zone 4,Zone 5
+2026-03-18 03:21:09,Gujarat,Dwarka,Dwarka,25.2,92.0,Zone 4,Zone 5
+2026-03-18 04:00:43,Gujarat,Dwarka,Dwarka,25.2,,,
+2026-03-18 07:26:30,Gujarat,Dwarka,Dwarka,25.3,90.0,Zone 4,Zone 5
+2026-03-18 09:54:10,Gujarat,Dwarka,Dwarka,26.4,,,
+2026-03-18 14:14:24,Gujarat,Dwarka,Dwarka,29.4,68.0,Zone 4,Zone 5
+2026-03-18 14:33:33,Gujarat,Dwarka,Dwarka,,68.0,,
+2026-03-18 16:58:44,Gujarat,Dwarka,Dwarka,27.8,77.0,Zone 4,Zone 5
+2026-03-18 17:13:51,Gujarat,Dwarka,Dwarka,27.8,77.0,Zone 4,Zone 5
+2026-03-18 17:38:52,Gujarat,Dwarka,Dwarka,,77.0,,
+2026-03-18 19:33:40,Gujarat,Dwarka,Dwarka,26.4,89.0,Zone 4,Zone 5
+2026-03-18 22:11:20,Gujarat,Dwarka,Dwarka,26.2,92.0,Zone 4,Zone 5
+2026-03-19 00:39:27,Gujarat,Dwarka,Dwarka,25.8,94.0,Zone 4,Zone 5
+2026-03-19 00:47:58,Gujarat,Dwarka,Dwarka,25.8,,,
+2026-03-19 03:01:59,Gujarat,Dwarka,Dwarka,25.5,95.0,Zone 4,Zone 5
+2026-03-19 03:18:05,Gujarat,Dwarka,Dwarka,25.5,95.0,Zone 4,Zone 5
+2026-03-19 07:27:36,Gujarat,Dwarka,Dwarka,23.5,79.0,Zone 3,Zone 5
+2026-03-19 10:43:27,Gujarat,Dwarka,Dwarka,27.6,,,
+2026-03-19 13:16:06,Gujarat,Dwarka,Dwarka,27.7,70.0,Zone 4,Zone 5
+2026-03-19 13:24:54,Gujarat,Dwarka,Dwarka,27.7,70.0,Zone 4,Zone 5
+2026-03-19 16:08:17,Gujarat,Dwarka,Dwarka,18.4,100.0,Zone 3,Zone 4
+2026-03-19 16:27:00,Gujarat,Dwarka,Dwarka,18.4,100.0,Zone 3,Zone 4
+2026-03-19 17:04:43,Gujarat,Dwarka,Dwarka,21.6,98.0,Zone 3,Zone 5
+2026-03-19 17:16:14,Gujarat,Dwarka,Dwarka,21.6,98.0,Zone 3,Zone 5
+2026-03-19 18:28:17,Gujarat,Dwarka,Dwarka,23.1,91.0,Zone 3,Zone 5
+2026-03-19 20:31:13,Gujarat,Dwarka,Dwarka,22.4,93.0,Zone 3,Zone 5
+2026-03-19 22:26:36,Gujarat,Dwarka,Dwarka,22.2,93.0,Zone 3,Zone 5
+2026-03-19 22:41:51,Gujarat,Dwarka,Dwarka,22.2,,,
+2026-03-20 01:01:11,Gujarat,Dwarka,Dwarka,24.0,88.0,Zone 4,Zone 5
+2026-03-20 01:15:04,Gujarat,Dwarka,Dwarka,24.0,88.0,Zone 4,Zone 5
+2026-03-20 01:34:09,Gujarat,Dwarka,Dwarka,,88.0,,
+2026-03-20 03:03:12,Gujarat,Dwarka,Dwarka,21.7,91.0,Zone 3,Zone 5
+2026-03-20 03:17:40,Gujarat,Dwarka,Dwarka,21.7,91.0,Zone 3,Zone 5
+2026-03-20 04:58:15,Gujarat,Dwarka,Dwarka,22.0,99.0,Zone 3,Zone 5
+2026-03-20 05:10:44,Gujarat,Dwarka,Dwarka,22.0,99.0,Zone 3,Zone 5
+2026-03-20 08:21:12,Gujarat,Dwarka,Dwarka,21.8,99.0,Zone 3,Zone 5
+2026-03-20 10:27:19,Gujarat,Dwarka,Dwarka,27.2,71.0,Zone 4,Zone 5
+2026-03-20 13:14:24,Gujarat,Dwarka,Dwarka,27.1,73.0,Zone 4,Zone 5
+2026-03-20 13:35:03,Gujarat,Dwarka,Dwarka,27.1,73.0,Zone 4,Zone 5
+2026-03-20 16:06:16,Gujarat,Dwarka,Dwarka,27.2,72.0,Zone 4,Zone 5
+2026-03-20 16:23:12,Gujarat,Dwarka,Dwarka,27.2,72.0,Zone 4,Zone 5
+2026-03-20 17:00:22,Gujarat,Dwarka,Dwarka,27.2,,,
+2026-03-20 18:24:10,Gujarat,Dwarka,Dwarka,26.4,77.0,Zone 4,Zone 5
+2026-03-20 18:51:43,Gujarat,Dwarka,Dwarka,26.4,,,
+2026-03-20 20:55:28,Gujarat,Dwarka,Dwarka,25.0,90.0,Zone 4,Zone 5
+2026-03-20 21:09:22,Gujarat,Dwarka,Dwarka,25.0,90.0,Zone 4,Zone 5
+2026-03-20 21:40:48,Gujarat,Dwarka,Dwarka,,90.0,,
+2026-03-20 22:52:48,Gujarat,Dwarka,Dwarka,25.0,92.0,Zone 4,Zone 5
+2026-03-20 23:35:00,Gujarat,Dwarka,Dwarka,25.0,92.0,Zone 4,Zone 5
+2026-03-21 01:06:49,Gujarat,Dwarka,Dwarka,25.2,92.0,Zone 4,Zone 5
+2026-03-21 01:18:42,Gujarat,Dwarka,Dwarka,25.2,92.0,Zone 4,Zone 5
+2026-03-21 01:59:25,Gujarat,Dwarka,Dwarka,25.2,,,
+2026-03-21 03:56:21,Gujarat,Dwarka,Dwarka,25.0,,,
+2026-03-21 04:11:00,Gujarat,Dwarka,Dwarka,25.0,,,
+2026-03-21 08:14:45,Gujarat,Dwarka,Dwarka,23.5,100.0,Zone 3,Zone 5
+2026-03-21 09:33:55,Gujarat,Dwarka,Dwarka,26.9,86.0,Zone 4,Zone 5
+2026-03-21 10:16:07,Gujarat,Dwarka,Dwarka,26.9,,,
+2026-03-21 12:30:02,Gujarat,Dwarka,Dwarka,27.5,76.0,Zone 4,Zone 5
+2026-03-21 13:02:13,Gujarat,Dwarka,Dwarka,27.5,,,
+2026-03-21 13:10:49,Gujarat,Dwarka,Dwarka,27.5,,,
+2026-03-21 15:54:06,Gujarat,Dwarka,Dwarka,28.2,,,
+2026-03-21 16:10:33,Gujarat,Dwarka,Dwarka,28.2,,,
+2026-03-21 18:12:03,Gujarat,Dwarka,Dwarka,27.1,68.0,Zone 4,Zone 5
+2026-03-21 18:40:21,Gujarat,Dwarka,Dwarka,27.1,68.0,Zone 4,Zone 5
+2026-03-21 20:53:27,Gujarat,Dwarka,Dwarka,26.1,92.0,Zone 4,Zone 5
+2026-03-21 21:06:42,Gujarat,Dwarka,Dwarka,26.1,92.0,Zone 4,Zone 5
+2026-03-21 21:25:13,Gujarat,Dwarka,Dwarka,26.1,92.0,Zone 4,Zone 5
+2026-03-21 22:53:53,Gujarat,Dwarka,Dwarka,25.6,97.0,Zone 4,Zone 5
+2026-03-21 23:06:34,Gujarat,Dwarka,Dwarka,25.6,97.0,Zone 4,Zone 5
+2026-03-21 23:26:36,Gujarat,Dwarka,Dwarka,25.6,97.0,Zone 4,Zone 5
+2026-03-22 00:02:40,Gujarat,Dwarka,Dwarka,25.6,,,
+2026-03-22 01:22:05,Gujarat,Dwarka,Dwarka,25.5,95.0,Zone 4,Zone 5
+2026-03-22 01:53:20,Gujarat,Dwarka,Dwarka,25.5,,,
+2026-03-22 02:09:44,Gujarat,Dwarka,Dwarka,25.5,,,
+2026-03-22 03:51:37,Gujarat,Dwarka,Dwarka,25.1,94.0,Zone 4,Zone 5
+2026-03-22 04:07:45,Gujarat,Dwarka,Dwarka,25.1,95.0,Zone 4,Zone 5
+2026-03-22 04:52:41,Gujarat,Dwarka,Dwarka,25.1,,,
+2026-03-22 05:06:07,Gujarat,Dwarka,Dwarka,24.6,96.0,Zone 4,Zone 5
+2026-03-22 05:25:51,Gujarat,Dwarka,Dwarka,24.6,96.0,Zone 4,Zone 5
+2026-03-22 07:27:07,Gujarat,Dwarka,Dwarka,24.0,97.0,Zone 4,Zone 5
+2026-03-22 10:41:00,Gujarat,Dwarka,Dwarka,26.6,85.0,Zone 4,Zone 5
+2026-03-22 12:56:15,Gujarat,Dwarka,Dwarka,27.9,82.0,Zone 4,Zone 5
+2026-03-22 13:07:33,Gujarat,Dwarka,Dwarka,27.9,82.0,Zone 4,Zone 5
+2026-03-22 13:30:48,Gujarat,Dwarka,Dwarka,27.9,82.0,Zone 4,Zone 5
+2026-03-22 15:55:21,Gujarat,Dwarka,Dwarka,28.0,81.0,Zone 4,Zone 5
+2026-03-22 16:10:42,Gujarat,Dwarka,Dwarka,28.0,81.0,Zone 4,Zone 5
+2026-03-22 19:13:04,Gujarat,Dwarka,Dwarka,26.3,91.0,Zone 4,Zone 5
+2026-03-22 19:33:14,Gujarat,Dwarka,Dwarka,26.3,91.0,Zone 4,Zone 5
+2026-03-22 21:06:49,Gujarat,Dwarka,Dwarka,25.4,94.0,Zone 4,Zone 5
+2026-03-22 21:25:58,Gujarat,Dwarka,Dwarka,25.4,94.0,Zone 4,Zone 5
+2026-03-22 21:57:35,Gujarat,Dwarka,Dwarka,25.4,,,
+2026-03-23 00:03:13,Gujarat,Dwarka,Dwarka,25.2,96.0,Zone 4,Zone 5
+2026-03-23 00:23:08,Gujarat,Dwarka,Dwarka,25.2,96.0,Zone 4,Zone 5
+2026-03-23 01:53:53,Gujarat,Dwarka,Dwarka,24.8,98.0,Zone 4,Zone 5
+2026-03-23 02:10:50,Gujarat,Dwarka,Dwarka,24.8,98.0,Zone 4,Zone 5
+2026-03-23 04:55:30,Gujarat,Dwarka,Dwarka,24.6,,,
+2026-03-23 05:09:16,Gujarat,Dwarka,Dwarka,24.6,,,
+2026-03-23 07:28:26,Gujarat,Dwarka,Dwarka,24.2,98.0,Zone 4,Zone 5
+2026-03-23 11:39:59,Gujarat,Dwarka,Dwarka,12.7,53.0,Zone 2,Zone 4
+2026-03-23 15:11:56,Gujarat,Dwarka,Dwarka,28.5,68.0,Zone 4,Zone 5
+2026-03-23 18:30:57,Gujarat,Dwarka,Dwarka,27.4,76.0,Zone 4,Zone 5
+2026-03-23 20:39:22,Gujarat,Dwarka,Dwarka,25.8,90.0,Zone 4,
+2026-03-23 22:02:57,Gujarat,Dwarka,Dwarka,,92.0,,
+2026-03-23 22:29:22,Gujarat,Dwarka,Dwarka,,92.0,,
+2026-03-24 01:02:32,Gujarat,Dwarka,Dwarka,,95.0,,
+2026-03-24 01:17:06,Gujarat,Dwarka,Dwarka,,95.0,,
+2026-03-24 01:36:45,Gujarat,Dwarka,Dwarka,,95.0,,
+2026-03-24 12:37:39,Gujarat,Dwarka,Dwarka,27.2,83.0,Zone 4,Zone 5
+2026-03-24 15:25:00,Gujarat,Dwarka,Dwarka,28.2,79.0,Zone 4,Zone 5
+2026-03-24 15:37:00,Gujarat,Dwarka,Dwarka,28.2,79.0,Zone 4,Zone 5
+2026-03-24 18:35:31,Gujarat,Dwarka,Dwarka,27.1,85.0,Zone 4,Zone 5
+2026-03-24 19:30:51,Gujarat,Dwarka,Dwarka,26.3,88.0,Zone 4,Zone 5
+2026-03-24 22:11:23,Gujarat,Dwarka,Dwarka,26.0,94.0,Zone 4,Zone 5
+2026-03-25 00:29:51,Gujarat,Dwarka,Dwarka,25.7,97.0,Zone 4,Zone 5
+2026-03-25 00:49:49,Gujarat,Dwarka,Dwarka,25.7,,,
+2026-03-25 03:06:20,Gujarat,Dwarka,Dwarka,25.4,99.0,Zone 4,Zone 5
+2026-03-25 03:20:13,Gujarat,Dwarka,Dwarka,25.4,99.0,Zone 4,Zone 5
+2026-03-25 05:00:00,Gujarat,Dwarka,Dwarka,25.5,96.0,Zone 4,Zone 5
+2026-03-25 05:12:23,Gujarat,Dwarka,Dwarka,25.5,96.0,Zone 4,Zone 5
+2026-03-25 08:27:45,Gujarat,Dwarka,Dwarka,25.6,95.0,Zone 4,Zone 5
+2026-03-25 11:29:51,Gujarat,Dwarka,Dwarka,27.2,86.0,Zone 4,Zone 5
+2026-03-25 11:42:41,Gujarat,Dwarka,Dwarka,27.2,,,
+2026-03-25 14:34:44,Gujarat,Dwarka,Dwarka,,79.0,,
+2026-03-25 17:24:09,Gujarat,Dwarka,Dwarka,28.1,80.0,Zone 4,Zone 5
+2026-03-25 20:27:15,Gujarat,Dwarka,Dwarka,18.1,89.0,Zone 3,Zone 4
+2026-03-25 20:45:29,Gujarat,Dwarka,Dwarka,18.1,,,
+2026-03-25 23:27:20,Gujarat,Dwarka,Dwarka,26.2,87.0,Zone 4,Zone 5
+2026-03-25 23:36:07,Gujarat,Dwarka,Dwarka,,87.0,,
+2026-03-26 00:41:08,Gujarat,Dwarka,Dwarka,25.6,89.0,Zone 4,Zone 5
+2026-03-26 01:15:48,Gujarat,Dwarka,Dwarka,25.6,89.0,Zone 4,Zone 5
+2026-03-26 01:35:30,Gujarat,Dwarka,Dwarka,,89.0,,
+2026-03-26 03:07:05,Gujarat,Dwarka,Dwarka,,92.0,,
+2026-03-26 03:22:03,Gujarat,Dwarka,Dwarka,,92.0,,
+2026-03-26 05:17:22,Gujarat,Dwarka,Dwarka,24.9,95.0,Zone 4,Zone 5
+2026-03-26 07:32:33,Gujarat,Dwarka,Dwarka,24.9,95.0,Zone 4,Zone 5
+2026-03-26 10:34:12,Gujarat,Dwarka,Dwarka,27.1,81.0,Zone 4,Zone 5
+2026-03-26 10:55:48,Gujarat,Dwarka,Dwarka,27.1,,,
+2026-03-26 13:38:47,Gujarat,Dwarka,Dwarka,10.8,73.0,Zone 2,Zone 3
+2026-03-26 15:29:29,Gujarat,Dwarka,Dwarka,10.5,72.0,Zone 2,Zone 3
+2026-03-26 18:37:59,Gujarat,Dwarka,Dwarka,,78.0,,
+2026-03-26 21:24:37,Gujarat,Dwarka,Dwarka,,90.0,,
+2026-03-27 00:08:11,Gujarat,Dwarka,Dwarka,25.0,97.0,Zone 4,Zone 5
+2026-03-27 02:59:52,Gujarat,Dwarka,Dwarka,25.1,96.0,Zone 4,Zone 5
+2026-03-27 03:11:54,Gujarat,Dwarka,Dwarka,25.1,96.0,Zone 4,Zone 5
+2026-03-27 05:13:40,Gujarat,Dwarka,Dwarka,25.1,97.0,Zone 4,Zone 5
+2026-03-27 10:36:40,Gujarat,Dwarka,Dwarka,7.2,80.0,Zone 2,Zone 3
+2026-03-27 10:57:12,Gujarat,Dwarka,Dwarka,7.4,81.0,Zone 2,Zone 3
+2026-03-27 14:17:32,Gujarat,Dwarka,Dwarka,14.1,80.0,Zone 2,Zone 4
+2026-03-27 14:37:08,Gujarat,Dwarka,Dwarka,13.8,80.0,Zone 2,Zone 4
+2026-03-27 17:23:20,Gujarat,Dwarka,Dwarka,27.6,86.0,Zone 4,Zone 5
+2026-03-27 20:03:59,Gujarat,Dwarka,Dwarka,,91.0,,
+2026-03-27 22:22:46,Gujarat,Dwarka,Dwarka,,93.0,,
+2026-03-28 01:11:36,Gujarat,Dwarka,Dwarka,25.6,93.0,Zone 4,Zone 5
+2026-03-28 01:33:50,Gujarat,Dwarka,Dwarka,25.6,93.0,Zone 4,Zone 5
+2026-03-28 03:59:59,Gujarat,Dwarka,Dwarka,25.4,97.0,Zone 4,Zone 5
+2026-03-28 04:18:01,Gujarat,Dwarka,Dwarka,25.4,97.0,Zone 4,Zone 5
+2026-03-28 09:49:29,Gujarat,Dwarka,Dwarka,27.1,,,
+2026-03-28 12:26:15,Gujarat,Dwarka,Dwarka,,88.0,,
+2026-03-28 16:00:00,Gujarat,Dwarka,Dwarka,17.3,81.0,Zone 3,Zone 4
+2026-03-28 16:14:29,Gujarat,Dwarka,Dwarka,17.3,81.0,Zone 3,Zone 4
+2026-03-28 18:46:59,Gujarat,Dwarka,Dwarka,27.3,,,
+2026-03-28 20:59:12,Gujarat,Dwarka,Dwarka,26.7,95.0,Zone 4,Zone 5
+2026-03-28 21:12:05,Gujarat,Dwarka,Dwarka,26.7,95.0,Zone 4,Zone 5
+2026-03-28 23:11:05,Gujarat,Dwarka,Dwarka,26.4,97.0,Zone 4,Zone 5
+2026-03-29 01:57:21,Gujarat,Dwarka,Dwarka,26.3,98.0,Zone 4,Zone 5
+2026-03-29 02:15:09,Gujarat,Dwarka,Dwarka,26.3,98.0,Zone 4,Zone 5
+2026-03-29 04:12:07,Gujarat,Dwarka,Dwarka,26.1,98.0,Zone 4,Zone 5
+2026-03-29 04:58:58,Gujarat,Dwarka,Dwarka,26.1,,,
+2026-03-29 07:35:54,Gujarat,Dwarka,Dwarka,26.1,92.0,Zone 4,Zone 5
+2026-03-29 09:01:27,Gujarat,Dwarka,Dwarka,26.9,88.0,Zone 4,Zone 5
+2026-03-29 12:16:32,Gujarat,Dwarka,Dwarka,,83.0,,
+2026-03-29 12:30:45,Gujarat,Dwarka,Dwarka,,83.0,,
+2026-03-29 15:05:04,Gujarat,Dwarka,Dwarka,,83.0,,
+2026-03-29 15:20:57,Gujarat,Dwarka,Dwarka,,83.0,,
+2026-03-29 16:57:12,Gujarat,Dwarka,Dwarka,1.9,,,
+2026-03-29 17:09:33,Gujarat,Dwarka,Dwarka,1.9,,,
+2026-03-29 20:34:28,Gujarat,Dwarka,Dwarka,26.7,92.0,Zone 4,Zone 5
+2026-03-29 20:59:43,Gujarat,Dwarka,Dwarka,26.7,,,
+2026-03-29 21:14:53,Gujarat,Dwarka,Dwarka,26.7,,,
+2026-03-29 22:58:30,Gujarat,Dwarka,Dwarka,26.5,92.0,Zone 4,Zone 5
+2026-03-29 23:12:51,Gujarat,Dwarka,Dwarka,26.5,92.0,Zone 4,Zone 5
+2026-03-30 01:01:31,Gujarat,Dwarka,Dwarka,26.4,93.0,Zone 4,Zone 5
+2026-03-30 01:11:13,Gujarat,Dwarka,Dwarka,26.4,93.0,Zone 4,Zone 5
+2026-03-30 03:13:24,Gujarat,Dwarka,Dwarka,26.3,96.0,Zone 4,Zone 5
+2026-03-30 03:59:06,Gujarat,Dwarka,Dwarka,26.3,,,
+2026-03-30 13:28:56,Gujarat,Dwarka,Dwarka,29.0,83.0,Zone 4,Zone 5
+2026-03-30 16:30:49,Gujarat,Dwarka,Dwarka,16.7,87.0,Zone 3,Zone 4
+2026-03-30 19:30:10,Gujarat,Dwarka,Dwarka,,82.0,,
+2026-03-30 22:07:33,Gujarat,Dwarka,Dwarka,,85.0,,
+2026-03-30 22:24:21,Gujarat,Dwarka,Dwarka,,85.0,,
+2026-03-31 00:27:14,Gujarat,Dwarka,Dwarka,,84.0,,
+2026-03-31 03:10:24,Gujarat,Dwarka,Dwarka,25.2,81.0,Zone 4,Zone 5
+2026-03-31 03:24:57,Gujarat,Dwarka,Dwarka,25.2,81.0,Zone 4,Zone 5
+2026-03-31 08:56:04,Gujarat,Dwarka,Dwarka,26.2,66.0,Zone 4,Zone 5
+2026-03-31 13:46:08,Gujarat,Dwarka,Dwarka,27.8,54.0,Zone 4,Zone 5
+2026-03-31 14:25:54,Gujarat,Dwarka,Dwarka,28.1,51.0,Zone 4,Zone 5
+2026-03-31 16:37:19,Gujarat,Dwarka,Dwarka,27.7,56.0,Zone 4,Zone 5
+2026-03-31 17:16:26,Gujarat,Dwarka,Dwarka,27.7,56.0,Zone 4,Zone 5
+2026-03-31 17:30:22,Gujarat,Dwarka,Dwarka,7.0,61.0,Zone 2,Zone 3
+2026-03-31 20:31:03,Gujarat,Dwarka,Dwarka,18.5,68.0,Zone 3,Zone 4
+2026-03-31 20:46:11,Gujarat,Dwarka,Dwarka,18.5,,,
+2026-04-01 01:27:07,Gujarat,Dwarka,Dwarka,25.4,68.0,Zone 4,Zone 5
+2026-04-01 01:38:56,Gujarat,Dwarka,Dwarka,25.4,68.0,Zone 4,Zone 5
+2026-04-01 02:11:24,Gujarat,Dwarka,Dwarka,25.2,68.0,Zone 4,Zone 5
+2026-04-01 02:38:27,Gujarat,Dwarka,Dwarka,25.2,68.0,Zone 4,Zone 5
+2026-04-01 04:21:43,Gujarat,Dwarka,Dwarka,24.8,65.0,Zone 4,Zone 4
+2026-04-01 05:03:00,Gujarat,Dwarka,Dwarka,24.8,,,
+2026-04-01 05:15:16,Gujarat,Dwarka,Dwarka,24.8,,,
+2026-04-01 07:42:41,Gujarat,Dwarka,Dwarka,24.6,,,
+2026-04-01 10:53:17,Gujarat,Dwarka,Dwarka,20.9,,,
+2026-04-02 13:35:48,Gujarat,Dwarka,Dwarka,,75.0,,
+2026-04-02 16:27:30,Gujarat,Dwarka,Dwarka,28.5,50.0,Zone 4,Zone 5
+2026-04-02 16:35:35,Gujarat,Dwarka,Dwarka,,50.0,,
+2026-04-02 18:36:38,Gujarat,Dwarka,Dwarka,21.8,67.0,Zone 3,Zone 4
+2026-04-02 20:25:00,Gujarat,Dwarka,Dwarka,26.2,84.0,Zone 4,Zone 5
+2026-04-02 20:41:25,Gujarat,Dwarka,Dwarka,26.2,,,
+2026-04-02 22:31:05,Gujarat,Dwarka,Dwarka,26.0,89.0,Zone 4,Zone 5
+2026-04-02 22:59:47,Gujarat,Dwarka,Dwarka,26.0,,,
+2026-04-03 01:03:50,Gujarat,Dwarka,Dwarka,25.2,86.0,Zone 4,Zone 5
+2026-04-03 01:19:52,Gujarat,Dwarka,Dwarka,25.2,86.0,Zone 4,Zone 5
+2026-04-03 01:36:25,Gujarat,Dwarka,Dwarka,25.2,86.0,Zone 4,Zone 5
+2026-04-03 02:04:37,Gujarat,Dwarka,Dwarka,24.6,88.0,Zone 4,Zone 5
+2026-04-03 02:22:37,Gujarat,Dwarka,Dwarka,24.6,88.0,Zone 4,Zone 5
+2026-04-03 03:21:14,Gujarat,Dwarka,Dwarka,24.0,84.0,Zone 3,Zone 5
+2026-04-03 03:59:42,Gujarat,Dwarka,Dwarka,24.0,,,
+2026-04-03 08:53:16,Gujarat,Dwarka,Dwarka,22.0,,,
+2026-04-03 11:42:25,Gujarat,Dwarka,Dwarka,26.1,,,
+2026-04-03 13:32:27,Gujarat,Dwarka,Dwarka,27.3,76.0,Zone 4,Zone 5
+2026-04-03 13:38:21,Gujarat,Dwarka,Dwarka,27.3,76.0,Zone 4,Zone 5
+2026-04-03 16:55:14,Gujarat,Dwarka,Dwarka,28.0,,,
+2026-04-03 17:06:56,Gujarat,Dwarka,Dwarka,28.0,,,
+2026-04-03 19:08:15,Gujarat,Dwarka,Dwarka,26.4,76.0,Zone 4,Zone 5
+2026-04-03 19:33:37,Gujarat,Dwarka,Dwarka,26.4,76.0,Zone 4,Zone 5
+2026-04-03 21:20:36,Gujarat,Dwarka,Dwarka,25.1,83.0,Zone 4,Zone 5
+2026-04-03 22:08:26,Gujarat,Dwarka,Dwarka,25.1,,,
+2026-04-04 00:13:43,Gujarat,Dwarka,Dwarka,24.6,83.0,Zone 4,Zone 5
+2026-04-04 00:33:21,Gujarat,Dwarka,Dwarka,,83.0,,
+2026-04-04 01:08:33,Gujarat,Dwarka,Dwarka,24.2,91.0,Zone 4,Zone 5
+2026-04-04 01:20:40,Gujarat,Dwarka,Dwarka,24.2,91.0,Zone 4,Zone 5
+2026-04-04 03:17:08,Gujarat,Dwarka,Dwarka,23.7,90.0,Zone 3,Zone 5
+2026-04-04 05:16:08,Gujarat,Dwarka,Dwarka,22.6,95.0,Zone 3,Zone 5
+2026-04-04 07:24:58,Gujarat,Dwarka,Dwarka,22.6,94.0,Zone 3,Zone 5
+2026-04-04 10:31:48,Gujarat,Dwarka,Dwarka,27.5,54.0,Zone 4,Zone 5
+2026-04-04 11:26:18,Gujarat,Dwarka,Dwarka,27.5,53.0,Zone 4,Zone 4
+2026-04-04 11:36:35,Gujarat,Dwarka,Dwarka,27.5,53.0,Zone 4,Zone 4
+2026-04-04 12:46:27,Gujarat,Dwarka,Dwarka,28.1,56.0,Zone 4,Zone 5
+2026-04-04 13:19:21,Gujarat,Dwarka,Dwarka,28.1,56.0,Zone 4,Zone 5
+2026-04-04 13:36:04,Gujarat,Dwarka,Dwarka,,56.0,,
+2026-04-04 16:01:12,Gujarat,Dwarka,Dwarka,27.5,57.0,Zone 4,Zone 5
+2026-04-04 16:18:48,Gujarat,Dwarka,Dwarka,27.5,57.0,Zone 4,Zone 5
+2026-04-04 16:57:38,Gujarat,Dwarka,Dwarka,27.4,54.0,Zone 4,Zone 5
+2026-04-04 17:09:28,Gujarat,Dwarka,Dwarka,27.4,54.0,Zone 4,Zone 5
+2026-04-04 19:22:25,Gujarat,Dwarka,Dwarka,26.2,62.0,Zone 4,Zone 5
+2026-04-04 19:38:51,Gujarat,Dwarka,Dwarka,26.2,62.0,Zone 4,Zone 5
+2026-04-04 22:02:59,Gujarat,Dwarka,Dwarka,26.0,68.0,Zone 4,Zone 5
+2026-04-04 22:21:01,Gujarat,Dwarka,Dwarka,25.7,67.0,Zone 4,Zone 5
+2026-04-04 22:58:16,Gujarat,Dwarka,Dwarka,25.7,,,
+2026-04-04 23:12:37,Gujarat,Dwarka,Dwarka,25.7,,,
+2026-04-05 01:00:05,Gujarat,Dwarka,Dwarka,25.4,72.0,Zone 4,Zone 5
+2026-04-05 01:10:39,Gujarat,Dwarka,Dwarka,25.4,72.0,Zone 4,Zone 5
+2026-04-05 03:57:50,Gujarat,Dwarka,Dwarka,25.3,,,
+2026-04-05 04:12:49,Gujarat,Dwarka,Dwarka,25.3,,,
+2026-04-05 09:04:04,Gujarat,Dwarka,Dwarka,26.3,,,
+2026-04-05 12:17:57,Gujarat,Dwarka,Dwarka,,67.0,,
+2026-04-05 12:32:48,Gujarat,Dwarka,Dwarka,,67.0,,
+2026-04-05 15:07:27,Gujarat,Dwarka,Dwarka,27.2,62.0,Zone 4,Zone 5
+2026-04-05 15:23:14,Gujarat,Dwarka,Dwarka,27.2,62.0,Zone 4,Zone 5
+2026-04-05 18:22:47,Gujarat,Dwarka,Dwarka,27.6,61.0,Zone 4,Zone 5
+2026-04-05 20:35:58,Gujarat,Dwarka,Dwarka,26.0,78.0,Zone 4,Zone 5
+2026-04-05 22:58:42,Gujarat,Dwarka,Dwarka,25.8,75.0,Zone 4,Zone 5
+2026-04-05 23:13:51,Gujarat,Dwarka,Dwarka,25.8,75.0,Zone 4,Zone 5
+2026-04-06 01:12:40,Gujarat,Dwarka,Dwarka,25.4,76.0,Zone 4,Zone 5
+2026-04-06 02:00:18,Gujarat,Dwarka,Dwarka,25.4,,,
+2026-04-06 03:59:02,Gujarat,Dwarka,Dwarka,25.2,73.0,Zone 4,Zone 5
+2026-04-06 04:15:49,Gujarat,Dwarka,Dwarka,25.2,73.0,Zone 4,Zone 5
+2026-04-06 07:39:15,Gujarat,Dwarka,Dwarka,25.1,75.0,Zone 4,Zone 5
+2026-04-06 11:21:19,Gujarat,Dwarka,Dwarka,,69.0,,
+2026-04-06 14:36:41,Gujarat,Dwarka,Dwarka,17.3,69.0,Zone 3,Zone 4
+2026-04-06 14:52:03,Gujarat,Dwarka,Dwarka,17.3,,,
+2026-04-06 17:16:54,Gujarat,Dwarka,Dwarka,27.8,73.0,Zone 4,Zone 5
+2026-04-06 17:27:55,Gujarat,Dwarka,Dwarka,27.8,73.0,Zone 4,Zone 5
+2026-04-06 18:34:12,Gujarat,Dwarka,Dwarka,27.1,79.0,Zone 4,Zone 5
+2026-04-06 21:15:15,Gujarat,Dwarka,Dwarka,26.5,87.0,Zone 4,Zone 5
+2026-04-06 21:30:32,Gujarat,Dwarka,Dwarka,,87.0,,
+2026-04-06 23:13:21,Gujarat,Dwarka,Dwarka,26.4,90.0,Zone 4,Zone 5
+2026-04-06 23:28:00,Gujarat,Dwarka,Dwarka,26.4,90.0,Zone 4,Zone 5
+2026-04-07 00:26:26,Gujarat,Dwarka,Dwarka,26.4,92.0,Zone 4,Zone 5
+2026-04-07 00:46:20,Gujarat,Dwarka,Dwarka,26.4,,,
+2026-04-07 02:39:58,Gujarat,Dwarka,Dwarka,26.4,91.0,Zone 4,Zone 5
+2026-04-07 03:06:37,Gujarat,Dwarka,Dwarka,26.4,91.0,Zone 4,Zone 5
+2026-04-07 03:34:26,Gujarat,Dwarka,Dwarka,,91.0,,
+2026-04-07 05:20:46,Gujarat,Dwarka,Dwarka,26.2,94.0,Zone 4,Zone 5
+2026-04-07 12:27:50,Gujarat,Dwarka,Dwarka,,87.0,,
+2026-04-07 14:29:45,Gujarat,Dwarka,Dwarka,28.3,86.0,Zone 4,Zone 5
+2026-04-07 17:24:23,Gujarat,Dwarka,Dwarka,,88.0,,
+2026-04-07 20:36:23,Gujarat,Dwarka,Dwarka,,95.0,,
+2026-04-07 21:29:55,Gujarat,Dwarka,Dwarka,,95.0,,
+2026-04-08 00:04:29,Gujarat,Dwarka,Dwarka,26.4,94.0,Zone 4,Zone 5
+2026-04-08 00:33:17,Gujarat,Dwarka,Dwarka,26.4,94.0,Zone 4,Zone 5
+2026-04-08 03:11:03,Gujarat,Dwarka,Dwarka,26.3,94.0,Zone 4,Zone 5
+2026-04-08 03:25:20,Gujarat,Dwarka,Dwarka,26.3,94.0,Zone 4,Zone 5
+2026-04-08 12:29:31,Gujarat,Dwarka,Dwarka,16.1,68.0,Zone 3,Zone 4
+2026-04-08 12:45:17,Gujarat,Dwarka,Dwarka,16.1,,,
+2026-04-08 15:20:01,Gujarat,Dwarka,Dwarka,,67.0,,
+2026-04-08 15:39:52,Gujarat,Dwarka,Dwarka,,67.0,,
+2026-04-08 17:25:11,Gujarat,Dwarka,Dwarka,,69.0,,
+2026-04-08 19:43:18,Gujarat,Dwarka,Dwarka,,80.0,,
+2026-04-08 20:38:26,Gujarat,Dwarka,Dwarka,,80.0,,
+2026-04-08 22:29:41,Gujarat,Dwarka,Dwarka,26.4,81.0,Zone 4,Zone 5
+2026-04-08 22:48:55,Gujarat,Dwarka,Dwarka,26.4,,,
+2026-04-08 23:40:25,Gujarat,Dwarka,Dwarka,26.4,,,
+2026-04-09 02:15:15,Gujarat,Dwarka,Dwarka,26.2,78.0,Zone 4,Zone 5
+2026-04-09 02:29:38,Gujarat,Dwarka,Dwarka,26.2,78.0,Zone 4,Zone 5
+2026-04-09 03:10:20,Gujarat,Dwarka,Dwarka,25.9,78.0,Zone 4,Zone 5
+2026-04-09 03:26:58,Gujarat,Dwarka,Dwarka,25.9,78.0,Zone 4,Zone 5
+2026-04-09 08:53:07,Gujarat,Dwarka,Dwarka,26.9,,,
+2026-04-09 11:52:24,Gujarat,Dwarka,Dwarka,,73.0,,
+2026-04-09 12:34:23,Gujarat,Dwarka,Dwarka,,73.0,,
+2026-04-09 15:26:14,Gujarat,Dwarka,Dwarka,,72.0,,
+2026-04-09 18:51:32,Gujarat,Dwarka,Dwarka,,79.0,,
+2026-04-09 21:55:52,Gujarat,Dwarka,Dwarka,27.1,,,
+2026-04-10 00:32:30,Gujarat,Dwarka,Dwarka,26.6,91.0,Zone 4,Zone 5
+2026-04-10 02:56:45,Gujarat,Dwarka,Dwarka,26.1,,,
+2026-04-10 03:14:24,Gujarat,Dwarka,Dwarka,26.1,,,
+2026-04-10 04:54:35,Gujarat,Dwarka,Dwarka,25.6,,,
+2026-04-10 05:06:51,Gujarat,Dwarka,Dwarka,25.6,,,
+2026-04-10 07:41:23,Gujarat,Dwarka,Dwarka,25.1,,,
+2026-04-10 14:36:37,Gujarat,Dwarka,Dwarka,,69.0,,
+2026-04-10 16:07:03,Gujarat,Dwarka,Dwarka,,72.0,,
+2026-04-10 16:23:18,Gujarat,Dwarka,Dwarka,,72.0,,
+2026-04-10 19:29:59,Gujarat,Dwarka,Dwarka,,89.0,,
+2026-04-10 22:35:08,Gujarat,Dwarka,Dwarka,,91.0,,
+2026-04-11 01:13:08,Gujarat,Dwarka,Dwarka,26.4,94.0,Zone 4,Zone 5
+2026-04-11 01:36:00,Gujarat,Dwarka,Dwarka,26.4,94.0,Zone 4,Zone 5
+2026-04-11 04:05:49,Gujarat,Dwarka,Dwarka,26.1,94.0,Zone 4,Zone 5
+2026-04-11 04:22:26,Gujarat,Dwarka,Dwarka,26.1,94.0,Zone 4,Zone 5
+2026-04-11 07:29:21,Gujarat,Dwarka,Dwarka,25.6,92.0,Zone 4,Zone 5
+2026-04-11 09:54:49,Gujarat,Dwarka,Dwarka,27.4,85.0,Zone 4,Zone 5
+2026-04-11 13:27:50,Gujarat,Dwarka,Dwarka,,76.0,,
+2026-04-11 16:59:32,Gujarat,Dwarka,Dwarka,,72.0,,
+2026-04-11 17:11:16,Gujarat,Dwarka,Dwarka,,72.0,,
+2026-04-11 19:40:57,Gujarat,Dwarka,Dwarka,,86.0,,
+2026-04-11 20:05:35,Gujarat,Dwarka,Dwarka,,86.0,,
+2026-04-11 20:37:40,Gujarat,Dwarka,Dwarka,,86.0,,
+2026-04-11 22:22:37,Gujarat,Dwarka,Dwarka,26.7,89.0,Zone 4,Zone 5
+2026-04-11 23:00:15,Gujarat,Dwarka,Dwarka,26.7,,,
+2026-04-12 01:04:33,Gujarat,Dwarka,Dwarka,26.4,94.0,Zone 4,Zone 5
+2026-04-12 01:13:24,Gujarat,Dwarka,Dwarka,26.4,94.0,Zone 4,Zone 5
+2026-04-12 04:00:04,Gujarat,Dwarka,Dwarka,26.1,,,
+2026-04-12 09:10:43,Gujarat,Dwarka,Dwarka,27.2,84.0,Zone 4,Zone 5
+2026-04-12 16:07:33,Gujarat,Dwarka,Dwarka,,80.0,,
+2026-04-12 16:24:45,Gujarat,Dwarka,Dwarka,,80.0,,
+2026-04-12 19:30:46,Gujarat,Dwarka,Dwarka,27.7,91.0,Zone 4,Zone 5
+2026-04-12 19:53:20,Gujarat,Dwarka,Dwarka,27.7,,,
+2026-04-12 22:06:27,Gujarat,Dwarka,Dwarka,,96.0,,
+2026-04-12 22:26:22,Gujarat,Dwarka,Dwarka,,96.0,,
+2026-04-13 01:09:03,Gujarat,Dwarka,Dwarka,,100.0,,
+2026-04-13 01:20:38,Gujarat,Dwarka,Dwarka,,100.0,,
+2026-04-13 04:01:29,Gujarat,Dwarka,Dwarka,,100.0,,
+2026-04-13 14:05:08,Gujarat,Dwarka,Dwarka,,75.0,,
+2026-04-13 17:25:55,Gujarat,Dwarka,Dwarka,,84.0,,
+2026-04-14 05:11:23,Gujarat,Dwarka,Dwarka,,93.0,,
+2026-04-14 09:23:56,Gujarat,Dwarka,Dwarka,,88.0,,
+2026-04-14 15:30:56,Gujarat,Dwarka,Dwarka,,79.0,,
+2026-04-14 21:36:47,Gujarat,Dwarka,Dwarka,,86.0,,
+2026-04-14 21:50:41,Gujarat,Dwarka,Dwarka,,86.0,,
+2026-04-15 01:10:15,Gujarat,Dwarka,Dwarka,,87.0,,
+2026-04-15 01:35:48,Gujarat,Dwarka,Dwarka,,87.0,,
+2026-04-15 02:36:14,Gujarat,Dwarka,Dwarka,,85.0,,
+2026-04-15 05:11:24,Gujarat,Dwarka,Dwarka,26.1,84.0,Zone 4,Zone 5
+2026-04-15 05:26:40,Gujarat,Dwarka,Dwarka,26.1,84.0,Zone 4,Zone 5
+2026-04-15 07:39:09,Gujarat,Dwarka,Dwarka,26.1,88.0,Zone 4,Zone 5
+2026-04-15 10:52:45,Gujarat,Dwarka,Dwarka,,81.0,,
+2026-04-15 18:13:13,Gujarat,Dwarka,Dwarka,,84.0,,
+2026-04-15 18:50:40,Gujarat,Dwarka,Dwarka,,85.0,,
+2026-04-15 21:45:09,Gujarat,Dwarka,Dwarka,26.6,,,
+2026-04-16 02:35:37,Gujarat,Dwarka,Dwarka,26.0,96.0,Zone 4,Zone 5
+2026-04-16 05:10:43,Gujarat,Dwarka,Dwarka,26.1,89.0,Zone 4,Zone 5
+2026-04-16 05:27:35,Gujarat,Dwarka,Dwarka,26.1,89.0,Zone 4,Zone 5
+2026-04-16 07:46:52,Gujarat,Dwarka,Dwarka,26.5,88.0,Zone 4,Zone 5
+2026-04-16 10:59:47,Gujarat,Dwarka,Dwarka,20.8,,,
+2026-04-16 13:48:00,Gujarat,Dwarka,Dwarka,,78.0,,
+2026-04-16 17:34:57,Gujarat,Dwarka,Dwarka,,87.0,,
+2026-04-16 20:24:07,Gujarat,Dwarka,Dwarka,26.8,94.0,Zone 4,Zone 5
+2026-04-16 20:35:42,Gujarat,Dwarka,Dwarka,26.8,94.0,Zone 4,Zone 5
+2026-04-16 23:37:50,Gujarat,Dwarka,Dwarka,26.4,93.0,Zone 4,Zone 5
+2026-04-17 02:26:58,Gujarat,Dwarka,Dwarka,26.2,94.0,Zone 4,Zone 5
+2026-04-17 02:32:33,Gujarat,Dwarka,Dwarka,26.2,94.0,Zone 4,Zone 5
+2026-04-17 03:12:38,Gujarat,Dwarka,Dwarka,26.2,,,
+2026-04-17 05:10:34,Gujarat,Dwarka,Dwarka,26.1,97.0,Zone 4,Zone 5
+2026-04-17 05:25:17,Gujarat,Dwarka,Dwarka,26.1,97.0,Zone 4,Zone 5
+2026-04-17 09:08:59,Gujarat,Dwarka,Dwarka,13.2,89.0,Zone 2,Zone 4
+2026-04-17 10:56:53,Gujarat,Dwarka,Dwarka,,85.0,,
+2026-04-17 18:10:46,Gujarat,Dwarka,Dwarka,,78.0,,
+2026-04-17 20:24:35,Gujarat,Dwarka,Dwarka,27.2,91.0,Zone 4,Zone 5
+2026-04-17 21:11:56,Gujarat,Dwarka,Dwarka,27.2,,,
+2026-04-17 23:19:15,Gujarat,Dwarka,Dwarka,26.4,95.0,Zone 4,Zone 5
+2026-04-17 23:31:04,Gujarat,Dwarka,Dwarka,26.4,95.0,Zone 4,Zone 5
+2026-04-18 01:42:25,Gujarat,Dwarka,Dwarka,26.3,92.0,Zone 4,Zone 5
+2026-04-18 02:14:52,Gujarat,Dwarka,Dwarka,26.3,92.0,Zone 4,Zone 5
+2026-04-18 04:06:56,Gujarat,Dwarka,Dwarka,26.1,89.0,Zone 4,Zone 5
+2026-04-18 04:42:40,Gujarat,Dwarka,Dwarka,26.1,,,
+2026-04-18 07:33:33,Gujarat,Dwarka,Dwarka,,95.0,,
+2026-04-18 10:35:47,Gujarat,Dwarka,Dwarka,,88.0,,
+2026-04-18 12:54:42,Gujarat,Dwarka,Dwarka,28.1,83.0,Zone 4,Zone 5
+2026-04-18 16:08:53,Gujarat,Dwarka,Dwarka,28.9,81.0,Zone 4,Zone 5
+2026-04-18 16:42:52,Gujarat,Dwarka,Dwarka,28.9,,,
+2026-04-18 18:54:24,Gujarat,Dwarka,Dwarka,27.5,84.0,Zone 4,Zone 5
+2026-04-18 19:31:48,Gujarat,Dwarka,Dwarka,27.5,84.0,Zone 4,Zone 5
+2026-04-18 21:37:07,Gujarat,Dwarka,Dwarka,26.4,80.0,Zone 4,Zone 5
+2026-04-18 22:07:21,Gujarat,Dwarka,Dwarka,26.4,,,
+2026-04-19 00:14:15,Gujarat,Dwarka,Dwarka,26.0,83.0,Zone 4,Zone 5
+2026-04-19 00:36:25,Gujarat,Dwarka,Dwarka,26.0,83.0,Zone 4,Zone 5
+2026-04-19 02:21:16,Gujarat,Dwarka,Dwarka,25.6,81.0,Zone 4,Zone 5
+2026-04-19 03:03:02,Gujarat,Dwarka,Dwarka,25.6,,,
+2026-04-19 05:03:16,Gujarat,Dwarka,Dwarka,25.3,81.0,Zone 4,Zone 5
+2026-04-19 05:19:05,Gujarat,Dwarka,Dwarka,25.3,81.0,Zone 4,Zone 5
+2026-04-19 09:16:40,Gujarat,Dwarka,Dwarka,27.0,77.0,Zone 4,Zone 5
+2026-04-19 12:46:40,Gujarat,Dwarka,Dwarka,28.2,,,
+2026-04-19 15:15:17,Gujarat,Dwarka,Dwarka,29.7,72.0,Zone 4,Zone 5
+2026-04-19 15:30:41,Gujarat,Dwarka,Dwarka,29.7,72.0,Zone 4,Zone 5
+2026-04-19 18:26:45,Gujarat,Dwarka,Dwarka,28.8,78.0,Zone 4,Zone 5
+2026-04-19 18:53:50,Gujarat,Dwarka,Dwarka,28.8,,,
+2026-04-19 20:42:18,Gujarat,Dwarka,Dwarka,26.9,86.0,Zone 4,Zone 5
+2026-04-19 21:07:01,Gujarat,Dwarka,Dwarka,26.9,86.0,Zone 4,Zone 5
+2026-04-19 21:37:04,Gujarat,Dwarka,Dwarka,,86.0,,
+2026-04-19 23:20:03,Gujarat,Dwarka,Dwarka,26.6,89.0,Zone 4,Zone 5
+2026-04-20 02:05:45,Gujarat,Dwarka,Dwarka,26.2,92.0,Zone 4,Zone 5
+2026-04-20 02:22:50,Gujarat,Dwarka,Dwarka,26.2,92.0,Zone 4,Zone 5
+2026-04-20 04:21:25,Gujarat,Dwarka,Dwarka,26.1,94.0,Zone 4,Zone 5
+2026-04-20 13:33:06,Gujarat,Dwarka,Dwarka,29.2,77.0,Zone 4,Zone 5
+2026-04-20 19:53:52,Gujarat,Dwarka,Dwarka,27.4,,,
+2026-04-21 00:09:47,Gujarat,Dwarka,Dwarka,26.6,87.0,Zone 4,Zone 5
+2026-04-21 00:32:14,Gujarat,Dwarka,Dwarka,26.6,87.0,Zone 4,Zone 5
+2026-04-21 03:14:48,Gujarat,Dwarka,Dwarka,26.2,92.0,Zone 4,Zone 5
+2026-04-21 03:29:27,Gujarat,Dwarka,Dwarka,26.2,92.0,Zone 4,Zone 5
+2026-04-21 05:11:32,Gujarat,Dwarka,Dwarka,25.8,92.0,Zone 4,Zone 5
+2026-04-21 05:26:50,Gujarat,Dwarka,Dwarka,25.8,92.0,Zone 4,Zone 5
+2026-04-21 11:42:38,Gujarat,Dwarka,Dwarka,28.4,,,
+2026-04-21 13:51:55,Gujarat,Dwarka,Dwarka,29.1,75.0,Zone 4,Zone 5
+2026-04-21 16:53:24,Gujarat,Dwarka,Dwarka,29.3,73.0,Zone 4,Zone 5
+2026-04-21 20:24:13,Gujarat,Dwarka,Dwarka,27.0,88.0,Zone 4,Zone 5
+2026-04-21 20:42:31,Gujarat,Dwarka,Dwarka,27.0,,,
+2026-04-21 23:09:21,Gujarat,Dwarka,Dwarka,26.6,89.0,Zone 4,Zone 5
+2026-04-21 23:31:19,Gujarat,Dwarka,Dwarka,26.6,89.0,Zone 4,Zone 5
+2026-04-22 02:00:43,Gujarat,Dwarka,Dwarka,26.4,92.0,Zone 4,Zone 5
+2026-04-22 02:19:56,Gujarat,Dwarka,Dwarka,26.4,92.0,Zone 4,Zone 5
+2026-04-22 04:07:11,Gujarat,Dwarka,Dwarka,26.3,90.0,Zone 4,Zone 5
+2026-04-22 04:43:09,Gujarat,Dwarka,Dwarka,26.3,,,
+2026-04-22 07:41:24,Gujarat,Dwarka,Dwarka,26.4,,,
+2026-04-22 10:54:36,Gujarat,Dwarka,Dwarka,28.4,77.0,Zone 4,Zone 5
+2026-04-22 11:39:34,Gujarat,Dwarka,Dwarka,,77.0,,
+2026-04-22 13:50:10,Gujarat,Dwarka,Dwarka,29.4,75.0,Zone 4,Zone 5
+2026-04-22 15:36:55,Gujarat,Dwarka,Dwarka,28.8,80.0,Zone 4,Zone 5
+2026-04-22 18:13:58,Gujarat,Dwarka,Dwarka,28.4,87.0,Zone 4,Zone 5
+2026-04-22 20:24:36,Gujarat,Dwarka,Dwarka,27.4,94.0,Zone 4,Zone 5
+2026-04-22 20:41:20,Gujarat,Dwarka,Dwarka,27.4,,,
+2026-04-22 23:07:53,Gujarat,Dwarka,Dwarka,27.1,94.0,Zone 4,Zone 5
+2026-04-22 23:30:24,Gujarat,Dwarka,Dwarka,27.1,94.0,Zone 4,Zone 5
+2026-04-23 01:45:06,Gujarat,Dwarka,Dwarka,26.8,95.0,Zone 4,Zone 5
+2026-04-23 02:23:39,Gujarat,Dwarka,Dwarka,26.8,95.0,Zone 4,Zone 5
+2026-04-23 04:15:32,Gujarat,Dwarka,Dwarka,26.4,95.0,Zone 4,Zone 5
+2026-04-23 06:42:48,Gujarat,Dwarka,Dwarka,26.5,97.0,Zone 4,Zone 5
+2026-04-23 10:09:37,Gujarat,Dwarka,Dwarka,28.1,86.0,Zone 4,Zone 5
+2026-04-23 12:37:14,Gujarat,Dwarka,Dwarka,29.2,82.0,Zone 4,Zone 5
+2026-04-23 18:52:26,Gujarat,Dwarka,Dwarka,28.8,,,
+2026-04-23 21:21:34,Gujarat,Dwarka,Dwarka,27.5,94.0,Zone 4,Zone 5
+2026-04-23 23:27:19,Gujarat,Dwarka,Dwarka,27.2,96.0,Zone 4,Zone 5
+2026-04-24 00:35:55,Gujarat,Dwarka,Dwarka,27.2,96.0,Zone 4,Zone 5
+2026-04-24 00:59:13,Gujarat,Dwarka,Dwarka,27.2,,,
+2026-04-24 02:58:47,Gujarat,Dwarka,Dwarka,26.7,96.0,Zone 4,Zone 5
+2026-04-24 03:14:10,Gujarat,Dwarka,Dwarka,26.7,96.0,Zone 4,Zone 5
+2026-04-24 03:43:38,Gujarat,Dwarka,Dwarka,26.7,,,
+2026-04-24 11:50:40,Gujarat,Dwarka,Dwarka,29.2,,,
+2026-04-24 15:18:08,Gujarat,Dwarka,Dwarka,30.4,78.0,Zone 4,Zone 5
+2026-04-24 18:47:56,Gujarat,Dwarka,Dwarka,29.8,,,
+2026-04-24 22:06:51,Gujarat,Dwarka,Dwarka,27.4,,,
+2026-04-25 01:05:42,Gujarat,Dwarka,Dwarka,27.2,,,

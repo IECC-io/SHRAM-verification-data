@@ -1,0 +1,554 @@
+logged_at_ist,state,district,station,Ta_C,RH_pct,zone_light,zone_hard
+2026-03-27 16:34:07,Manipur,Imphal East,Porompat,26.9,,,
+2026-03-27 17:10:45,Manipur,Imphal East,Porompat,25.0,,,
+2026-03-27 18:29:51,Manipur,Imphal East,Porompat,22.0,,,
+2026-03-27 18:58:21,Manipur,Imphal East,Porompat,21.4,8.0,Zone 3,Zone 4
+2026-03-27 19:45:14,Manipur,Imphal East,Porompat,21.5,,,
+2026-03-27 20:03:59,Manipur,Imphal East,Porompat,20.5,11.0,Zone 3,Zone 4
+2026-03-27 20:59:41,Manipur,Imphal East,Porompat,20.6,13.0,Zone 3,Zone 4
+2026-03-27 21:21:31,Manipur,Imphal East,Porompat,20.1,16.0,Zone 3,Zone 4
+2026-03-27 22:01:51,Manipur,Imphal East,Porompat,19.2,22.0,Zone 3,Zone 4
+2026-03-27 22:22:46,Manipur,Imphal East,Porompat,19.1,20.0,Zone 3,Zone 4
+2026-03-27 23:01:24,Manipur,Imphal East,Porompat,18.3,31.0,Zone 3,Zone 4
+2026-03-27 23:18:25,Manipur,Imphal East,Porompat,18.1,42.0,Zone 3,Zone 4
+2026-03-28 00:02:52,Manipur,Imphal East,Porompat,17.9,32.0,Zone 3,Zone 4
+2026-03-28 00:23:02,Manipur,Imphal East,Porompat,17.5,39.0,Zone 3,Zone 4
+2026-03-28 00:56:31,Manipur,Imphal East,Porompat,17.1,47.0,Zone 3,Zone 4
+2026-03-28 01:11:36,Manipur,Imphal East,Porompat,17.3,46.0,Zone 3,Zone 4
+2026-03-28 01:33:50,Manipur,Imphal East,Porompat,17.3,46.0,Zone 3,Zone 4
+2026-03-28 02:06:24,Manipur,Imphal East,Porompat,16.5,69.0,Zone 3,Zone 4
+2026-03-28 02:24:01,Manipur,Imphal East,Porompat,16.3,78.0,Zone 3,Zone 4
+2026-03-28 03:01:55,Manipur,Imphal East,Porompat,16.2,80.0,Zone 3,Zone 4
+2026-03-28 03:19:48,Manipur,Imphal East,Porompat,15.6,87.0,Zone 3,Zone 4
+2026-03-28 03:59:59,Manipur,Imphal East,Porompat,15.6,87.0,Zone 3,Zone 4
+2026-03-28 04:18:01,Manipur,Imphal East,Porompat,15.7,86.0,Zone 3,Zone 4
+2026-03-28 05:00:45,Manipur,Imphal East,Porompat,15.5,87.0,Zone 3,Zone 4
+2026-03-28 05:13:12,Manipur,Imphal East,Porompat,15.5,87.0,Zone 3,Zone 4
+2026-03-28 07:24:31,Manipur,Imphal East,Porompat,18.4,51.0,Zone 3,Zone 4
+2026-03-28 08:26:19,Manipur,Imphal East,Porompat,21.8,16.0,Zone 3,Zone 4
+2026-03-28 09:49:29,Manipur,Imphal East,Porompat,24.7,,,
+2026-03-28 10:33:30,Manipur,Imphal East,Porompat,24.8,,,
+2026-03-28 11:25:46,Manipur,Imphal East,Porompat,23.1,8.0,Zone 3,Zone 4
+2026-03-28 11:37:13,Manipur,Imphal East,Porompat,21.0,16.0,Zone 3,Zone 4
+2026-03-28 12:26:15,Manipur,Imphal East,Porompat,17.7,83.0,Zone 3,Zone 4
+2026-03-28 13:01:35,Manipur,Imphal East,Porompat,17.7,68.0,Zone 3,Zone 4
+2026-03-28 13:14:15,Manipur,Imphal East,Porompat,18.6,35.0,Zone 3,Zone 4
+2026-03-28 13:34:29,Manipur,Imphal East,Porompat,18.6,44.0,Zone 3,Zone 4
+2026-03-28 14:06:40,Manipur,Imphal East,Porompat,16.5,94.0,Zone 3,Zone 4
+2026-03-28 14:26:29,Manipur,Imphal East,Porompat,16.5,98.0,Zone 3,Zone 4
+2026-03-28 15:05:15,Manipur,Imphal East,Porompat,18.1,91.0,Zone 3,Zone 4
+2026-03-28 15:20:27,Manipur,Imphal East,Porompat,18.1,91.0,Zone 3,Zone 4
+2026-03-28 16:00:00,Manipur,Imphal East,Porompat,18.7,69.0,Zone 3,Zone 4
+2026-03-28 16:14:29,Manipur,Imphal East,Porompat,18.7,69.0,Zone 3,Zone 4
+2026-03-28 16:56:47,Manipur,Imphal East,Porompat,19.0,61.0,Zone 3,Zone 4
+2026-03-28 17:08:35,Manipur,Imphal East,Porompat,18.6,65.0,Zone 3,Zone 4
+2026-03-28 18:18:32,Manipur,Imphal East,Porompat,16.7,94.0,Zone 3,Zone 4
+2026-03-28 18:46:59,Manipur,Imphal East,Porompat,16.5,95.0,Zone 3,Zone 4
+2026-03-28 19:20:03,Manipur,Imphal East,Porompat,16.5,95.0,Zone 3,Zone 4
+2026-03-28 19:37:25,Manipur,Imphal East,Porompat,16.2,95.0,Zone 3,Zone 4
+2026-03-28 20:00:33,Manipur,Imphal East,Porompat,16.1,95.0,Zone 3,Zone 4
+2026-03-28 20:32:22,Manipur,Imphal East,Porompat,15.9,96.0,Zone 3,Zone 4
+2026-03-28 20:59:12,Manipur,Imphal East,Porompat,15.9,97.0,Zone 3,Zone 4
+2026-03-28 21:12:05,Manipur,Imphal East,Porompat,15.8,97.0,Zone 3,Zone 4
+2026-03-28 22:00:44,Manipur,Imphal East,Porompat,15.5,99.0,Zone 3,Zone 4
+2026-03-28 22:18:19,Manipur,Imphal East,Porompat,15.4,99.0,Zone 3,Zone 4
+2026-03-28 22:57:15,Manipur,Imphal East,Porompat,14.8,99.0,Zone 3,Zone 4
+2026-03-28 23:11:05,Manipur,Imphal East,Porompat,14.5,99.0,Zone 3,Zone 4
+2026-03-29 00:07:07,Manipur,Imphal East,Porompat,14.6,99.0,Zone 3,Zone 4
+2026-03-29 00:27:45,Manipur,Imphal East,Porompat,14.6,99.0,Zone 3,Zone 4
+2026-03-29 00:58:42,Manipur,Imphal East,Porompat,14.6,99.0,Zone 3,Zone 4
+2026-03-29 01:09:47,Manipur,Imphal East,Porompat,14.5,99.0,Zone 3,Zone 4
+2026-03-29 01:57:21,Manipur,Imphal East,Porompat,14.6,99.0,Zone 3,Zone 4
+2026-03-29 02:15:09,Manipur,Imphal East,Porompat,14.5,99.0,Zone 3,Zone 4
+2026-03-29 02:58:39,Manipur,Imphal East,Porompat,14.5,99.0,Zone 3,Zone 4
+2026-03-29 03:10:40,Manipur,Imphal East,Porompat,14.5,99.0,Zone 3,Zone 4
+2026-03-29 04:12:07,Manipur,Imphal East,Porompat,14.5,99.0,Zone 3,Zone 4
+2026-03-29 04:58:58,Manipur,Imphal East,Porompat,14.2,99.0,Zone 3,Zone 4
+2026-03-29 05:12:29,Manipur,Imphal East,Porompat,14.6,99.0,Zone 3,Zone 4
+2026-03-29 07:35:54,Manipur,Imphal East,Porompat,16.1,94.0,Zone 3,Zone 4
+2026-03-29 09:01:27,Manipur,Imphal East,Porompat,19.9,60.0,Zone 3,Zone 4
+2026-03-29 10:40:10,Manipur,Imphal East,Porompat,23.4,,,
+2026-03-29 10:57:34,Manipur,Imphal East,Porompat,23.4,,,
+2026-03-29 12:16:32,Manipur,Imphal East,Porompat,23.2,8.0,Zone 3,Zone 4
+2026-03-29 12:30:45,Manipur,Imphal East,Porompat,23.9,,,
+2026-03-29 13:25:50,Manipur,Imphal East,Porompat,23.7,,,
+2026-03-29 13:28:17,Manipur,Imphal East,Porompat,24.2,,,
+2026-03-29 14:07:38,Manipur,Imphal East,Porompat,23.9,,,
+2026-03-29 14:25:15,Manipur,Imphal East,Porompat,23.5,,,
+2026-03-29 15:05:04,Manipur,Imphal East,Porompat,23.9,,,
+2026-03-29 15:20:57,Manipur,Imphal East,Porompat,23.9,,,
+2026-03-29 16:00:52,Manipur,Imphal East,Porompat,23.4,,,
+2026-03-29 16:19:24,Manipur,Imphal East,Porompat,23.3,,,
+2026-03-29 16:57:12,Manipur,Imphal East,Porompat,23.0,7.0,Zone 3,Zone 4
+2026-03-29 17:09:33,Manipur,Imphal East,Porompat,22.9,8.0,Zone 3,Zone 4
+2026-03-29 18:19:18,Manipur,Imphal East,Porompat,21.3,17.0,Zone 3,Zone 4
+2026-03-29 18:47:49,Manipur,Imphal East,Porompat,21.3,,,
+2026-03-29 19:22:33,Manipur,Imphal East,Porompat,20.0,62.0,Zone 3,Zone 4
+2026-03-29 19:38:37,Manipur,Imphal East,Porompat,19.9,72.0,Zone 3,Zone 4
+2026-03-29 20:02:43,Manipur,Imphal East,Porompat,19.4,77.0,Zone 3,Zone 4
+2026-03-29 20:34:28,Manipur,Imphal East,Porompat,19.1,80.0,Zone 3,Zone 4
+2026-03-29 20:59:43,Manipur,Imphal East,Porompat,18.6,86.0,Zone 3,Zone 4
+2026-03-29 21:14:53,Manipur,Imphal East,Porompat,18.4,87.0,Zone 3,Zone 4
+2026-03-29 22:02:38,Manipur,Imphal East,Porompat,17.6,92.0,Zone 3,Zone 4
+2026-03-29 22:19:24,Manipur,Imphal East,Porompat,17.6,93.0,Zone 3,Zone 4
+2026-03-29 22:58:30,Manipur,Imphal East,Porompat,17.4,91.0,Zone 3,Zone 4
+2026-03-29 23:12:51,Manipur,Imphal East,Porompat,17.4,91.0,Zone 3,Zone 4
+2026-03-30 00:09:10,Manipur,Imphal East,Porompat,17.0,93.0,Zone 3,Zone 4
+2026-03-30 00:29:59,Manipur,Imphal East,Porompat,16.8,93.0,Zone 3,Zone 4
+2026-03-30 01:01:31,Manipur,Imphal East,Porompat,16.8,94.0,Zone 3,Zone 4
+2026-03-30 01:11:13,Manipur,Imphal East,Porompat,16.8,93.0,Zone 3,Zone 4
+2026-03-30 01:59:16,Manipur,Imphal East,Porompat,16.5,95.0,Zone 3,Zone 4
+2026-03-30 02:17:40,Manipur,Imphal East,Porompat,16.8,93.0,Zone 3,Zone 4
+2026-03-30 03:00:10,Manipur,Imphal East,Porompat,16.5,94.0,Zone 3,Zone 4
+2026-03-30 03:13:24,Manipur,Imphal East,Porompat,16.2,94.0,Zone 3,Zone 4
+2026-03-30 03:59:06,Manipur,Imphal East,Porompat,16.2,97.0,Zone 3,Zone 4
+2026-03-30 04:15:03,Manipur,Imphal East,Porompat,16.0,97.0,Zone 3,Zone 4
+2026-03-30 05:00:12,Manipur,Imphal East,Porompat,16.2,98.0,Zone 3,Zone 4
+2026-03-30 05:14:42,Manipur,Imphal East,Porompat,16.2,98.0,Zone 3,Zone 4
+2026-03-30 07:38:20,Manipur,Imphal East,Porompat,16.7,99.0,Zone 3,Zone 4
+2026-03-30 09:04:17,Manipur,Imphal East,Porompat,21.1,79.0,Zone 3,Zone 4
+2026-03-30 10:52:43,Manipur,Imphal East,Porompat,24.1,20.0,Zone 3,Zone 4
+2026-03-30 11:11:07,Manipur,Imphal East,Porompat,24.1,20.0,Zone 3,Zone 4
+2026-03-30 12:54:16,Manipur,Imphal East,Porompat,24.4,9.0,Zone 3,Zone 4
+2026-03-30 13:28:56,Manipur,Imphal East,Porompat,22.1,30.0,Zone 3,Zone 4
+2026-03-30 14:39:25,Manipur,Imphal East,Porompat,21.2,95.0,Zone 3,Zone 5
+2026-03-30 14:56:14,Manipur,Imphal East,Porompat,22.6,90.0,Zone 3,Zone 5
+2026-03-30 16:19:01,Manipur,Imphal East,Porompat,22.7,82.0,Zone 3,Zone 5
+2026-03-30 16:30:49,Manipur,Imphal East,Porompat,23.1,77.0,Zone 3,Zone 4
+2026-03-30 17:28:16,Manipur,Imphal East,Porompat,22.3,69.0,Zone 3,Zone 4
+2026-03-30 17:33:58,Manipur,Imphal East,Porompat,22.3,69.0,Zone 3,Zone 4
+2026-03-30 18:45:25,Manipur,Imphal East,Porompat,20.3,93.0,Zone 3,Zone 4
+2026-03-30 19:30:10,Manipur,Imphal East,Porompat,20.3,95.0,Zone 3,Zone 4
+2026-03-30 20:32:50,Manipur,Imphal East,Porompat,20.4,94.0,Zone 3,Zone 4
+2026-03-30 20:47:25,Manipur,Imphal East,Porompat,20.4,94.0,Zone 3,Zone 4
+2026-03-30 22:07:33,Manipur,Imphal East,Porompat,19.8,94.0,Zone 3,Zone 4
+2026-03-30 22:24:21,Manipur,Imphal East,Porompat,19.7,94.0,Zone 3,Zone 4
+2026-03-30 23:04:44,Manipur,Imphal East,Porompat,19.6,95.0,Zone 3,Zone 4
+2026-03-30 23:23:57,Manipur,Imphal East,Porompat,19.5,96.0,Zone 3,Zone 4
+2026-03-31 00:06:25,Manipur,Imphal East,Porompat,18.9,98.0,Zone 3,Zone 4
+2026-03-31 00:27:14,Manipur,Imphal East,Porompat,18.8,98.0,Zone 3,Zone 4
+2026-03-31 01:26:21,Manipur,Imphal East,Porompat,18.4,100.0,Zone 3,Zone 4
+2026-03-31 02:13:18,Manipur,Imphal East,Porompat,18.3,100.0,Zone 3,Zone 4
+2026-03-31 02:29:13,Manipur,Imphal East,Porompat,18.3,100.0,Zone 3,Zone 4
+2026-03-31 03:10:24,Manipur,Imphal East,Porompat,18.1,99.0,Zone 3,Zone 4
+2026-03-31 03:24:57,Manipur,Imphal East,Porompat,18.0,99.0,Zone 3,Zone 4
+2026-03-31 04:04:00,Manipur,Imphal East,Porompat,18.1,99.0,Zone 3,Zone 4
+2026-03-31 04:22:07,Manipur,Imphal East,Porompat,18.0,99.0,Zone 3,Zone 4
+2026-03-31 05:03:43,Manipur,Imphal East,Porompat,18.0,99.0,Zone 3,Zone 4
+2026-03-31 05:18:56,Manipur,Imphal East,Porompat,18.3,99.0,Zone 3,Zone 4
+2026-03-31 07:34:24,Manipur,Imphal East,Porompat,19.3,96.0,Zone 3,Zone 4
+2026-03-31 08:56:04,Manipur,Imphal East,Porompat,21.1,83.0,Zone 3,Zone 4
+2026-03-31 10:38:02,Manipur,Imphal East,Porompat,24.3,19.0,Zone 3,Zone 4
+2026-03-31 10:59:12,Manipur,Imphal East,Porompat,24.6,17.0,Zone 3,Zone 4
+2026-03-31 12:23:42,Manipur,Imphal East,Porompat,25.8,,,
+2026-03-31 12:39:25,Manipur,Imphal East,Porompat,26.4,,,
+2026-03-31 13:46:08,Manipur,Imphal East,Porompat,27.1,,,
+2026-03-31 14:25:54,Manipur,Imphal East,Porompat,27.3,,,
+2026-03-31 15:15:28,Manipur,Imphal East,Porompat,26.2,,,
+2026-03-31 15:35:23,Manipur,Imphal East,Porompat,26.0,,,
+2026-03-31 16:37:19,Manipur,Imphal East,Porompat,24.9,8.0,Zone 3,Zone 4
+2026-03-31 17:16:26,Manipur,Imphal East,Porompat,24.0,14.0,Zone 3,Zone 4
+2026-03-31 17:30:22,Manipur,Imphal East,Porompat,23.6,18.0,Zone 3,Zone 4
+2026-03-31 18:41:43,Manipur,Imphal East,Porompat,22.6,31.0,Zone 3,Zone 4
+2026-03-31 19:27:59,Manipur,Imphal East,Porompat,23.3,22.0,Zone 3,Zone 4
+2026-03-31 20:31:03,Manipur,Imphal East,Porompat,22.9,27.0,Zone 3,Zone 4
+2026-03-31 20:46:11,Manipur,Imphal East,Porompat,21.9,47.0,Zone 3,Zone 4
+2026-03-31 21:41:25,Manipur,Imphal East,Porompat,21.6,72.0,Zone 3,Zone 4
+2026-03-31 22:07:37,Manipur,Imphal East,Porompat,20.9,86.0,Zone 3,Zone 4
+2026-03-31 23:25:37,Manipur,Imphal East,Porompat,20.9,90.0,Zone 3,Zone 4
+2026-03-31 23:33:27,Manipur,Imphal East,Porompat,20.9,90.0,Zone 3,Zone 4
+2026-04-01 00:28:57,Manipur,Imphal East,Porompat,20.6,89.0,Zone 3,Zone 4
+2026-04-01 00:47:44,Manipur,Imphal East,Porompat,20.3,92.0,Zone 3,Zone 4
+2026-04-01 01:27:07,Manipur,Imphal East,Porompat,20.0,93.0,Zone 3,Zone 4
+2026-04-01 01:38:56,Manipur,Imphal East,Porompat,20.1,92.0,Zone 3,Zone 4
+2026-04-01 02:11:24,Manipur,Imphal East,Porompat,20.2,90.0,Zone 3,Zone 4
+2026-04-01 02:38:27,Manipur,Imphal East,Porompat,19.5,90.0,Zone 3,Zone 4
+2026-04-01 03:07:22,Manipur,Imphal East,Porompat,19.3,90.0,Zone 3,Zone 4
+2026-04-01 03:37:41,Manipur,Imphal East,Porompat,19.3,91.0,Zone 3,Zone 4
+2026-04-01 04:02:41,Manipur,Imphal East,Porompat,19.3,92.0,Zone 3,Zone 4
+2026-04-01 04:21:43,Manipur,Imphal East,Porompat,19.1,93.0,Zone 3,Zone 4
+2026-04-01 05:03:00,Manipur,Imphal East,Porompat,18.5,98.0,Zone 3,Zone 4
+2026-04-01 05:15:16,Manipur,Imphal East,Porompat,18.4,98.0,Zone 3,Zone 4
+2026-04-01 07:42:41,Manipur,Imphal East,Porompat,20.9,93.0,Zone 3,Zone 5
+2026-04-01 09:08:46,Manipur,Imphal East,Porompat,23.2,19.0,Zone 3,Zone 4
+2026-04-01 10:53:17,Manipur,Imphal East,Porompat,26.3,9.0,Zone 3,Zone 4
+2026-04-01 11:33:27,Manipur,Imphal East,Porompat,27.0,9.0,Zone 3,Zone 4
+2026-04-02 12:23:41,Manipur,Imphal East,Porompat,27.3,,,
+2026-04-02 13:35:48,Manipur,Imphal East,Porompat,27.4,,,
+2026-04-02 13:44:01,Manipur,Imphal East,Porompat,27.8,,,
+2026-04-02 15:10:34,Manipur,Imphal East,Porompat,28.7,,,
+2026-04-02 15:31:23,Manipur,Imphal East,Porompat,28.2,,,
+2026-04-02 16:27:30,Manipur,Imphal East,Porompat,27.3,,,
+2026-04-02 16:35:35,Manipur,Imphal East,Porompat,27.3,,,
+2026-04-02 17:14:50,Manipur,Imphal East,Porompat,25.4,10.0,Zone 3,Zone 4
+2026-04-02 17:26:42,Manipur,Imphal East,Porompat,25.1,13.0,Zone 3,Zone 4
+2026-04-02 18:36:38,Manipur,Imphal East,Porompat,25.0,14.0,Zone 3,Zone 4
+2026-04-02 19:20:32,Manipur,Imphal East,Porompat,23.6,35.0,Zone 3,Zone 4
+2026-04-02 20:25:00,Manipur,Imphal East,Porompat,22.7,59.0,Zone 3,Zone 4
+2026-04-02 20:41:25,Manipur,Imphal East,Porompat,22.3,72.0,Zone 3,Zone 4
+2026-04-02 21:30:05,Manipur,Imphal East,Porompat,22.6,71.0,Zone 3,Zone 4
+2026-04-02 22:04:49,Manipur,Imphal East,Porompat,23.3,64.0,Zone 3,Zone 4
+2026-04-02 22:31:05,Manipur,Imphal East,Porompat,23.3,64.0,Zone 3,Zone 4
+2026-04-02 22:59:47,Manipur,Imphal East,Porompat,23.2,66.0,Zone 3,Zone 4
+2026-04-02 23:24:50,Manipur,Imphal East,Porompat,23.2,66.0,Zone 3,Zone 4
+2026-04-02 23:43:16,Manipur,Imphal East,Porompat,23.0,67.0,Zone 3,Zone 4
+2026-04-03 00:24:38,Manipur,Imphal East,Porompat,23.5,50.0,Zone 3,Zone 4
+2026-04-03 01:03:50,Manipur,Imphal East,Porompat,23.1,56.0,Zone 3,Zone 4
+2026-04-03 01:19:52,Manipur,Imphal East,Porompat,23.1,56.0,Zone 3,Zone 4
+2026-04-03 01:36:25,Manipur,Imphal East,Porompat,23.0,58.0,Zone 3,Zone 4
+2026-04-03 02:04:37,Manipur,Imphal East,Porompat,23.0,59.0,Zone 3,Zone 4
+2026-04-03 02:22:37,Manipur,Imphal East,Porompat,22.9,61.0,Zone 3,Zone 4
+2026-04-03 03:05:44,Manipur,Imphal East,Porompat,23.0,56.0,Zone 3,Zone 4
+2026-04-03 03:21:14,Manipur,Imphal East,Porompat,23.0,57.0,Zone 3,Zone 4
+2026-04-03 03:59:42,Manipur,Imphal East,Porompat,22.8,60.0,Zone 3,Zone 4
+2026-04-03 04:15:34,Manipur,Imphal East,Porompat,22.8,60.0,Zone 3,Zone 4
+2026-04-03 05:03:41,Manipur,Imphal East,Porompat,23.1,52.0,Zone 3,Zone 4
+2026-04-03 05:17:45,Manipur,Imphal East,Porompat,23.1,48.0,Zone 3,Zone 4
+2026-04-03 07:32:01,Manipur,Imphal East,Porompat,24.5,13.0,Zone 3,Zone 4
+2026-04-03 08:53:16,Manipur,Imphal East,Porompat,26.4,7.0,Zone 3,Zone 4
+2026-04-03 10:08:15,Manipur,Imphal East,Porompat,25.7,10.0,Zone 3,Zone 4
+2026-04-03 10:55:40,Manipur,Imphal East,Porompat,27.5,,,
+2026-04-03 11:42:25,Manipur,Imphal East,Porompat,28.8,,,
+2026-04-03 12:21:13,Manipur,Imphal East,Porompat,29.1,,,
+2026-04-03 13:32:27,Manipur,Imphal East,Porompat,29.7,,,
+2026-04-03 13:38:21,Manipur,Imphal East,Porompat,29.6,,,
+2026-04-03 14:38:07,Manipur,Imphal East,Porompat,29.4,,,
+2026-04-03 15:04:16,Manipur,Imphal East,Porompat,29.1,,,
+2026-04-03 15:54:35,Manipur,Imphal East,Porompat,28.1,,,
+2026-04-03 16:11:22,Manipur,Imphal East,Porompat,28.4,,,
+2026-04-03 16:55:14,Manipur,Imphal East,Porompat,27.2,6.0,Zone 4,Zone 4
+2026-04-03 17:06:56,Manipur,Imphal East,Porompat,27.2,6.0,Zone 4,Zone 4
+2026-04-03 17:35:02,Manipur,Imphal East,Porompat,26.7,9.0,Zone 3,Zone 4
+2026-04-03 18:28:27,Manipur,Imphal East,Porompat,25.7,13.0,Zone 3,Zone 4
+2026-04-03 19:08:15,Manipur,Imphal East,Porompat,24.9,21.0,Zone 3,Zone 4
+2026-04-03 19:33:37,Manipur,Imphal East,Porompat,24.3,29.0,Zone 3,Zone 4
+2026-04-03 20:28:19,Manipur,Imphal East,Porompat,23.0,72.0,Zone 3,Zone 4
+2026-04-03 21:08:36,Manipur,Imphal East,Porompat,22.1,83.0,Zone 3,Zone 4
+2026-04-03 21:20:36,Manipur,Imphal East,Porompat,22.8,81.0,Zone 3,Zone 5
+2026-04-03 22:08:26,Manipur,Imphal East,Porompat,23.4,72.0,Zone 3,Zone 4
+2026-04-03 22:25:50,Manipur,Imphal East,Porompat,22.3,84.0,Zone 3,Zone 5
+2026-04-03 23:03:18,Manipur,Imphal East,Porompat,21.9,90.0,Zone 3,Zone 5
+2026-04-03 23:19:12,Manipur,Imphal East,Porompat,22.0,89.0,Zone 3,Zone 5
+2026-04-04 00:13:43,Manipur,Imphal East,Porompat,21.9,89.0,Zone 3,Zone 5
+2026-04-04 00:33:21,Manipur,Imphal East,Porompat,21.7,90.0,Zone 3,Zone 5
+2026-04-04 01:08:33,Manipur,Imphal East,Porompat,21.5,88.0,Zone 3,Zone 4
+2026-04-04 01:20:40,Manipur,Imphal East,Porompat,21.5,88.0,Zone 3,Zone 4
+2026-04-04 02:03:49,Manipur,Imphal East,Porompat,21.0,87.0,Zone 3,Zone 4
+2026-04-04 02:21:26,Manipur,Imphal East,Porompat,20.8,89.0,Zone 3,Zone 4
+2026-04-04 03:02:14,Manipur,Imphal East,Porompat,20.2,90.0,Zone 3,Zone 4
+2026-04-04 03:17:08,Manipur,Imphal East,Porompat,20.2,91.0,Zone 3,Zone 4
+2026-04-04 04:00:55,Manipur,Imphal East,Porompat,19.8,94.0,Zone 3,Zone 4
+2026-04-04 04:18:40,Manipur,Imphal East,Porompat,19.7,94.0,Zone 3,Zone 4
+2026-04-04 05:01:47,Manipur,Imphal East,Porompat,20.1,92.0,Zone 3,Zone 4
+2026-04-04 05:16:08,Manipur,Imphal East,Porompat,20.6,93.0,Zone 3,Zone 4
+2026-04-04 07:24:58,Manipur,Imphal East,Porompat,20.8,92.0,Zone 3,Zone 5
+2026-04-04 08:25:40,Manipur,Imphal East,Porompat,24.0,35.0,Zone 3,Zone 4
+2026-04-04 09:47:07,Manipur,Imphal East,Porompat,26.0,8.0,Zone 3,Zone 4
+2026-04-04 10:31:48,Manipur,Imphal East,Porompat,25.6,,,
+2026-04-04 11:26:18,Manipur,Imphal East,Porompat,27.1,,,
+2026-04-04 11:36:35,Manipur,Imphal East,Porompat,27.1,,,
+2026-04-04 12:28:08,Manipur,Imphal East,Porompat,28.5,,,
+2026-04-04 12:46:27,Manipur,Imphal East,Porompat,29.3,,,
+2026-04-04 13:19:21,Manipur,Imphal East,Porompat,29.7,,,
+2026-04-04 13:36:04,Manipur,Imphal East,Porompat,29.7,,,
+2026-04-04 14:08:55,Manipur,Imphal East,Porompat,29.5,,,
+2026-04-04 14:27:38,Manipur,Imphal East,Porompat,29.5,,,
+2026-04-04 15:06:00,Manipur,Imphal East,Porompat,28.4,,,
+2026-04-04 15:22:19,Manipur,Imphal East,Porompat,28.0,,,
+2026-04-04 16:01:12,Manipur,Imphal East,Porompat,28.8,,,
+2026-04-04 16:18:48,Manipur,Imphal East,Porompat,28.6,,,
+2026-04-04 16:57:38,Manipur,Imphal East,Porompat,27.2,,,
+2026-04-04 17:09:28,Manipur,Imphal East,Porompat,26.8,,,
+2026-04-04 18:18:26,Manipur,Imphal East,Porompat,25.4,6.0,Zone 3,Zone 4
+2026-04-04 18:48:09,Manipur,Imphal East,Porompat,25.1,11.0,Zone 3,Zone 4
+2026-04-04 19:22:25,Manipur,Imphal East,Porompat,24.5,16.0,Zone 3,Zone 4
+2026-04-04 19:38:51,Manipur,Imphal East,Porompat,24.1,23.0,Zone 3,Zone 4
+2026-04-04 20:02:47,Manipur,Imphal East,Porompat,23.6,30.0,Zone 3,Zone 4
+2026-04-04 20:33:24,Manipur,Imphal East,Porompat,22.6,56.0,Zone 3,Zone 4
+2026-04-04 20:59:21,Manipur,Imphal East,Porompat,21.9,79.0,Zone 3,Zone 4
+2026-04-04 21:14:47,Manipur,Imphal East,Porompat,21.6,85.0,Zone 3,Zone 4
+2026-04-04 22:02:59,Manipur,Imphal East,Porompat,21.4,89.0,Zone 3,Zone 5
+2026-04-04 22:21:01,Manipur,Imphal East,Porompat,21.4,89.0,Zone 3,Zone 5
+2026-04-04 22:58:16,Manipur,Imphal East,Porompat,21.9,85.0,Zone 3,Zone 5
+2026-04-04 23:12:37,Manipur,Imphal East,Porompat,21.9,85.0,Zone 3,Zone 5
+2026-04-05 00:08:41,Manipur,Imphal East,Porompat,22.9,64.0,Zone 3,Zone 4
+2026-04-05 00:29:14,Manipur,Imphal East,Porompat,22.8,64.0,Zone 3,Zone 4
+2026-04-05 01:00:05,Manipur,Imphal East,Porompat,22.4,67.0,Zone 3,Zone 4
+2026-04-05 01:10:39,Manipur,Imphal East,Porompat,22.8,62.0,Zone 3,Zone 4
+2026-04-05 01:58:29,Manipur,Imphal East,Porompat,22.8,58.0,Zone 3,Zone 4
+2026-04-05 02:17:00,Manipur,Imphal East,Porompat,22.7,59.0,Zone 3,Zone 4
+2026-04-05 02:59:53,Manipur,Imphal East,Porompat,22.7,60.0,Zone 3,Zone 4
+2026-04-05 03:12:40,Manipur,Imphal East,Porompat,23.0,50.0,Zone 3,Zone 4
+2026-04-05 03:57:50,Manipur,Imphal East,Porompat,22.7,44.0,Zone 3,Zone 4
+2026-04-05 04:12:49,Manipur,Imphal East,Porompat,22.4,48.0,Zone 3,Zone 4
+2026-04-05 04:59:42,Manipur,Imphal East,Porompat,22.5,46.0,Zone 3,Zone 4
+2026-04-05 05:11:54,Manipur,Imphal East,Porompat,22.4,47.0,Zone 3,Zone 4
+2026-04-05 07:37:48,Manipur,Imphal East,Porompat,23.8,33.0,Zone 3,Zone 4
+2026-04-05 09:04:04,Manipur,Imphal East,Porompat,25.3,12.0,Zone 3,Zone 4
+2026-04-05 10:40:30,Manipur,Imphal East,Porompat,26.2,6.0,Zone 3,Zone 4
+2026-04-05 10:59:22,Manipur,Imphal East,Porompat,26.9,,,
+2026-04-05 12:17:57,Manipur,Imphal East,Porompat,28.0,,,
+2026-04-05 12:32:48,Manipur,Imphal East,Porompat,28.0,,,
+2026-04-05 13:31:06,Manipur,Imphal East,Porompat,26.3,,,
+2026-04-05 14:10:34,Manipur,Imphal East,Porompat,26.5,,,
+2026-04-05 14:28:09,Manipur,Imphal East,Porompat,25.8,8.0,Zone 3,Zone 4
+2026-04-05 15:07:27,Manipur,Imphal East,Porompat,25.1,11.0,Zone 3,Zone 4
+2026-04-05 15:23:14,Manipur,Imphal East,Porompat,25.1,11.0,Zone 3,Zone 4
+2026-04-05 16:01:25,Manipur,Imphal East,Porompat,21.2,67.0,Zone 3,Zone 4
+2026-04-05 16:21:04,Manipur,Imphal East,Porompat,20.9,79.0,Zone 3,Zone 4
+2026-04-05 16:58:54,Manipur,Imphal East,Porompat,20.3,81.0,Zone 3,Zone 4
+2026-04-05 17:10:59,Manipur,Imphal East,Porompat,20.7,76.0,Zone 3,Zone 4
+2026-04-05 18:22:47,Manipur,Imphal East,Porompat,19.2,81.0,Zone 3,Zone 4
+2026-04-05 18:49:36,Manipur,Imphal East,Porompat,19.2,80.0,Zone 3,Zone 4
+2026-04-05 19:24:09,Manipur,Imphal East,Porompat,18.9,82.0,Zone 3,Zone 4
+2026-04-05 19:39:15,Manipur,Imphal East,Porompat,18.4,87.0,Zone 3,Zone 4
+2026-04-05 20:04:07,Manipur,Imphal East,Porompat,18.0,92.0,Zone 3,Zone 4
+2026-04-05 20:35:58,Manipur,Imphal East,Porompat,17.9,93.0,Zone 3,Zone 4
+2026-04-05 21:01:00,Manipur,Imphal East,Porompat,17.8,94.0,Zone 3,Zone 4
+2026-04-05 21:18:17,Manipur,Imphal East,Porompat,17.6,94.0,Zone 3,Zone 4
+2026-04-05 22:04:41,Manipur,Imphal East,Porompat,17.3,95.0,Zone 3,Zone 4
+2026-04-05 22:21:19,Manipur,Imphal East,Porompat,17.1,96.0,Zone 3,Zone 4
+2026-04-05 22:58:42,Manipur,Imphal East,Porompat,17.0,97.0,Zone 3,Zone 4
+2026-04-05 23:13:51,Manipur,Imphal East,Porompat,16.8,96.0,Zone 3,Zone 4
+2026-04-06 00:10:46,Manipur,Imphal East,Porompat,16.6,96.0,Zone 3,Zone 4
+2026-04-06 00:31:20,Manipur,Imphal East,Porompat,16.4,97.0,Zone 3,Zone 4
+2026-04-06 01:03:27,Manipur,Imphal East,Porompat,16.4,97.0,Zone 3,Zone 4
+2026-04-06 01:12:40,Manipur,Imphal East,Porompat,16.3,97.0,Zone 3,Zone 4
+2026-04-06 02:00:18,Manipur,Imphal East,Porompat,16.5,97.0,Zone 3,Zone 4
+2026-04-06 02:18:24,Manipur,Imphal East,Porompat,16.4,97.0,Zone 3,Zone 4
+2026-04-06 02:59:58,Manipur,Imphal East,Porompat,15.9,98.0,Zone 3,Zone 4
+2026-04-06 03:13:34,Manipur,Imphal East,Porompat,15.9,98.0,Zone 3,Zone 4
+2026-04-06 03:59:02,Manipur,Imphal East,Porompat,15.3,98.0,Zone 3,Zone 4
+2026-04-06 04:15:49,Manipur,Imphal East,Porompat,15.4,98.0,Zone 3,Zone 4
+2026-04-06 05:01:45,Manipur,Imphal East,Porompat,15.2,98.0,Zone 3,Zone 4
+2026-04-06 05:17:36,Manipur,Imphal East,Porompat,15.3,98.0,Zone 3,Zone 4
+2026-04-06 07:39:15,Manipur,Imphal East,Porompat,21.2,69.0,Zone 3,Zone 4
+2026-04-06 09:06:23,Manipur,Imphal East,Porompat,24.5,10.0,Zone 3,Zone 4
+2026-04-06 10:52:44,Manipur,Imphal East,Porompat,26.9,,,
+2026-04-06 11:21:19,Manipur,Imphal East,Porompat,28.1,,,
+2026-04-06 12:56:38,Manipur,Imphal East,Porompat,27.4,,,
+2026-04-06 13:29:47,Manipur,Imphal East,Porompat,27.3,,,
+2026-04-06 14:36:41,Manipur,Imphal East,Porompat,27.0,,,
+2026-04-06 14:52:03,Manipur,Imphal East,Porompat,27.6,,,
+2026-04-06 16:11:28,Manipur,Imphal East,Porompat,26.5,,,
+2026-04-06 16:24:45,Manipur,Imphal East,Porompat,26.2,,,
+2026-04-06 17:16:54,Manipur,Imphal East,Porompat,25.4,,,
+2026-04-06 17:27:55,Manipur,Imphal East,Porompat,25.1,,,
+2026-04-06 18:34:12,Manipur,Imphal East,Porompat,22.8,14.0,Zone 3,Zone 4
+2026-04-06 19:12:56,Manipur,Imphal East,Porompat,21.6,30.0,Zone 3,Zone 4
+2026-04-06 20:15:42,Manipur,Imphal East,Porompat,21.1,36.0,Zone 3,Zone 4
+2026-04-06 20:32:17,Manipur,Imphal East,Porompat,21.3,32.0,Zone 3,Zone 4
+2026-04-06 21:15:15,Manipur,Imphal East,Porompat,20.9,49.0,Zone 3,Zone 4
+2026-04-06 21:30:32,Manipur,Imphal East,Porompat,21.1,36.0,Zone 3,Zone 4
+2026-04-06 22:14:02,Manipur,Imphal East,Porompat,20.0,51.0,Zone 3,Zone 4
+2026-04-06 22:32:56,Manipur,Imphal East,Porompat,20.0,56.0,Zone 3,Zone 4
+2026-04-06 23:13:21,Manipur,Imphal East,Porompat,19.4,71.0,Zone 3,Zone 4
+2026-04-06 23:28:00,Manipur,Imphal East,Porompat,19.5,67.0,Zone 3,Zone 4
+2026-04-07 00:26:26,Manipur,Imphal East,Porompat,18.8,71.0,Zone 3,Zone 4
+2026-04-07 00:46:20,Manipur,Imphal East,Porompat,19.0,65.0,Zone 3,Zone 4
+2026-04-07 01:23:42,Manipur,Imphal East,Porompat,19.0,65.0,Zone 3,Zone 4
+2026-04-07 01:38:41,Manipur,Imphal East,Porompat,18.7,70.0,Zone 3,Zone 4
+2026-04-07 02:06:39,Manipur,Imphal East,Porompat,18.6,70.0,Zone 3,Zone 4
+2026-04-07 02:39:58,Manipur,Imphal East,Porompat,18.1,75.0,Zone 3,Zone 4
+2026-04-07 03:06:37,Manipur,Imphal East,Porompat,18.0,78.0,Zone 3,Zone 4
+2026-04-07 03:34:26,Manipur,Imphal East,Porompat,18.0,78.0,Zone 3,Zone 4
+2026-04-07 04:04:41,Manipur,Imphal East,Porompat,17.9,78.0,Zone 3,Zone 4
+2026-04-07 04:24:26,Manipur,Imphal East,Porompat,17.9,78.0,Zone 3,Zone 4
+2026-04-07 05:03:54,Manipur,Imphal East,Porompat,17.9,78.0,Zone 3,Zone 4
+2026-04-07 05:20:46,Manipur,Imphal East,Porompat,17.9,78.0,Zone 3,Zone 4
+2026-04-07 07:35:19,Manipur,Imphal East,Porompat,16.7,99.0,Zone 3,Zone 4
+2026-04-07 08:56:43,Manipur,Imphal East,Porompat,17.1,99.0,Zone 3,Zone 4
+2026-04-07 10:38:06,Manipur,Imphal East,Porompat,21.6,23.0,Zone 3,Zone 4
+2026-04-07 11:00:18,Manipur,Imphal East,Porompat,23.2,16.0,Zone 3,Zone 4
+2026-04-07 12:27:50,Manipur,Imphal East,Porompat,24.9,9.0,Zone 3,Zone 4
+2026-04-07 12:43:09,Manipur,Imphal East,Porompat,25.3,10.0,Zone 3,Zone 4
+2026-04-07 13:49:44,Manipur,Imphal East,Porompat,24.1,8.0,Zone 3,Zone 4
+2026-04-07 14:29:45,Manipur,Imphal East,Porompat,24.6,10.0,Zone 3,Zone 4
+2026-04-07 15:19:01,Manipur,Imphal East,Porompat,25.3,7.0,Zone 3,Zone 4
+2026-04-07 15:41:31,Manipur,Imphal East,Porompat,25.4,7.0,Zone 3,Zone 4
+2026-04-07 16:41:50,Manipur,Imphal East,Porompat,25.3,,,
+2026-04-07 18:43:46,Manipur,Imphal East,Porompat,21.9,21.0,Zone 3,Zone 4
+2026-04-07 19:42:15,Manipur,Imphal East,Porompat,20.6,,,
+2026-04-18 21:37:07,Manipur,Imphal East,Porompat,,81.0,,
+2026-04-18 22:07:21,Manipur,Imphal East,Porompat,20.9,90.0,Zone 3,Zone 4
+2026-04-18 22:28:57,Manipur,Imphal East,Porompat,20.7,92.0,Zone 3,Zone 4
+2026-04-18 23:06:03,Manipur,Imphal East,Porompat,20.5,91.0,Zone 3,Zone 4
+2026-04-18 23:20:31,Manipur,Imphal East,Porompat,20.4,91.0,Zone 3,Zone 4
+2026-04-19 00:14:15,Manipur,Imphal East,Porompat,20.1,93.0,Zone 3,Zone 4
+2026-04-19 00:36:25,Manipur,Imphal East,Porompat,19.9,93.0,Zone 3,Zone 4
+2026-04-19 01:10:29,Manipur,Imphal East,Porompat,19.6,93.0,Zone 3,Zone 4
+2026-04-19 01:21:46,Manipur,Imphal East,Porompat,19.6,93.0,Zone 3,Zone 4
+2026-04-19 02:04:40,Manipur,Imphal East,Porompat,19.5,93.0,Zone 3,Zone 4
+2026-04-19 02:21:16,Manipur,Imphal East,Porompat,19.4,93.0,Zone 3,Zone 4
+2026-04-19 03:03:02,Manipur,Imphal East,Porompat,19.2,94.0,Zone 3,Zone 4
+2026-04-19 03:18:59,Manipur,Imphal East,Porompat,19.2,94.0,Zone 3,Zone 4
+2026-04-19 04:02:37,Manipur,Imphal East,Porompat,19.2,94.0,Zone 3,Zone 4
+2026-04-19 04:20:48,Manipur,Imphal East,Porompat,19.1,94.0,Zone 3,Zone 4
+2026-04-19 05:03:16,Manipur,Imphal East,Porompat,19.1,94.0,Zone 3,Zone 4
+2026-04-19 05:19:05,Manipur,Imphal East,Porompat,19.0,95.0,Zone 3,Zone 4
+2026-04-19 07:54:26,Manipur,Imphal East,Porompat,22.0,31.0,Zone 3,Zone 4
+2026-04-19 09:16:40,Manipur,Imphal East,Porompat,23.8,28.0,Zone 3,Zone 4
+2026-04-19 10:57:34,Manipur,Imphal East,Porompat,24.0,23.0,Zone 3,Zone 4
+2026-04-19 11:37:24,Manipur,Imphal East,Porompat,26.2,11.0,Zone 3,Zone 4
+2026-04-19 12:46:40,Manipur,Imphal East,Porompat,27.9,10.0,Zone 4,Zone 4
+2026-04-19 13:16:06,Manipur,Imphal East,Porompat,27.2,6.0,Zone 4,Zone 4
+2026-04-19 14:22:15,Manipur,Imphal East,Porompat,26.5,8.0,Zone 3,Zone 4
+2026-04-19 14:35:27,Manipur,Imphal East,Porompat,26.5,8.0,Zone 3,Zone 4
+2026-04-19 15:15:17,Manipur,Imphal East,Porompat,25.8,8.0,Zone 3,Zone 4
+2026-04-19 15:30:41,Manipur,Imphal East,Porompat,25.7,10.0,Zone 3,Zone 4
+2026-04-19 16:08:17,Manipur,Imphal East,Porompat,25.6,10.0,Zone 3,Zone 4
+2026-04-19 16:26:07,Manipur,Imphal East,Porompat,25.4,10.0,Zone 3,Zone 4
+2026-04-19 17:04:56,Manipur,Imphal East,Porompat,25.2,12.0,Zone 3,Zone 4
+2026-04-19 17:17:54,Manipur,Imphal East,Porompat,25.2,12.0,Zone 3,Zone 4
+2026-04-19 18:26:45,Manipur,Imphal East,Porompat,24.3,23.0,Zone 3,Zone 4
+2026-04-19 18:53:50,Manipur,Imphal East,Porompat,24.1,25.0,Zone 3,Zone 4
+2026-04-19 19:30:50,Manipur,Imphal East,Porompat,24.1,28.0,Zone 3,Zone 4
+2026-04-19 19:54:03,Manipur,Imphal East,Porompat,23.7,34.0,Zone 3,Zone 4
+2026-04-19 20:16:57,Manipur,Imphal East,Porompat,23.3,53.0,Zone 3,Zone 4
+2026-04-19 20:42:18,Manipur,Imphal East,Porompat,23.9,45.0,Zone 3,Zone 4
+2026-04-19 21:07:01,Manipur,Imphal East,Porompat,23.8,50.0,Zone 3,Zone 4
+2026-04-19 21:37:04,Manipur,Imphal East,Porompat,24.3,51.0,Zone 3,Zone 4
+2026-04-19 22:08:00,Manipur,Imphal East,Porompat,23.8,58.0,Zone 3,Zone 4
+2026-04-19 22:28:25,Manipur,Imphal East,Porompat,24.2,55.0,Zone 3,Zone 4
+2026-04-19 23:05:11,Manipur,Imphal East,Porompat,23.9,59.0,Zone 3,Zone 4
+2026-04-19 23:20:03,Manipur,Imphal East,Porompat,23.9,53.0,Zone 3,Zone 4
+2026-04-20 00:14:59,Manipur,Imphal East,Porompat,23.5,66.0,Zone 3,Zone 4
+2026-04-20 00:36:16,Manipur,Imphal East,Porompat,23.2,69.0,Zone 3,Zone 4
+2026-04-20 01:10:48,Manipur,Imphal East,Porompat,21.4,88.0,Zone 3,Zone 4
+2026-04-20 01:22:21,Manipur,Imphal East,Porompat,21.4,88.0,Zone 3,Zone 4
+2026-04-20 02:05:45,Manipur,Imphal East,Porompat,21.1,92.0,Zone 3,Zone 5
+2026-04-20 02:22:50,Manipur,Imphal East,Porompat,22.0,64.0,Zone 3,Zone 4
+2026-04-20 03:04:36,Manipur,Imphal East,Porompat,22.8,46.0,Zone 3,Zone 4
+2026-04-20 03:19:41,Manipur,Imphal East,Porompat,23.3,41.0,Zone 3,Zone 4
+2026-04-20 04:03:38,Manipur,Imphal East,Porompat,23.1,42.0,Zone 3,Zone 4
+2026-04-20 04:21:25,Manipur,Imphal East,Porompat,23.3,38.0,Zone 3,Zone 4
+2026-04-20 05:04:23,Manipur,Imphal East,Porompat,22.5,52.0,Zone 3,Zone 4
+2026-04-20 05:21:17,Manipur,Imphal East,Porompat,22.1,63.0,Zone 3,Zone 4
+2026-04-20 07:55:52,Manipur,Imphal East,Porompat,23.3,84.0,Zone 3,Zone 5
+2026-04-20 09:18:45,Manipur,Imphal East,Porompat,26.8,11.0,Zone 3,Zone 4
+2026-04-20 11:09:22,Manipur,Imphal East,Porompat,27.9,6.0,Zone 4,Zone 4
+2026-04-20 13:33:06,Manipur,Imphal East,Porompat,29.1,,,
+2026-04-20 14:09:18,Manipur,Imphal East,Porompat,28.5,,,
+2026-04-20 16:16:31,Manipur,Imphal East,Porompat,28.5,,,
+2026-04-20 16:28:13,Manipur,Imphal East,Porompat,27.9,6.0,Zone 4,Zone 4
+2026-04-20 17:33:50,Manipur,Imphal East,Porompat,26.3,14.0,Zone 3,Zone 4
+2026-04-20 19:53:52,Manipur,Imphal East,Porompat,24.3,59.0,Zone 3,Zone 4
+2026-04-20 20:18:38,Manipur,Imphal East,Porompat,24.4,58.0,Zone 3,Zone 4
+2026-04-20 21:27:05,Manipur,Imphal East,Porompat,24.4,70.0,Zone 3,Zone 5
+2026-04-20 22:48:49,Manipur,Imphal East,Porompat,23.6,86.0,Zone 3,Zone 5
+2026-04-20 23:26:31,Manipur,Imphal East,Porompat,24.1,80.0,Zone 3,Zone 5
+2026-04-21 00:09:47,Manipur,Imphal East,Porompat,24.7,38.0,Zone 3,Zone 4
+2026-04-21 00:32:14,Manipur,Imphal East,Porompat,24.7,36.0,Zone 3,Zone 4
+2026-04-21 01:34:51,Manipur,Imphal East,Porompat,23.8,19.0,Zone 3,Zone 4
+2026-04-21 01:36:46,Manipur,Imphal East,Porompat,23.8,19.0,Zone 3,Zone 4
+2026-04-21 02:31:27,Manipur,Imphal East,Porompat,23.1,19.0,Zone 3,Zone 4
+2026-04-21 03:14:48,Manipur,Imphal East,Porompat,22.4,30.0,Zone 3,Zone 4
+2026-04-21 03:29:27,Manipur,Imphal East,Porompat,22.4,33.0,Zone 3,Zone 4
+2026-04-21 04:11:55,Manipur,Imphal East,Porompat,22.1,39.0,Zone 3,Zone 4
+2026-04-21 04:29:23,Manipur,Imphal East,Porompat,22.1,42.0,Zone 3,Zone 4
+2026-04-21 05:11:32,Manipur,Imphal East,Porompat,22.4,46.0,Zone 3,Zone 4
+2026-04-21 05:26:50,Manipur,Imphal East,Porompat,22.4,46.0,Zone 3,Zone 4
+2026-04-21 07:43:44,Manipur,Imphal East,Porompat,24.5,7.0,Zone 3,Zone 4
+2026-04-21 09:09:52,Manipur,Imphal East,Porompat,25.9,,,
+2026-04-21 10:56:16,Manipur,Imphal East,Porompat,29.7,,,
+2026-04-21 11:42:38,Manipur,Imphal East,Porompat,29.0,,,
+2026-04-21 13:16:01,Manipur,Imphal East,Porompat,29.2,,,
+2026-04-21 13:51:55,Manipur,Imphal East,Porompat,29.5,,,
+2026-04-21 14:54:09,Manipur,Imphal East,Porompat,29.1,,,
+2026-04-21 15:36:43,Manipur,Imphal East,Porompat,29.1,,,
+2026-04-21 16:35:17,Manipur,Imphal East,Porompat,27.7,7.0,Zone 4,Zone 4
+2026-04-21 16:53:24,Manipur,Imphal East,Porompat,27.5,8.0,Zone 4,Zone 4
+2026-04-21 18:15:35,Manipur,Imphal East,Porompat,25.9,17.0,Zone 3,Zone 4
+2026-04-21 18:50:07,Manipur,Imphal East,Porompat,25.4,26.0,Zone 3,Zone 4
+2026-04-21 20:24:13,Manipur,Imphal East,Porompat,25.7,23.0,Zone 3,Zone 4
+2026-04-21 20:42:31,Manipur,Imphal East,Porompat,25.7,,,
+2026-04-21 21:51:12,Manipur,Imphal East,Porompat,25.1,40.0,Zone 3,Zone 4
+2026-04-21 22:29:09,Manipur,Imphal East,Porompat,19.5,79.0,Zone 3,Zone 4
+2026-04-21 23:09:21,Manipur,Imphal East,Porompat,19.0,90.0,Zone 3,Zone 4
+2026-04-21 23:31:19,Manipur,Imphal East,Porompat,19.2,83.0,Zone 3,Zone 4
+2026-04-22 00:51:57,Manipur,Imphal East,Porompat,20.0,54.0,Zone 3,Zone 4
+2026-04-22 00:56:36,Manipur,Imphal East,Porompat,20.3,54.0,Zone 3,Zone 4
+2026-04-22 02:00:43,Manipur,Imphal East,Porompat,19.6,67.0,Zone 3,Zone 4
+2026-04-22 02:19:56,Manipur,Imphal East,Porompat,19.1,90.0,Zone 3,Zone 4
+2026-04-22 02:56:33,Manipur,Imphal East,Porompat,18.5,94.0,Zone 3,Zone 4
+2026-04-22 03:13:47,Manipur,Imphal East,Porompat,19.1,90.0,Zone 3,Zone 4
+2026-04-22 03:55:25,Manipur,Imphal East,Porompat,18.9,92.0,Zone 3,Zone 4
+2026-04-22 04:07:11,Manipur,Imphal East,Porompat,18.7,94.0,Zone 3,Zone 4
+2026-04-22 04:43:09,Manipur,Imphal East,Porompat,18.4,96.0,Zone 3,Zone 4
+2026-04-22 05:04:24,Manipur,Imphal East,Porompat,18.1,96.0,Zone 3,Zone 4
+2026-04-22 07:41:24,Manipur,Imphal East,Porompat,23.6,31.0,Zone 3,Zone 4
+2026-04-22 09:09:44,Manipur,Imphal East,Porompat,25.4,19.0,Zone 3,Zone 4
+2026-04-22 10:54:36,Manipur,Imphal East,Porompat,26.6,6.0,Zone 3,Zone 4
+2026-04-22 11:39:34,Manipur,Imphal East,Porompat,27.3,7.0,Zone 4,Zone 4
+2026-04-22 12:59:40,Manipur,Imphal East,Porompat,28.9,,,
+2026-04-22 13:50:10,Manipur,Imphal East,Porompat,29.7,,,
+2026-04-22 14:48:49,Manipur,Imphal East,Porompat,29.7,,,
+2026-04-22 15:36:55,Manipur,Imphal East,Porompat,29.2,,,
+2026-04-22 16:33:54,Manipur,Imphal East,Porompat,28.5,,,
+2026-04-22 16:51:52,Manipur,Imphal East,Porompat,28.1,,,
+2026-04-22 18:13:58,Manipur,Imphal East,Porompat,25.8,13.0,Zone 3,Zone 4
+2026-04-22 18:51:36,Manipur,Imphal East,Porompat,25.3,17.0,Zone 3,Zone 4
+2026-04-22 20:24:36,Manipur,Imphal East,Porompat,24.5,14.0,Zone 3,Zone 4
+2026-04-22 20:41:20,Manipur,Imphal East,Porompat,23.5,8.0,Zone 3,Zone 4
+2026-04-22 21:49:20,Manipur,Imphal East,Porompat,23.6,,,
+2026-04-22 22:27:14,Manipur,Imphal East,Porompat,23.1,13.0,Zone 3,Zone 4
+2026-04-22 23:07:53,Manipur,Imphal East,Porompat,23.4,9.0,Zone 3,Zone 4
+2026-04-22 23:30:24,Manipur,Imphal East,Porompat,20.2,43.0,Zone 3,Zone 4
+2026-04-23 00:15:54,Manipur,Imphal East,Porompat,21.9,11.0,Zone 3,Zone 4
+2026-04-23 00:51:27,Manipur,Imphal East,Porompat,23.1,,,
+2026-04-23 01:45:06,Manipur,Imphal East,Porompat,21.4,36.0,Zone 3,Zone 4
+2026-04-23 02:23:39,Manipur,Imphal East,Porompat,20.8,35.0,Zone 3,Zone 4
+2026-04-23 03:01:46,Manipur,Imphal East,Porompat,20.2,43.0,Zone 3,Zone 4
+2026-04-23 03:19:40,Manipur,Imphal East,Porompat,19.9,47.0,Zone 3,Zone 4
+2026-04-23 03:57:55,Manipur,Imphal East,Porompat,21.6,9.0,Zone 3,Zone 4
+2026-04-23 04:15:32,Manipur,Imphal East,Porompat,19.8,40.0,Zone 3,Zone 4
+2026-04-23 05:00:44,Manipur,Imphal East,Porompat,18.6,71.0,Zone 3,Zone 4
+2026-04-23 05:14:46,Manipur,Imphal East,Porompat,18.4,81.0,Zone 3,Zone 4
+2026-04-23 06:42:48,Manipur,Imphal East,Porompat,23.9,15.0,Zone 3,Zone 4
+2026-04-23 07:45:45,Manipur,Imphal East,Porompat,25.1,,,
+2026-04-23 10:09:37,Manipur,Imphal East,Porompat,27.1,,,
+2026-04-23 12:37:14,Manipur,Imphal East,Porompat,29.0,,,
+2026-04-23 13:17:58,Manipur,Imphal East,Porompat,29.5,,,
+2026-04-23 14:33:27,Manipur,Imphal East,Porompat,29.1,,,
+2026-04-23 14:56:24,Manipur,Imphal East,Porompat,28.9,,,
+2026-04-23 16:14:06,Manipur,Imphal East,Porompat,28.1,,,
+2026-04-23 16:37:33,Manipur,Imphal East,Porompat,27.6,,,
+2026-04-23 17:37:44,Manipur,Imphal East,Porompat,26.7,,,
+2026-04-23 18:52:26,Manipur,Imphal East,Porompat,25.6,,,
+2026-04-23 19:40:01,Manipur,Imphal East,Porompat,24.6,12.0,Zone 3,Zone 4
+2026-04-23 21:21:34,Manipur,Imphal East,Porompat,22.9,51.0,Zone 3,Zone 4
+2026-04-23 21:51:22,Manipur,Imphal East,Porompat,23.8,30.0,Zone 3,Zone 4
+2026-04-23 22:48:50,Manipur,Imphal East,Porompat,21.5,77.0,Zone 3,Zone 4
+2026-04-23 23:27:19,Manipur,Imphal East,Porompat,20.9,85.0,Zone 3,Zone 4
+2026-04-24 00:35:55,Manipur,Imphal East,Porompat,20.2,87.0,Zone 3,Zone 4
+2026-04-24 00:59:13,Manipur,Imphal East,Porompat,20.1,88.0,Zone 3,Zone 4
+2026-04-24 02:06:08,Manipur,Imphal East,Porompat,19.4,91.0,Zone 3,Zone 4
+2026-04-24 02:20:45,Manipur,Imphal East,Porompat,19.2,92.0,Zone 3,Zone 4
+2026-04-24 02:58:47,Manipur,Imphal East,Porompat,19.1,94.0,Zone 3,Zone 4
+2026-04-24 03:14:10,Manipur,Imphal East,Porompat,18.9,94.0,Zone 3,Zone 4
+2026-04-24 03:43:38,Manipur,Imphal East,Porompat,18.6,95.0,Zone 3,Zone 4
+2026-04-24 04:12:47,Manipur,Imphal East,Porompat,18.6,95.0,Zone 3,Zone 4
+2026-04-24 04:59:24,Manipur,Imphal East,Porompat,18.4,97.0,Zone 3,Zone 4
+2026-04-24 05:13:23,Manipur,Imphal East,Porompat,18.3,97.0,Zone 3,Zone 4
+2026-04-24 07:46:13,Manipur,Imphal East,Porompat,23.7,40.0,Zone 3,Zone 4
+2026-04-24 09:32:31,Manipur,Imphal East,Porompat,26.8,14.0,Zone 4,Zone 4
+2026-04-24 11:04:05,Manipur,Imphal East,Porompat,29.9,,,
+2026-04-24 11:50:40,Manipur,Imphal East,Porompat,29.9,,,
+2026-04-24 13:29:30,Manipur,Imphal East,Porompat,31.5,,,
+2026-04-24 14:06:09,Manipur,Imphal East,Porompat,32.1,,,
+2026-04-24 15:18:08,Manipur,Imphal East,Porompat,30.8,,,
+2026-04-24 15:42:32,Manipur,Imphal East,Porompat,30.5,,,
+2026-04-24 16:36:07,Manipur,Imphal East,Porompat,29.6,,,
+2026-04-24 17:14:39,Manipur,Imphal East,Porompat,28.3,,,
+2026-04-24 18:47:56,Manipur,Imphal East,Porompat,26.6,6.0,Zone 3,Zone 4
+2026-04-24 19:33:59,Manipur,Imphal East,Porompat,25.9,11.0,Zone 3,Zone 4
+2026-04-24 20:37:39,Manipur,Imphal East,Porompat,26.2,12.0,Zone 3,Zone 4
+2026-04-24 20:49:34,Manipur,Imphal East,Porompat,26.2,,,
+2026-04-24 22:06:51,Manipur,Imphal East,Porompat,23.3,46.0,Zone 3,Zone 4
+2026-04-24 22:24:03,Manipur,Imphal East,Porompat,21.8,79.0,Zone 3,Zone 4
+2026-04-24 23:05:55,Manipur,Imphal East,Porompat,21.3,86.0,Zone 3,Zone 4
+2026-04-24 23:19:21,Manipur,Imphal East,Porompat,21.1,88.0,Zone 3,Zone 4
+2026-04-24 23:41:37,Manipur,Imphal East,Porompat,20.7,89.0,Zone 3,Zone 4
+2026-04-25 00:16:07,Manipur,Imphal East,Porompat,20.5,89.0,Zone 3,Zone 4
+2026-04-25 01:05:42,Manipur,Imphal East,Porompat,20.3,88.0,Zone 3,Zone 4
+2026-04-25 01:22:01,Manipur,Imphal East,Porompat,20.4,87.0,Zone 3,Zone 4

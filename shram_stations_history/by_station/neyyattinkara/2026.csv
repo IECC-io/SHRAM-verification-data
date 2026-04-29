@@ -1,0 +1,901 @@
+logged_at_ist,state,district,station,Ta_C,RH_pct,zone_light,zone_hard
+2026-01-21 11:44:04,Kerala,Thiruvananthapuram,Neyyattinkara,30.4,58.0,Zone 4,Zone 5
+2026-01-21 12:39:37,Kerala,Thiruvananthapuram,Neyyattinkara,31.6,48.0,Zone 4,Zone 5
+2026-01-21 12:44:48,Kerala,Thiruvananthapuram,Neyyattinkara,31.6,,,
+2026-01-21 13:35:03,Kerala,Thiruvananthapuram,Neyyattinkara,32.5,49.0,Zone 4,Zone 5
+2026-01-21 13:42:41,Kerala,Thiruvananthapuram,Neyyattinkara,32.5,,,
+2026-01-21 16:35:49,Kerala,Thiruvananthapuram,Neyyattinkara,30.8,47.0,Zone 4,Zone 5
+2026-01-21 16:40:44,Kerala,Thiruvananthapuram,Neyyattinkara,30.8,47.0,Zone 4,Zone 5
+2026-01-21 17:35:20,Kerala,Thiruvananthapuram,Neyyattinkara,30.1,49.0,Zone 4,Zone 5
+2026-01-21 17:45:32,Kerala,Thiruvananthapuram,Neyyattinkara,30.1,,,
+2026-01-21 19:39:21,Kerala,Thiruvananthapuram,Neyyattinkara,27.4,56.0,Zone 4,Zone 5
+2026-01-21 19:45:39,Kerala,Thiruvananthapuram,Neyyattinkara,27.4,,,
+2026-01-21 20:38:20,Kerala,Thiruvananthapuram,Neyyattinkara,26.7,63.0,Zone 4,Zone 5
+2026-01-21 20:43:45,Kerala,Thiruvananthapuram,Neyyattinkara,26.7,,,
+2026-01-21 21:38:05,Kerala,Thiruvananthapuram,Neyyattinkara,25.9,69.0,Zone 4,Zone 5
+2026-01-21 21:45:18,Kerala,Thiruvananthapuram,Neyyattinkara,25.9,,,
+2026-01-21 22:52:55,Kerala,Thiruvananthapuram,Neyyattinkara,25.4,74.0,Zone 4,Zone 5
+2026-01-21 22:59:29,Kerala,Thiruvananthapuram,Neyyattinkara,25.4,74.0,Zone 4,Zone 5
+2026-01-21 23:43:45,Kerala,Thiruvananthapuram,Neyyattinkara,24.8,76.0,Zone 4,Zone 5
+2026-01-21 23:50:07,Kerala,Thiruvananthapuram,Neyyattinkara,24.8,76.0,Zone 4,Zone 5
+2026-01-22 10:40:02,Kerala,Thiruvananthapuram,Neyyattinkara,28.1,69.0,Zone 4,Zone 5
+2026-01-22 10:45:26,Kerala,Thiruvananthapuram,Neyyattinkara,28.1,,,
+2026-01-22 12:38:31,Kerala,Thiruvananthapuram,Neyyattinkara,31.2,49.0,Zone 4,Zone 5
+2026-01-22 12:44:22,Kerala,Thiruvananthapuram,Neyyattinkara,31.2,,,
+2026-01-22 13:34:52,Kerala,Thiruvananthapuram,Neyyattinkara,32.6,41.0,Zone 4,Zone 5
+2026-01-22 13:42:34,Kerala,Thiruvananthapuram,Neyyattinkara,32.6,,,
+2026-01-22 14:39:04,Kerala,Thiruvananthapuram,Neyyattinkara,31.1,40.0,Zone 4,Zone 5
+2026-01-22 14:45:07,Kerala,Thiruvananthapuram,Neyyattinkara,31.1,40.0,Zone 4,Zone 5
+2026-01-22 16:36:05,Kerala,Thiruvananthapuram,Neyyattinkara,30.9,44.0,Zone 4,Zone 5
+2026-01-22 16:41:08,Kerala,Thiruvananthapuram,Neyyattinkara,30.9,,,
+2026-01-22 17:35:22,Kerala,Thiruvananthapuram,Neyyattinkara,29.9,46.0,Zone 4,Zone 5
+2026-01-22 17:46:08,Kerala,Thiruvananthapuram,Neyyattinkara,29.9,,,
+2026-01-22 18:48:50,Kerala,Thiruvananthapuram,Neyyattinkara,27.8,52.0,Zone 4,Zone 5
+2026-01-22 18:54:01,Kerala,Thiruvananthapuram,Neyyattinkara,27.8,52.0,Zone 4,Zone 5
+2026-01-22 19:40:03,Kerala,Thiruvananthapuram,Neyyattinkara,26.7,56.0,Zone 4,Zone 4
+2026-01-22 20:38:12,Kerala,Thiruvananthapuram,Neyyattinkara,26.2,59.0,Zone 4,Zone 4
+2026-01-22 20:43:51,Kerala,Thiruvananthapuram,Neyyattinkara,26.2,,,
+2026-01-22 21:37:02,Kerala,Thiruvananthapuram,Neyyattinkara,24.9,65.0,Zone 4,Zone 4
+2026-01-22 21:43:32,Kerala,Thiruvananthapuram,Neyyattinkara,24.9,,,
+2026-01-22 22:38:56,Kerala,Thiruvananthapuram,Neyyattinkara,24.2,71.0,Zone 3,Zone 4
+2026-01-22 22:43:38,Kerala,Thiruvananthapuram,Neyyattinkara,24.2,,,
+2026-01-22 23:35:34,Kerala,Thiruvananthapuram,Neyyattinkara,23.8,72.0,Zone 3,Zone 5
+2026-01-22 23:41:53,Kerala,Thiruvananthapuram,Neyyattinkara,23.5,75.0,Zone 3,Zone 5
+2026-01-23 00:38:15,Kerala,Thiruvananthapuram,Neyyattinkara,23.2,76.0,Zone 3,Zone 4
+2026-01-23 00:42:02,Kerala,Thiruvananthapuram,Neyyattinkara,23.2,,,
+2026-01-23 16:39:46,Kerala,Thiruvananthapuram,Neyyattinkara,30.3,47.0,Zone 4,Zone 5
+2026-01-23 17:35:40,Kerala,Thiruvananthapuram,Neyyattinkara,,47.0,,
+2026-01-23 17:45:31,Kerala,Thiruvananthapuram,Neyyattinkara,29.0,48.0,Zone 4,Zone 5
+2026-01-23 19:41:23,Kerala,Thiruvananthapuram,Neyyattinkara,26.2,57.0,Zone 4,Zone 4
+2026-01-23 20:35:52,Kerala,Thiruvananthapuram,Neyyattinkara,25.4,61.0,Zone 4,Zone 4
+2026-01-23 20:41:36,Kerala,Thiruvananthapuram,Neyyattinkara,25.4,,,
+2026-01-23 22:37:30,Kerala,Thiruvananthapuram,Neyyattinkara,24.4,67.0,Zone 3,Zone 4
+2026-01-23 22:42:32,Kerala,Thiruvananthapuram,Neyyattinkara,24.4,,,
+2026-01-24 00:37:35,Kerala,Thiruvananthapuram,Neyyattinkara,23.5,74.0,Zone 3,Zone 4
+2026-01-24 00:42:23,Kerala,Thiruvananthapuram,Neyyattinkara,23.5,,,
+2026-01-24 13:40:44,Kerala,Thiruvananthapuram,Neyyattinkara,32.0,46.0,Zone 4,Zone 5
+2026-01-24 14:33:59,Kerala,Thiruvananthapuram,Neyyattinkara,,46.0,,
+2026-01-24 14:38:51,Kerala,Thiruvananthapuram,Neyyattinkara,,46.0,,
+2026-01-24 15:34:14,Kerala,Thiruvananthapuram,Neyyattinkara,31.9,48.0,Zone 4,Zone 5
+2026-01-24 15:38:46,Kerala,Thiruvananthapuram,Neyyattinkara,31.7,46.0,Zone 4,Zone 5
+2026-01-24 16:34:19,Kerala,Thiruvananthapuram,Neyyattinkara,,46.0,,
+2026-01-24 16:37:51,Kerala,Thiruvananthapuram,Neyyattinkara,29.9,50.0,Zone 4,Zone 5
+2026-01-24 17:34:48,Kerala,Thiruvananthapuram,Neyyattinkara,29.4,52.0,Zone 4,Zone 5
+2026-01-24 17:42:45,Kerala,Thiruvananthapuram,Neyyattinkara,29.4,,,
+2026-01-24 18:43:00,Kerala,Thiruvananthapuram,Neyyattinkara,28.6,,,
+2026-01-24 18:46:54,Kerala,Thiruvananthapuram,Neyyattinkara,28.6,,,
+2026-01-24 21:44:13,Kerala,Thiruvananthapuram,Neyyattinkara,27.3,65.0,Zone 4,Zone 5
+2026-01-24 22:34:16,Kerala,Thiruvananthapuram,Neyyattinkara,,65.0,,
+2026-01-24 22:38:03,Kerala,Thiruvananthapuram,Neyyattinkara,,65.0,,
+2026-01-24 23:41:35,Kerala,Thiruvananthapuram,Neyyattinkara,27.0,70.0,Zone 4,Zone 5
+2026-01-25 00:33:57,Kerala,Thiruvananthapuram,Neyyattinkara,26.8,71.0,Zone 4,Zone 5
+2026-01-25 00:37:40,Kerala,Thiruvananthapuram,Neyyattinkara,26.8,71.0,Zone 4,Zone 5
+2026-01-25 10:41:03,Kerala,Thiruvananthapuram,Neyyattinkara,27.8,83.0,Zone 4,Zone 5
+2026-01-25 10:45:10,Kerala,Thiruvananthapuram,Neyyattinkara,27.8,,,
+2026-01-25 13:34:25,Kerala,Thiruvananthapuram,Neyyattinkara,29.6,68.0,Zone 4,Zone 5
+2026-01-25 13:41:00,Kerala,Thiruvananthapuram,Neyyattinkara,29.6,68.0,Zone 4,Zone 5
+2026-01-25 14:34:18,Kerala,Thiruvananthapuram,Neyyattinkara,29.9,65.0,Zone 4,Zone 5
+2026-01-25 14:39:23,Kerala,Thiruvananthapuram,Neyyattinkara,29.9,65.0,Zone 4,Zone 5
+2026-01-25 15:38:51,Kerala,Thiruvananthapuram,Neyyattinkara,30.2,60.0,Zone 4,Zone 5
+2026-01-25 16:33:55,Kerala,Thiruvananthapuram,Neyyattinkara,30.6,57.0,Zone 4,Zone 5
+2026-01-25 16:37:50,Kerala,Thiruvananthapuram,Neyyattinkara,30.6,57.0,Zone 4,Zone 5
+2026-01-25 18:47:56,Kerala,Thiruvananthapuram,Neyyattinkara,28.8,,,
+2026-01-25 19:34:22,Kerala,Thiruvananthapuram,Neyyattinkara,28.0,66.0,Zone 4,Zone 5
+2026-01-25 19:38:18,Kerala,Thiruvananthapuram,Neyyattinkara,28.0,66.0,Zone 4,Zone 5
+2026-01-26 11:45:19,Kerala,Thiruvananthapuram,Neyyattinkara,30.8,62.0,Zone 4,Zone 5
+2026-01-26 12:39:21,Kerala,Thiruvananthapuram,Neyyattinkara,33.5,50.0,Zone 4,Zone 5
+2026-01-26 12:45:13,Kerala,Thiruvananthapuram,Neyyattinkara,33.5,50.0,Zone 4,Zone 5
+2026-01-26 13:34:37,Kerala,Thiruvananthapuram,Neyyattinkara,33.0,52.0,Zone 4,Zone 5
+2026-01-26 13:43:10,Kerala,Thiruvananthapuram,Neyyattinkara,31.8,52.0,Zone 4,Zone 5
+2026-01-26 14:39:22,Kerala,Thiruvananthapuram,Neyyattinkara,,52.0,,
+2026-01-26 15:36:17,Kerala,Thiruvananthapuram,Neyyattinkara,32.4,50.0,Zone 4,Zone 5
+2026-01-26 15:41:15,Kerala,Thiruvananthapuram,Neyyattinkara,32.4,,,
+2026-01-26 16:35:12,Kerala,Thiruvananthapuram,Neyyattinkara,31.9,52.0,Zone 4,Zone 5
+2026-01-26 16:39:48,Kerala,Thiruvananthapuram,Neyyattinkara,31.9,52.0,Zone 4,Zone 5
+2026-01-26 18:48:20,Kerala,Thiruvananthapuram,Neyyattinkara,29.3,,,
+2026-01-26 18:53:36,Kerala,Thiruvananthapuram,Neyyattinkara,29.3,,,
+2026-01-26 22:38:49,Kerala,Thiruvananthapuram,Neyyattinkara,26.9,75.0,Zone 4,Zone 5
+2026-01-26 22:44:10,Kerala,Thiruvananthapuram,Neyyattinkara,26.9,,,
+2026-01-27 00:34:20,Kerala,Thiruvananthapuram,Neyyattinkara,,79.0,,
+2026-01-27 00:36:14,Kerala,Thiruvananthapuram,Neyyattinkara,,79.0,,
+2026-01-27 11:23:41,Kerala,Thiruvananthapuram,Neyyattinkara,31.3,70.0,Zone 4,Zone 5
+2026-01-27 11:25:03,Kerala,Thiruvananthapuram,Neyyattinkara,31.3,70.0,Zone 4,Zone 5
+2026-01-27 12:34:06,Kerala,Thiruvananthapuram,Neyyattinkara,30.1,69.0,Zone 4,Zone 5
+2026-01-27 12:35:37,Kerala,Thiruvananthapuram,Neyyattinkara,30.1,69.0,Zone 4,Zone 5
+2026-01-27 14:33:16,Kerala,Thiruvananthapuram,Neyyattinkara,30.9,60.0,Zone 4,Zone 5
+2026-01-27 14:35:07,Kerala,Thiruvananthapuram,Neyyattinkara,30.9,60.0,Zone 4,Zone 5
+2026-01-27 19:30:25,Kerala,Thiruvananthapuram,Neyyattinkara,28.8,62.0,Zone 4,Zone 5
+2026-01-27 19:31:59,Kerala,Thiruvananthapuram,Neyyattinkara,,62.0,,
+2026-01-27 22:32:58,Kerala,Thiruvananthapuram,Neyyattinkara,,75.0,,
+2026-01-27 22:34:12,Kerala,Thiruvananthapuram,Neyyattinkara,,75.0,,
+2026-01-28 11:25:13,Kerala,Thiruvananthapuram,Neyyattinkara,30.8,67.0,Zone 4,Zone 5
+2026-01-28 11:26:16,Kerala,Thiruvananthapuram,Neyyattinkara,30.8,67.0,Zone 4,Zone 5
+2026-01-28 14:34:33,Kerala,Thiruvananthapuram,Neyyattinkara,,48.0,,
+2026-01-28 14:36:07,Kerala,Thiruvananthapuram,Neyyattinkara,,48.0,,
+2026-01-28 16:29:16,Kerala,Thiruvananthapuram,Neyyattinkara,31.0,42.0,Zone 4,Zone 5
+2026-01-28 16:31:02,Kerala,Thiruvananthapuram,Neyyattinkara,31.0,42.0,Zone 4,Zone 5
+2026-01-28 20:33:14,Kerala,Thiruvananthapuram,Neyyattinkara,27.2,58.0,Zone 4,Zone 5
+2026-01-28 21:34:54,Kerala,Thiruvananthapuram,Neyyattinkara,,62.0,,
+2026-01-29 05:21:59,Kerala,Thiruvananthapuram,Neyyattinkara,23.1,85.0,Zone 3,Zone 5
+2026-01-29 05:23:54,Kerala,Thiruvananthapuram,Neyyattinkara,23.1,85.0,Zone 3,Zone 5
+2026-01-29 15:33:23,Kerala,Thiruvananthapuram,Neyyattinkara,,51.0,,
+2026-01-29 15:35:50,Kerala,Thiruvananthapuram,Neyyattinkara,,51.0,,
+2026-01-30 01:11:53,Kerala,Thiruvananthapuram,Neyyattinkara,24.7,82.0,Zone 4,Zone 5
+2026-01-30 01:15:20,Kerala,Thiruvananthapuram,Neyyattinkara,24.7,82.0,Zone 4,Zone 5
+2026-01-30 02:27:47,Kerala,Thiruvananthapuram,Neyyattinkara,24.0,84.0,Zone 3,Zone 5
+2026-01-30 02:28:43,Kerala,Thiruvananthapuram,Neyyattinkara,24.0,84.0,Zone 3,Zone 5
+2026-01-30 10:28:28,Kerala,Thiruvananthapuram,Neyyattinkara,28.1,76.0,Zone 4,Zone 5
+2026-01-30 10:30:55,Kerala,Thiruvananthapuram,Neyyattinkara,28.1,76.0,Zone 4,Zone 5
+2026-01-30 13:00:28,Kerala,Thiruvananthapuram,Neyyattinkara,32.6,44.0,Zone 4,Zone 5
+2026-01-30 13:01:35,Kerala,Thiruvananthapuram,Neyyattinkara,32.6,44.0,Zone 4,Zone 5
+2026-01-30 15:28:11,Kerala,Thiruvananthapuram,Neyyattinkara,32.2,46.0,Zone 4,Zone 5
+2026-01-30 15:30:23,Kerala,Thiruvananthapuram,Neyyattinkara,32.2,46.0,Zone 4,Zone 5
+2026-01-30 16:48:32,Kerala,Thiruvananthapuram,Neyyattinkara,29.9,51.0,Zone 4,Zone 5
+2026-01-30 17:13:51,Kerala,Thiruvananthapuram,Neyyattinkara,29.9,51.0,Zone 4,Zone 5
+2026-01-30 19:36:50,Kerala,Thiruvananthapuram,Neyyattinkara,28.1,59.0,Zone 4,Zone 5
+2026-01-30 19:38:38,Kerala,Thiruvananthapuram,Neyyattinkara,28.1,59.0,Zone 4,Zone 5
+2026-01-31 14:30:03,Kerala,Thiruvananthapuram,Neyyattinkara,32.7,50.0,Zone 4,Zone 5
+2026-01-31 14:31:12,Kerala,Thiruvananthapuram,Neyyattinkara,32.7,50.0,Zone 4,Zone 5
+2026-01-31 16:24:41,Kerala,Thiruvananthapuram,Neyyattinkara,31.5,52.0,Zone 4,Zone 5
+2026-01-31 16:26:00,Kerala,Thiruvananthapuram,Neyyattinkara,31.5,52.0,Zone 4,Zone 5
+2026-01-31 19:23:59,Kerala,Thiruvananthapuram,Neyyattinkara,27.7,61.0,Zone 4,Zone 5
+2026-01-31 19:25:02,Kerala,Thiruvananthapuram,Neyyattinkara,27.7,61.0,Zone 4,Zone 5
+2026-01-31 20:23:35,Kerala,Thiruvananthapuram,Neyyattinkara,26.7,66.0,Zone 4,Zone 5
+2026-01-31 20:25:44,Kerala,Thiruvananthapuram,Neyyattinkara,26.7,66.0,Zone 4,Zone 5
+2026-01-31 23:21:26,Kerala,Thiruvananthapuram,Neyyattinkara,25.4,74.0,Zone 4,Zone 5
+2026-01-31 23:23:34,Kerala,Thiruvananthapuram,Neyyattinkara,25.4,74.0,Zone 4,Zone 5
+2026-02-01 03:11:55,Kerala,Thiruvananthapuram,Neyyattinkara,24.0,84.0,Zone 3,Zone 5
+2026-02-01 03:15:15,Kerala,Thiruvananthapuram,Neyyattinkara,24.0,84.0,Zone 3,Zone 5
+2026-02-01 04:21:41,Kerala,Thiruvananthapuram,Neyyattinkara,23.9,86.0,Zone 3,Zone 5
+2026-02-01 04:23:58,Kerala,Thiruvananthapuram,Neyyattinkara,23.9,86.0,Zone 3,Zone 5
+2026-02-01 16:26:59,Kerala,Thiruvananthapuram,Neyyattinkara,32.6,49.0,Zone 4,Zone 5
+2026-02-01 16:28:17,Kerala,Thiruvananthapuram,Neyyattinkara,32.6,49.0,Zone 4,Zone 5
+2026-02-01 19:25:47,Kerala,Thiruvananthapuram,Neyyattinkara,28.6,62.0,Zone 4,Zone 5
+2026-02-01 19:26:40,Kerala,Thiruvananthapuram,Neyyattinkara,28.6,62.0,Zone 4,Zone 5
+2026-02-01 20:27:26,Kerala,Thiruvananthapuram,Neyyattinkara,27.7,67.0,Zone 4,Zone 5
+2026-02-01 21:22:38,Kerala,Thiruvananthapuram,Neyyattinkara,27.2,71.0,Zone 4,Zone 5
+2026-02-01 22:29:08,Kerala,Thiruvananthapuram,Neyyattinkara,26.8,73.0,Zone 4,Zone 5
+2026-02-01 22:31:27,Kerala,Thiruvananthapuram,Neyyattinkara,26.8,73.0,Zone 4,Zone 5
+2026-02-02 00:35:16,Kerala,Thiruvananthapuram,Neyyattinkara,,78.0,,
+2026-02-02 00:36:17,Kerala,Thiruvananthapuram,Neyyattinkara,,78.0,,
+2026-02-02 13:31:57,Kerala,Thiruvananthapuram,Neyyattinkara,34.2,40.0,Zone 4,Zone 5
+2026-02-02 13:32:41,Kerala,Thiruvananthapuram,Neyyattinkara,34.2,40.0,Zone 4,Zone 5
+2026-02-02 16:54:01,Kerala,Thiruvananthapuram,Neyyattinkara,31.6,,,
+2026-02-02 16:55:31,Kerala,Thiruvananthapuram,Neyyattinkara,31.6,,,
+2026-02-02 19:58:49,Kerala,Thiruvananthapuram,Neyyattinkara,28.4,59.0,Zone 4,Zone 5
+2026-02-02 21:35:01,Kerala,Thiruvananthapuram,Neyyattinkara,,61.0,,
+2026-02-02 21:36:06,Kerala,Thiruvananthapuram,Neyyattinkara,,61.0,,
+2026-02-03 05:26:36,Kerala,Thiruvananthapuram,Neyyattinkara,24.1,83.0,Zone 4,Zone 5
+2026-02-03 05:28:53,Kerala,Thiruvananthapuram,Neyyattinkara,24.1,83.0,Zone 4,Zone 5
+2026-02-03 15:39:02,Kerala,Thiruvananthapuram,Neyyattinkara,31.8,48.0,Zone 4,Zone 5
+2026-02-03 17:31:02,Kerala,Thiruvananthapuram,Neyyattinkara,29.6,51.0,Zone 4,Zone 5
+2026-02-03 17:31:50,Kerala,Thiruvananthapuram,Neyyattinkara,29.6,51.0,Zone 4,Zone 5
+2026-02-04 15:40:33,Kerala,Thiruvananthapuram,Neyyattinkara,,36.0,,
+2026-02-05 01:24:13,Kerala,Thiruvananthapuram,Neyyattinkara,23.7,74.0,Zone 3,Zone 4
+2026-02-05 01:26:01,Kerala,Thiruvananthapuram,Neyyattinkara,23.7,74.0,Zone 3,Zone 4
+2026-02-05 03:19:27,Kerala,Thiruvananthapuram,Neyyattinkara,23.1,78.0,Zone 3,Zone 4
+2026-02-05 10:39:23,Kerala,Thiruvananthapuram,Neyyattinkara,29.9,69.0,Zone 4,Zone 5
+2026-02-05 10:41:01,Kerala,Thiruvananthapuram,Neyyattinkara,29.9,69.0,Zone 4,Zone 5
+2026-02-05 13:31:59,Kerala,Thiruvananthapuram,Neyyattinkara,31.3,53.0,Zone 4,Zone 5
+2026-02-05 13:33:13,Kerala,Thiruvananthapuram,Neyyattinkara,31.3,53.0,Zone 4,Zone 5
+2026-02-05 23:06:01,Kerala,Thiruvananthapuram,Neyyattinkara,26.3,75.0,Zone 4,Zone 5
+2026-02-05 23:08:07,Kerala,Thiruvananthapuram,Neyyattinkara,26.3,75.0,Zone 4,Zone 5
+2026-02-07 13:00:42,Kerala,Thiruvananthapuram,Neyyattinkara,33.3,48.0,Zone 4,Zone 5
+2026-02-07 16:26:41,Kerala,Thiruvananthapuram,Neyyattinkara,32.2,43.0,Zone 4,Zone 5
+2026-02-07 16:28:02,Kerala,Thiruvananthapuram,Neyyattinkara,32.2,43.0,Zone 4,Zone 5
+2026-02-07 17:13:15,Kerala,Thiruvananthapuram,Neyyattinkara,31.6,47.0,Zone 4,Zone 5
+2026-02-07 17:16:39,Kerala,Thiruvananthapuram,Neyyattinkara,31.6,47.0,Zone 4,Zone 5
+2026-02-07 19:25:20,Kerala,Thiruvananthapuram,Neyyattinkara,28.6,56.0,Zone 4,Zone 5
+2026-02-07 19:26:54,Kerala,Thiruvananthapuram,Neyyattinkara,28.6,56.0,Zone 4,Zone 5
+2026-02-07 20:27:55,Kerala,Thiruvananthapuram,Neyyattinkara,27.8,61.0,Zone 4,Zone 5
+2026-02-07 21:21:13,Kerala,Thiruvananthapuram,Neyyattinkara,27.5,63.0,Zone 4,Zone 5
+2026-02-07 21:22:41,Kerala,Thiruvananthapuram,Neyyattinkara,27.5,63.0,Zone 4,Zone 5
+2026-02-07 22:31:46,Kerala,Thiruvananthapuram,Neyyattinkara,26.6,67.0,Zone 4,Zone 5
+2026-02-08 01:17:08,Kerala,Thiruvananthapuram,Neyyattinkara,25.5,76.0,Zone 4,Zone 5
+2026-02-08 02:54:58,Kerala,Thiruvananthapuram,Neyyattinkara,24.8,80.0,Zone 4,Zone 5
+2026-02-08 03:24:55,Kerala,Thiruvananthapuram,Neyyattinkara,24.5,82.0,Zone 4,Zone 5
+2026-02-08 03:52:00,Kerala,Thiruvananthapuram,Neyyattinkara,24.5,,,
+2026-02-08 11:34:55,Kerala,Thiruvananthapuram,Neyyattinkara,31.3,64.0,Zone 4,Zone 5
+2026-02-08 12:14:56,Kerala,Thiruvananthapuram,Neyyattinkara,33.0,55.0,Zone 4,Zone 5
+2026-02-08 12:35:50,Kerala,Thiruvananthapuram,Neyyattinkara,33.0,55.0,Zone 4,Zone 5
+2026-02-08 14:15:59,Kerala,Thiruvananthapuram,Neyyattinkara,32.4,47.0,Zone 4,Zone 5
+2026-02-08 14:57:51,Kerala,Thiruvananthapuram,Neyyattinkara,32.4,,,
+2026-02-08 15:10:27,Kerala,Thiruvananthapuram,Neyyattinkara,31.8,46.0,Zone 4,Zone 5
+2026-02-08 15:53:25,Kerala,Thiruvananthapuram,Neyyattinkara,31.8,,,
+2026-02-08 16:09:55,Kerala,Thiruvananthapuram,Neyyattinkara,31.8,44.0,Zone 4,Zone 5
+2026-02-08 16:50:57,Kerala,Thiruvananthapuram,Neyyattinkara,31.8,,,
+2026-02-08 17:03:15,Kerala,Thiruvananthapuram,Neyyattinkara,30.9,45.0,Zone 4,Zone 5
+2026-02-08 17:20:54,Kerala,Thiruvananthapuram,Neyyattinkara,30.9,45.0,Zone 4,Zone 5
+2026-02-08 18:11:47,Kerala,Thiruvananthapuram,Neyyattinkara,29.7,47.0,Zone 4,Zone 5
+2026-02-08 18:40:32,Kerala,Thiruvananthapuram,Neyyattinkara,29.7,47.0,Zone 4,Zone 5
+2026-02-08 22:53:50,Kerala,Thiruvananthapuram,Neyyattinkara,25.5,66.0,Zone 4,Zone 5
+2026-02-08 23:07:15,Kerala,Thiruvananthapuram,Neyyattinkara,25.5,66.0,Zone 4,Zone 5
+2026-02-09 00:02:01,Kerala,Thiruvananthapuram,Neyyattinkara,25.2,,,
+2026-02-09 00:52:47,Kerala,Thiruvananthapuram,Neyyattinkara,24.8,73.0,Zone 4,Zone 5
+2026-02-09 01:04:13,Kerala,Thiruvananthapuram,Neyyattinkara,24.8,73.0,Zone 4,Zone 5
+2026-02-09 01:21:33,Kerala,Thiruvananthapuram,Neyyattinkara,24.8,73.0,Zone 4,Zone 5
+2026-02-09 01:53:02,Kerala,Thiruvananthapuram,Neyyattinkara,24.6,75.0,Zone 4,Zone 5
+2026-02-09 02:09:36,Kerala,Thiruvananthapuram,Neyyattinkara,24.3,77.0,Zone 4,Zone 5
+2026-02-09 02:53:50,Kerala,Thiruvananthapuram,Neyyattinkara,24.1,78.0,Zone 3,Zone 5
+2026-02-09 03:07:27,Kerala,Thiruvananthapuram,Neyyattinkara,24.1,78.0,Zone 3,Zone 5
+2026-02-09 04:09:49,Kerala,Thiruvananthapuram,Neyyattinkara,23.5,81.0,Zone 3,Zone 5
+2026-02-09 04:58:03,Kerala,Thiruvananthapuram,Neyyattinkara,23.5,,,
+2026-02-09 10:49:12,Kerala,Thiruvananthapuram,Neyyattinkara,28.1,,,
+2026-02-09 12:15:34,Kerala,Thiruvananthapuram,Neyyattinkara,32.5,41.0,Zone 4,Zone 5
+2026-02-09 14:36:14,Kerala,Thiruvananthapuram,Neyyattinkara,33.0,40.0,Zone 4,Zone 5
+2026-02-09 15:29:27,Kerala,Thiruvananthapuram,Neyyattinkara,32.3,41.0,Zone 4,Zone 5
+2026-02-09 16:07:38,Kerala,Thiruvananthapuram,Neyyattinkara,31.4,42.0,Zone 4,Zone 5
+2026-02-09 16:30:59,Kerala,Thiruvananthapuram,Neyyattinkara,31.4,42.0,Zone 4,Zone 5
+2026-02-09 17:23:27,Kerala,Thiruvananthapuram,Neyyattinkara,29.7,47.0,Zone 4,Zone 5
+2026-02-09 18:31:49,Kerala,Thiruvananthapuram,Neyyattinkara,29.0,50.0,Zone 4,Zone 5
+2026-02-09 19:12:02,Kerala,Thiruvananthapuram,Neyyattinkara,27.9,55.0,Zone 4,Zone 5
+2026-02-09 21:23:05,Kerala,Thiruvananthapuram,Neyyattinkara,26.7,63.0,Zone 4,Zone 5
+2026-02-09 21:38:09,Kerala,Thiruvananthapuram,Neyyattinkara,26.7,63.0,Zone 4,Zone 5
+2026-02-10 00:00:46,Kerala,Thiruvananthapuram,Neyyattinkara,26.5,,,
+2026-02-10 02:25:04,Kerala,Thiruvananthapuram,Neyyattinkara,25.4,69.0,Zone 4,Zone 5
+2026-02-10 03:07:00,Kerala,Thiruvananthapuram,Neyyattinkara,25.0,70.0,Zone 4,Zone 5
+2026-02-10 03:21:43,Kerala,Thiruvananthapuram,Neyyattinkara,25.0,70.0,Zone 4,Zone 5
+2026-02-10 14:39:29,Kerala,Thiruvananthapuram,Neyyattinkara,32.3,45.0,Zone 4,Zone 5
+2026-02-10 15:28:31,Kerala,Thiruvananthapuram,Neyyattinkara,31.5,44.0,Zone 4,Zone 5
+2026-02-10 16:26:54,Kerala,Thiruvananthapuram,Neyyattinkara,30.6,44.0,Zone 4,Zone 5
+2026-02-10 17:02:55,Kerala,Thiruvananthapuram,Neyyattinkara,30.6,,,
+2026-02-10 17:39:47,Kerala,Thiruvananthapuram,Neyyattinkara,29.7,46.0,Zone 4,Zone 5
+2026-02-10 18:35:49,Kerala,Thiruvananthapuram,Neyyattinkara,29.5,48.0,Zone 4,Zone 5
+2026-02-10 19:33:48,Kerala,Thiruvananthapuram,Neyyattinkara,,49.0,,
+2026-02-10 20:46:09,Kerala,Thiruvananthapuram,Neyyattinkara,27.1,59.0,Zone 4,Zone 5
+2026-02-10 21:34:37,Kerala,Thiruvananthapuram,Neyyattinkara,26.4,61.0,Zone 4,Zone 5
+2026-02-10 22:11:47,Kerala,Thiruvananthapuram,Neyyattinkara,26.4,,,
+2026-02-10 23:29:09,Kerala,Thiruvananthapuram,Neyyattinkara,25.6,63.0,Zone 4,Zone 4
+2026-02-10 23:38:56,Kerala,Thiruvananthapuram,Neyyattinkara,25.6,63.0,Zone 4,Zone 4
+2026-02-11 01:11:26,Kerala,Thiruvananthapuram,Neyyattinkara,24.5,70.0,Zone 3,Zone 5
+2026-02-11 04:07:01,Kerala,Thiruvananthapuram,Neyyattinkara,22.8,78.0,Zone 3,Zone 4
+2026-02-11 04:24:57,Kerala,Thiruvananthapuram,Neyyattinkara,22.8,78.0,Zone 3,Zone 4
+2026-02-11 11:41:43,Kerala,Thiruvananthapuram,Neyyattinkara,31.1,52.0,Zone 4,Zone 5
+2026-02-11 12:12:21,Kerala,Thiruvananthapuram,Neyyattinkara,31.1,52.0,Zone 4,Zone 5
+2026-02-11 13:24:07,Kerala,Thiruvananthapuram,Neyyattinkara,32.1,43.0,Zone 4,Zone 5
+2026-02-11 13:30:10,Kerala,Thiruvananthapuram,Neyyattinkara,32.1,43.0,Zone 4,Zone 5
+2026-02-11 14:14:10,Kerala,Thiruvananthapuram,Neyyattinkara,32.3,38.0,Zone 4,Zone 5
+2026-02-11 14:32:25,Kerala,Thiruvananthapuram,Neyyattinkara,32.3,38.0,Zone 4,Zone 5
+2026-02-11 15:20:48,Kerala,Thiruvananthapuram,Neyyattinkara,31.8,36.0,Zone 4,Zone 5
+2026-02-11 15:34:40,Kerala,Thiruvananthapuram,Neyyattinkara,31.8,36.0,Zone 4,Zone 5
+2026-02-11 17:12:34,Kerala,Thiruvananthapuram,Neyyattinkara,31.3,35.0,Zone 4,Zone 4
+2026-02-11 17:25:30,Kerala,Thiruvananthapuram,Neyyattinkara,31.3,35.0,Zone 4,Zone 4
+2026-02-11 18:32:06,Kerala,Thiruvananthapuram,Neyyattinkara,29.9,38.0,Zone 4,Zone 4
+2026-02-11 22:37:57,Kerala,Thiruvananthapuram,Neyyattinkara,24.1,62.0,Zone 3,Zone 4
+2026-02-11 23:35:15,Kerala,Thiruvananthapuram,Neyyattinkara,,62.0,,
+2026-02-12 00:29:00,Kerala,Thiruvananthapuram,Neyyattinkara,22.9,68.0,Zone 3,Zone 4
+2026-02-12 00:48:45,Kerala,Thiruvananthapuram,Neyyattinkara,22.9,,,
+2026-02-12 03:01:14,Kerala,Thiruvananthapuram,Neyyattinkara,21.4,76.0,Zone 3,Zone 4
+2026-02-12 03:12:26,Kerala,Thiruvananthapuram,Neyyattinkara,21.4,76.0,Zone 3,Zone 4
+2026-02-12 03:56:44,Kerala,Thiruvananthapuram,Neyyattinkara,21.2,78.0,Zone 3,Zone 4
+2026-02-12 04:11:33,Kerala,Thiruvananthapuram,Neyyattinkara,21.2,78.0,Zone 3,Zone 4
+2026-02-12 10:45:43,Kerala,Thiruvananthapuram,Neyyattinkara,28.1,,,
+2026-02-12 11:32:49,Kerala,Thiruvananthapuram,Neyyattinkara,31.2,49.0,Zone 4,Zone 5
+2026-02-12 12:11:36,Kerala,Thiruvananthapuram,Neyyattinkara,31.2,,,
+2026-02-12 13:19:55,Kerala,Thiruvananthapuram,Neyyattinkara,32.9,37.0,Zone 4,Zone 5
+2026-02-12 13:28:12,Kerala,Thiruvananthapuram,Neyyattinkara,33.4,34.0,Zone 4,Zone 5
+2026-02-12 14:11:42,Kerala,Thiruvananthapuram,Neyyattinkara,33.4,,,
+2026-02-12 14:31:00,Kerala,Thiruvananthapuram,Neyyattinkara,33.3,30.0,Zone 4,Zone 4
+2026-02-12 15:15:00,Kerala,Thiruvananthapuram,Neyyattinkara,33.3,,,
+2026-02-12 16:12:04,Kerala,Thiruvananthapuram,Neyyattinkara,32.6,29.0,Zone 4,Zone 4
+2026-02-12 16:29:28,Kerala,Thiruvananthapuram,Neyyattinkara,32.6,29.0,Zone 4,Zone 4
+2026-02-12 17:07:31,Kerala,Thiruvananthapuram,Neyyattinkara,31.5,30.0,Zone 4,Zone 4
+2026-02-12 17:20:13,Kerala,Thiruvananthapuram,Neyyattinkara,31.5,30.0,Zone 4,Zone 4
+2026-02-12 19:11:01,Kerala,Thiruvananthapuram,Neyyattinkara,29.0,43.0,Zone 4,Zone 4
+2026-02-12 19:44:25,Kerala,Thiruvananthapuram,Neyyattinkara,27.3,49.0,Zone 4,Zone 4
+2026-02-12 20:29:42,Kerala,Thiruvananthapuram,Neyyattinkara,26.7,53.0,Zone 4,Zone 4
+2026-02-12 21:33:33,Kerala,Thiruvananthapuram,Neyyattinkara,26.0,57.0,Zone 4,Zone 4
+2026-02-12 22:25:01,Kerala,Thiruvananthapuram,Neyyattinkara,25.5,61.0,Zone 4,Zone 4
+2026-02-12 22:43:11,Kerala,Thiruvananthapuram,Neyyattinkara,25.5,,,
+2026-02-12 23:25:45,Kerala,Thiruvananthapuram,Neyyattinkara,25.1,63.0,Zone 4,Zone 4
+2026-02-13 02:17:34,Kerala,Thiruvananthapuram,Neyyattinkara,23.5,72.0,Zone 3,Zone 4
+2026-02-13 03:00:20,Kerala,Thiruvananthapuram,Neyyattinkara,23.5,,,
+2026-02-13 03:59:25,Kerala,Thiruvananthapuram,Neyyattinkara,22.8,75.0,Zone 3,Zone 4
+2026-02-13 04:15:39,Kerala,Thiruvananthapuram,Neyyattinkara,22.8,75.0,Zone 3,Zone 4
+2026-02-13 05:09:49,Kerala,Thiruvananthapuram,Neyyattinkara,22.5,79.0,Zone 3,Zone 4
+2026-02-13 12:08:04,Kerala,Thiruvananthapuram,Neyyattinkara,31.8,,,
+2026-02-13 12:32:05,Kerala,Thiruvananthapuram,Neyyattinkara,32.9,45.0,Zone 4,Zone 5
+2026-02-13 13:26:18,Kerala,Thiruvananthapuram,Neyyattinkara,32.8,45.0,Zone 4,Zone 5
+2026-02-13 19:31:04,Kerala,Thiruvananthapuram,Neyyattinkara,28.8,58.0,Zone 4,Zone 5
+2026-02-13 19:56:07,Kerala,Thiruvananthapuram,Neyyattinkara,28.8,,,
+2026-02-13 20:23:26,Kerala,Thiruvananthapuram,Neyyattinkara,28.1,61.0,Zone 4,Zone 5
+2026-02-13 20:54:02,Kerala,Thiruvananthapuram,Neyyattinkara,27.8,,,
+2026-02-13 21:09:16,Kerala,Thiruvananthapuram,Neyyattinkara,27.8,,,
+2026-02-14 00:13:09,Kerala,Thiruvananthapuram,Neyyattinkara,25.8,74.0,Zone 4,Zone 5
+2026-02-14 00:57:34,Kerala,Thiruvananthapuram,Neyyattinkara,25.6,75.0,Zone 4,Zone 5
+2026-02-14 01:10:59,Kerala,Thiruvananthapuram,Neyyattinkara,25.6,75.0,Zone 4,Zone 5
+2026-02-14 01:33:14,Kerala,Thiruvananthapuram,Neyyattinkara,25.6,75.0,Zone 4,Zone 5
+2026-02-14 11:11:39,Kerala,Thiruvananthapuram,Neyyattinkara,30.4,,,
+2026-02-14 12:10:15,Kerala,Thiruvananthapuram,Neyyattinkara,32.9,46.0,Zone 4,Zone 5
+2026-02-14 12:29:48,Kerala,Thiruvananthapuram,Neyyattinkara,32.9,46.0,Zone 4,Zone 5
+2026-02-14 13:02:34,Kerala,Thiruvananthapuram,Neyyattinkara,34.3,36.0,Zone 4,Zone 5
+2026-02-14 13:11:11,Kerala,Thiruvananthapuram,Neyyattinkara,34.3,36.0,Zone 4,Zone 5
+2026-02-14 14:58:08,Kerala,Thiruvananthapuram,Neyyattinkara,33.2,35.0,Zone 4,Zone 5
+2026-02-14 15:11:39,Kerala,Thiruvananthapuram,Neyyattinkara,33.2,35.0,Zone 4,Zone 5
+2026-02-14 15:53:46,Kerala,Thiruvananthapuram,Neyyattinkara,32.8,37.0,Zone 4,Zone 5
+2026-02-14 16:09:12,Kerala,Thiruvananthapuram,Neyyattinkara,32.8,37.0,Zone 4,Zone 5
+2026-02-14 16:50:19,Kerala,Thiruvananthapuram,Neyyattinkara,32.1,39.0,Zone 4,Zone 5
+2026-02-14 17:02:11,Kerala,Thiruvananthapuram,Neyyattinkara,32.1,39.0,Zone 4,Zone 5
+2026-02-14 17:20:40,Kerala,Thiruvananthapuram,Neyyattinkara,31.2,42.0,Zone 4,Zone 5
+2026-02-14 18:39:32,Kerala,Thiruvananthapuram,Neyyattinkara,29.7,49.0,Zone 4,Zone 5
+2026-02-14 19:12:13,Kerala,Thiruvananthapuram,Neyyattinkara,29.7,49.0,Zone 4,Zone 5
+2026-02-14 19:32:22,Kerala,Thiruvananthapuram,Neyyattinkara,,49.0,,
+2026-02-14 20:08:45,Kerala,Thiruvananthapuram,Neyyattinkara,28.4,55.0,Zone 4,Zone 5
+2026-02-14 20:52:23,Kerala,Thiruvananthapuram,Neyyattinkara,28.1,57.0,Zone 4,Zone 5
+2026-02-14 21:05:51,Kerala,Thiruvananthapuram,Neyyattinkara,28.1,57.0,Zone 4,Zone 5
+2026-02-14 21:24:27,Kerala,Thiruvananthapuram,Neyyattinkara,27.7,60.0,Zone 4,Zone 5
+2026-02-14 21:54:55,Kerala,Thiruvananthapuram,Neyyattinkara,27.7,,,
+2026-02-14 22:53:23,Kerala,Thiruvananthapuram,Neyyattinkara,27.0,65.0,Zone 4,Zone 5
+2026-02-14 23:05:21,Kerala,Thiruvananthapuram,Neyyattinkara,27.0,65.0,Zone 4,Zone 5
+2026-02-14 23:24:46,Kerala,Thiruvananthapuram,Neyyattinkara,26.4,67.0,Zone 4,Zone 5
+2026-02-15 00:00:07,Kerala,Thiruvananthapuram,Neyyattinkara,26.2,68.0,Zone 4,Zone 5
+2026-02-15 00:20:29,Kerala,Thiruvananthapuram,Neyyattinkara,26.2,68.0,Zone 4,Zone 5
+2026-02-15 03:04:44,Kerala,Thiruvananthapuram,Neyyattinkara,25.3,76.0,Zone 4,Zone 5
+2026-02-15 03:23:39,Kerala,Thiruvananthapuram,Neyyattinkara,25.3,76.0,Zone 4,Zone 5
+2026-02-15 09:53:09,Kerala,Thiruvananthapuram,Neyyattinkara,28.1,72.0,Zone 4,Zone 5
+2026-02-15 10:40:38,Kerala,Thiruvananthapuram,Neyyattinkara,,72.0,,
+2026-02-15 11:59:25,Kerala,Thiruvananthapuram,Neyyattinkara,33.6,44.0,Zone 4,Zone 5
+2026-02-15 12:17:18,Kerala,Thiruvananthapuram,Neyyattinkara,33.6,44.0,Zone 4,Zone 5
+2026-02-15 17:20:46,Kerala,Thiruvananthapuram,Neyyattinkara,31.8,41.0,Zone 4,Zone 5
+2026-02-15 19:12:54,Kerala,Thiruvananthapuram,Neyyattinkara,29.1,48.0,Zone 4,Zone 5
+2026-02-15 19:33:11,Kerala,Thiruvananthapuram,Neyyattinkara,29.1,48.0,Zone 4,Zone 5
+2026-02-15 20:10:45,Kerala,Thiruvananthapuram,Neyyattinkara,28.1,55.0,Zone 4,Zone 5
+2026-02-15 20:52:01,Kerala,Thiruvananthapuram,Neyyattinkara,28.1,,,
+2026-02-16 00:21:26,Kerala,Thiruvananthapuram,Neyyattinkara,25.9,70.0,Zone 4,Zone 5
+2026-02-16 00:52:49,Kerala,Thiruvananthapuram,Neyyattinkara,25.9,,,
+2026-02-16 02:09:06,Kerala,Thiruvananthapuram,Neyyattinkara,25.3,75.0,Zone 4,Zone 5
+2026-02-16 04:06:53,Kerala,Thiruvananthapuram,Neyyattinkara,24.6,80.0,Zone 4,Zone 5
+2026-02-16 12:13:47,Kerala,Thiruvananthapuram,Neyyattinkara,32.2,55.0,Zone 4,Zone 5
+2026-02-16 13:22:10,Kerala,Thiruvananthapuram,Neyyattinkara,32.7,46.0,Zone 4,Zone 5
+2026-02-16 13:29:31,Kerala,Thiruvananthapuram,Neyyattinkara,32.7,46.0,Zone 4,Zone 5
+2026-02-16 14:13:04,Kerala,Thiruvananthapuram,Neyyattinkara,32.8,43.0,Zone 4,Zone 5
+2026-02-16 14:31:56,Kerala,Thiruvananthapuram,Neyyattinkara,32.8,43.0,Zone 4,Zone 5
+2026-02-16 15:20:58,Kerala,Thiruvananthapuram,Neyyattinkara,32.3,42.0,Zone 4,Zone 5
+2026-02-16 15:35:45,Kerala,Thiruvananthapuram,Neyyattinkara,32.3,42.0,Zone 4,Zone 5
+2026-02-16 16:15:36,Kerala,Thiruvananthapuram,Neyyattinkara,31.5,43.0,Zone 4,Zone 5
+2026-02-16 16:34:30,Kerala,Thiruvananthapuram,Neyyattinkara,31.5,43.0,Zone 4,Zone 5
+2026-02-16 21:39:29,Kerala,Thiruvananthapuram,Neyyattinkara,27.0,64.0,Zone 4,Zone 5
+2026-02-16 22:09:05,Kerala,Thiruvananthapuram,Neyyattinkara,27.0,,,
+2026-02-16 22:52:42,Kerala,Thiruvananthapuram,Neyyattinkara,26.5,,,
+2026-02-16 23:06:05,Kerala,Thiruvananthapuram,Neyyattinkara,26.5,,,
+2026-02-16 23:35:30,Kerala,Thiruvananthapuram,Neyyattinkara,26.2,70.0,Zone 4,Zone 5
+2026-02-17 00:08:36,Kerala,Thiruvananthapuram,Neyyattinkara,25.6,72.0,Zone 4,Zone 5
+2026-02-17 00:31:22,Kerala,Thiruvananthapuram,Neyyattinkara,25.6,72.0,Zone 4,Zone 5
+2026-02-17 11:26:17,Kerala,Thiruvananthapuram,Neyyattinkara,31.2,53.0,Zone 4,Zone 5
+2026-02-17 11:34:32,Kerala,Thiruvananthapuram,Neyyattinkara,31.2,53.0,Zone 4,Zone 5
+2026-02-17 12:44:04,Kerala,Thiruvananthapuram,Neyyattinkara,33.6,,,
+2026-02-17 13:20:40,Kerala,Thiruvananthapuram,Neyyattinkara,33.8,40.0,Zone 4,Zone 5
+2026-02-17 13:37:36,Kerala,Thiruvananthapuram,Neyyattinkara,33.8,40.0,Zone 4,Zone 5
+2026-02-17 14:59:24,Kerala,Thiruvananthapuram,Neyyattinkara,34.0,38.0,Zone 4,Zone 5
+2026-02-17 15:14:20,Kerala,Thiruvananthapuram,Neyyattinkara,34.0,38.0,Zone 4,Zone 5
+2026-02-17 18:26:57,Kerala,Thiruvananthapuram,Neyyattinkara,29.9,47.0,Zone 4,Zone 5
+2026-02-17 21:20:08,Kerala,Thiruvananthapuram,Neyyattinkara,28.1,55.0,Zone 4,Zone 5
+2026-02-17 21:32:44,Kerala,Thiruvananthapuram,Neyyattinkara,28.1,55.0,Zone 4,Zone 5
+2026-02-17 22:25:07,Kerala,Thiruvananthapuram,Neyyattinkara,28.0,58.0,Zone 4,Zone 5
+2026-02-17 23:24:23,Kerala,Thiruvananthapuram,Neyyattinkara,27.3,61.0,Zone 4,Zone 5
+2026-02-18 01:15:03,Kerala,Thiruvananthapuram,Neyyattinkara,26.6,67.0,Zone 4,Zone 5
+2026-02-18 01:33:01,Kerala,Thiruvananthapuram,Neyyattinkara,26.6,67.0,Zone 4,Zone 5
+2026-02-18 03:02:40,Kerala,Thiruvananthapuram,Neyyattinkara,26.5,70.0,Zone 4,Zone 5
+2026-02-18 03:15:08,Kerala,Thiruvananthapuram,Neyyattinkara,26.5,70.0,Zone 4,Zone 5
+2026-02-18 03:57:42,Kerala,Thiruvananthapuram,Neyyattinkara,26.4,72.0,Zone 4,Zone 5
+2026-02-18 04:14:56,Kerala,Thiruvananthapuram,Neyyattinkara,26.4,72.0,Zone 4,Zone 5
+2026-02-18 10:32:35,Kerala,Thiruvananthapuram,Neyyattinkara,30.7,53.0,Zone 4,Zone 5
+2026-02-18 11:28:47,Kerala,Thiruvananthapuram,Neyyattinkara,32.6,45.0,Zone 4,Zone 5
+2026-02-18 11:40:47,Kerala,Thiruvananthapuram,Neyyattinkara,33.0,44.0,Zone 4,Zone 5
+2026-02-18 12:36:55,Kerala,Thiruvananthapuram,Neyyattinkara,33.6,38.0,Zone 4,Zone 5
+2026-02-18 13:05:48,Kerala,Thiruvananthapuram,Neyyattinkara,34.0,36.0,Zone 4,Zone 5
+2026-02-18 13:38:48,Kerala,Thiruvananthapuram,Neyyattinkara,33.9,39.0,Zone 4,Zone 5
+2026-02-18 14:11:05,Kerala,Thiruvananthapuram,Neyyattinkara,32.8,42.0,Zone 4,Zone 5
+2026-02-18 14:57:55,Kerala,Thiruvananthapuram,Neyyattinkara,32.8,45.0,Zone 4,Zone 5
+2026-02-18 15:13:37,Kerala,Thiruvananthapuram,Neyyattinkara,32.4,45.0,Zone 4,Zone 5
+2026-02-18 15:56:27,Kerala,Thiruvananthapuram,Neyyattinkara,31.5,48.0,Zone 4,Zone 5
+2026-02-18 16:11:19,Kerala,Thiruvananthapuram,Neyyattinkara,31.8,49.0,Zone 4,Zone 5
+2026-02-18 16:54:56,Kerala,Thiruvananthapuram,Neyyattinkara,30.6,51.0,Zone 4,Zone 5
+2026-02-18 17:06:40,Kerala,Thiruvananthapuram,Neyyattinkara,30.5,52.0,Zone 4,Zone 5
+2026-02-18 17:33:28,Kerala,Thiruvananthapuram,Neyyattinkara,30.2,54.0,Zone 4,Zone 5
+2026-02-18 18:27:29,Kerala,Thiruvananthapuram,Neyyattinkara,29.4,58.0,Zone 4,Zone 5
+2026-02-18 19:08:44,Kerala,Thiruvananthapuram,Neyyattinkara,28.9,60.0,Zone 4,Zone 5
+2026-02-18 19:37:52,Kerala,Thiruvananthapuram,Neyyattinkara,28.6,62.0,Zone 4,Zone 5
+2026-02-18 20:27:20,Kerala,Thiruvananthapuram,Neyyattinkara,28.5,65.0,Zone 4,Zone 5
+2026-02-18 21:18:39,Kerala,Thiruvananthapuram,Neyyattinkara,28.2,67.0,Zone 4,Zone 5
+2026-02-18 21:32:37,Kerala,Thiruvananthapuram,Neyyattinkara,28.2,67.0,Zone 4,Zone 5
+2026-02-18 22:45:58,Kerala,Thiruvananthapuram,Neyyattinkara,27.5,71.0,Zone 4,Zone 5
+2026-02-18 23:25:29,Kerala,Thiruvananthapuram,Neyyattinkara,27.5,71.0,Zone 4,Zone 5
+2026-02-18 23:39:38,Kerala,Thiruvananthapuram,Neyyattinkara,,71.0,,
+2026-02-19 11:27:17,Kerala,Thiruvananthapuram,Neyyattinkara,31.7,56.0,Zone 4,Zone 5
+2026-02-19 11:39:20,Kerala,Thiruvananthapuram,Neyyattinkara,31.7,56.0,Zone 4,Zone 5
+2026-02-19 12:31:02,Kerala,Thiruvananthapuram,Neyyattinkara,34.0,41.0,Zone 4,Zone 5
+2026-02-19 13:25:12,Kerala,Thiruvananthapuram,Neyyattinkara,34.5,37.0,Zone 4,Zone 5
+2026-02-19 13:37:30,Kerala,Thiruvananthapuram,Neyyattinkara,34.4,36.0,Zone 4,Zone 5
+2026-02-19 14:09:45,Kerala,Thiruvananthapuram,Neyyattinkara,34.4,36.0,Zone 4,Zone 5
+2026-02-19 15:55:42,Kerala,Thiruvananthapuram,Neyyattinkara,33.3,39.0,Zone 4,Zone 5
+2026-02-19 16:09:53,Kerala,Thiruvananthapuram,Neyyattinkara,33.3,39.0,Zone 4,Zone 5
+2026-02-19 16:54:52,Kerala,Thiruvananthapuram,Neyyattinkara,32.6,43.0,Zone 4,Zone 5
+2026-02-19 17:06:40,Kerala,Thiruvananthapuram,Neyyattinkara,32.6,43.0,Zone 4,Zone 5
+2026-02-19 17:33:35,Kerala,Thiruvananthapuram,Neyyattinkara,32.6,43.0,Zone 4,Zone 5
+2026-02-19 22:18:10,Kerala,Thiruvananthapuram,Neyyattinkara,27.6,63.0,Zone 4,Zone 5
+2026-02-19 22:36:16,Kerala,Thiruvananthapuram,Neyyattinkara,,63.0,,
+2026-02-19 23:18:11,Kerala,Thiruvananthapuram,Neyyattinkara,27.1,67.0,Zone 4,Zone 5
+2026-02-20 00:00:38,Kerala,Thiruvananthapuram,Neyyattinkara,27.1,,,
+2026-02-20 00:56:23,Kerala,Thiruvananthapuram,Neyyattinkara,26.4,72.0,Zone 4,Zone 5
+2026-02-20 01:07:48,Kerala,Thiruvananthapuram,Neyyattinkara,26.4,72.0,Zone 4,Zone 5
+2026-02-20 01:31:40,Kerala,Thiruvananthapuram,Neyyattinkara,26.3,74.0,Zone 4,Zone 5
+2026-02-20 01:59:11,Kerala,Thiruvananthapuram,Neyyattinkara,26.2,76.0,Zone 4,Zone 5
+2026-02-20 02:15:35,Kerala,Thiruvananthapuram,Neyyattinkara,26.2,76.0,Zone 4,Zone 5
+2026-02-20 04:57:05,Kerala,Thiruvananthapuram,Neyyattinkara,25.2,,,
+2026-02-20 05:10:34,Kerala,Thiruvananthapuram,Neyyattinkara,25.2,,,
+2026-02-20 11:21:59,Kerala,Thiruvananthapuram,Neyyattinkara,31.1,63.0,Zone 4,Zone 5
+2026-02-20 11:33:01,Kerala,Thiruvananthapuram,Neyyattinkara,31.1,63.0,Zone 4,Zone 5
+2026-02-20 12:40:44,Kerala,Thiruvananthapuram,Neyyattinkara,33.0,53.0,Zone 4,Zone 5
+2026-02-20 13:15:48,Kerala,Thiruvananthapuram,Neyyattinkara,33.0,53.0,Zone 4,Zone 5
+2026-02-20 13:35:41,Kerala,Thiruvananthapuram,Neyyattinkara,,53.0,,
+2026-02-20 14:07:20,Kerala,Thiruvananthapuram,Neyyattinkara,32.6,49.0,Zone 4,Zone 5
+2026-02-20 14:27:28,Kerala,Thiruvananthapuram,Neyyattinkara,32.6,49.0,Zone 4,Zone 5
+2026-02-20 15:07:42,Kerala,Thiruvananthapuram,Neyyattinkara,33.4,45.0,Zone 4,Zone 5
+2026-02-20 15:24:16,Kerala,Thiruvananthapuram,Neyyattinkara,33.4,45.0,Zone 4,Zone 5
+2026-02-20 16:04:33,Kerala,Thiruvananthapuram,Neyyattinkara,33.3,,,
+2026-02-20 18:22:21,Kerala,Thiruvananthapuram,Neyyattinkara,30.9,49.0,Zone 4,Zone 5
+2026-02-20 18:50:20,Kerala,Thiruvananthapuram,Neyyattinkara,30.9,,,
+2026-02-20 19:29:25,Kerala,Thiruvananthapuram,Neyyattinkara,29.2,54.0,Zone 4,Zone 5
+2026-02-20 19:54:18,Kerala,Thiruvananthapuram,Neyyattinkara,29.2,,,
+2026-02-20 20:15:07,Kerala,Thiruvananthapuram,Neyyattinkara,29.2,,,
+2026-02-20 20:41:27,Kerala,Thiruvananthapuram,Neyyattinkara,28.5,58.0,Zone 4,Zone 5
+2026-02-20 21:05:30,Kerala,Thiruvananthapuram,Neyyattinkara,28.5,58.0,Zone 4,Zone 5
+2026-02-20 21:36:06,Kerala,Thiruvananthapuram,Neyyattinkara,,58.0,,
+2026-02-21 01:11:48,Kerala,Thiruvananthapuram,Neyyattinkara,26.7,74.0,Zone 4,Zone 5
+2026-02-21 01:57:58,Kerala,Thiruvananthapuram,Neyyattinkara,26.7,,,
+2026-02-21 10:14:46,Kerala,Thiruvananthapuram,Neyyattinkara,30.5,72.0,Zone 4,Zone 5
+2026-02-21 11:09:40,Kerala,Thiruvananthapuram,Neyyattinkara,31.9,66.0,Zone 4,Zone 5
+2026-02-21 11:22:14,Kerala,Thiruvananthapuram,Neyyattinkara,31.9,66.0,Zone 4,Zone 5
+2026-02-21 13:00:39,Kerala,Thiruvananthapuram,Neyyattinkara,31.2,62.0,Zone 4,Zone 5
+2026-02-21 13:10:21,Kerala,Thiruvananthapuram,Neyyattinkara,31.7,61.0,Zone 4,Zone 5
+2026-02-21 13:56:37,Kerala,Thiruvananthapuram,Neyyattinkara,31.7,,,
+2026-02-21 14:13:34,Kerala,Thiruvananthapuram,Neyyattinkara,32.5,57.0,Zone 4,Zone 5
+2026-02-21 15:52:31,Kerala,Thiruvananthapuram,Neyyattinkara,30.4,58.0,Zone 4,Zone 5
+2026-02-21 16:07:50,Kerala,Thiruvananthapuram,Neyyattinkara,30.4,58.0,Zone 4,Zone 5
+2026-02-21 16:50:05,Kerala,Thiruvananthapuram,Neyyattinkara,28.4,,,
+2026-02-21 17:01:59,Kerala,Thiruvananthapuram,Neyyattinkara,28.4,,,
+2026-02-21 18:09:40,Kerala,Thiruvananthapuram,Neyyattinkara,27.9,77.0,Zone 4,Zone 5
+2026-02-21 18:38:32,Kerala,Thiruvananthapuram,Neyyattinkara,,77.0,,
+2026-02-22 10:28:06,Kerala,Thiruvananthapuram,Neyyattinkara,30.1,80.0,Zone 4,Zone 5
+2026-02-22 13:04:03,Kerala,Thiruvananthapuram,Neyyattinkara,30.7,70.0,Zone 4,Zone 5
+2026-02-22 13:12:24,Kerala,Thiruvananthapuram,Neyyattinkara,30.7,70.0,Zone 4,Zone 5
+2026-02-22 14:15:53,Kerala,Thiruvananthapuram,Neyyattinkara,31.3,67.0,Zone 4,Zone 5
+2026-02-22 14:57:58,Kerala,Thiruvananthapuram,Neyyattinkara,31.3,,,
+2026-02-22 18:11:33,Kerala,Thiruvananthapuram,Neyyattinkara,29.7,63.0,Zone 4,Zone 5
+2026-02-22 18:40:37,Kerala,Thiruvananthapuram,Neyyattinkara,,63.0,,
+2026-02-23 12:14:22,Kerala,Thiruvananthapuram,Neyyattinkara,31.0,67.0,Zone 4,Zone 5
+2026-02-23 13:23:03,Kerala,Thiruvananthapuram,Neyyattinkara,32.8,58.0,Zone 4,Zone 5
+2026-02-23 13:30:54,Kerala,Thiruvananthapuram,Neyyattinkara,32.8,58.0,Zone 4,Zone 5
+2026-02-23 15:22:33,Kerala,Thiruvananthapuram,Neyyattinkara,33.0,52.0,Zone 4,Zone 5
+2026-02-23 15:37:21,Kerala,Thiruvananthapuram,Neyyattinkara,,52.0,,
+2026-02-23 17:33:56,Kerala,Thiruvananthapuram,Neyyattinkara,31.3,56.0,Zone 4,Zone 5
+2026-02-23 18:27:31,Kerala,Thiruvananthapuram,Neyyattinkara,30.6,58.0,Zone 4,Zone 5
+2026-02-23 19:09:44,Kerala,Thiruvananthapuram,Neyyattinkara,29.2,66.0,Zone 4,Zone 5
+2026-02-23 19:38:32,Kerala,Thiruvananthapuram,Neyyattinkara,29.2,66.0,Zone 4,Zone 5
+2026-02-23 21:12:27,Kerala,Thiruvananthapuram,Neyyattinkara,28.2,72.0,Zone 4,Zone 5
+2026-02-23 21:27:38,Kerala,Thiruvananthapuram,Neyyattinkara,27.9,74.0,Zone 4,Zone 5
+2026-02-24 10:31:02,Kerala,Thiruvananthapuram,Neyyattinkara,30.6,77.0,Zone 4,Zone 5
+2026-02-24 11:27:08,Kerala,Thiruvananthapuram,Neyyattinkara,30.6,72.0,Zone 4,Zone 5
+2026-02-24 11:37:20,Kerala,Thiruvananthapuram,Neyyattinkara,30.6,72.0,Zone 4,Zone 5
+2026-02-24 12:29:57,Kerala,Thiruvananthapuram,Neyyattinkara,33.0,60.0,Zone 4,Zone 5
+2026-02-24 13:05:01,Kerala,Thiruvananthapuram,Neyyattinkara,33.0,,,
+2026-02-24 14:12:28,Kerala,Thiruvananthapuram,Neyyattinkara,33.6,53.0,Zone 4,Zone 5
+2026-02-24 15:59:43,Kerala,Thiruvananthapuram,Neyyattinkara,32.6,53.0,Zone 4,Zone 5
+2026-02-24 16:14:55,Kerala,Thiruvananthapuram,Neyyattinkara,32.6,53.0,Zone 4,Zone 5
+2026-02-24 19:12:22,Kerala,Thiruvananthapuram,Neyyattinkara,29.5,57.0,Zone 4,Zone 5
+2026-02-24 19:43:15,Kerala,Thiruvananthapuram,Neyyattinkara,28.9,59.0,Zone 4,Zone 5
+2026-02-24 21:24:50,Kerala,Thiruvananthapuram,Neyyattinkara,27.9,65.0,Zone 4,Zone 5
+2026-02-24 21:40:48,Kerala,Thiruvananthapuram,Neyyattinkara,27.9,65.0,Zone 4,Zone 5
+2026-02-25 00:27:36,Kerala,Thiruvananthapuram,Neyyattinkara,27.2,74.0,Zone 4,Zone 5
+2026-02-25 11:29:19,Kerala,Thiruvananthapuram,Neyyattinkara,31.1,68.0,Zone 4,Zone 5
+2026-02-25 11:41:43,Kerala,Thiruvananthapuram,Neyyattinkara,31.1,,,
+2026-02-25 14:13:58,Kerala,Thiruvananthapuram,Neyyattinkara,32.9,57.0,Zone 4,Zone 5
+2026-02-25 14:32:19,Kerala,Thiruvananthapuram,Neyyattinkara,,57.0,,
+2026-02-25 15:22:06,Kerala,Thiruvananthapuram,Neyyattinkara,33.2,54.0,Zone 4,Zone 5
+2026-02-25 15:35:32,Kerala,Thiruvananthapuram,Neyyattinkara,33.2,54.0,Zone 4,Zone 5
+2026-02-25 16:17:25,Kerala,Thiruvananthapuram,Neyyattinkara,32.7,53.0,Zone 4,Zone 5
+2026-02-25 16:36:47,Kerala,Thiruvananthapuram,Neyyattinkara,,58.0,,
+2026-02-25 17:08:55,Kerala,Thiruvananthapuram,Neyyattinkara,27.7,58.0,Zone 4,Zone 5
+2026-02-25 17:21:33,Kerala,Thiruvananthapuram,Neyyattinkara,27.7,58.0,Zone 4,Zone 5
+2026-02-25 18:27:47,Kerala,Thiruvananthapuram,Neyyattinkara,26.0,69.0,Zone 4,Zone 5
+2026-03-10 11:13:52,Kerala,Thiruvananthapuram,Neyyattinkara,32.2,47.0,Zone 4,Zone 5
+2026-03-10 11:26:29,Kerala,Thiruvananthapuram,Neyyattinkara,32.2,47.0,Zone 4,Zone 5
+2026-03-10 13:22:04,Kerala,Thiruvananthapuram,Neyyattinkara,34.8,27.0,Zone 4,Zone 5
+2026-03-10 14:08:09,Kerala,Thiruvananthapuram,Neyyattinkara,34.8,,,
+2026-03-10 16:07:05,Kerala,Thiruvananthapuram,Neyyattinkara,34.5,29.0,Zone 4,Zone 5
+2026-03-10 16:25:23,Kerala,Thiruvananthapuram,Neyyattinkara,34.5,29.0,Zone 4,Zone 5
+2026-03-10 18:24:42,Kerala,Thiruvananthapuram,Neyyattinkara,31.6,45.0,Zone 4,Zone 5
+2026-03-10 19:31:04,Kerala,Thiruvananthapuram,Neyyattinkara,29.2,58.0,Zone 4,Zone 5
+2026-03-10 19:58:03,Kerala,Thiruvananthapuram,Neyyattinkara,29.2,,,
+2026-03-10 20:30:55,Kerala,Thiruvananthapuram,Neyyattinkara,28.7,61.0,Zone 4,Zone 5
+2026-03-10 21:36:36,Kerala,Thiruvananthapuram,Neyyattinkara,27.8,64.0,Zone 4,Zone 5
+2026-03-10 23:14:11,Kerala,Thiruvananthapuram,Neyyattinkara,26.9,67.0,Zone 4,Zone 5
+2026-03-10 23:28:48,Kerala,Thiruvananthapuram,Neyyattinkara,26.9,67.0,Zone 4,Zone 5
+2026-03-11 00:13:33,Kerala,Thiruvananthapuram,Neyyattinkara,26.4,72.0,Zone 4,Zone 5
+2026-03-11 00:33:52,Kerala,Thiruvananthapuram,Neyyattinkara,26.4,72.0,Zone 4,Zone 5
+2026-03-11 11:16:43,Kerala,Thiruvananthapuram,Neyyattinkara,29.9,66.0,Zone 4,Zone 5
+2026-03-11 11:29:24,Kerala,Thiruvananthapuram,Neyyattinkara,29.9,66.0,Zone 4,Zone 5
+2026-03-11 12:18:10,Kerala,Thiruvananthapuram,Neyyattinkara,30.7,59.0,Zone 4,Zone 5
+2026-03-11 14:07:23,Kerala,Thiruvananthapuram,Neyyattinkara,31.7,50.0,Zone 4,Zone 5
+2026-03-11 14:28:45,Kerala,Thiruvananthapuram,Neyyattinkara,31.7,50.0,Zone 4,Zone 5
+2026-03-11 15:09:49,Kerala,Thiruvananthapuram,Neyyattinkara,33.2,47.0,Zone 4,Zone 5
+2026-03-11 15:26:59,Kerala,Thiruvananthapuram,Neyyattinkara,33.2,47.0,Zone 4,Zone 5
+2026-03-11 16:06:54,Kerala,Thiruvananthapuram,Neyyattinkara,33.2,44.0,Zone 4,Zone 5
+2026-03-11 16:25:55,Kerala,Thiruvananthapuram,Neyyattinkara,33.2,44.0,Zone 4,Zone 5
+2026-03-11 18:24:41,Kerala,Thiruvananthapuram,Neyyattinkara,30.4,50.0,Zone 4,Zone 5
+2026-03-11 18:53:44,Kerala,Thiruvananthapuram,Neyyattinkara,30.4,,,
+2026-03-11 20:00:30,Kerala,Thiruvananthapuram,Neyyattinkara,28.8,59.0,Zone 4,Zone 5
+2026-03-12 11:19:15,Kerala,Thiruvananthapuram,Neyyattinkara,31.4,65.0,Zone 4,Zone 5
+2026-03-12 11:31:11,Kerala,Thiruvananthapuram,Neyyattinkara,31.4,65.0,Zone 4,Zone 5
+2026-03-12 12:39:55,Kerala,Thiruvananthapuram,Neyyattinkara,32.3,56.0,Zone 4,Zone 5
+2026-03-12 13:14:38,Kerala,Thiruvananthapuram,Neyyattinkara,32.3,56.0,Zone 4,Zone 5
+2026-03-12 13:34:50,Kerala,Thiruvananthapuram,Neyyattinkara,,56.0,,
+2026-03-12 14:09:16,Kerala,Thiruvananthapuram,Neyyattinkara,32.5,50.0,Zone 4,Zone 5
+2026-03-12 14:29:38,Kerala,Thiruvananthapuram,Neyyattinkara,32.5,50.0,Zone 4,Zone 5
+2026-03-12 15:10:26,Kerala,Thiruvananthapuram,Neyyattinkara,32.2,46.0,Zone 4,Zone 5
+2026-03-12 15:27:56,Kerala,Thiruvananthapuram,Neyyattinkara,32.2,46.0,Zone 4,Zone 5
+2026-03-12 18:23:48,Kerala,Thiruvananthapuram,Neyyattinkara,29.9,56.0,Zone 4,Zone 5
+2026-03-12 18:53:45,Kerala,Thiruvananthapuram,Neyyattinkara,29.2,60.0,Zone 4,Zone 5
+2026-03-12 19:32:46,Kerala,Thiruvananthapuram,Neyyattinkara,,60.0,,
+2026-03-12 21:05:03,Kerala,Thiruvananthapuram,Neyyattinkara,28.0,69.0,Zone 4,Zone 5
+2026-03-12 21:26:50,Kerala,Thiruvananthapuram,Neyyattinkara,28.0,69.0,Zone 4,Zone 5
+2026-03-12 22:10:17,Kerala,Thiruvananthapuram,Neyyattinkara,27.6,72.0,Zone 4,Zone 5
+2026-03-12 22:27:47,Kerala,Thiruvananthapuram,Neyyattinkara,27.6,72.0,Zone 4,Zone 5
+2026-03-13 12:18:31,Kerala,Thiruvananthapuram,Neyyattinkara,31.1,70.0,Zone 4,Zone 5
+2026-03-13 12:38:53,Kerala,Thiruvananthapuram,Neyyattinkara,31.7,64.0,Zone 4,Zone 5
+2026-03-13 13:13:47,Kerala,Thiruvananthapuram,Neyyattinkara,31.7,,,
+2026-03-13 14:06:58,Kerala,Thiruvananthapuram,Neyyattinkara,32.1,57.0,Zone 4,Zone 5
+2026-03-13 14:26:49,Kerala,Thiruvananthapuram,Neyyattinkara,32.1,57.0,Zone 4,Zone 5
+2026-03-13 15:07:08,Kerala,Thiruvananthapuram,Neyyattinkara,32.5,55.0,Zone 4,Zone 5
+2026-03-13 15:23:48,Kerala,Thiruvananthapuram,Neyyattinkara,32.1,53.0,Zone 4,Zone 5
+2026-03-13 16:04:16,Kerala,Thiruvananthapuram,Neyyattinkara,32.1,,,
+2026-03-13 16:59:49,Kerala,Thiruvananthapuram,Neyyattinkara,31.3,54.0,Zone 4,Zone 5
+2026-03-13 17:10:25,Kerala,Thiruvananthapuram,Neyyattinkara,31.3,54.0,Zone 4,Zone 5
+2026-03-13 18:22:56,Kerala,Thiruvananthapuram,Neyyattinkara,29.8,61.0,Zone 4,Zone 5
+2026-03-13 18:51:44,Kerala,Thiruvananthapuram,Neyyattinkara,29.3,62.0,Zone 4,Zone 5
+2026-03-13 19:29:40,Kerala,Thiruvananthapuram,Neyyattinkara,29.3,62.0,Zone 4,Zone 5
+2026-03-14 11:26:47,Kerala,Thiruvananthapuram,Neyyattinkara,32.8,54.0,Zone 4,Zone 5
+2026-03-14 12:11:43,Kerala,Thiruvananthapuram,Neyyattinkara,33.2,54.0,Zone 4,Zone 5
+2026-03-14 12:33:27,Kerala,Thiruvananthapuram,Neyyattinkara,33.2,54.0,Zone 4,Zone 5
+2026-03-14 15:00:35,Kerala,Thiruvananthapuram,Neyyattinkara,32.7,,,
+2026-03-14 15:16:18,Kerala,Thiruvananthapuram,Neyyattinkara,32.7,,,
+2026-03-14 17:23:53,Kerala,Thiruvananthapuram,Neyyattinkara,30.9,55.0,Zone 4,Zone 5
+2026-03-14 18:13:32,Kerala,Thiruvananthapuram,Neyyattinkara,29.6,49.0,Zone 4,Zone 5
+2026-03-14 18:43:16,Kerala,Thiruvananthapuram,Neyyattinkara,29.3,,,
+2026-03-14 19:13:54,Kerala,Thiruvananthapuram,Neyyattinkara,29.3,,,
+2026-03-14 21:08:28,Kerala,Thiruvananthapuram,Neyyattinkara,27.1,61.0,Zone 4,Zone 5
+2026-03-14 21:57:57,Kerala,Thiruvananthapuram,Neyyattinkara,27.1,,,
+2026-03-15 13:01:48,Kerala,Thiruvananthapuram,Neyyattinkara,33.4,52.0,Zone 4,Zone 5
+2026-03-15 13:13:37,Kerala,Thiruvananthapuram,Neyyattinkara,33.4,52.0,Zone 4,Zone 5
+2026-03-15 13:32:39,Kerala,Thiruvananthapuram,Neyyattinkara,,52.0,,
+2026-03-15 14:03:42,Kerala,Thiruvananthapuram,Neyyattinkara,33.5,47.0,Zone 4,Zone 5
+2026-03-15 14:22:49,Kerala,Thiruvananthapuram,Neyyattinkara,33.5,47.0,Zone 4,Zone 5
+2026-03-15 17:06:15,Kerala,Thiruvananthapuram,Neyyattinkara,31.2,54.0,Zone 4,Zone 5
+2026-03-15 17:24:49,Kerala,Thiruvananthapuram,Neyyattinkara,31.2,54.0,Zone 4,Zone 5
+2026-03-15 18:14:30,Kerala,Thiruvananthapuram,Neyyattinkara,30.5,57.0,Zone 4,Zone 5
+2026-03-15 18:44:41,Kerala,Thiruvananthapuram,Neyyattinkara,29.4,61.0,Zone 4,Zone 5
+2026-03-15 19:15:09,Kerala,Thiruvananthapuram,Neyyattinkara,29.4,61.0,Zone 4,Zone 5
+2026-03-15 19:35:29,Kerala,Thiruvananthapuram,Neyyattinkara,28.9,63.0,Zone 4,Zone 5
+2026-03-15 19:58:37,Kerala,Thiruvananthapuram,Neyyattinkara,28.9,,,
+2026-03-16 15:15:40,Kerala,Thiruvananthapuram,Neyyattinkara,32.5,46.0,Zone 4,Zone 5
+2026-03-16 15:34:16,Kerala,Thiruvananthapuram,Neyyattinkara,32.5,46.0,Zone 4,Zone 5
+2026-03-16 16:37:22,Kerala,Thiruvananthapuram,Neyyattinkara,31.7,50.0,Zone 4,Zone 5
+2026-03-16 17:14:24,Kerala,Thiruvananthapuram,Neyyattinkara,31.7,50.0,Zone 4,Zone 5
+2026-03-16 17:38:26,Kerala,Thiruvananthapuram,Neyyattinkara,,50.0,,
+2026-03-16 19:33:13,Kerala,Thiruvananthapuram,Neyyattinkara,29.2,59.0,Zone 4,Zone 5
+2026-03-16 21:34:59,Kerala,Thiruvananthapuram,Neyyattinkara,28.1,64.0,Zone 4,Zone 5
+2026-03-16 22:11:37,Kerala,Thiruvananthapuram,Neyyattinkara,28.1,,,
+2026-03-17 11:28:07,Kerala,Thiruvananthapuram,Neyyattinkara,31.7,61.0,Zone 4,Zone 5
+2026-03-17 11:38:28,Kerala,Thiruvananthapuram,Neyyattinkara,31.7,61.0,Zone 4,Zone 5
+2026-03-17 13:09:00,Kerala,Thiruvananthapuram,Neyyattinkara,33.5,49.0,Zone 4,Zone 5
+2026-03-17 14:20:44,Kerala,Thiruvananthapuram,Neyyattinkara,32.8,48.0,Zone 4,Zone 5
+2026-03-17 14:34:19,Kerala,Thiruvananthapuram,Neyyattinkara,32.8,48.0,Zone 4,Zone 5
+2026-03-17 15:24:49,Kerala,Thiruvananthapuram,Neyyattinkara,33.0,46.0,Zone 4,Zone 5
+2026-03-17 15:37:08,Kerala,Thiruvananthapuram,Neyyattinkara,33.0,46.0,Zone 4,Zone 5
+2026-03-17 17:12:41,Kerala,Thiruvananthapuram,Neyyattinkara,31.8,48.0,Zone 4,Zone 5
+2026-03-17 17:24:06,Kerala,Thiruvananthapuram,Neyyattinkara,31.8,48.0,Zone 4,Zone 5
+2026-03-17 18:34:56,Kerala,Thiruvananthapuram,Neyyattinkara,30.2,54.0,Zone 4,Zone 5
+2026-03-17 19:16:45,Kerala,Thiruvananthapuram,Neyyattinkara,29.6,57.0,Zone 4,Zone 5
+2026-03-17 20:24:20,Kerala,Thiruvananthapuram,Neyyattinkara,29.0,60.0,Zone 4,Zone 5
+2026-03-17 20:40:58,Kerala,Thiruvananthapuram,Neyyattinkara,29.0,60.0,Zone 4,Zone 5
+2026-03-18 10:46:12,Kerala,Thiruvananthapuram,Neyyattinkara,31.8,,,
+2026-03-18 11:32:31,Kerala,Thiruvananthapuram,Neyyattinkara,32.5,57.0,Zone 4,Zone 5
+2026-03-18 14:14:24,Kerala,Thiruvananthapuram,Neyyattinkara,33.6,45.0,Zone 4,Zone 5
+2026-03-18 14:33:33,Kerala,Thiruvananthapuram,Neyyattinkara,,45.0,,
+2026-03-18 15:23:09,Kerala,Thiruvananthapuram,Neyyattinkara,31.4,51.0,Zone 4,Zone 5
+2026-03-18 15:37:34,Kerala,Thiruvananthapuram,Neyyattinkara,32.2,50.0,Zone 4,Zone 5
+2026-03-18 16:58:44,Kerala,Thiruvananthapuram,Neyyattinkara,30.9,55.0,Zone 4,Zone 5
+2026-03-18 17:13:51,Kerala,Thiruvananthapuram,Neyyattinkara,30.9,55.0,Zone 4,Zone 5
+2026-03-18 17:38:52,Kerala,Thiruvananthapuram,Neyyattinkara,30.9,55.0,Zone 4,Zone 5
+2026-03-18 18:34:15,Kerala,Thiruvananthapuram,Neyyattinkara,28.3,55.0,Zone 4,Zone 5
+2026-03-19 09:54:30,Kerala,Thiruvananthapuram,Neyyattinkara,28.0,83.0,Zone 4,Zone 5
+2026-03-19 10:43:27,Kerala,Thiruvananthapuram,Neyyattinkara,30.0,75.0,Zone 4,Zone 5
+2026-03-19 11:27:15,Kerala,Thiruvananthapuram,Neyyattinkara,30.0,75.0,Zone 4,Zone 5
+2026-03-19 12:08:05,Kerala,Thiruvananthapuram,Neyyattinkara,32.0,63.0,Zone 4,Zone 5
+2026-03-19 12:26:13,Kerala,Thiruvananthapuram,Neyyattinkara,32.0,63.0,Zone 4,Zone 5
+2026-03-19 13:16:06,Kerala,Thiruvananthapuram,Neyyattinkara,33.5,54.0,Zone 4,Zone 5
+2026-03-19 13:24:54,Kerala,Thiruvananthapuram,Neyyattinkara,33.5,54.0,Zone 4,Zone 5
+2026-03-19 15:11:34,Kerala,Thiruvananthapuram,Neyyattinkara,33.5,46.0,Zone 4,Zone 5
+2026-03-19 15:29:07,Kerala,Thiruvananthapuram,Neyyattinkara,33.4,45.0,Zone 4,Zone 5
+2026-03-19 16:08:17,Kerala,Thiruvananthapuram,Neyyattinkara,33.4,,,
+2026-03-19 19:09:55,Kerala,Thiruvananthapuram,Neyyattinkara,29.9,54.0,Zone 4,Zone 5
+2026-03-19 19:39:31,Kerala,Thiruvananthapuram,Neyyattinkara,,54.0,,
+2026-03-19 20:31:13,Kerala,Thiruvananthapuram,Neyyattinkara,29.1,59.0,Zone 4,Zone 5
+2026-03-20 11:20:30,Kerala,Thiruvananthapuram,Neyyattinkara,31.5,62.0,Zone 4,Zone 5
+2026-03-20 11:32:32,Kerala,Thiruvananthapuram,Neyyattinkara,33.1,53.0,Zone 4,Zone 5
+2026-03-20 12:22:06,Kerala,Thiruvananthapuram,Neyyattinkara,34.3,47.0,Zone 4,Zone 5
+2026-03-20 12:39:57,Kerala,Thiruvananthapuram,Neyyattinkara,34.3,47.0,Zone 4,Zone 5
+2026-03-20 13:14:24,Kerala,Thiruvananthapuram,Neyyattinkara,34.9,45.0,Zone 4,Zone 5
+2026-03-20 13:35:03,Kerala,Thiruvananthapuram,Neyyattinkara,34.9,45.0,Zone 4,Zone 5
+2026-03-20 14:07:43,Kerala,Thiruvananthapuram,Neyyattinkara,34.5,42.0,Zone 4,Zone 5
+2026-03-20 14:28:08,Kerala,Thiruvananthapuram,Neyyattinkara,34.5,42.0,Zone 4,Zone 5
+2026-03-20 15:08:42,Kerala,Thiruvananthapuram,Neyyattinkara,34.6,41.0,Zone 4,Zone 5
+2026-03-20 15:26:33,Kerala,Thiruvananthapuram,Neyyattinkara,34.6,41.0,Zone 4,Zone 5
+2026-03-20 17:00:22,Kerala,Thiruvananthapuram,Neyyattinkara,32.8,44.0,Zone 4,Zone 5
+2026-03-20 17:12:03,Kerala,Thiruvananthapuram,Neyyattinkara,32.8,44.0,Zone 4,Zone 5
+2026-03-20 18:24:10,Kerala,Thiruvananthapuram,Neyyattinkara,30.8,51.0,Zone 4,Zone 5
+2026-03-20 18:51:43,Kerala,Thiruvananthapuram,Neyyattinkara,30.8,,,
+2026-03-20 20:22:50,Kerala,Thiruvananthapuram,Neyyattinkara,28.0,56.0,Zone 4,Zone 5
+2026-03-20 20:55:28,Kerala,Thiruvananthapuram,Neyyattinkara,28.0,,,
+2026-03-21 10:16:07,Kerala,Thiruvananthapuram,Neyyattinkara,30.6,68.0,Zone 4,Zone 5
+2026-03-21 12:09:17,Kerala,Thiruvananthapuram,Neyyattinkara,33.4,51.0,Zone 4,Zone 5
+2026-03-21 12:30:02,Kerala,Thiruvananthapuram,Neyyattinkara,33.4,51.0,Zone 4,Zone 5
+2026-03-21 13:02:13,Kerala,Thiruvananthapuram,Neyyattinkara,34.2,48.0,Zone 4,Zone 5
+2026-03-21 13:10:49,Kerala,Thiruvananthapuram,Neyyattinkara,34.2,48.0,Zone 4,Zone 5
+2026-03-21 13:59:56,Kerala,Thiruvananthapuram,Neyyattinkara,33.6,47.0,Zone 4,Zone 5
+2026-03-21 14:18:19,Kerala,Thiruvananthapuram,Neyyattinkara,33.6,47.0,Zone 4,Zone 5
+2026-03-21 14:59:59,Kerala,Thiruvananthapuram,Neyyattinkara,33.7,44.0,Zone 4,Zone 5
+2026-03-21 15:12:44,Kerala,Thiruvananthapuram,Neyyattinkara,33.7,44.0,Zone 4,Zone 5
+2026-03-21 15:54:06,Kerala,Thiruvananthapuram,Neyyattinkara,33.0,,,
+2026-03-21 16:10:33,Kerala,Thiruvananthapuram,Neyyattinkara,33.0,,,
+2026-03-21 17:22:09,Kerala,Thiruvananthapuram,Neyyattinkara,31.5,53.0,Zone 4,Zone 5
+2026-03-21 18:12:03,Kerala,Thiruvananthapuram,Neyyattinkara,31.5,,,
+2026-03-21 19:11:21,Kerala,Thiruvananthapuram,Neyyattinkara,29.9,61.0,Zone 4,Zone 5
+2026-03-21 19:31:40,Kerala,Thiruvananthapuram,Neyyattinkara,29.9,61.0,Zone 4,Zone 5
+2026-03-21 19:55:13,Kerala,Thiruvananthapuram,Neyyattinkara,29.9,,,
+2026-03-21 20:53:27,Kerala,Thiruvananthapuram,Neyyattinkara,29.2,66.0,Zone 4,Zone 5
+2026-03-21 21:06:42,Kerala,Thiruvananthapuram,Neyyattinkara,29.2,66.0,Zone 4,Zone 5
+2026-03-21 21:25:13,Kerala,Thiruvananthapuram,Neyyattinkara,29.2,66.0,Zone 4,Zone 5
+2026-03-22 12:00:03,Kerala,Thiruvananthapuram,Neyyattinkara,32.3,60.0,Zone 4,Zone 5
+2026-03-22 12:16:53,Kerala,Thiruvananthapuram,Neyyattinkara,32.3,60.0,Zone 4,Zone 5
+2026-03-22 14:01:54,Kerala,Thiruvananthapuram,Neyyattinkara,33.7,50.0,Zone 4,Zone 5
+2026-03-22 14:20:13,Kerala,Thiruvananthapuram,Neyyattinkara,33.7,50.0,Zone 4,Zone 5
+2026-03-22 15:00:04,Kerala,Thiruvananthapuram,Neyyattinkara,33.0,51.0,Zone 4,Zone 5
+2026-03-22 15:14:16,Kerala,Thiruvananthapuram,Neyyattinkara,33.0,51.0,Zone 4,Zone 5
+2026-03-22 15:55:21,Kerala,Thiruvananthapuram,Neyyattinkara,33.1,52.0,Zone 4,Zone 5
+2026-03-22 16:10:42,Kerala,Thiruvananthapuram,Neyyattinkara,33.1,52.0,Zone 4,Zone 5
+2026-03-22 17:23:02,Kerala,Thiruvananthapuram,Neyyattinkara,31.1,56.0,Zone 4,Zone 5
+2026-03-22 18:14:10,Kerala,Thiruvananthapuram,Neyyattinkara,31.1,,,
+2026-03-22 20:53:52,Kerala,Thiruvananthapuram,Neyyattinkara,25.6,82.0,Zone 4,Zone 5
+2026-03-22 21:06:49,Kerala,Thiruvananthapuram,Neyyattinkara,25.6,82.0,Zone 4,Zone 5
+2026-03-22 21:25:58,Kerala,Thiruvananthapuram,Neyyattinkara,25.6,82.0,Zone 4,Zone 5
+2026-03-23 11:39:59,Kerala,Thiruvananthapuram,Neyyattinkara,32.1,71.0,Zone 4,Zone 5
+2026-03-23 13:31:57,Kerala,Thiruvananthapuram,Neyyattinkara,32.7,63.0,Zone 4,Zone 5
+2026-03-23 13:37:53,Kerala,Thiruvananthapuram,Neyyattinkara,32.7,63.0,Zone 4,Zone 5
+2026-03-23 14:41:12,Kerala,Thiruvananthapuram,Neyyattinkara,32.6,61.0,Zone 4,Zone 5
+2026-03-23 15:11:56,Kerala,Thiruvananthapuram,Neyyattinkara,33.0,57.0,Zone 4,Zone 5
+2026-03-23 17:13:20,Kerala,Thiruvananthapuram,Neyyattinkara,31.7,56.0,Zone 4,Zone 5
+2026-03-23 17:23:54,Kerala,Thiruvananthapuram,Neyyattinkara,31.7,56.0,Zone 4,Zone 5
+2026-03-23 20:39:22,Kerala,Thiruvananthapuram,Neyyattinkara,28.8,71.0,Zone 4,
+2026-03-23 21:23:25,Kerala,Thiruvananthapuram,Neyyattinkara,28.8,71.0,Zone 4,Zone 5
+2026-03-24 11:28:53,Kerala,Thiruvananthapuram,Neyyattinkara,32.0,62.0,Zone 4,Zone 5
+2026-03-24 11:40:31,Kerala,Thiruvananthapuram,Neyyattinkara,33.5,51.0,Zone 4,Zone 5
+2026-03-24 12:37:39,Kerala,Thiruvananthapuram,Neyyattinkara,,51.0,,
+2026-03-24 13:09:37,Kerala,Thiruvananthapuram,Neyyattinkara,33.6,46.0,Zone 4,Zone 5
+2026-03-24 14:35:07,Kerala,Thiruvananthapuram,Neyyattinkara,33.7,44.0,Zone 4,Zone 5
+2026-03-24 15:25:00,Kerala,Thiruvananthapuram,Neyyattinkara,32.9,46.0,Zone 4,Zone 5
+2026-03-24 15:37:00,Kerala,Thiruvananthapuram,Neyyattinkara,32.9,46.0,Zone 4,Zone 5
+2026-03-24 16:20:30,Kerala,Thiruvananthapuram,Neyyattinkara,32.4,49.0,Zone 4,Zone 5
+2026-03-24 16:38:02,Kerala,Thiruvananthapuram,Neyyattinkara,32.4,49.0,Zone 4,Zone 5
+2026-03-24 17:38:18,Kerala,Thiruvananthapuram,Neyyattinkara,30.6,56.0,Zone 4,Zone 5
+2026-03-24 18:35:31,Kerala,Thiruvananthapuram,Neyyattinkara,,56.0,,
+2026-03-24 19:30:51,Kerala,Thiruvananthapuram,Neyyattinkara,29.4,60.0,Zone 4,Zone 5
+2026-03-24 20:26:05,Kerala,Thiruvananthapuram,Neyyattinkara,28.8,63.0,Zone 4,Zone 5
+2026-03-24 20:43:41,Kerala,Thiruvananthapuram,Neyyattinkara,28.3,67.0,Zone 4,Zone 5
+2026-03-24 21:35:18,Kerala,Thiruvananthapuram,Neyyattinkara,,67.0,,
+2026-03-25 10:35:00,Kerala,Thiruvananthapuram,Neyyattinkara,30.7,70.0,Zone 4,Zone 5
+2026-03-25 11:29:51,Kerala,Thiruvananthapuram,Neyyattinkara,33.7,52.0,Zone 4,Zone 5
+2026-03-25 11:42:41,Kerala,Thiruvananthapuram,Neyyattinkara,33.7,,,
+2026-03-25 13:08:43,Kerala,Thiruvananthapuram,Neyyattinkara,34.7,42.0,Zone 4,Zone 5
+2026-03-25 14:16:01,Kerala,Thiruvananthapuram,Neyyattinkara,34.1,41.0,Zone 4,Zone 5
+2026-03-25 14:34:44,Kerala,Thiruvananthapuram,Neyyattinkara,34.1,41.0,Zone 4,Zone 5
+2026-03-25 15:23:08,Kerala,Thiruvananthapuram,Neyyattinkara,34.0,42.0,Zone 4,Zone 5
+2026-03-25 15:35:56,Kerala,Thiruvananthapuram,Neyyattinkara,34.0,42.0,Zone 4,Zone 5
+2026-03-25 17:11:06,Kerala,Thiruvananthapuram,Neyyattinkara,32.4,48.0,Zone 4,Zone 5
+2026-03-25 17:24:09,Kerala,Thiruvananthapuram,Neyyattinkara,32.4,48.0,Zone 4,Zone 5
+2026-03-25 19:15:28,Kerala,Thiruvananthapuram,Neyyattinkara,30.0,61.0,Zone 4,Zone 5
+2026-03-26 12:19:13,Kerala,Thiruvananthapuram,Neyyattinkara,33.6,46.0,Zone 4,Zone 5
+2026-03-26 12:34:24,Kerala,Thiruvananthapuram,Neyyattinkara,33.6,46.0,Zone 4,Zone 5
+2026-03-26 14:21:38,Kerala,Thiruvananthapuram,Neyyattinkara,34.0,36.0,Zone 4,Zone 5
+2026-03-26 15:10:06,Kerala,Thiruvananthapuram,Neyyattinkara,33.5,36.0,Zone 4,Zone 5
+2026-03-26 15:29:29,Kerala,Thiruvananthapuram,Neyyattinkara,33.5,36.0,Zone 4,Zone 5
+2026-03-26 17:19:23,Kerala,Thiruvananthapuram,Neyyattinkara,32.3,49.0,Zone 4,Zone 5
+2026-03-26 17:41:51,Kerala,Thiruvananthapuram,Neyyattinkara,32.3,,,
+2026-03-26 18:37:59,Kerala,Thiruvananthapuram,Neyyattinkara,31.0,52.0,Zone 4,Zone 5
+2026-03-26 20:32:08,Kerala,Thiruvananthapuram,Neyyattinkara,29.2,58.0,Zone 4,Zone 5
+2026-03-26 21:24:37,Kerala,Thiruvananthapuram,Neyyattinkara,28.7,61.0,Zone 4,Zone 5
+2026-03-27 10:36:40,Kerala,Thiruvananthapuram,Neyyattinkara,30.4,63.0,Zone 4,Zone 5
+2026-03-27 10:57:12,Kerala,Thiruvananthapuram,Neyyattinkara,32.1,54.0,Zone 4,Zone 5
+2026-03-27 12:19:30,Kerala,Thiruvananthapuram,Neyyattinkara,33.4,51.0,Zone 4,Zone 5
+2026-03-27 12:34:08,Kerala,Thiruvananthapuram,Neyyattinkara,,51.0,,
+2026-03-27 13:34:55,Kerala,Thiruvananthapuram,Neyyattinkara,34.5,43.0,Zone 4,Zone 5
+2026-03-27 14:17:32,Kerala,Thiruvananthapuram,Neyyattinkara,34.1,44.0,Zone 4,Zone 5
+2026-03-27 14:37:08,Kerala,Thiruvananthapuram,Neyyattinkara,34.1,44.0,Zone 4,Zone 5
+2026-03-27 15:23:33,Kerala,Thiruvananthapuram,Neyyattinkara,33.3,45.0,Zone 4,Zone 5
+2026-03-27 15:35:53,Kerala,Thiruvananthapuram,Neyyattinkara,33.3,45.0,Zone 4,Zone 5
+2026-03-27 17:10:45,Kerala,Thiruvananthapuram,Neyyattinkara,32.1,47.0,Zone 4,Zone 5
+2026-03-27 17:23:20,Kerala,Thiruvananthapuram,Neyyattinkara,32.1,47.0,Zone 4,Zone 5
+2026-03-27 18:58:21,Kerala,Thiruvananthapuram,Neyyattinkara,30.3,52.0,Zone 4,Zone 5
+2026-03-27 19:45:14,Kerala,Thiruvananthapuram,Neyyattinkara,29.3,56.0,Zone 4,Zone 5
+2026-03-27 20:03:59,Kerala,Thiruvananthapuram,Neyyattinkara,29.3,56.0,Zone 4,Zone 5
+2026-03-28 10:33:30,Kerala,Thiruvananthapuram,Neyyattinkara,31.7,64.0,Zone 4,Zone 5
+2026-03-28 12:26:15,Kerala,Thiruvananthapuram,Neyyattinkara,34.4,51.0,Zone 4,Zone 5
+2026-03-28 13:01:35,Kerala,Thiruvananthapuram,Neyyattinkara,34.4,,,
+2026-03-28 13:14:15,Kerala,Thiruvananthapuram,Neyyattinkara,34.4,,,
+2026-03-28 14:06:40,Kerala,Thiruvananthapuram,Neyyattinkara,34.0,49.0,Zone 4,Zone 5
+2026-03-28 14:26:29,Kerala,Thiruvananthapuram,Neyyattinkara,34.0,49.0,Zone 4,Zone 5
+2026-03-28 15:05:15,Kerala,Thiruvananthapuram,Neyyattinkara,33.6,51.0,Zone 4,Zone 5
+2026-03-28 15:20:27,Kerala,Thiruvananthapuram,Neyyattinkara,33.6,51.0,Zone 4,Zone 5
+2026-03-28 16:00:00,Kerala,Thiruvananthapuram,Neyyattinkara,33.4,,,
+2026-03-28 16:14:29,Kerala,Thiruvananthapuram,Neyyattinkara,33.4,,,
+2026-03-28 18:18:32,Kerala,Thiruvananthapuram,Neyyattinkara,27.5,51.0,Zone 4,Zone 4
+2026-03-28 18:46:59,Kerala,Thiruvananthapuram,Neyyattinkara,24.9,71.0,Zone 4,Zone 5
+2026-03-28 19:20:03,Kerala,Thiruvananthapuram,Neyyattinkara,24.9,71.0,Zone 4,Zone 5
+2026-03-28 19:37:25,Kerala,Thiruvananthapuram,Neyyattinkara,,71.0,,
+2026-03-29 13:25:50,Kerala,Thiruvananthapuram,Neyyattinkara,34.8,47.0,Zone 4,Zone 5
+2026-03-29 13:28:17,Kerala,Thiruvananthapuram,Neyyattinkara,34.8,47.0,Zone 4,Zone 5
+2026-03-29 14:07:38,Kerala,Thiruvananthapuram,Neyyattinkara,34.1,46.0,Zone 4,Zone 5
+2026-03-29 14:25:15,Kerala,Thiruvananthapuram,Neyyattinkara,34.1,46.0,Zone 4,Zone 5
+2026-03-29 15:20:57,Kerala,Thiruvananthapuram,Neyyattinkara,34.3,47.0,Zone 4,Zone 5
+2026-03-29 16:00:52,Kerala,Thiruvananthapuram,Neyyattinkara,34.3,,,
+2026-03-29 20:59:43,Kerala,Thiruvananthapuram,Neyyattinkara,26.0,65.0,Zone 4,Zone 5
+2026-03-29 21:14:53,Kerala,Thiruvananthapuram,Neyyattinkara,26.0,65.0,Zone 4,Zone 5
+2026-03-30 12:54:16,Kerala,Thiruvananthapuram,Neyyattinkara,34.4,49.0,Zone 4,Zone 5
+2026-03-30 13:28:56,Kerala,Thiruvananthapuram,Neyyattinkara,34.4,49.0,Zone 4,Zone 5
+2026-03-30 14:39:25,Kerala,Thiruvananthapuram,Neyyattinkara,34.5,43.0,Zone 4,Zone 5
+2026-03-30 14:56:14,Kerala,Thiruvananthapuram,Neyyattinkara,34.5,43.0,Zone 4,Zone 5
+2026-03-30 16:19:01,Kerala,Thiruvananthapuram,Neyyattinkara,33.6,46.0,Zone 4,Zone 5
+2026-03-30 16:30:49,Kerala,Thiruvananthapuram,Neyyattinkara,33.6,46.0,Zone 4,Zone 5
+2026-03-30 19:30:10,Kerala,Thiruvananthapuram,Neyyattinkara,24.8,78.0,Zone 4,Zone 5
+2026-03-31 10:38:02,Kerala,Thiruvananthapuram,Neyyattinkara,29.8,86.0,Zone 4,Zone 5
+2026-03-31 10:59:12,Kerala,Thiruvananthapuram,Neyyattinkara,29.8,,,
+2026-03-31 12:23:42,Kerala,Thiruvananthapuram,Neyyattinkara,32.7,67.0,Zone 4,Zone 5
+2026-03-31 12:39:25,Kerala,Thiruvananthapuram,Neyyattinkara,,67.0,,
+2026-03-31 15:15:28,Kerala,Thiruvananthapuram,Neyyattinkara,33.1,55.0,Zone 4,Zone 5
+2026-03-31 15:35:23,Kerala,Thiruvananthapuram,Neyyattinkara,,55.0,,
+2026-03-31 16:37:19,Kerala,Thiruvananthapuram,Neyyattinkara,32.0,52.0,Zone 4,Zone 5
+2026-03-31 17:16:26,Kerala,Thiruvananthapuram,Neyyattinkara,32.0,52.0,Zone 4,Zone 5
+2026-03-31 17:30:22,Kerala,Thiruvananthapuram,Neyyattinkara,32.0,52.0,Zone 4,Zone 5
+2026-04-01 10:53:17,Kerala,Thiruvananthapuram,Neyyattinkara,30.9,70.0,Zone 4,Zone 5
+2026-04-01 11:33:27,Kerala,Thiruvananthapuram,Neyyattinkara,,70.0,,
+2026-04-02 13:35:48,Kerala,Thiruvananthapuram,Neyyattinkara,33.0,49.0,Zone 4,Zone 5
+2026-04-02 13:44:01,Kerala,Thiruvananthapuram,Neyyattinkara,33.0,,,
+2026-04-02 15:10:34,Kerala,Thiruvananthapuram,Neyyattinkara,33.9,42.0,Zone 4,Zone 5
+2026-04-02 15:31:23,Kerala,Thiruvananthapuram,Neyyattinkara,,42.0,,
+2026-04-02 19:20:32,Kerala,Thiruvananthapuram,Neyyattinkara,30.3,52.0,Zone 4,Zone 5
+2026-04-03 10:55:40,Kerala,Thiruvananthapuram,Neyyattinkara,32.1,,,
+2026-04-03 14:38:07,Kerala,Thiruvananthapuram,Neyyattinkara,34.5,48.0,Zone 4,Zone 5
+2026-04-03 15:54:35,Kerala,Thiruvananthapuram,Neyyattinkara,33.6,,,
+2026-04-03 16:11:22,Kerala,Thiruvananthapuram,Neyyattinkara,33.6,,,
+2026-04-04 11:26:18,Kerala,Thiruvananthapuram,Neyyattinkara,32.9,60.0,Zone 4,Zone 5
+2026-04-04 11:36:35,Kerala,Thiruvananthapuram,Neyyattinkara,32.9,60.0,Zone 4,Zone 5
+2026-04-04 12:28:08,Kerala,Thiruvananthapuram,Neyyattinkara,33.5,54.0,Zone 4,Zone 5
+2026-04-04 12:46:27,Kerala,Thiruvananthapuram,Neyyattinkara,34.5,50.0,Zone 4,Zone 5
+2026-04-04 13:19:21,Kerala,Thiruvananthapuram,Neyyattinkara,34.5,50.0,Zone 4,Zone 5
+2026-04-04 13:36:04,Kerala,Thiruvananthapuram,Neyyattinkara,,50.0,,
+2026-04-04 14:08:55,Kerala,Thiruvananthapuram,Neyyattinkara,34.8,45.0,Zone 4,Zone 5
+2026-04-04 14:27:38,Kerala,Thiruvananthapuram,Neyyattinkara,34.8,45.0,Zone 4,Zone 5
+2026-04-05 10:40:30,Kerala,Thiruvananthapuram,Neyyattinkara,32.4,61.0,Zone 4,Zone 5
+2026-04-05 10:59:22,Kerala,Thiruvananthapuram,Neyyattinkara,32.4,61.0,Zone 4,Zone 5
+2026-04-05 12:17:57,Kerala,Thiruvananthapuram,Neyyattinkara,33.7,53.0,Zone 4,Zone 5
+2026-04-05 12:32:48,Kerala,Thiruvananthapuram,Neyyattinkara,,53.0,,
+2026-04-05 13:31:06,Kerala,Thiruvananthapuram,Neyyattinkara,,50.0,,
+2026-04-06 10:52:44,Kerala,Thiruvananthapuram,Neyyattinkara,32.0,58.0,Zone 4,Zone 5
+2026-04-06 11:21:19,Kerala,Thiruvananthapuram,Neyyattinkara,32.0,58.0,Zone 4,Zone 5
+2026-04-06 16:11:28,Kerala,Thiruvananthapuram,Neyyattinkara,31.2,55.0,Zone 4,Zone 5
+2026-04-06 16:24:45,Kerala,Thiruvananthapuram,Neyyattinkara,31.2,55.0,Zone 4,Zone 5
+2026-04-06 17:16:54,Kerala,Thiruvananthapuram,Neyyattinkara,32.5,56.0,Zone 4,Zone 5
+2026-04-06 17:27:55,Kerala,Thiruvananthapuram,Neyyattinkara,32.5,56.0,Zone 4,Zone 5
+2026-04-07 10:38:06,Kerala,Thiruvananthapuram,Neyyattinkara,31.6,59.0,Zone 4,Zone 5
+2026-04-07 11:00:18,Kerala,Thiruvananthapuram,Neyyattinkara,31.6,,,
+2026-04-07 12:27:50,Kerala,Thiruvananthapuram,Neyyattinkara,33.8,50.0,Zone 4,Zone 5
+2026-04-07 12:43:09,Kerala,Thiruvananthapuram,Neyyattinkara,33.8,,,
+2026-04-07 14:29:45,Kerala,Thiruvananthapuram,Neyyattinkara,34.5,47.0,Zone 4,Zone 5
+2026-04-07 15:19:01,Kerala,Thiruvananthapuram,Neyyattinkara,34.4,46.0,Zone 4,Zone 5
+2026-04-07 16:41:50,Kerala,Thiruvananthapuram,Neyyattinkara,32.6,50.0,Zone 4,Zone 5
+2026-04-07 17:24:23,Kerala,Thiruvananthapuram,Neyyattinkara,32.6,50.0,Zone 4,Zone 5
+2026-04-07 18:43:46,Kerala,Thiruvananthapuram,Neyyattinkara,30.9,,,
+2026-04-07 19:42:15,Kerala,Thiruvananthapuram,Neyyattinkara,30.3,,,
+2026-04-08 10:40:12,Kerala,Thiruvananthapuram,Neyyattinkara,31.6,,,
+2026-04-08 11:01:39,Kerala,Thiruvananthapuram,Neyyattinkara,31.6,,,
+2026-04-08 12:29:31,Kerala,Thiruvananthapuram,Neyyattinkara,34.0,40.0,Zone 4,Zone 5
+2026-04-08 12:45:17,Kerala,Thiruvananthapuram,Neyyattinkara,35.9,34.0,Zone 4,Zone 5
+2026-04-08 14:29:01,Kerala,Thiruvananthapuram,Neyyattinkara,34.2,41.0,Zone 4,Zone 5
+2026-04-08 16:43:44,Kerala,Thiruvananthapuram,Neyyattinkara,31.9,49.0,Zone 4,Zone 5
+2026-04-08 17:25:11,Kerala,Thiruvananthapuram,Neyyattinkara,31.9,49.0,Zone 4,Zone 5
+2026-04-09 10:05:39,Kerala,Thiruvananthapuram,Neyyattinkara,30.8,66.0,Zone 4,Zone 5
+2026-04-09 11:02:28,Kerala,Thiruvananthapuram,Neyyattinkara,32.3,59.0,Zone 4,Zone 5
+2026-04-09 11:52:24,Kerala,Thiruvananthapuram,Neyyattinkara,33.5,,,
+2026-04-09 13:51:29,Kerala,Thiruvananthapuram,Neyyattinkara,34.1,47.0,Zone 4,Zone 5
+2026-04-09 13:56:58,Kerala,Thiruvananthapuram,Neyyattinkara,34.1,47.0,Zone 4,Zone 5
+2026-04-09 15:26:14,Kerala,Thiruvananthapuram,Neyyattinkara,33.5,45.0,Zone 4,Zone 5
+2026-04-09 15:42:02,Kerala,Thiruvananthapuram,Neyyattinkara,33.5,,,
+2026-04-09 16:43:22,Kerala,Thiruvananthapuram,Neyyattinkara,32.4,48.0,Zone 4,Zone 5
+2026-04-09 17:25:12,Kerala,Thiruvananthapuram,Neyyattinkara,30.2,55.0,Zone 4,Zone 5
+2026-04-09 18:14:28,Kerala,Thiruvananthapuram,Neyyattinkara,30.2,,,
+2026-04-09 18:51:32,Kerala,Thiruvananthapuram,Neyyattinkara,28.4,,,
+2026-04-10 10:54:28,Kerala,Thiruvananthapuram,Neyyattinkara,33.7,62.0,Zone 4,Zone 5
+2026-04-10 11:38:01,Kerala,Thiruvananthapuram,Neyyattinkara,35.6,49.0,Zone 4,Zone 5
+2026-04-10 13:29:17,Kerala,Thiruvananthapuram,Neyyattinkara,35.5,45.0,Zone 4,Zone 5
+2026-04-10 14:36:37,Kerala,Thiruvananthapuram,Neyyattinkara,,44.0,,
+2026-04-10 14:53:40,Kerala,Thiruvananthapuram,Neyyattinkara,33.8,49.0,Zone 4,Zone 5
+2026-04-10 17:40:40,Kerala,Thiruvananthapuram,Neyyattinkara,30.9,66.0,Zone 4,Zone 5
+2026-04-10 18:33:47,Kerala,Thiruvananthapuram,Neyyattinkara,30.5,67.0,Zone 4,Zone 5
+2026-04-11 10:45:35,Kerala,Thiruvananthapuram,Neyyattinkara,31.4,,,
+2026-04-11 11:29:55,Kerala,Thiruvananthapuram,Neyyattinkara,31.9,72.0,Zone 4,Zone 5
+2026-04-11 13:27:50,Kerala,Thiruvananthapuram,Neyyattinkara,33.9,59.0,Zone 4,Zone 5
+2026-04-11 15:09:10,Kerala,Thiruvananthapuram,Neyyattinkara,33.6,53.0,Zone 4,Zone 5
+2026-04-11 15:25:38,Kerala,Thiruvananthapuram,Neyyattinkara,33.6,53.0,Zone 4,Zone 5
+2026-04-11 16:59:32,Kerala,Thiruvananthapuram,Neyyattinkara,33.3,50.0,Zone 4,Zone 5
+2026-04-11 17:11:16,Kerala,Thiruvananthapuram,Neyyattinkara,33.3,50.0,Zone 4,Zone 5
+2026-04-12 10:52:27,Kerala,Thiruvananthapuram,Neyyattinkara,32.0,,,
+2026-04-12 12:41:23,Kerala,Thiruvananthapuram,Neyyattinkara,34.3,53.0,Zone 4,Zone 5
+2026-04-12 13:10:27,Kerala,Thiruvananthapuram,Neyyattinkara,34.3,53.0,Zone 4,Zone 5
+2026-04-12 14:14:43,Kerala,Thiruvananthapuram,Neyyattinkara,33.8,49.0,Zone 4,Zone 5
+2026-04-12 14:33:16,Kerala,Thiruvananthapuram,Neyyattinkara,33.8,49.0,Zone 4,Zone 5
+2026-04-12 16:07:33,Kerala,Thiruvananthapuram,Neyyattinkara,32.6,50.0,Zone 4,Zone 5
+2026-04-12 16:24:45,Kerala,Thiruvananthapuram,Neyyattinkara,32.6,50.0,Zone 4,Zone 5
+2026-04-12 17:03:30,Kerala,Thiruvananthapuram,Neyyattinkara,32.2,52.0,Zone 4,Zone 5
+2026-04-12 17:14:34,Kerala,Thiruvananthapuram,Neyyattinkara,32.2,52.0,Zone 4,Zone 5
+2026-04-12 18:26:31,Kerala,Thiruvananthapuram,Neyyattinkara,31.4,56.0,Zone 4,Zone 5
+2026-04-13 11:55:59,Kerala,Thiruvananthapuram,Neyyattinkara,33.2,60.0,Zone 4,Zone 5
+2026-04-13 13:30:58,Kerala,Thiruvananthapuram,Neyyattinkara,,59.0,,
+2026-04-13 15:28:22,Kerala,Thiruvananthapuram,Neyyattinkara,34.8,49.0,Zone 4,Zone 5
+2026-04-13 16:48:00,Kerala,Thiruvananthapuram,Neyyattinkara,33.1,54.0,Zone 4,Zone 5
+2026-04-13 17:25:55,Kerala,Thiruvananthapuram,Neyyattinkara,33.1,54.0,Zone 4,Zone 5
+2026-04-14 10:53:32,Kerala,Thiruvananthapuram,Neyyattinkara,31.8,73.0,Zone 4,Zone 5
+2026-04-14 11:38:56,Kerala,Thiruvananthapuram,Neyyattinkara,32.9,64.0,Zone 4,Zone 5
+2026-04-14 12:57:35,Kerala,Thiruvananthapuram,Neyyattinkara,35.1,52.0,Zone 4,Zone 5
+2026-04-14 13:45:17,Kerala,Thiruvananthapuram,Neyyattinkara,34.1,54.0,Zone 4,Zone 5
+2026-04-14 14:47:25,Kerala,Thiruvananthapuram,Neyyattinkara,34.9,50.0,Zone 4,Zone 5
+2026-04-14 15:30:56,Kerala,Thiruvananthapuram,Neyyattinkara,34.5,50.0,Zone 4,Zone 5
+2026-04-14 16:32:56,Kerala,Thiruvananthapuram,Neyyattinkara,33.8,52.0,Zone 4,Zone 5
+2026-04-14 16:45:39,Kerala,Thiruvananthapuram,Neyyattinkara,33.8,,,
+2026-04-15 12:59:08,Kerala,Thiruvananthapuram,Neyyattinkara,34.9,54.0,Zone 4,Zone 5
+2026-04-15 13:33:51,Kerala,Thiruvananthapuram,Neyyattinkara,,54.0,,
+2026-04-15 17:27:28,Kerala,Thiruvananthapuram,Neyyattinkara,33.0,52.0,Zone 4,Zone 5
+2026-04-16 10:59:47,Kerala,Thiruvananthapuram,Neyyattinkara,32.3,,,
+2026-04-16 11:43:12,Kerala,Thiruvananthapuram,Neyyattinkara,34.3,48.0,Zone 4,Zone 5
+2026-04-16 13:48:00,Kerala,Thiruvananthapuram,Neyyattinkara,35.3,,,
+2026-04-16 14:47:21,Kerala,Thiruvananthapuram,Neyyattinkara,35.5,45.0,Zone 4,Zone 5
+2026-04-16 15:31:46,Kerala,Thiruvananthapuram,Neyyattinkara,,45.0,,
+2026-04-16 16:32:44,Kerala,Thiruvananthapuram,Neyyattinkara,33.3,49.0,Zone 4,Zone 5
+2026-04-17 10:56:53,Kerala,Thiruvananthapuram,Neyyattinkara,32.2,61.0,Zone 4,Zone 5
+2026-04-17 12:59:18,Kerala,Thiruvananthapuram,Neyyattinkara,34.8,46.0,Zone 4,Zone 5
+2026-04-17 14:45:52,Kerala,Thiruvananthapuram,Neyyattinkara,35.3,44.0,Zone 4,Zone 5
+2026-04-17 15:29:08,Kerala,Thiruvananthapuram,Neyyattinkara,35.0,42.0,Zone 4,Zone 5
+2026-04-18 11:18:29,Kerala,Thiruvananthapuram,Neyyattinkara,33.4,57.0,Zone 4,Zone 5
+2026-04-18 13:41:35,Kerala,Thiruvananthapuram,Neyyattinkara,35.0,47.0,Zone 4,Zone 5
+2026-04-18 14:15:17,Kerala,Thiruvananthapuram,Neyyattinkara,35.0,47.0,Zone 4,Zone 5
+2026-04-18 15:00:05,Kerala,Thiruvananthapuram,Neyyattinkara,35.3,44.0,Zone 4,Zone 5
+2026-04-18 15:15:26,Kerala,Thiruvananthapuram,Neyyattinkara,35.3,44.0,Zone 4,Zone 5
+2026-04-19 10:57:34,Kerala,Thiruvananthapuram,Neyyattinkara,33.5,60.0,Zone 4,Zone 5
+2026-04-19 11:37:24,Kerala,Thiruvananthapuram,Neyyattinkara,34.4,51.0,Zone 4,Zone 5
+2026-04-19 14:22:15,Kerala,Thiruvananthapuram,Neyyattinkara,35.0,47.0,Zone 4,Zone 5
+2026-04-19 14:35:27,Kerala,Thiruvananthapuram,Neyyattinkara,35.0,47.0,Zone 4,Zone 5
+2026-04-20 11:09:22,Kerala,Thiruvananthapuram,Neyyattinkara,33.5,58.0,Zone 4,Zone 5
+2026-04-21 13:16:01,Kerala,Thiruvananthapuram,Neyyattinkara,34.1,53.0,Zone 4,Zone 5
+2026-04-21 16:35:17,Kerala,Thiruvananthapuram,Neyyattinkara,32.7,52.0,Zone 4,Zone 5
+2026-04-21 16:53:24,Kerala,Thiruvananthapuram,Neyyattinkara,31.9,56.0,Zone 4,Zone 5
+2026-04-22 10:54:36,Kerala,Thiruvananthapuram,Neyyattinkara,32.6,68.0,Zone 4,Zone 5
+2026-04-22 11:39:34,Kerala,Thiruvananthapuram,Neyyattinkara,34.3,59.0,Zone 4,Zone 5
+2026-04-22 15:36:55,Kerala,Thiruvananthapuram,Neyyattinkara,33.5,60.0,Zone 4,Zone 5
+2026-04-22 16:33:54,Kerala,Thiruvananthapuram,Neyyattinkara,,60.0,,
+2026-04-23 14:56:24,Kerala,Thiruvananthapuram,Neyyattinkara,35.0,48.0,Zone 4,Zone 5
+2026-04-23 16:14:06,Kerala,Thiruvananthapuram,Neyyattinkara,34.3,51.0,Zone 4,Zone 5
+2026-04-23 16:37:33,Kerala,Thiruvananthapuram,Neyyattinkara,,51.0,,
+2026-04-24 11:50:40,Kerala,Thiruvananthapuram,Neyyattinkara,30.7,,,
+2026-04-24 14:06:09,Kerala,Thiruvananthapuram,Neyyattinkara,35.1,54.0,Zone 4,Zone 5
+2026-04-24 15:18:08,Kerala,Thiruvananthapuram,Neyyattinkara,31.1,54.0,Zone 4,Zone 5
+2026-04-24 15:42:32,Kerala,Thiruvananthapuram,Neyyattinkara,31.1,,,

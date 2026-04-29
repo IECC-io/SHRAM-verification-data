@@ -1,0 +1,307 @@
+logged_at_ist,state,district,station,Ta_C,RH_pct,zone_light,zone_hard
+2026-04-14 20:20:42,Chhattisgarh,Dhamtari,Nagri,38.8,40.0,Zone 4,Zone 5
+2026-04-14 20:28:39,Chhattisgarh,Dhamtari,Nagri,37.2,38.0,Zone 4,Zone 5
+2026-04-14 21:36:47,Chhattisgarh,Dhamtari,Nagri,38.5,40.0,Zone 4,Zone 5
+2026-04-14 21:50:41,Chhattisgarh,Dhamtari,Nagri,38.5,40.0,Zone 4,Zone 5
+2026-04-14 23:17:58,Chhattisgarh,Dhamtari,Nagri,43.4,45.0,Zone 5,Zone 6
+2026-04-14 23:34:55,Chhattisgarh,Dhamtari,Nagri,43.5,45.0,Zone 5,Zone 6
+2026-04-15 01:10:15,Chhattisgarh,Dhamtari,Nagri,,53.0,,
+2026-04-15 01:35:48,Chhattisgarh,Dhamtari,Nagri,,54.0,,
+2026-04-15 02:36:14,Chhattisgarh,Dhamtari,Nagri,,55.0,,
+2026-04-15 03:19:45,Chhattisgarh,Dhamtari,Nagri,,55.0,,
+2026-04-15 03:34:08,Chhattisgarh,Dhamtari,Nagri,,56.0,,
+2026-04-15 04:13:47,Chhattisgarh,Dhamtari,Nagri,,60.0,,
+2026-04-15 04:29:16,Chhattisgarh,Dhamtari,Nagri,,61.0,,
+2026-04-15 05:11:24,Chhattisgarh,Dhamtari,Nagri,,64.0,,
+2026-04-15 05:26:40,Chhattisgarh,Dhamtari,Nagri,,67.0,,
+2026-04-15 07:39:09,Chhattisgarh,Dhamtari,Nagri,,57.0,,
+2026-04-15 09:05:45,Chhattisgarh,Dhamtari,Nagri,45.6,47.0,Zone 6,Zone 6
+2026-04-15 10:52:45,Chhattisgarh,Dhamtari,Nagri,33.8,34.0,Zone 4,Zone 5
+2026-04-15 12:59:08,Chhattisgarh,Dhamtari,Nagri,21.4,21.0,Zone 3,Zone 4
+2026-04-15 13:33:51,Chhattisgarh,Dhamtari,Nagri,16.0,16.0,Zone 2,Zone 4
+2026-04-15 14:47:47,Chhattisgarh,Dhamtari,Nagri,12.4,12.0,Zone 2,Zone 4
+2026-04-15 15:18:35,Chhattisgarh,Dhamtari,Nagri,12.2,12.0,Zone 2,Zone 3
+2026-04-15 16:29:22,Chhattisgarh,Dhamtari,Nagri,14.8,14.0,Zone 2,Zone 4
+2026-04-15 16:43:30,Chhattisgarh,Dhamtari,Nagri,14.1,14.0,Zone 2,Zone 4
+2026-04-15 17:27:28,Chhattisgarh,Dhamtari,Nagri,15.1,15.0,Zone 2,Zone 4
+2026-04-15 18:13:13,Chhattisgarh,Dhamtari,Nagri,17.1,17.0,Zone 2,Zone 4
+2026-04-15 18:50:40,Chhattisgarh,Dhamtari,Nagri,19.5,19.0,Zone 3,Zone 4
+2026-04-15 20:21:30,Chhattisgarh,Dhamtari,Nagri,26.1,26.0,Zone 3,Zone 4
+2026-04-15 20:36:03,Chhattisgarh,Dhamtari,Nagri,27.3,27.0,Zone 4,Zone 4
+2026-04-15 21:45:09,Chhattisgarh,Dhamtari,Nagri,28.1,28.0,Zone 4,Zone 4
+2026-04-15 22:32:36,Chhattisgarh,Dhamtari,Nagri,35.4,36.0,Zone 4,Zone 5
+2026-04-15 23:13:53,Chhattisgarh,Dhamtari,Nagri,42.6,44.0,Zone 5,Zone 6
+2026-04-15 23:40:18,Chhattisgarh,Dhamtari,Nagri,40.2,41.0,Zone 5,Zone 5
+2026-04-16 01:12:24,Chhattisgarh,Dhamtari,Nagri,42.6,44.0,Zone 5,Zone 6
+2026-04-16 01:33:29,Chhattisgarh,Dhamtari,Nagri,43.6,45.0,Zone 5,Zone 6
+2026-04-16 02:35:37,Chhattisgarh,Dhamtari,Nagri,41.6,43.0,Zone 5,Zone 5
+2026-04-16 03:20:08,Chhattisgarh,Dhamtari,Nagri,,51.0,,
+2026-04-16 03:33:12,Chhattisgarh,Dhamtari,Nagri,,52.0,,
+2026-04-16 04:10:33,Chhattisgarh,Dhamtari,Nagri,,53.0,,
+2026-04-16 04:26:20,Chhattisgarh,Dhamtari,Nagri,,53.0,,
+2026-04-16 05:10:43,Chhattisgarh,Dhamtari,Nagri,,53.0,,
+2026-04-16 05:27:35,Chhattisgarh,Dhamtari,Nagri,,54.0,,
+2026-04-16 07:46:52,Chhattisgarh,Dhamtari,Nagri,,53.0,,
+2026-04-16 09:12:16,Chhattisgarh,Dhamtari,Nagri,36.6,37.0,Zone 4,Zone 5
+2026-04-16 10:59:47,Chhattisgarh,Dhamtari,Nagri,26.9,27.0,Zone 4,Zone 4
+2026-04-16 11:43:12,Chhattisgarh,Dhamtari,Nagri,22.7,22.0,Zone 3,Zone 4
+2026-04-16 12:58:30,Chhattisgarh,Dhamtari,Nagri,17.5,17.0,Zone 2,Zone 4
+2026-04-16 13:48:00,Chhattisgarh,Dhamtari,Nagri,11.3,11.0,Zone 2,Zone 3
+2026-04-16 14:47:21,Chhattisgarh,Dhamtari,Nagri,13.3,13.0,Zone 2,Zone 4
+2026-04-16 15:31:46,Chhattisgarh,Dhamtari,Nagri,13.4,13.0,Zone 2,Zone 4
+2026-04-16 16:32:44,Chhattisgarh,Dhamtari,Nagri,12.3,12.0,Zone 2,Zone 4
+2026-04-16 16:46:22,Chhattisgarh,Dhamtari,Nagri,13.3,13.0,Zone 2,Zone 4
+2026-04-16 17:34:57,Chhattisgarh,Dhamtari,Nagri,15.6,15.0,Zone 2,Zone 4
+2026-04-16 18:17:07,Chhattisgarh,Dhamtari,Nagri,18.3,18.0,Zone 3,Zone 4
+2026-04-16 20:24:07,Chhattisgarh,Dhamtari,Nagri,26.0,26.0,Zone 3,Zone 4
+2026-04-16 20:35:42,Chhattisgarh,Dhamtari,Nagri,27.5,27.0,Zone 4,Zone 4
+2026-04-16 21:51:46,Chhattisgarh,Dhamtari,Nagri,30.4,31.0,Zone 4,Zone 4
+2026-04-16 22:18:59,Chhattisgarh,Dhamtari,Nagri,35.4,36.0,Zone 4,Zone 5
+2026-04-16 23:37:50,Chhattisgarh,Dhamtari,Nagri,44.3,46.0,Zone 6,Zone 6
+2026-04-16 23:46:21,Chhattisgarh,Dhamtari,Nagri,44.3,,,
+2026-04-17 01:19:30,Chhattisgarh,Dhamtari,Nagri,43.9,46.0,Zone 6,Zone 6
+2026-04-17 02:26:58,Chhattisgarh,Dhamtari,Nagri,43.6,45.0,Zone 5,Zone 6
+2026-04-17 02:32:33,Chhattisgarh,Dhamtari,Nagri,43.6,45.0,Zone 5,Zone 6
+2026-04-17 03:12:38,Chhattisgarh,Dhamtari,Nagri,,53.0,,
+2026-04-17 03:26:34,Chhattisgarh,Dhamtari,Nagri,,52.0,,
+2026-04-17 04:08:22,Chhattisgarh,Dhamtari,Nagri,,57.0,,
+2026-04-17 04:27:33,Chhattisgarh,Dhamtari,Nagri,,58.0,,
+2026-04-17 05:10:34,Chhattisgarh,Dhamtari,Nagri,,58.0,,
+2026-04-17 05:25:17,Chhattisgarh,Dhamtari,Nagri,,57.0,,
+2026-04-17 07:42:50,Chhattisgarh,Dhamtari,Nagri,,63.0,,
+2026-04-17 09:08:59,Chhattisgarh,Dhamtari,Nagri,44.8,47.0,Zone 6,Zone 6
+2026-04-17 10:56:53,Chhattisgarh,Dhamtari,Nagri,36.4,37.0,Zone 4,Zone 5
+2026-04-17 11:42:19,Chhattisgarh,Dhamtari,Nagri,34.5,35.0,Zone 4,Zone 5
+2026-04-17 12:59:18,Chhattisgarh,Dhamtari,Nagri,30.6,31.0,Zone 4,Zone 4
+2026-04-17 13:47:05,Chhattisgarh,Dhamtari,Nagri,25.4,25.0,Zone 3,Zone 4
+2026-04-17 14:45:52,Chhattisgarh,Dhamtari,Nagri,16.8,16.0,Zone 2,Zone 4
+2026-04-17 15:29:08,Chhattisgarh,Dhamtari,Nagri,17.7,17.0,Zone 3,Zone 4
+2026-04-17 16:23:55,Chhattisgarh,Dhamtari,Nagri,16.3,16.0,Zone 2,Zone 4
+2026-04-17 16:39:12,Chhattisgarh,Dhamtari,Nagri,18.0,18.0,Zone 3,Zone 4
+2026-04-17 17:21:26,Chhattisgarh,Dhamtari,Nagri,18.0,18.0,Zone 3,Zone 4
+2026-04-17 18:10:46,Chhattisgarh,Dhamtari,Nagri,21.0,21.0,Zone 3,Zone 4
+2026-04-17 18:43:17,Chhattisgarh,Dhamtari,Nagri,22.2,22.0,Zone 3,Zone 4
+2026-04-17 19:55:23,Chhattisgarh,Dhamtari,Nagri,28.5,28.0,Zone 4,Zone 4
+2026-04-17 20:24:35,Chhattisgarh,Dhamtari,Nagri,34.5,35.0,Zone 4,Zone 5
+2026-04-17 21:11:56,Chhattisgarh,Dhamtari,Nagri,38.3,39.0,Zone 4,Zone 5
+2026-04-17 21:29:20,Chhattisgarh,Dhamtari,Nagri,37.8,39.0,Zone 4,Zone 5
+2026-04-17 22:27:22,Chhattisgarh,Dhamtari,Nagri,35.2,35.0,Zone 4,Zone 5
+2026-04-17 22:35:26,Chhattisgarh,Dhamtari,Nagri,34.4,35.0,Zone 4,Zone 5
+2026-04-17 23:19:15,Chhattisgarh,Dhamtari,Nagri,39.4,41.0,Zone 4,Zone 5
+2026-04-17 23:31:04,Chhattisgarh,Dhamtari,Nagri,39.9,41.0,Zone 4,Zone 5
+2026-04-18 00:27:40,Chhattisgarh,Dhamtari,Nagri,46.9,49.0,Zone 6,Zone 6
+2026-04-18 00:47:12,Chhattisgarh,Dhamtari,Nagri,44.5,46.0,Zone 6,Zone 6
+2026-04-18 01:29:10,Chhattisgarh,Dhamtari,Nagri,46.7,49.0,Zone 6,Zone 6
+2026-04-18 01:42:25,Chhattisgarh,Dhamtari,Nagri,,50.0,,
+2026-04-18 02:14:52,Chhattisgarh,Dhamtari,Nagri,,51.0,,
+2026-04-18 02:55:38,Chhattisgarh,Dhamtari,Nagri,,52.0,,
+2026-04-18 03:08:55,Chhattisgarh,Dhamtari,Nagri,,54.0,,
+2026-04-18 03:40:50,Chhattisgarh,Dhamtari,Nagri,,56.0,,
+2026-04-18 04:06:56,Chhattisgarh,Dhamtari,Nagri,,56.0,,
+2026-04-18 04:42:40,Chhattisgarh,Dhamtari,Nagri,,56.0,,
+2026-04-18 05:08:09,Chhattisgarh,Dhamtari,Nagri,,56.0,,
+2026-04-18 07:33:33,Chhattisgarh,Dhamtari,Nagri,,58.0,,
+2026-04-18 09:10:42,Chhattisgarh,Dhamtari,Nagri,43.5,45.0,Zone 5,Zone 6
+2026-04-18 10:35:47,Chhattisgarh,Dhamtari,Nagri,34.0,35.0,Zone 4,Zone 5
+2026-04-18 11:18:29,Chhattisgarh,Dhamtari,Nagri,34.1,35.0,Zone 4,Zone 5
+2026-04-18 12:34:34,Chhattisgarh,Dhamtari,Nagri,27.6,27.0,Zone 4,Zone 4
+2026-04-18 12:54:42,Chhattisgarh,Dhamtari,Nagri,24.2,24.0,Zone 3,Zone 4
+2026-04-18 13:41:35,Chhattisgarh,Dhamtari,Nagri,23.2,23.0,Zone 3,Zone 4
+2026-04-18 14:15:17,Chhattisgarh,Dhamtari,Nagri,20.2,20.0,Zone 3,Zone 4
+2026-04-18 15:00:05,Chhattisgarh,Dhamtari,Nagri,24.6,24.0,Zone 3,Zone 4
+2026-04-18 15:15:26,Chhattisgarh,Dhamtari,Nagri,24.4,24.0,Zone 3,Zone 4
+2026-04-18 15:43:12,Chhattisgarh,Dhamtari,Nagri,22.3,22.0,Zone 3,Zone 4
+2026-04-18 16:08:53,Chhattisgarh,Dhamtari,Nagri,21.0,21.0,Zone 3,Zone 4
+2026-04-18 16:42:52,Chhattisgarh,Dhamtari,Nagri,22.0,22.0,Zone 3,Zone 4
+2026-04-18 17:03:58,Chhattisgarh,Dhamtari,Nagri,22.0,22.0,Zone 3,Zone 4
+2026-04-18 17:33:08,Chhattisgarh,Dhamtari,Nagri,20.4,20.0,Zone 3,Zone 4
+2026-04-18 18:27:20,Chhattisgarh,Dhamtari,Nagri,25.1,25.0,Zone 3,Zone 4
+2026-04-18 18:54:24,Chhattisgarh,Dhamtari,Nagri,26.7,26.0,Zone 4,Zone 4
+2026-04-18 19:31:48,Chhattisgarh,Dhamtari,Nagri,26.7,26.0,Zone 4,Zone 4
+2026-04-18 19:54:00,Chhattisgarh,Dhamtari,Nagri,29.2,29.0,Zone 4,Zone 4
+2026-04-18 20:21:49,Chhattisgarh,Dhamtari,Nagri,29.1,29.0,Zone 4,Zone 4
+2026-04-18 20:42:15,Chhattisgarh,Dhamtari,Nagri,32.0,32.0,Zone 4,Zone 4
+2026-04-18 21:06:37,Chhattisgarh,Dhamtari,Nagri,34.7,35.0,Zone 4,Zone 5
+2026-04-18 21:37:07,Chhattisgarh,Dhamtari,Nagri,37.1,38.0,Zone 4,Zone 5
+2026-04-18 22:07:21,Chhattisgarh,Dhamtari,Nagri,39.1,40.0,Zone 4,Zone 5
+2026-04-18 22:28:57,Chhattisgarh,Dhamtari,Nagri,40.3,42.0,Zone 5,Zone 5
+2026-04-18 23:06:03,Chhattisgarh,Dhamtari,Nagri,39.9,41.0,Zone 4,Zone 5
+2026-04-18 23:20:31,Chhattisgarh,Dhamtari,Nagri,37.7,39.0,Zone 4,Zone 5
+2026-04-19 00:14:15,Chhattisgarh,Dhamtari,Nagri,35.0,36.0,Zone 4,Zone 5
+2026-04-19 00:36:25,Chhattisgarh,Dhamtari,Nagri,37.5,38.0,Zone 4,Zone 5
+2026-04-19 01:10:29,Chhattisgarh,Dhamtari,Nagri,42.0,43.0,Zone 5,Zone 6
+2026-04-19 01:21:46,Chhattisgarh,Dhamtari,Nagri,42.0,43.0,Zone 5,Zone 6
+2026-04-19 02:04:40,Chhattisgarh,Dhamtari,Nagri,43.4,45.0,Zone 5,Zone 6
+2026-04-19 02:21:16,Chhattisgarh,Dhamtari,Nagri,44.4,46.0,Zone 6,Zone 6
+2026-04-19 03:03:02,Chhattisgarh,Dhamtari,Nagri,45.2,47.0,Zone 6,Zone 6
+2026-04-19 03:18:59,Chhattisgarh,Dhamtari,Nagri,44.9,47.0,Zone 6,Zone 6
+2026-04-19 04:02:37,Chhattisgarh,Dhamtari,Nagri,46.1,48.0,Zone 6,Zone 6
+2026-04-19 04:20:48,Chhattisgarh,Dhamtari,Nagri,45.7,48.0,Zone 6,Zone 6
+2026-04-19 05:03:16,Chhattisgarh,Dhamtari,Nagri,,50.0,,
+2026-04-19 05:19:05,Chhattisgarh,Dhamtari,Nagri,,50.0,,
+2026-04-19 07:54:26,Chhattisgarh,Dhamtari,Nagri,47.0,49.0,Zone 6,Zone 6
+2026-04-19 09:16:40,Chhattisgarh,Dhamtari,Nagri,36.7,38.0,Zone 4,Zone 5
+2026-04-19 10:57:34,Chhattisgarh,Dhamtari,Nagri,33.5,34.0,Zone 4,Zone 5
+2026-04-19 11:37:24,Chhattisgarh,Dhamtari,Nagri,30.6,31.0,Zone 4,Zone 4
+2026-04-19 12:46:40,Chhattisgarh,Dhamtari,Nagri,20.8,20.0,Zone 3,Zone 4
+2026-04-19 13:16:06,Chhattisgarh,Dhamtari,Nagri,18.8,18.0,Zone 3,Zone 4
+2026-04-19 14:22:15,Chhattisgarh,Dhamtari,Nagri,19.4,19.0,Zone 3,Zone 4
+2026-04-19 14:35:27,Chhattisgarh,Dhamtari,Nagri,19.4,19.0,Zone 3,Zone 4
+2026-04-19 15:15:17,Chhattisgarh,Dhamtari,Nagri,15.1,15.0,Zone 2,Zone 4
+2026-04-19 15:30:41,Chhattisgarh,Dhamtari,Nagri,12.8,12.0,Zone 2,Zone 4
+2026-04-19 16:08:17,Chhattisgarh,Dhamtari,Nagri,18.4,18.0,Zone 3,Zone 4
+2026-04-19 16:26:07,Chhattisgarh,Dhamtari,Nagri,27.4,27.0,Zone 4,Zone 4
+2026-04-19 17:04:56,Chhattisgarh,Dhamtari,Nagri,26.7,26.0,Zone 4,Zone 4
+2026-04-19 17:17:54,Chhattisgarh,Dhamtari,Nagri,26.8,27.0,Zone 4,Zone 4
+2026-04-19 18:26:45,Chhattisgarh,Dhamtari,Nagri,26.8,27.0,Zone 4,Zone 4
+2026-04-19 18:53:50,Chhattisgarh,Dhamtari,Nagri,31.4,32.0,Zone 4,Zone 4
+2026-04-19 19:30:50,Chhattisgarh,Dhamtari,Nagri,32.1,32.0,Zone 4,Zone 4
+2026-04-19 19:54:03,Chhattisgarh,Dhamtari,Nagri,29.3,29.0,Zone 4,Zone 4
+2026-04-19 20:16:57,Chhattisgarh,Dhamtari,Nagri,32.1,32.0,Zone 4,Zone 4
+2026-04-19 20:42:18,Chhattisgarh,Dhamtari,Nagri,32.6,33.0,Zone 4,Zone 4
+2026-04-19 21:07:01,Chhattisgarh,Dhamtari,Nagri,31.9,32.0,Zone 4,Zone 4
+2026-04-19 21:37:04,Chhattisgarh,Dhamtari,Nagri,36.3,41.0,Zone 4,Zone 5
+2026-04-19 22:08:00,Chhattisgarh,Dhamtari,Nagri,41.6,43.0,Zone 5,Zone 5
+2026-04-19 22:28:25,Chhattisgarh,Dhamtari,Nagri,40.2,41.0,Zone 5,Zone 5
+2026-04-19 23:05:11,Chhattisgarh,Dhamtari,Nagri,41.8,43.0,Zone 5,Zone 6
+2026-04-19 23:20:03,Chhattisgarh,Dhamtari,Nagri,41.5,43.0,Zone 5,Zone 5
+2026-04-20 00:14:59,Chhattisgarh,Dhamtari,Nagri,42.7,44.0,Zone 5,Zone 6
+2026-04-20 00:36:16,Chhattisgarh,Dhamtari,Nagri,41.6,43.0,Zone 5,Zone 5
+2026-04-20 01:10:48,Chhattisgarh,Dhamtari,Nagri,41.7,43.0,Zone 5,Zone 5
+2026-04-20 01:22:21,Chhattisgarh,Dhamtari,Nagri,41.7,43.0,Zone 5,Zone 5
+2026-04-20 02:05:45,Chhattisgarh,Dhamtari,Nagri,41.5,43.0,Zone 5,Zone 5
+2026-04-20 02:22:50,Chhattisgarh,Dhamtari,Nagri,43.3,45.0,Zone 5,Zone 6
+2026-04-20 03:04:36,Chhattisgarh,Dhamtari,Nagri,43.4,45.0,Zone 5,Zone 6
+2026-04-20 03:19:41,Chhattisgarh,Dhamtari,Nagri,43.0,45.0,Zone 5,Zone 6
+2026-04-20 04:03:38,Chhattisgarh,Dhamtari,Nagri,40.5,42.0,Zone 5,Zone 5
+2026-04-20 04:21:25,Chhattisgarh,Dhamtari,Nagri,35.2,36.0,Zone 4,Zone 5
+2026-04-20 05:04:23,Chhattisgarh,Dhamtari,Nagri,36.8,38.0,Zone 4,Zone 5
+2026-04-20 05:21:17,Chhattisgarh,Dhamtari,Nagri,37.9,39.0,Zone 4,Zone 5
+2026-04-20 07:55:52,Chhattisgarh,Dhamtari,Nagri,,51.0,,
+2026-04-20 09:18:45,Chhattisgarh,Dhamtari,Nagri,37.2,38.0,Zone 4,Zone 5
+2026-04-20 11:09:22,Chhattisgarh,Dhamtari,Nagri,26.0,26.0,Zone 3,Zone 4
+2026-04-20 13:33:06,Chhattisgarh,Dhamtari,Nagri,21.5,21.0,Zone 3,Zone 4
+2026-04-20 14:09:18,Chhattisgarh,Dhamtari,Nagri,19.5,19.0,Zone 3,Zone 4
+2026-04-20 16:16:31,Chhattisgarh,Dhamtari,Nagri,20.2,20.0,Zone 3,Zone 4
+2026-04-20 16:28:13,Chhattisgarh,Dhamtari,Nagri,19.3,19.0,Zone 3,Zone 4
+2026-04-20 17:33:50,Chhattisgarh,Dhamtari,Nagri,24.6,24.0,Zone 3,Zone 4
+2026-04-20 19:53:52,Chhattisgarh,Dhamtari,Nagri,29.5,30.0,Zone 4,Zone 4
+2026-04-20 20:18:38,Chhattisgarh,Dhamtari,Nagri,27.7,28.0,Zone 4,Zone 4
+2026-04-20 21:27:05,Chhattisgarh,Dhamtari,Nagri,29.4,29.0,Zone 4,Zone 4
+2026-04-20 22:48:49,Chhattisgarh,Dhamtari,Nagri,29.9,30.0,Zone 4,Zone 4
+2026-04-20 23:26:31,Chhattisgarh,Dhamtari,Nagri,32.7,33.0,Zone 4,Zone 4
+2026-04-21 00:09:47,Chhattisgarh,Dhamtari,Nagri,36.1,37.0,Zone 4,Zone 5
+2026-04-21 00:32:14,Chhattisgarh,Dhamtari,Nagri,36.1,37.0,Zone 4,Zone 5
+2026-04-21 01:34:51,Chhattisgarh,Dhamtari,Nagri,44.5,46.0,Zone 6,Zone 6
+2026-04-21 01:36:46,Chhattisgarh,Dhamtari,Nagri,44.5,46.0,Zone 6,Zone 6
+2026-04-21 02:31:27,Chhattisgarh,Dhamtari,Nagri,,56.0,,
+2026-04-21 03:14:48,Chhattisgarh,Dhamtari,Nagri,47.0,49.0,Zone 6,Zone 6
+2026-04-21 03:29:27,Chhattisgarh,Dhamtari,Nagri,47.3,49.0,Zone 6,Zone 6
+2026-04-21 04:11:55,Chhattisgarh,Dhamtari,Nagri,,51.0,,
+2026-04-21 04:29:23,Chhattisgarh,Dhamtari,Nagri,45.0,47.0,Zone 6,Zone 6
+2026-04-21 05:11:32,Chhattisgarh,Dhamtari,Nagri,,56.0,,
+2026-04-21 05:26:50,Chhattisgarh,Dhamtari,Nagri,,56.0,,
+2026-04-21 07:43:44,Chhattisgarh,Dhamtari,Nagri,,54.0,,
+2026-04-21 09:09:52,Chhattisgarh,Dhamtari,Nagri,37.2,38.0,Zone 4,Zone 5
+2026-04-21 10:56:16,Chhattisgarh,Dhamtari,Nagri,26.6,26.0,Zone 4,Zone 4
+2026-04-21 11:42:38,Chhattisgarh,Dhamtari,Nagri,25.5,25.0,Zone 3,Zone 4
+2026-04-21 13:16:01,Chhattisgarh,Dhamtari,Nagri,21.7,21.0,Zone 3,Zone 4
+2026-04-21 13:51:55,Chhattisgarh,Dhamtari,Nagri,18.5,18.0,Zone 3,Zone 4
+2026-04-21 14:54:09,Chhattisgarh,Dhamtari,Nagri,18.1,18.0,Zone 3,Zone 4
+2026-04-21 15:36:43,Chhattisgarh,Dhamtari,Nagri,19.5,19.0,Zone 3,Zone 4
+2026-04-21 16:35:17,Chhattisgarh,Dhamtari,Nagri,18.4,18.0,Zone 3,Zone 4
+2026-04-21 16:53:24,Chhattisgarh,Dhamtari,Nagri,18.2,18.0,Zone 3,Zone 4
+2026-04-21 18:15:35,Chhattisgarh,Dhamtari,Nagri,25.6,25.0,Zone 3,Zone 4
+2026-04-21 18:50:07,Chhattisgarh,Dhamtari,Nagri,26.8,27.0,Zone 4,Zone 4
+2026-04-21 20:24:13,Chhattisgarh,Dhamtari,Nagri,30.4,31.0,Zone 4,Zone 4
+2026-04-21 20:42:31,Chhattisgarh,Dhamtari,Nagri,30.9,31.0,Zone 4,Zone 4
+2026-04-21 21:51:12,Chhattisgarh,Dhamtari,Nagri,45.4,47.0,Zone 6,Zone 6
+2026-04-21 22:29:09,Chhattisgarh,Dhamtari,Nagri,46.8,49.0,Zone 6,Zone 6
+2026-04-21 23:09:21,Chhattisgarh,Dhamtari,Nagri,,50.0,,
+2026-04-21 23:31:19,Chhattisgarh,Dhamtari,Nagri,,52.0,,
+2026-04-22 00:51:57,Chhattisgarh,Dhamtari,Nagri,,55.0,,
+2026-04-22 00:56:36,Chhattisgarh,Dhamtari,Nagri,,55.0,,
+2026-04-22 02:00:43,Chhattisgarh,Dhamtari,Nagri,,56.0,,
+2026-04-22 02:19:56,Chhattisgarh,Dhamtari,Nagri,,56.0,,
+2026-04-22 02:56:33,Chhattisgarh,Dhamtari,Nagri,,57.0,,
+2026-04-22 03:13:47,Chhattisgarh,Dhamtari,Nagri,,58.0,,
+2026-04-22 03:55:25,Chhattisgarh,Dhamtari,Nagri,,62.0,,
+2026-04-22 04:07:11,Chhattisgarh,Dhamtari,Nagri,,62.0,,
+2026-04-22 04:43:09,Chhattisgarh,Dhamtari,Nagri,,61.0,,
+2026-04-22 05:04:24,Chhattisgarh,Dhamtari,Nagri,,62.0,,
+2026-04-22 07:41:24,Chhattisgarh,Dhamtari,Nagri,,50.0,,
+2026-04-22 09:09:44,Chhattisgarh,Dhamtari,Nagri,41.8,43.0,Zone 5,Zone 6
+2026-04-22 10:54:36,Chhattisgarh,Dhamtari,Nagri,31.1,31.0,Zone 4,Zone 4
+2026-04-22 11:39:34,Chhattisgarh,Dhamtari,Nagri,29.2,29.0,Zone 4,Zone 4
+2026-04-22 12:59:40,Chhattisgarh,Dhamtari,Nagri,24.4,24.0,Zone 3,Zone 4
+2026-04-22 13:50:10,Chhattisgarh,Dhamtari,Nagri,23.1,23.0,Zone 3,Zone 4
+2026-04-22 14:48:49,Chhattisgarh,Dhamtari,Nagri,19.3,19.0,Zone 3,Zone 4
+2026-04-22 15:36:55,Chhattisgarh,Dhamtari,Nagri,18.4,18.0,Zone 3,Zone 4
+2026-04-22 16:33:54,Chhattisgarh,Dhamtari,Nagri,14.8,14.0,Zone 2,Zone 4
+2026-04-22 16:51:52,Chhattisgarh,Dhamtari,Nagri,15.7,15.0,Zone 2,Zone 4
+2026-04-22 18:13:58,Chhattisgarh,Dhamtari,Nagri,16.6,16.0,Zone 2,Zone 4
+2026-04-22 18:51:36,Chhattisgarh,Dhamtari,Nagri,18.9,18.0,Zone 3,Zone 4
+2026-04-22 20:24:36,Chhattisgarh,Dhamtari,Nagri,38.9,40.0,Zone 4,Zone 5
+2026-04-22 20:41:20,Chhattisgarh,Dhamtari,Nagri,40.2,41.0,Zone 5,Zone 5
+2026-04-22 21:49:20,Chhattisgarh,Dhamtari,Nagri,41.3,43.0,Zone 5,Zone 5
+2026-04-22 22:27:14,Chhattisgarh,Dhamtari,Nagri,41.6,43.0,Zone 5,Zone 5
+2026-04-22 23:07:53,Chhattisgarh,Dhamtari,Nagri,45.5,47.0,Zone 6,Zone 6
+2026-04-22 23:30:24,Chhattisgarh,Dhamtari,Nagri,43.7,45.0,Zone 5,Zone 6
+2026-04-23 00:15:54,Chhattisgarh,Dhamtari,Nagri,,51.0,,
+2026-04-23 00:51:27,Chhattisgarh,Dhamtari,Nagri,,53.0,,
+2026-04-23 01:45:06,Chhattisgarh,Dhamtari,Nagri,,52.0,,
+2026-04-23 02:23:39,Chhattisgarh,Dhamtari,Nagri,,55.0,,
+2026-04-23 03:01:46,Chhattisgarh,Dhamtari,Nagri,,57.0,,
+2026-04-23 03:19:40,Chhattisgarh,Dhamtari,Nagri,,58.0,,
+2026-04-23 03:57:55,Chhattisgarh,Dhamtari,Nagri,,59.0,,
+2026-04-23 04:15:32,Chhattisgarh,Dhamtari,Nagri,,58.0,,
+2026-04-23 05:00:44,Chhattisgarh,Dhamtari,Nagri,,60.0,,
+2026-04-23 05:14:46,Chhattisgarh,Dhamtari,Nagri,,61.0,,
+2026-04-23 06:42:48,Chhattisgarh,Dhamtari,Nagri,,61.0,,
+2026-04-23 07:45:45,Chhattisgarh,Dhamtari,Nagri,,53.0,,
+2026-04-23 10:09:37,Chhattisgarh,Dhamtari,Nagri,35.4,36.0,Zone 4,Zone 5
+2026-04-23 12:37:14,Chhattisgarh,Dhamtari,Nagri,13.5,13.0,Zone 2,Zone 4
+2026-04-23 13:17:58,Chhattisgarh,Dhamtari,Nagri,10.4,10.0,Zone 2,Zone 3
+2026-04-23 14:33:27,Chhattisgarh,Dhamtari,Nagri,10.7,10.0,Zone 2,Zone 3
+2026-04-23 14:56:24,Chhattisgarh,Dhamtari,Nagri,11.4,11.0,Zone 2,Zone 3
+2026-04-23 16:14:06,Chhattisgarh,Dhamtari,Nagri,11.0,11.0,Zone 2,Zone 3
+2026-04-23 16:37:33,Chhattisgarh,Dhamtari,Nagri,13.4,13.0,Zone 2,Zone 4
+2026-04-23 17:37:44,Chhattisgarh,Dhamtari,Nagri,13.4,13.0,Zone 2,Zone 4
+2026-04-23 18:52:26,Chhattisgarh,Dhamtari,Nagri,18.4,18.0,Zone 3,Zone 4
+2026-04-23 19:40:01,Chhattisgarh,Dhamtari,Nagri,22.3,22.0,Zone 3,Zone 4
+2026-04-23 21:21:34,Chhattisgarh,Dhamtari,Nagri,33.5,34.0,Zone 4,Zone 5
+2026-04-23 21:51:22,Chhattisgarh,Dhamtari,Nagri,34.2,35.0,Zone 4,Zone 5
+2026-04-23 22:48:50,Chhattisgarh,Dhamtari,Nagri,39.6,41.0,Zone 4,Zone 5
+2026-04-23 23:27:19,Chhattisgarh,Dhamtari,Nagri,39.1,40.0,Zone 4,Zone 5
+2026-04-24 00:35:55,Chhattisgarh,Dhamtari,Nagri,45.1,47.0,Zone 6,Zone 6
+2026-04-24 00:59:13,Chhattisgarh,Dhamtari,Nagri,46.7,49.0,Zone 6,Zone 6
+2026-04-24 02:06:08,Chhattisgarh,Dhamtari,Nagri,41.6,43.0,Zone 5,Zone 5
+2026-04-24 02:20:45,Chhattisgarh,Dhamtari,Nagri,43.2,45.0,Zone 5,Zone 6
+2026-04-24 02:58:47,Chhattisgarh,Dhamtari,Nagri,43.5,45.0,Zone 5,Zone 6
+2026-04-24 03:14:10,Chhattisgarh,Dhamtari,Nagri,44.0,46.0,Zone 6,Zone 6
+2026-04-24 03:43:38,Chhattisgarh,Dhamtari,Nagri,,50.0,,
+2026-04-24 04:12:47,Chhattisgarh,Dhamtari,Nagri,,52.0,,
+2026-04-24 04:59:24,Chhattisgarh,Dhamtari,Nagri,,53.0,,
+2026-04-24 05:13:23,Chhattisgarh,Dhamtari,Nagri,,55.0,,
+2026-04-24 07:46:13,Chhattisgarh,Dhamtari,Nagri,,52.0,,
+2026-04-24 09:32:31,Chhattisgarh,Dhamtari,Nagri,31.4,32.0,Zone 4,Zone 4
+2026-04-24 11:04:05,Chhattisgarh,Dhamtari,Nagri,26.0,26.0,Zone 3,Zone 4
+2026-04-24 11:50:40,Chhattisgarh,Dhamtari,Nagri,18.8,18.0,Zone 3,Zone 4
+2026-04-24 13:29:30,Chhattisgarh,Dhamtari,Nagri,11.8,11.0,Zone 2,Zone 3
+2026-04-24 14:06:09,Chhattisgarh,Dhamtari,Nagri,10.4,10.0,Zone 2,Zone 3
+2026-04-24 15:18:08,Chhattisgarh,Dhamtari,Nagri,10.2,10.0,Zone 2,Zone 3
+2026-04-24 15:42:32,Chhattisgarh,Dhamtari,Nagri,,8.0,,
+2026-04-24 16:36:07,Chhattisgarh,Dhamtari,Nagri,11.2,11.0,Zone 2,Zone 3
+2026-04-24 17:14:39,Chhattisgarh,Dhamtari,Nagri,10.6,10.0,Zone 2,Zone 3
+2026-04-24 18:47:56,Chhattisgarh,Dhamtari,Nagri,15.6,15.0,Zone 2,Zone 4
+2026-04-24 19:33:59,Chhattisgarh,Dhamtari,Nagri,19.6,19.0,Zone 3,Zone 4
+2026-04-24 20:37:39,Chhattisgarh,Dhamtari,Nagri,30.5,31.0,Zone 4,Zone 4
+2026-04-24 20:49:34,Chhattisgarh,Dhamtari,Nagri,30.5,31.0,Zone 4,Zone 4
+2026-04-24 22:06:51,Chhattisgarh,Dhamtari,Nagri,28.8,29.0,Zone 4,Zone 4
+2026-04-24 22:24:03,Chhattisgarh,Dhamtari,Nagri,31.4,32.0,Zone 4,Zone 4
+2026-04-24 23:05:55,Chhattisgarh,Dhamtari,Nagri,33.6,34.0,Zone 4,Zone 5
+2026-04-24 23:19:21,Chhattisgarh,Dhamtari,Nagri,36.7,38.0,Zone 4,Zone 5
+2026-04-24 23:41:37,Chhattisgarh,Dhamtari,Nagri,37.8,39.0,Zone 4,Zone 5
+2026-04-25 00:16:07,Chhattisgarh,Dhamtari,Nagri,38.1,39.0,Zone 4,Zone 5
+2026-04-25 01:05:42,Chhattisgarh,Dhamtari,Nagri,40.7,42.0,Zone 5,Zone 5
+2026-04-25 01:22:01,Chhattisgarh,Dhamtari,Nagri,42.1,44.0,Zone 5,Zone 6

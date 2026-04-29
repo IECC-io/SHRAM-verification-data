@@ -1,0 +1,306 @@
+logged_at_ist,state,district,station,Ta_C,RH_pct,zone_light,zone_hard
+2026-01-23 12:37:38,Himachal Pradesh,Chamba,Dalhousialha,,80.0,,
+2026-01-24 13:34:39,Himachal Pradesh,Chamba,Dalhousialha,,96.0,,
+2026-01-24 13:40:44,Himachal Pradesh,Chamba,Dalhousialha,,96.0,,
+2026-01-28 14:34:33,Himachal Pradesh,Chamba,Dalhousialha,,83.0,,
+2026-01-28 14:36:07,Himachal Pradesh,Chamba,Dalhousialha,,83.0,,
+2026-02-01 13:21:15,Himachal Pradesh,Chamba,Dalhousialha,2.8,77.0,Zone 2,Zone 3
+2026-02-01 13:22:32,Himachal Pradesh,Chamba,Dalhousialha,2.8,77.0,Zone 2,Zone 3
+2026-02-01 17:12:09,Himachal Pradesh,Chamba,Dalhousialha,2.1,79.0,Zone 2,Zone 3
+2026-02-01 17:15:23,Himachal Pradesh,Chamba,Dalhousialha,2.1,79.0,Zone 2,Zone 3
+2026-02-08 10:31:09,Himachal Pradesh,Chamba,Dalhousialha,10.3,20.0,Zone 2,Zone 3
+2026-02-08 16:50:57,Himachal Pradesh,Chamba,Dalhousialha,9.1,55.0,Zone 2,Zone 3
+2026-02-08 17:03:15,Himachal Pradesh,Chamba,Dalhousialha,9.1,55.0,Zone 2,Zone 3
+2026-02-08 17:20:54,Himachal Pradesh,Chamba,Dalhousialha,9.1,55.0,Zone 2,Zone 3
+2026-02-10 12:15:48,Himachal Pradesh,Chamba,Dalhousialha,9.0,53.0,Zone 2,Zone 3
+2026-02-10 12:30:31,Himachal Pradesh,Chamba,Dalhousialha,9.0,53.0,Zone 2,Zone 3
+2026-02-10 17:02:55,Himachal Pradesh,Chamba,Dalhousialha,7.0,79.0,Zone 2,Zone 3
+2026-02-10 17:21:02,Himachal Pradesh,Chamba,Dalhousialha,7.0,79.0,Zone 2,Zone 3
+2026-02-10 17:39:47,Himachal Pradesh,Chamba,Dalhousialha,,79.0,,
+2026-02-11 17:12:34,Himachal Pradesh,Chamba,Dalhousialha,7.3,71.0,Zone 2,Zone 3
+2026-02-11 17:25:30,Himachal Pradesh,Chamba,Dalhousialha,7.3,71.0,Zone 2,Zone 3
+2026-02-12 09:53:15,Himachal Pradesh,Chamba,Dalhousialha,11.9,19.0,Zone 2,Zone 3
+2026-02-12 16:29:28,Himachal Pradesh,Chamba,Dalhousialha,11.5,60.0,Zone 2,Zone 4
+2026-02-12 17:07:31,Himachal Pradesh,Chamba,Dalhousialha,9.1,66.0,Zone 2,Zone 3
+2026-02-12 17:20:13,Himachal Pradesh,Chamba,Dalhousialha,9.1,66.0,Zone 2,Zone 3
+2026-02-12 18:30:40,Himachal Pradesh,Chamba,Dalhousialha,8.9,97.0,Zone 2,Zone 3
+2026-02-13 16:59:32,Himachal Pradesh,Chamba,Dalhousialha,8.7,78.0,Zone 2,Zone 3
+2026-02-13 17:09:50,Himachal Pradesh,Chamba,Dalhousialha,8.7,78.0,Zone 2,Zone 3
+2026-02-14 13:58:03,Himachal Pradesh,Chamba,Dalhousialha,12.1,35.0,Zone 2,Zone 4
+2026-02-14 14:16:53,Himachal Pradesh,Chamba,Dalhousialha,12.1,35.0,Zone 2,Zone 4
+2026-02-14 14:58:08,Himachal Pradesh,Chamba,Dalhousialha,11.0,47.0,Zone 2,Zone 3
+2026-02-14 15:11:39,Himachal Pradesh,Chamba,Dalhousialha,11.0,47.0,Zone 2,Zone 3
+2026-02-14 16:09:12,Himachal Pradesh,Chamba,Dalhousialha,10.1,61.0,Zone 2,Zone 3
+2026-02-14 19:12:13,Himachal Pradesh,Chamba,Dalhousialha,9.0,18.0,Zone 2,Zone 3
+2026-02-14 19:32:22,Himachal Pradesh,Chamba,Dalhousialha,,18.0,,
+2026-02-15 09:53:09,Himachal Pradesh,Chamba,Dalhousialha,14.0,28.0,Zone 2,Zone 4
+2026-02-15 10:40:38,Himachal Pradesh,Chamba,Dalhousialha,,28.0,,
+2026-02-15 11:59:25,Himachal Pradesh,Chamba,Dalhousialha,11.9,36.0,Zone 2,Zone 4
+2026-02-15 12:17:18,Himachal Pradesh,Chamba,Dalhousialha,11.9,36.0,Zone 2,Zone 4
+2026-02-15 12:54:20,Himachal Pradesh,Chamba,Dalhousialha,12.1,40.0,Zone 2,Zone 4
+2026-02-15 13:06:32,Himachal Pradesh,Chamba,Dalhousialha,12.1,40.0,Zone 2,Zone 4
+2026-02-15 13:29:32,Himachal Pradesh,Chamba,Dalhousialha,12.1,40.0,Zone 2,Zone 4
+2026-02-15 15:12:06,Himachal Pradesh,Chamba,Dalhousialha,11.2,,,
+2026-02-15 16:50:17,Himachal Pradesh,Chamba,Dalhousialha,8.9,86.0,Zone 2,Zone 3
+2026-02-15 17:02:25,Himachal Pradesh,Chamba,Dalhousialha,8.9,86.0,Zone 2,Zone 3
+2026-02-15 17:20:46,Himachal Pradesh,Chamba,Dalhousialha,8.9,86.0,Zone 2,Zone 3
+2026-02-15 18:12:24,Himachal Pradesh,Chamba,Dalhousialha,7.8,91.0,Zone 2,Zone 3
+2026-02-16 13:22:10,Himachal Pradesh,Chamba,Dalhousialha,11.3,48.0,Zone 2,Zone 3
+2026-02-16 13:29:31,Himachal Pradesh,Chamba,Dalhousialha,11.3,48.0,Zone 2,Zone 3
+2026-02-16 14:13:04,Himachal Pradesh,Chamba,Dalhousialha,11.4,56.0,Zone 2,Zone 4
+2026-02-16 14:31:56,Himachal Pradesh,Chamba,Dalhousialha,,56.0,,
+2026-02-16 15:20:58,Himachal Pradesh,Chamba,Dalhousialha,11.5,61.0,Zone 2,Zone 4
+2026-02-16 15:35:45,Himachal Pradesh,Chamba,Dalhousialha,,61.0,,
+2026-02-16 16:15:36,Himachal Pradesh,Chamba,Dalhousialha,9.9,75.0,Zone 2,Zone 3
+2026-02-16 16:34:30,Himachal Pradesh,Chamba,Dalhousialha,,75.0,,
+2026-02-16 17:08:22,Himachal Pradesh,Chamba,Dalhousialha,8.7,84.0,Zone 2,Zone 3
+2026-02-16 17:21:34,Himachal Pradesh,Chamba,Dalhousialha,8.7,84.0,Zone 2,Zone 3
+2026-02-16 18:26:18,Himachal Pradesh,Chamba,Dalhousialha,8.6,,,
+2026-02-17 09:47:32,Himachal Pradesh,Chamba,Dalhousialha,9.1,61.0,Zone 2,Zone 3
+2026-02-17 10:31:34,Himachal Pradesh,Chamba,Dalhousialha,,61.0,,
+2026-02-17 11:26:17,Himachal Pradesh,Chamba,Dalhousialha,9.5,66.0,Zone 2,Zone 3
+2026-02-17 11:34:32,Himachal Pradesh,Chamba,Dalhousialha,,66.0,,
+2026-02-17 12:26:31,Himachal Pradesh,Chamba,Dalhousialha,9.9,66.0,Zone 2,Zone 3
+2026-02-17 14:11:01,Himachal Pradesh,Chamba,Dalhousialha,9.6,73.0,Zone 2,Zone 3
+2026-02-17 14:59:24,Himachal Pradesh,Chamba,Dalhousialha,9.1,83.0,Zone 2,Zone 3
+2026-02-17 15:14:20,Himachal Pradesh,Chamba,Dalhousialha,9.1,83.0,Zone 2,Zone 3
+2026-02-17 15:58:33,Himachal Pradesh,Chamba,Dalhousialha,9.5,81.0,Zone 2,Zone 3
+2026-02-17 16:12:12,Himachal Pradesh,Chamba,Dalhousialha,9.5,81.0,Zone 2,Zone 3
+2026-02-17 16:56:17,Himachal Pradesh,Chamba,Dalhousialha,8.6,86.0,Zone 2,Zone 3
+2026-02-17 17:07:46,Himachal Pradesh,Chamba,Dalhousialha,8.6,86.0,Zone 2,Zone 3
+2026-02-17 17:33:20,Himachal Pradesh,Chamba,Dalhousialha,,86.0,,
+2026-02-17 18:26:57,Himachal Pradesh,Chamba,Dalhousialha,10.1,69.0,Zone 2,Zone 3
+2026-02-17 19:07:03,Himachal Pradesh,Chamba,Dalhousialha,8.9,48.0,Zone 2,Zone 3
+2026-02-17 19:36:45,Himachal Pradesh,Chamba,Dalhousialha,,48.0,,
+2026-02-18 12:36:55,Himachal Pradesh,Chamba,Dalhousialha,,49.0,,
+2026-02-18 13:05:48,Himachal Pradesh,Chamba,Dalhousialha,9.3,49.0,Zone 2,Zone 3
+2026-02-18 13:38:48,Himachal Pradesh,Chamba,Dalhousialha,,49.0,,
+2026-02-18 15:13:37,Himachal Pradesh,Chamba,Dalhousialha,7.9,78.0,Zone 2,Zone 3
+2026-02-18 17:33:28,Himachal Pradesh,Chamba,Dalhousialha,,61.0,,
+2026-02-18 22:29:58,Himachal Pradesh,Chamba,Dalhousialha,6.9,59.0,Zone 2,Zone 3
+2026-02-19 00:20:12,Himachal Pradesh,Chamba,Dalhousialha,8.0,,,
+2026-02-19 01:02:01,Himachal Pradesh,Chamba,Dalhousialha,,56.0,,
+2026-02-19 01:15:21,Himachal Pradesh,Chamba,Dalhousialha,,56.0,,
+2026-02-19 01:36:35,Himachal Pradesh,Chamba,Dalhousialha,,56.0,,
+2026-02-19 02:38:35,Himachal Pradesh,Chamba,Dalhousialha,,65.0,,
+2026-02-20 23:05:19,Himachal Pradesh,Chamba,Dalhousialha,8.9,,,
+2026-02-20 23:19:34,Himachal Pradesh,Chamba,Dalhousialha,8.9,,,
+2026-02-21 00:32:00,Himachal Pradesh,Chamba,Dalhousialha,,52.0,,
+2026-02-21 01:57:58,Himachal Pradesh,Chamba,Dalhousialha,9.7,50.0,Zone 2,Zone 3
+2026-02-21 02:14:48,Himachal Pradesh,Chamba,Dalhousialha,9.7,50.0,Zone 2,Zone 3
+2026-02-21 03:25:17,Himachal Pradesh,Chamba,Dalhousialha,11.6,49.0,Zone 2,Zone 3
+2026-02-21 07:15:02,Himachal Pradesh,Chamba,Dalhousialha,8.9,50.0,Zone 2,Zone 3
+2026-02-21 08:14:09,Himachal Pradesh,Chamba,Dalhousialha,8.4,52.0,Zone 2,Zone 3
+2026-02-21 09:34:56,Himachal Pradesh,Chamba,Dalhousialha,,51.0,,
+2026-02-24 18:28:38,Himachal Pradesh,Chamba,Dalhousialha,10.9,88.0,Zone 2,Zone 4
+2026-02-24 19:12:22,Himachal Pradesh,Chamba,Dalhousialha,10.0,76.0,Zone 2,Zone 3
+2026-02-24 21:24:50,Himachal Pradesh,Chamba,Dalhousialha,9.1,84.0,Zone 2,Zone 3
+2026-02-24 21:40:48,Himachal Pradesh,Chamba,Dalhousialha,,84.0,,
+2026-02-24 22:32:56,Himachal Pradesh,Chamba,Dalhousialha,,63.0,,
+2026-02-25 00:27:36,Himachal Pradesh,Chamba,Dalhousialha,9.3,59.0,Zone 2,Zone 3
+2026-02-25 01:19:35,Himachal Pradesh,Chamba,Dalhousialha,9.2,62.0,Zone 2,Zone 3
+2026-02-25 01:31:26,Himachal Pradesh,Chamba,Dalhousialha,9.2,62.0,Zone 2,Zone 3
+2026-02-25 02:20:00,Himachal Pradesh,Chamba,Dalhousialha,9.8,55.0,Zone 2,Zone 3
+2026-02-25 03:01:43,Himachal Pradesh,Chamba,Dalhousialha,9.4,55.0,Zone 2,Zone 3
+2026-02-25 03:17:44,Himachal Pradesh,Chamba,Dalhousialha,9.4,55.0,Zone 2,Zone 3
+2026-02-25 04:15:46,Himachal Pradesh,Chamba,Dalhousialha,9.0,56.0,Zone 2,Zone 3
+2026-02-25 07:23:44,Himachal Pradesh,Chamba,Dalhousialha,9.1,51.0,Zone 2,Zone 3
+2026-02-25 08:25:06,Himachal Pradesh,Chamba,Dalhousialha,9.6,47.0,Zone 2,Zone 3
+2026-02-25 09:49:03,Himachal Pradesh,Chamba,Dalhousialha,12.9,39.0,Zone 2,Zone 4
+2026-02-25 10:32:40,Himachal Pradesh,Chamba,Dalhousialha,,39.0,,
+2026-02-25 12:38:57,Himachal Pradesh,Chamba,Dalhousialha,,49.0,,
+2026-02-25 13:06:40,Himachal Pradesh,Chamba,Dalhousialha,14.6,42.0,Zone 2,Zone 4
+2026-02-25 14:13:58,Himachal Pradesh,Chamba,Dalhousialha,13.5,57.0,Zone 2,Zone 4
+2026-02-25 14:32:19,Himachal Pradesh,Chamba,Dalhousialha,,57.0,,
+2026-02-25 15:22:06,Himachal Pradesh,Chamba,Dalhousialha,12.9,61.0,Zone 2,Zone 4
+2026-02-25 15:35:32,Himachal Pradesh,Chamba,Dalhousialha,,61.0,,
+2026-02-25 17:21:33,Himachal Pradesh,Chamba,Dalhousialha,10.6,91.0,Zone 2,Zone 3
+2026-02-25 18:27:47,Himachal Pradesh,Chamba,Dalhousialha,10.4,76.0,Zone 2,Zone 3
+2026-02-25 19:09:17,Himachal Pradesh,Chamba,Dalhousialha,8.9,76.0,Zone 2,Zone 3
+2026-02-25 19:41:01,Himachal Pradesh,Chamba,Dalhousialha,,76.0,,
+2026-02-25 20:32:44,Himachal Pradesh,Chamba,Dalhousialha,,74.0,,
+2026-02-26 10:29:38,Himachal Pradesh,Chamba,Dalhousialha,13.1,37.0,Zone 2,Zone 4
+2026-02-26 13:05:07,Himachal Pradesh,Chamba,Dalhousialha,13.9,49.0,Zone 2,Zone 4
+2026-02-26 13:21:50,Himachal Pradesh,Chamba,Dalhousialha,13.9,49.0,Zone 2,Zone 4
+2026-02-26 13:39:02,Himachal Pradesh,Chamba,Dalhousialha,,49.0,,
+2026-02-26 14:12:24,Himachal Pradesh,Chamba,Dalhousialha,12.4,57.0,Zone 2,Zone 4
+2026-02-26 14:59:31,Himachal Pradesh,Chamba,Dalhousialha,13.3,53.0,Zone 2,Zone 4
+2026-02-26 15:15:25,Himachal Pradesh,Chamba,Dalhousialha,13.3,53.0,Zone 2,Zone 4
+2026-02-26 16:56:07,Himachal Pradesh,Chamba,Dalhousialha,11.6,70.0,Zone 2,Zone 4
+2026-02-26 17:08:34,Himachal Pradesh,Chamba,Dalhousialha,11.6,70.0,Zone 2,Zone 4
+2026-02-26 17:35:18,Himachal Pradesh,Chamba,Dalhousialha,,70.0,,
+2026-02-26 20:28:14,Himachal Pradesh,Chamba,Dalhousialha,9.1,77.0,Zone 2,Zone 3
+2026-02-26 23:25:50,Himachal Pradesh,Chamba,Dalhousialha,9.1,,,
+2026-02-27 00:18:50,Himachal Pradesh,Chamba,Dalhousialha,9.6,62.0,Zone 2,Zone 3
+2026-02-27 01:12:08,Himachal Pradesh,Chamba,Dalhousialha,9.9,50.0,Zone 2,Zone 3
+2026-02-27 01:35:35,Himachal Pradesh,Chamba,Dalhousialha,,50.0,,
+2026-02-27 03:00:04,Himachal Pradesh,Chamba,Dalhousialha,10.2,,,
+2026-02-27 03:11:43,Himachal Pradesh,Chamba,Dalhousialha,10.2,,,
+2026-02-27 08:18:36,Himachal Pradesh,Chamba,Dalhousialha,9.7,44.0,Zone 2,Zone 3
+2026-02-27 09:41:06,Himachal Pradesh,Chamba,Dalhousialha,,40.0,,
+2026-02-27 10:23:47,Himachal Pradesh,Chamba,Dalhousialha,,35.0,,
+2026-02-27 11:31:20,Himachal Pradesh,Chamba,Dalhousialha,14.4,29.0,Zone 2,Zone 4
+2026-02-27 12:19:05,Himachal Pradesh,Chamba,Dalhousialha,14.7,21.0,Zone 2,Zone 4
+2026-02-27 12:37:42,Himachal Pradesh,Chamba,Dalhousialha,,21.0,,
+2026-02-27 13:13:43,Himachal Pradesh,Chamba,Dalhousialha,15.6,31.0,Zone 2,Zone 4
+2026-02-27 13:34:59,Himachal Pradesh,Chamba,Dalhousialha,,31.0,,
+2026-02-27 14:07:42,Himachal Pradesh,Chamba,Dalhousialha,15.0,32.0,Zone 2,Zone 4
+2026-02-27 14:27:53,Himachal Pradesh,Chamba,Dalhousialha,15.0,32.0,Zone 2,Zone 4
+2026-02-27 16:23:37,Himachal Pradesh,Chamba,Dalhousialha,11.7,73.0,Zone 2,Zone 4
+2026-02-27 17:11:10,Himachal Pradesh,Chamba,Dalhousialha,12.6,61.0,Zone 2,Zone 4
+2026-02-27 19:29:00,Himachal Pradesh,Chamba,Dalhousialha,9.7,59.0,Zone 2,Zone 3
+2026-02-27 20:12:32,Himachal Pradesh,Chamba,Dalhousialha,9.2,49.0,Zone 2,Zone 3
+2026-02-27 20:41:06,Himachal Pradesh,Chamba,Dalhousialha,,49.0,,
+2026-02-27 21:05:35,Himachal Pradesh,Chamba,Dalhousialha,10.3,36.0,Zone 2,Zone 3
+2026-02-27 21:34:42,Himachal Pradesh,Chamba,Dalhousialha,,36.0,,
+2026-02-28 01:01:46,Himachal Pradesh,Chamba,Dalhousialha,,74.0,,
+2026-02-28 01:11:01,Himachal Pradesh,Chamba,Dalhousialha,,74.0,,
+2026-02-28 02:56:54,Himachal Pradesh,Chamba,Dalhousialha,10.5,30.0,Zone 2,Zone 3
+2026-02-28 03:09:15,Himachal Pradesh,Chamba,Dalhousialha,10.5,30.0,Zone 2,Zone 3
+2026-02-28 09:22:17,Himachal Pradesh,Chamba,Dalhousialha,12.3,28.0,Zone 2,Zone 4
+2026-02-28 10:23:29,Himachal Pradesh,Chamba,Dalhousialha,12.2,24.0,Zone 2,Zone 3
+2026-02-28 10:40:22,Himachal Pradesh,Chamba,Dalhousialha,,24.0,,
+2026-02-28 12:04:15,Himachal Pradesh,Chamba,Dalhousialha,13.7,21.0,Zone 2,Zone 4
+2026-02-28 12:24:11,Himachal Pradesh,Chamba,Dalhousialha,13.7,21.0,Zone 2,Zone 4
+2026-02-28 12:54:15,Himachal Pradesh,Chamba,Dalhousialha,14.5,23.0,Zone 2,Zone 4
+2026-02-28 13:05:58,Himachal Pradesh,Chamba,Dalhousialha,14.5,23.0,Zone 2,Zone 4
+2026-02-28 13:22:01,Himachal Pradesh,Chamba,Dalhousialha,14.5,23.0,Zone 2,Zone 4
+2026-02-28 14:53:33,Himachal Pradesh,Chamba,Dalhousialha,14.4,,,
+2026-02-28 15:06:30,Himachal Pradesh,Chamba,Dalhousialha,14.4,,,
+2026-02-28 18:34:40,Himachal Pradesh,Chamba,Dalhousialha,,68.0,,
+2026-02-28 19:04:58,Himachal Pradesh,Chamba,Dalhousialha,10.2,53.0,Zone 2,Zone 3
+2026-02-28 19:15:59,Himachal Pradesh,Chamba,Dalhousialha,10.2,53.0,Zone 2,Zone 3
+2026-02-28 20:03:31,Himachal Pradesh,Chamba,Dalhousialha,10.3,44.0,Zone 2,Zone 3
+2026-02-28 20:22:13,Himachal Pradesh,Chamba,Dalhousialha,10.3,44.0,Zone 2,Zone 3
+2026-02-28 21:03:16,Himachal Pradesh,Chamba,Dalhousialha,10.5,43.0,Zone 2,Zone 3
+2026-02-28 21:20:36,Himachal Pradesh,Chamba,Dalhousialha,10.5,43.0,Zone 2,Zone 3
+2026-03-01 01:52:30,Himachal Pradesh,Chamba,Dalhousialha,10.8,42.0,Zone 2,Zone 3
+2026-03-01 02:06:30,Himachal Pradesh,Chamba,Dalhousialha,10.8,42.0,Zone 2,Zone 3
+2026-03-01 02:48:14,Himachal Pradesh,Chamba,Dalhousialha,,39.0,,
+2026-03-01 03:01:49,Himachal Pradesh,Chamba,Dalhousialha,,39.0,,
+2026-03-01 03:18:19,Himachal Pradesh,Chamba,Dalhousialha,,39.0,,
+2026-03-01 05:02:08,Himachal Pradesh,Chamba,Dalhousialha,,33.0,,
+2026-03-01 05:19:42,Himachal Pradesh,Chamba,Dalhousialha,,33.0,,
+2026-03-01 07:29:49,Himachal Pradesh,Chamba,Dalhousialha,10.4,29.0,Zone 2,Zone 3
+2026-03-01 08:50:47,Himachal Pradesh,Chamba,Dalhousialha,12.9,25.0,Zone 2,Zone 4
+2026-03-01 09:57:12,Himachal Pradesh,Chamba,Dalhousialha,14.0,23.0,Zone 2,Zone 4
+2026-03-01 10:39:32,Himachal Pradesh,Chamba,Dalhousialha,,23.0,,
+2026-03-01 11:19:45,Himachal Pradesh,Chamba,Dalhousialha,14.7,24.0,Zone 2,Zone 4
+2026-03-01 11:39:49,Himachal Pradesh,Chamba,Dalhousialha,,24.0,,
+2026-03-01 14:13:31,Himachal Pradesh,Chamba,Dalhousialha,,29.0,,
+2026-03-01 19:07:34,Himachal Pradesh,Chamba,Dalhousialha,10.4,53.0,Zone 2,Zone 3
+2026-03-01 19:28:34,Himachal Pradesh,Chamba,Dalhousialha,10.4,53.0,Zone 2,Zone 3
+2026-03-01 19:52:13,Himachal Pradesh,Chamba,Dalhousialha,10.1,44.0,Zone 2,Zone 3
+2026-03-01 20:05:16,Himachal Pradesh,Chamba,Dalhousialha,10.1,44.0,Zone 2,Zone 3
+2026-03-01 20:25:03,Himachal Pradesh,Chamba,Dalhousialha,10.1,44.0,Zone 2,Zone 3
+2026-03-01 23:21:49,Himachal Pradesh,Chamba,Dalhousialha,10.6,46.0,Zone 2,Zone 3
+2026-03-02 01:53:10,Himachal Pradesh,Chamba,Dalhousialha,10.8,41.0,Zone 2,Zone 3
+2026-03-02 02:08:55,Himachal Pradesh,Chamba,Dalhousialha,10.8,41.0,Zone 2,Zone 3
+2026-03-02 02:50:12,Himachal Pradesh,Chamba,Dalhousialha,10.6,41.0,Zone 2,Zone 3
+2026-03-02 03:03:43,Himachal Pradesh,Chamba,Dalhousialha,10.6,41.0,Zone 2,Zone 3
+2026-03-02 03:20:28,Himachal Pradesh,Chamba,Dalhousialha,10.6,41.0,Zone 2,Zone 3
+2026-03-02 04:25:29,Himachal Pradesh,Chamba,Dalhousialha,10.5,39.0,Zone 2,Zone 3
+2026-03-02 08:21:14,Himachal Pradesh,Chamba,Dalhousialha,10.8,30.0,Zone 2,Zone 3
+2026-03-02 11:21:20,Himachal Pradesh,Chamba,Dalhousialha,14.5,25.0,Zone 2,Zone 4
+2026-03-02 11:31:40,Himachal Pradesh,Chamba,Dalhousialha,,25.0,,
+2026-03-02 12:24:09,Himachal Pradesh,Chamba,Dalhousialha,14.6,24.0,Zone 2,Zone 4
+2026-03-02 13:17:54,Himachal Pradesh,Chamba,Dalhousialha,15.3,31.0,Zone 2,Zone 4
+2026-03-02 13:34:40,Himachal Pradesh,Chamba,Dalhousialha,,31.0,,
+2026-03-02 17:00:37,Himachal Pradesh,Chamba,Dalhousialha,13.1,43.0,Zone 2,Zone 4
+2026-03-02 17:08:13,Himachal Pradesh,Chamba,Dalhousialha,13.1,43.0,Zone 2,Zone 4
+2026-03-02 18:22:49,Himachal Pradesh,Chamba,Dalhousialha,11.7,56.0,Zone 2,Zone 4
+2026-03-02 19:29:20,Himachal Pradesh,Chamba,Dalhousialha,11.7,49.0,Zone 2,Zone 3
+2026-03-02 19:56:58,Himachal Pradesh,Chamba,Dalhousialha,11.9,48.0,Zone 2,Zone 4
+2026-03-02 20:19:23,Himachal Pradesh,Chamba,Dalhousialha,11.9,48.0,Zone 2,Zone 4
+2026-03-02 20:41:03,Himachal Pradesh,Chamba,Dalhousialha,,48.0,,
+2026-03-02 21:36:35,Himachal Pradesh,Chamba,Dalhousialha,,66.0,,
+2026-03-02 22:56:51,Himachal Pradesh,Chamba,Dalhousialha,12.6,35.0,Zone 2,Zone 4
+2026-03-02 23:12:35,Himachal Pradesh,Chamba,Dalhousialha,12.6,35.0,Zone 2,Zone 4
+2026-03-02 23:37:45,Himachal Pradesh,Chamba,Dalhousialha,,35.0,,
+2026-03-03 00:11:35,Himachal Pradesh,Chamba,Dalhousialha,13.1,71.0,Zone 2,Zone 4
+2026-03-03 01:31:41,Himachal Pradesh,Chamba,Dalhousialha,,28.0,,
+2026-03-03 03:54:49,Himachal Pradesh,Chamba,Dalhousialha,13.5,20.0,Zone 2,Zone 4
+2026-03-03 04:09:07,Himachal Pradesh,Chamba,Dalhousialha,13.5,20.0,Zone 2,Zone 4
+2026-03-03 07:23:29,Himachal Pradesh,Chamba,Dalhousialha,14.5,15.0,Zone 2,Zone 4
+2026-03-03 08:24:15,Himachal Pradesh,Chamba,Dalhousialha,14.4,16.0,Zone 2,Zone 4
+2026-03-03 12:36:25,Himachal Pradesh,Chamba,Dalhousialha,,24.0,,
+2026-03-03 13:11:15,Himachal Pradesh,Chamba,Dalhousialha,19.9,23.0,Zone 3,Zone 4
+2026-03-03 13:34:21,Himachal Pradesh,Chamba,Dalhousialha,,23.0,,
+2026-03-03 15:08:39,Himachal Pradesh,Chamba,Dalhousialha,,27.0,,
+2026-03-03 15:27:18,Himachal Pradesh,Chamba,Dalhousialha,,27.0,,
+2026-03-03 16:25:17,Himachal Pradesh,Chamba,Dalhousialha,18.6,35.0,Zone 3,Zone 4
+2026-03-03 19:28:39,Himachal Pradesh,Chamba,Dalhousialha,13.7,54.0,Zone 2,Zone 4
+2026-03-03 20:16:29,Himachal Pradesh,Chamba,Dalhousialha,14.0,44.0,Zone 2,Zone 4
+2026-03-03 20:59:59,Himachal Pradesh,Chamba,Dalhousialha,14.2,42.0,Zone 2,Zone 4
+2026-03-03 21:14:24,Himachal Pradesh,Chamba,Dalhousialha,14.2,42.0,Zone 2,Zone 4
+2026-03-03 21:41:13,Himachal Pradesh,Chamba,Dalhousialha,,42.0,,
+2026-03-04 00:13:10,Himachal Pradesh,Chamba,Dalhousialha,15.1,30.0,Zone 2,Zone 4
+2026-03-04 01:31:12,Himachal Pradesh,Chamba,Dalhousialha,,31.0,,
+2026-03-04 01:59:46,Himachal Pradesh,Chamba,Dalhousialha,16.2,21.0,Zone 2,Zone 4
+2026-03-04 02:12:32,Himachal Pradesh,Chamba,Dalhousialha,16.2,21.0,Zone 2,Zone 4
+2026-03-04 05:07:52,Himachal Pradesh,Chamba,Dalhousialha,16.4,19.0,Zone 2,Zone 4
+2026-03-04 08:17:07,Himachal Pradesh,Chamba,Dalhousialha,16.9,16.0,Zone 2,Zone 4
+2026-03-04 10:19:23,Himachal Pradesh,Chamba,Dalhousialha,20.6,14.0,Zone 3,Zone 4
+2026-03-04 11:11:24,Himachal Pradesh,Chamba,Dalhousialha,21.4,14.0,Zone 3,Zone 4
+2026-03-04 11:25:38,Himachal Pradesh,Chamba,Dalhousialha,21.4,14.0,Zone 3,Zone 4
+2026-03-04 13:06:42,Himachal Pradesh,Chamba,Dalhousialha,21.2,21.0,Zone 3,Zone 4
+2026-03-04 13:18:27,Himachal Pradesh,Chamba,Dalhousialha,21.2,21.0,Zone 3,Zone 4
+2026-03-04 14:05:56,Himachal Pradesh,Chamba,Dalhousialha,22.2,23.0,Zone 3,Zone 4
+2026-03-04 14:24:07,Himachal Pradesh,Chamba,Dalhousialha,22.2,23.0,Zone 3,Zone 4
+2026-03-04 15:07:32,Himachal Pradesh,Chamba,Dalhousialha,21.8,22.0,Zone 3,Zone 4
+2026-03-04 15:24:54,Himachal Pradesh,Chamba,Dalhousialha,21.8,22.0,Zone 3,Zone 4
+2026-03-04 16:03:52,Himachal Pradesh,Chamba,Dalhousialha,20.9,28.0,Zone 3,Zone 4
+2026-03-04 16:21:39,Himachal Pradesh,Chamba,Dalhousialha,20.9,28.0,Zone 3,Zone 4
+2026-03-05 03:58:30,Himachal Pradesh,Chamba,Dalhousialha,18.8,21.0,Zone 3,Zone 4
+2026-03-05 04:13:45,Himachal Pradesh,Chamba,Dalhousialha,18.8,21.0,Zone 3,Zone 4
+2026-03-05 08:19:47,Himachal Pradesh,Chamba,Dalhousialha,18.3,20.0,Zone 3,Zone 4
+2026-03-05 09:40:27,Himachal Pradesh,Chamba,Dalhousialha,,21.0,,
+2026-03-05 10:23:50,Himachal Pradesh,Chamba,Dalhousialha,22.7,21.0,Zone 3,Zone 4
+2026-03-05 12:17:08,Himachal Pradesh,Chamba,Dalhousialha,23.6,18.0,Zone 3,Zone 4
+2026-03-05 12:36:20,Himachal Pradesh,Chamba,Dalhousialha,,18.0,,
+2026-03-05 13:22:46,Himachal Pradesh,Chamba,Dalhousialha,23.8,23.0,Zone 3,Zone 4
+2026-03-05 14:07:14,Himachal Pradesh,Chamba,Dalhousialha,24.3,21.0,Zone 3,Zone 4
+2026-03-05 14:27:30,Himachal Pradesh,Chamba,Dalhousialha,24.3,21.0,Zone 3,Zone 4
+2026-03-05 15:28:32,Himachal Pradesh,Chamba,Dalhousialha,22.7,28.0,Zone 3,Zone 4
+2026-03-05 16:06:11,Himachal Pradesh,Chamba,Dalhousialha,22.5,25.0,Zone 3,Zone 4
+2026-03-05 16:25:44,Himachal Pradesh,Chamba,Dalhousialha,22.5,25.0,Zone 3,Zone 4
+2026-03-05 17:02:17,Himachal Pradesh,Chamba,Dalhousialha,20.7,36.0,Zone 3,Zone 4
+2026-03-05 17:12:58,Himachal Pradesh,Chamba,Dalhousialha,20.7,36.0,Zone 3,Zone 4
+2026-03-18 13:21:22,Himachal Pradesh,Chamba,Dalhousialha,7.6,77.0,Zone 2,Zone 3
+2026-03-18 13:30:01,Himachal Pradesh,Chamba,Dalhousialha,7.6,77.0,Zone 2,Zone 3
+2026-04-07 22:25:46,Himachal Pradesh,Chamba,Dalhousialha,6.3,79.0,Zone 2,Zone 3
+2026-04-09 23:13:21,Himachal Pradesh,Chamba,Dalhousialha,8.1,51.0,Zone 2,Zone 3
+2026-04-10 00:32:30,Himachal Pradesh,Chamba,Dalhousialha,,49.0,,
+2026-04-10 01:36:50,Himachal Pradesh,Chamba,Dalhousialha,,60.0,,
+2026-04-10 01:59:25,Himachal Pradesh,Chamba,Dalhousialha,7.7,49.0,Zone 2,Zone 3
+2026-04-10 02:56:45,Himachal Pradesh,Chamba,Dalhousialha,6.6,56.0,Zone 2,Zone 3
+2026-04-10 03:14:24,Himachal Pradesh,Chamba,Dalhousialha,6.6,56.0,Zone 2,Zone 3
+2026-04-10 09:09:31,Himachal Pradesh,Chamba,Dalhousialha,14.8,27.0,Zone 2,Zone 4
+2026-04-13 19:35:51,Himachal Pradesh,Chamba,Dalhousialha,,85.0,,
+2026-04-13 21:14:21,Himachal Pradesh,Chamba,Dalhousialha,13.1,59.0,Zone 2,Zone 4
+2026-04-14 01:36:09,Himachal Pradesh,Chamba,Dalhousialha,,52.0,,
+2026-04-14 21:36:47,Himachal Pradesh,Chamba,Dalhousialha,,61.0,,
+2026-04-15 20:21:30,Himachal Pradesh,Chamba,Dalhousialha,,56.0,,
+2026-04-15 20:36:03,Himachal Pradesh,Chamba,Dalhousialha,,56.0,,
+2026-04-15 22:32:36,Himachal Pradesh,Chamba,Dalhousialha,,61.0,,
+2026-04-16 02:35:37,Himachal Pradesh,Chamba,Dalhousialha,,52.0,,
+2026-04-16 03:20:08,Himachal Pradesh,Chamba,Dalhousialha,15.3,41.0,Zone 2,Zone 4
+2026-04-16 03:33:12,Himachal Pradesh,Chamba,Dalhousialha,,41.0,,
+2026-04-16 04:10:33,Himachal Pradesh,Chamba,Dalhousialha,15.5,41.0,Zone 2,Zone 4
+2026-04-16 04:26:20,Himachal Pradesh,Chamba,Dalhousialha,15.5,41.0,Zone 2,Zone 4
+2026-04-16 05:10:43,Himachal Pradesh,Chamba,Dalhousialha,15.1,44.0,Zone 2,Zone 4
+2026-04-16 05:27:35,Himachal Pradesh,Chamba,Dalhousialha,15.1,44.0,Zone 2,Zone 4
+2026-04-16 20:24:07,Himachal Pradesh,Chamba,Dalhousialha,17.3,34.0,Zone 3,Zone 4
+2026-04-16 20:35:42,Himachal Pradesh,Chamba,Dalhousialha,,34.0,,
+2026-04-16 21:51:46,Himachal Pradesh,Chamba,Dalhousialha,17.2,33.0,Zone 3,Zone 4
+2026-04-16 22:18:59,Himachal Pradesh,Chamba,Dalhousialha,17.2,33.0,Zone 3,Zone 4
+2026-04-16 23:37:50,Himachal Pradesh,Chamba,Dalhousialha,,28.0,,
+2026-04-17 01:19:30,Himachal Pradesh,Chamba,Dalhousialha,17.2,35.0,Zone 3,Zone 4
+2026-04-17 02:26:58,Himachal Pradesh,Chamba,Dalhousialha,17.5,29.0,Zone 3,Zone 4
+2026-04-17 02:32:33,Himachal Pradesh,Chamba,Dalhousialha,,29.0,,
+2026-04-17 03:26:34,Himachal Pradesh,Chamba,Dalhousialha,17.3,34.0,Zone 3,Zone 4
+2026-04-17 04:08:22,Himachal Pradesh,Chamba,Dalhousialha,18.0,25.0,Zone 3,Zone 4
+2026-04-17 04:27:33,Himachal Pradesh,Chamba,Dalhousialha,18.0,25.0,Zone 3,Zone 4
+2026-04-17 05:10:34,Himachal Pradesh,Chamba,Dalhousialha,17.5,29.0,Zone 3,Zone 4
+2026-04-17 05:25:17,Himachal Pradesh,Chamba,Dalhousialha,17.5,29.0,Zone 3,Zone 4
+2026-04-17 09:08:59,Himachal Pradesh,Chamba,Dalhousialha,12.0,49.0,Zone 2,Zone 4

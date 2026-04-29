@@ -1,0 +1,53 @@
+logged_at_ist,state,district,station,Ta_C,RH_pct,zone_light,zone_hard
+2026-02-16 13:22:10,Assam,Bongaigaon,Srijangram,24.1,,,
+2026-02-16 13:29:31,Assam,Bongaigaon,Srijangram,24.1,,,
+2026-02-16 14:13:04,Assam,Bongaigaon,Srijangram,24.0,,,
+2026-02-16 14:31:56,Assam,Bongaigaon,Srijangram,24.0,,,
+2026-02-16 15:20:58,Assam,Bongaigaon,Srijangram,24.0,,,
+2026-02-16 15:35:45,Assam,Bongaigaon,Srijangram,24.0,,,
+2026-02-16 16:15:36,Assam,Bongaigaon,Srijangram,24.1,,,
+2026-02-16 16:34:30,Assam,Bongaigaon,Srijangram,24.2,,,
+2026-02-16 17:08:22,Assam,Bongaigaon,Srijangram,24.3,,,
+2026-02-16 17:21:34,Assam,Bongaigaon,Srijangram,24.3,,,
+2026-02-16 18:26:18,Assam,Bongaigaon,Srijangram,24.1,71.0,Zone 3,Zone 4
+2026-02-16 18:54:27,Assam,Bongaigaon,Srijangram,24.3,71.0,Zone 3,Zone 5
+2026-02-16 19:35:04,Assam,Bongaigaon,Srijangram,24.3,71.0,Zone 3,Zone 5
+2026-02-16 19:57:58,Assam,Bongaigaon,Srijangram,24.3,71.0,Zone 3,Zone 5
+2026-02-16 20:42:15,Assam,Bongaigaon,Srijangram,24.3,71.0,Zone 3,Zone 5
+2026-02-16 21:08:17,Assam,Bongaigaon,Srijangram,24.2,71.0,Zone 3,Zone 4
+2026-02-16 21:39:29,Assam,Bongaigaon,Srijangram,24.2,71.0,Zone 3,Zone 4
+2026-02-16 22:09:05,Assam,Bongaigaon,Srijangram,24.2,71.0,Zone 3,Zone 4
+2026-02-16 22:52:42,Assam,Bongaigaon,Srijangram,24.2,71.0,Zone 3,Zone 4
+2026-02-16 23:06:05,Assam,Bongaigaon,Srijangram,24.2,71.0,Zone 3,Zone 4
+2026-02-16 23:35:30,Assam,Bongaigaon,Srijangram,24.2,71.0,Zone 3,Zone 4
+2026-02-17 00:08:36,Assam,Bongaigaon,Srijangram,24.1,71.0,Zone 3,Zone 4
+2026-02-17 00:31:22,Assam,Bongaigaon,Srijangram,24.1,71.0,Zone 3,Zone 4
+2026-02-17 01:01:02,Assam,Bongaigaon,Srijangram,24.1,71.0,Zone 3,Zone 4
+2026-02-17 01:09:45,Assam,Bongaigaon,Srijangram,24.1,71.0,Zone 3,Zone 4
+2026-02-17 01:57:13,Assam,Bongaigaon,Srijangram,24.0,71.0,Zone 3,Zone 4
+2026-02-17 02:12:27,Assam,Bongaigaon,Srijangram,24.0,71.0,Zone 3,Zone 4
+2026-02-17 02:56:19,Assam,Bongaigaon,Srijangram,23.9,70.0,Zone 3,Zone 4
+2026-02-17 03:09:05,Assam,Bongaigaon,Srijangram,23.9,70.0,Zone 3,Zone 4
+2026-02-17 03:54:54,Assam,Bongaigaon,Srijangram,23.9,70.0,Zone 3,Zone 4
+2026-02-17 04:10:59,Assam,Bongaigaon,Srijangram,23.8,69.0,Zone 3,Zone 4
+2026-02-17 04:56:30,Assam,Bongaigaon,Srijangram,23.7,69.0,Zone 3,Zone 4
+2026-02-17 05:09:39,Assam,Bongaigaon,Srijangram,23.7,69.0,Zone 3,Zone 4
+2026-02-17 07:21:23,Assam,Bongaigaon,Srijangram,23.6,68.0,Zone 3,Zone 4
+2026-02-17 08:23:20,Assam,Bongaigaon,Srijangram,23.5,69.0,Zone 3,Zone 4
+2026-02-17 09:47:32,Assam,Bongaigaon,Srijangram,23.6,69.0,Zone 3,Zone 4
+2026-02-17 10:31:34,Assam,Bongaigaon,Srijangram,23.7,70.0,Zone 3,Zone 4
+2026-02-17 11:26:17,Assam,Bongaigaon,Srijangram,24.0,70.0,Zone 3,Zone 4
+2026-02-17 11:34:32,Assam,Bongaigaon,Srijangram,24.0,70.0,Zone 3,Zone 4
+2026-02-17 12:26:31,Assam,Bongaigaon,Srijangram,24.0,69.0,Zone 3,Zone 4
+2026-02-17 12:44:04,Assam,Bongaigaon,Srijangram,24.1,69.0,Zone 3,Zone 4
+2026-02-17 13:20:40,Assam,Bongaigaon,Srijangram,24.0,69.0,Zone 3,Zone 4
+2026-02-17 13:37:36,Assam,Bongaigaon,Srijangram,24.1,68.0,Zone 3,Zone 4
+2026-02-17 14:11:01,Assam,Bongaigaon,Srijangram,24.1,68.0,Zone 3,Zone 4
+2026-02-17 14:59:24,Assam,Bongaigaon,Srijangram,24.1,67.0,Zone 3,Zone 4
+2026-02-17 15:14:20,Assam,Bongaigaon,Srijangram,24.2,66.0,Zone 3,Zone 4
+2026-02-17 15:58:33,Assam,Bongaigaon,Srijangram,24.3,65.0,Zone 3,Zone 4
+2026-02-17 16:12:12,Assam,Bongaigaon,Srijangram,24.4,66.0,Zone 3,Zone 4
+2026-02-17 16:56:17,Assam,Bongaigaon,Srijangram,25.4,64.0,Zone 4,Zone 5
+2026-02-17 17:07:46,Assam,Bongaigaon,Srijangram,25.3,64.0,Zone 4,Zone 5
+2026-02-17 17:33:20,Assam,Bongaigaon,Srijangram,25.6,65.0,Zone 4,Zone 5
+2026-02-17 18:26:57,Assam,Bongaigaon,Srijangram,25.4,64.0,Zone 4,Zone 5

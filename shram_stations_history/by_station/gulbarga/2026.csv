@@ -1,0 +1,1001 @@
+logged_at_ist,state,district,station,Ta_C,RH_pct,zone_light,zone_hard
+2026-02-19 03:30:59,Karnataka,Gulbarga,Gulbarga,21.8,58.0,Zone 3,Zone 4
+2026-02-19 03:59:39,Karnataka,Gulbarga,Gulbarga,21.8,61.0,Zone 3,Zone 4
+2026-02-19 04:15:33,Karnataka,Gulbarga,Gulbarga,21.8,61.0,Zone 3,Zone 4
+2026-02-19 04:56:49,Karnataka,Gulbarga,Gulbarga,21.3,65.0,Zone 3,Zone 4
+2026-02-19 05:10:00,Karnataka,Gulbarga,Gulbarga,21.3,65.0,Zone 3,Zone 4
+2026-02-19 07:23:49,Karnataka,Gulbarga,Gulbarga,18.4,75.0,Zone 3,Zone 4
+2026-02-19 08:24:58,Karnataka,Gulbarga,Gulbarga,21.5,70.0,Zone 3,Zone 4
+2026-02-19 10:32:17,Karnataka,Gulbarga,Gulbarga,,50.0,,
+2026-02-19 11:27:17,Karnataka,Gulbarga,Gulbarga,25.6,47.0,Zone 4,Zone 4
+2026-02-19 11:39:20,Karnataka,Gulbarga,Gulbarga,,47.0,,
+2026-02-19 12:31:02,Karnataka,Gulbarga,Gulbarga,27.3,43.0,Zone 4,Zone 4
+2026-02-19 13:04:44,Karnataka,Gulbarga,Gulbarga,29.0,36.0,Zone 4,Zone 4
+2026-02-19 13:25:12,Karnataka,Gulbarga,Gulbarga,29.0,36.0,Zone 4,Zone 4
+2026-02-19 13:37:30,Karnataka,Gulbarga,Gulbarga,,36.0,,
+2026-02-19 14:09:45,Karnataka,Gulbarga,Gulbarga,29.8,33.0,Zone 4,Zone 4
+2026-02-19 15:12:07,Karnataka,Gulbarga,Gulbarga,30.6,30.0,Zone 4,Zone 4
+2026-02-19 15:55:42,Karnataka,Gulbarga,Gulbarga,31.4,26.0,Zone 4,Zone 4
+2026-02-19 16:09:53,Karnataka,Gulbarga,Gulbarga,31.4,26.0,Zone 4,Zone 4
+2026-02-19 16:54:52,Karnataka,Gulbarga,Gulbarga,31.7,26.0,Zone 4,Zone 4
+2026-02-19 17:06:40,Karnataka,Gulbarga,Gulbarga,31.7,26.0,Zone 4,Zone 4
+2026-02-19 17:33:35,Karnataka,Gulbarga,Gulbarga,,26.0,,
+2026-02-19 18:28:18,Karnataka,Gulbarga,Gulbarga,31.0,26.0,Zone 4,Zone 4
+2026-02-19 19:10:35,Karnataka,Gulbarga,Gulbarga,30.0,27.0,Zone 4,Zone 4
+2026-02-19 19:40:28,Karnataka,Gulbarga,Gulbarga,,27.0,,
+2026-02-19 20:29:40,Karnataka,Gulbarga,Gulbarga,28.5,33.0,Zone 4,Zone 4
+2026-02-19 21:29:30,Karnataka,Gulbarga,Gulbarga,27.2,36.0,Zone 4,Zone 4
+2026-02-19 22:18:10,Karnataka,Gulbarga,Gulbarga,,37.0,,
+2026-02-19 22:36:16,Karnataka,Gulbarga,Gulbarga,,37.0,,
+2026-02-19 23:18:11,Karnataka,Gulbarga,Gulbarga,26.0,37.0,Zone 4,Zone 4
+2026-02-20 00:00:38,Karnataka,Gulbarga,Gulbarga,25.3,37.0,Zone 3,Zone 4
+2026-02-20 00:16:07,Karnataka,Gulbarga,Gulbarga,25.3,37.0,Zone 3,Zone 4
+2026-02-20 01:31:40,Karnataka,Gulbarga,Gulbarga,,45.0,,
+2026-02-20 01:59:11,Karnataka,Gulbarga,Gulbarga,23.2,46.0,Zone 3,Zone 4
+2026-02-20 02:15:35,Karnataka,Gulbarga,Gulbarga,23.2,46.0,Zone 3,Zone 4
+2026-02-20 03:13:31,Karnataka,Gulbarga,Gulbarga,22.6,50.0,Zone 3,Zone 4
+2026-02-20 03:58:37,Karnataka,Gulbarga,Gulbarga,22.3,54.0,Zone 3,Zone 4
+2026-02-20 04:13:54,Karnataka,Gulbarga,Gulbarga,22.3,54.0,Zone 3,Zone 4
+2026-02-20 04:57:05,Karnataka,Gulbarga,Gulbarga,20.5,58.0,Zone 3,Zone 4
+2026-02-20 05:10:34,Karnataka,Gulbarga,Gulbarga,20.5,58.0,Zone 3,Zone 4
+2026-02-20 07:19:55,Karnataka,Gulbarga,Gulbarga,20.4,,,
+2026-02-20 08:20:03,Karnataka,Gulbarga,Gulbarga,21.6,67.0,Zone 3,Zone 4
+2026-02-20 09:43:02,Karnataka,Gulbarga,Gulbarga,24.9,52.0,Zone 3,Zone 4
+2026-02-20 10:25:36,Karnataka,Gulbarga,Gulbarga,24.9,52.0,Zone 3,Zone 4
+2026-02-20 11:21:59,Karnataka,Gulbarga,Gulbarga,26.8,41.0,Zone 4,Zone 4
+2026-02-20 11:33:01,Karnataka,Gulbarga,Gulbarga,,41.0,,
+2026-02-20 12:22:38,Karnataka,Gulbarga,Gulbarga,28.8,34.0,Zone 4,Zone 4
+2026-02-20 12:40:44,Karnataka,Gulbarga,Gulbarga,,34.0,,
+2026-02-20 13:15:48,Karnataka,Gulbarga,Gulbarga,30.2,28.0,Zone 4,Zone 4
+2026-02-20 13:35:41,Karnataka,Gulbarga,Gulbarga,,28.0,,
+2026-02-20 14:27:28,Karnataka,Gulbarga,Gulbarga,31.3,24.0,Zone 4,Zone 4
+2026-02-20 15:07:42,Karnataka,Gulbarga,Gulbarga,31.8,23.0,Zone 4,Zone 4
+2026-02-20 15:24:16,Karnataka,Gulbarga,Gulbarga,31.8,23.0,Zone 4,Zone 4
+2026-02-20 16:04:33,Karnataka,Gulbarga,Gulbarga,32.6,22.0,Zone 4,Zone 4
+2026-02-20 16:22:02,Karnataka,Gulbarga,Gulbarga,32.6,22.0,Zone 4,Zone 4
+2026-02-20 17:00:05,Karnataka,Gulbarga,Gulbarga,32.6,23.0,Zone 4,Zone 4
+2026-02-20 17:10:45,Karnataka,Gulbarga,Gulbarga,32.6,23.0,Zone 4,Zone 4
+2026-02-20 19:29:25,Karnataka,Gulbarga,Gulbarga,29.9,28.0,Zone 4,Zone 4
+2026-02-21 00:11:42,Karnataka,Gulbarga,Gulbarga,26.4,43.0,Zone 4,Zone 4
+2026-02-21 00:32:00,Karnataka,Gulbarga,Gulbarga,,43.0,,
+2026-02-21 01:05:31,Karnataka,Gulbarga,Gulbarga,25.4,48.0,Zone 4,Zone 4
+2026-02-21 01:11:48,Karnataka,Gulbarga,Gulbarga,25.4,48.0,Zone 4,Zone 4
+2026-02-21 03:05:44,Karnataka,Gulbarga,Gulbarga,23.6,53.0,Zone 3,Zone 4
+2026-02-21 03:25:17,Karnataka,Gulbarga,Gulbarga,23.6,53.0,Zone 3,Zone 4
+2026-02-21 04:56:05,Karnataka,Gulbarga,Gulbarga,21.3,64.0,Zone 3,Zone 4
+2026-02-21 05:08:12,Karnataka,Gulbarga,Gulbarga,21.3,64.0,Zone 3,Zone 4
+2026-02-21 08:14:09,Karnataka,Gulbarga,Gulbarga,22.2,64.0,Zone 3,Zone 4
+2026-02-21 09:34:56,Karnataka,Gulbarga,Gulbarga,,58.0,,
+2026-02-21 10:14:46,Karnataka,Gulbarga,Gulbarga,26.0,52.0,Zone 4,Zone 4
+2026-02-21 11:09:40,Karnataka,Gulbarga,Gulbarga,28.1,41.0,Zone 4,Zone 4
+2026-02-21 11:22:14,Karnataka,Gulbarga,Gulbarga,28.1,41.0,Zone 4,Zone 4
+2026-02-21 12:07:44,Karnataka,Gulbarga,Gulbarga,29.4,36.0,Zone 4,Zone 4
+2026-02-21 12:27:08,Karnataka,Gulbarga,Gulbarga,29.4,36.0,Zone 4,Zone 4
+2026-02-21 14:13:34,Karnataka,Gulbarga,Gulbarga,31.5,29.0,Zone 4,Zone 4
+2026-02-21 17:20:04,Karnataka,Gulbarga,Gulbarga,32.5,25.0,Zone 4,Zone 4
+2026-02-21 18:38:32,Karnataka,Gulbarga,Gulbarga,,23.0,,
+2026-02-22 11:19:06,Karnataka,Gulbarga,Gulbarga,,56.0,,
+2026-02-22 11:30:25,Karnataka,Gulbarga,Gulbarga,,56.0,,
+2026-02-22 12:12:45,Karnataka,Gulbarga,Gulbarga,28.5,49.0,Zone 4,Zone 5
+2026-02-22 12:31:30,Karnataka,Gulbarga,Gulbarga,,49.0,,
+2026-02-22 13:04:03,Karnataka,Gulbarga,Gulbarga,29.1,45.0,Zone 4,Zone 4
+2026-02-22 13:12:24,Karnataka,Gulbarga,Gulbarga,29.1,45.0,Zone 4,Zone 4
+2026-02-22 15:51:54,Karnataka,Gulbarga,Gulbarga,31.5,31.0,Zone 4,Zone 4
+2026-02-22 16:07:35,Karnataka,Gulbarga,Gulbarga,31.5,31.0,Zone 4,Zone 4
+2026-02-22 17:01:38,Karnataka,Gulbarga,Gulbarga,31.7,30.0,Zone 4,Zone 4
+2026-02-22 17:18:56,Karnataka,Gulbarga,Gulbarga,31.7,30.0,Zone 4,Zone 4
+2026-02-22 19:11:45,Karnataka,Gulbarga,Gulbarga,30.0,33.0,Zone 4,Zone 4
+2026-02-22 19:31:44,Karnataka,Gulbarga,Gulbarga,,33.0,,
+2026-02-23 11:34:11,Karnataka,Gulbarga,Gulbarga,,57.0,,
+2026-02-23 12:14:22,Karnataka,Gulbarga,Gulbarga,28.3,50.0,Zone 4,Zone 5
+2026-02-23 13:23:03,Karnataka,Gulbarga,Gulbarga,29.5,43.0,Zone 4,Zone 4
+2026-02-23 13:30:54,Karnataka,Gulbarga,Gulbarga,29.5,43.0,Zone 4,Zone 4
+2026-02-23 14:14:55,Karnataka,Gulbarga,Gulbarga,29.8,39.0,Zone 4,Zone 4
+2026-02-23 14:32:41,Karnataka,Gulbarga,Gulbarga,,39.0,,
+2026-02-23 15:22:33,Karnataka,Gulbarga,Gulbarga,30.0,38.0,Zone 4,Zone 4
+2026-02-23 15:37:21,Karnataka,Gulbarga,Gulbarga,,38.0,,
+2026-02-23 16:16:54,Karnataka,Gulbarga,Gulbarga,29.6,36.0,Zone 4,Zone 4
+2026-02-24 10:31:02,Karnataka,Gulbarga,Gulbarga,23.1,87.0,Zone 3,Zone 5
+2026-02-24 11:27:08,Karnataka,Gulbarga,Gulbarga,25.0,78.0,Zone 4,Zone 5
+2026-02-24 11:37:20,Karnataka,Gulbarga,Gulbarga,,78.0,,
+2026-02-24 12:29:57,Karnataka,Gulbarga,Gulbarga,26.0,68.0,Zone 4,Zone 5
+2026-02-24 18:28:38,Karnataka,Gulbarga,Gulbarga,29.2,39.0,Zone 4,Zone 4
+2026-02-24 19:12:22,Karnataka,Gulbarga,Gulbarga,29.0,41.0,Zone 4,Zone 4
+2026-02-24 19:43:15,Karnataka,Gulbarga,Gulbarga,25.9,49.0,Zone 4,Zone 4
+2026-02-24 21:24:50,Karnataka,Gulbarga,Gulbarga,25.5,50.0,Zone 4,Zone 4
+2026-02-24 21:40:48,Karnataka,Gulbarga,Gulbarga,,50.0,,
+2026-02-24 23:07:41,Karnataka,Gulbarga,Gulbarga,,55.0,,
+2026-02-25 00:45:23,Karnataka,Gulbarga,Gulbarga,24.6,54.0,Zone 3,Zone 4
+2026-02-25 01:19:35,Karnataka,Gulbarga,Gulbarga,24.6,54.0,Zone 3,Zone 4
+2026-02-25 01:31:26,Karnataka,Gulbarga,Gulbarga,24.6,54.0,Zone 3,Zone 4
+2026-02-25 04:00:07,Karnataka,Gulbarga,Gulbarga,20.5,77.0,Zone 3,Zone 4
+2026-02-25 04:15:46,Karnataka,Gulbarga,Gulbarga,20.5,77.0,Zone 3,Zone 4
+2026-02-25 07:23:44,Karnataka,Gulbarga,Gulbarga,19.9,81.0,Zone 3,Zone 4
+2026-02-25 08:25:06,Karnataka,Gulbarga,Gulbarga,21.4,75.0,Zone 3,Zone 4
+2026-02-25 09:49:03,Karnataka,Gulbarga,Gulbarga,25.5,56.0,Zone 4,Zone 4
+2026-02-25 10:32:40,Karnataka,Gulbarga,Gulbarga,,56.0,,
+2026-02-25 11:29:19,Karnataka,Gulbarga,Gulbarga,28.2,47.0,Zone 4,Zone 4
+2026-02-25 12:38:57,Karnataka,Gulbarga,Gulbarga,,42.0,,
+2026-02-25 13:06:40,Karnataka,Gulbarga,Gulbarga,29.9,37.0,Zone 4,Zone 4
+2026-02-25 15:22:06,Karnataka,Gulbarga,Gulbarga,30.0,32.0,Zone 4,Zone 4
+2026-02-25 15:35:32,Karnataka,Gulbarga,Gulbarga,,32.0,,
+2026-02-25 16:17:25,Karnataka,Gulbarga,Gulbarga,29.7,34.0,Zone 4,Zone 4
+2026-02-25 16:36:47,Karnataka,Gulbarga,Gulbarga,,34.0,,
+2026-02-25 17:08:55,Karnataka,Gulbarga,Gulbarga,30.6,28.0,Zone 4,Zone 4
+2026-02-25 17:21:33,Karnataka,Gulbarga,Gulbarga,30.6,28.0,Zone 4,Zone 4
+2026-02-25 19:41:01,Karnataka,Gulbarga,Gulbarga,,35.0,,
+2026-02-25 20:32:44,Karnataka,Gulbarga,Gulbarga,,38.0,,
+2026-02-26 10:29:38,Karnataka,Gulbarga,Gulbarga,26.3,50.0,Zone 4,Zone 4
+2026-02-26 11:25:54,Karnataka,Gulbarga,Gulbarga,28.1,44.0,Zone 4,Zone 4
+2026-02-26 11:36:23,Karnataka,Gulbarga,Gulbarga,,44.0,,
+2026-02-26 12:27:04,Karnataka,Gulbarga,Gulbarga,29.9,36.0,Zone 4,Zone 4
+2026-02-26 13:05:07,Karnataka,Gulbarga,Gulbarga,31.1,31.0,Zone 4,Zone 4
+2026-02-26 13:21:50,Karnataka,Gulbarga,Gulbarga,31.1,31.0,Zone 4,Zone 4
+2026-02-26 13:39:02,Karnataka,Gulbarga,Gulbarga,,31.0,,
+2026-02-26 14:12:24,Karnataka,Gulbarga,Gulbarga,31.8,27.0,Zone 4,Zone 4
+2026-02-26 14:59:31,Karnataka,Gulbarga,Gulbarga,32.8,25.0,Zone 4,Zone 4
+2026-02-26 15:15:25,Karnataka,Gulbarga,Gulbarga,32.8,25.0,Zone 4,Zone 4
+2026-02-26 16:56:07,Karnataka,Gulbarga,Gulbarga,32.3,25.0,Zone 4,Zone 4
+2026-02-26 17:08:34,Karnataka,Gulbarga,Gulbarga,32.3,25.0,Zone 4,Zone 4
+2026-02-26 17:35:18,Karnataka,Gulbarga,Gulbarga,,25.0,,
+2026-02-26 19:11:58,Karnataka,Gulbarga,Gulbarga,30.3,28.0,Zone 4,Zone 4
+2026-02-26 20:28:14,Karnataka,Gulbarga,Gulbarga,28.9,32.0,Zone 4,Zone 4
+2026-02-27 04:56:41,Karnataka,Gulbarga,Gulbarga,23.3,99.0,Zone 3,Zone 5
+2026-02-27 05:10:32,Karnataka,Gulbarga,Gulbarga,23.3,99.0,Zone 3,Zone 5
+2026-02-27 09:41:06,Karnataka,Gulbarga,Gulbarga,,47.0,,
+2026-02-27 10:23:47,Karnataka,Gulbarga,Gulbarga,26.0,44.0,Zone 4,Zone 4
+2026-02-27 11:20:01,Karnataka,Gulbarga,Gulbarga,28.7,36.0,Zone 4,Zone 4
+2026-02-27 11:31:20,Karnataka,Gulbarga,Gulbarga,28.7,36.0,Zone 4,Zone 4
+2026-02-27 13:13:43,Karnataka,Gulbarga,Gulbarga,31.8,23.0,Zone 4,Zone 4
+2026-02-27 13:34:59,Karnataka,Gulbarga,Gulbarga,,23.0,,
+2026-02-27 14:07:42,Karnataka,Gulbarga,Gulbarga,32.5,19.0,Zone 4,Zone 4
+2026-02-27 14:27:53,Karnataka,Gulbarga,Gulbarga,32.5,19.0,Zone 4,Zone 4
+2026-02-27 17:11:10,Karnataka,Gulbarga,Gulbarga,33.5,18.0,Zone 4,Zone 4
+2026-02-27 21:05:35,Karnataka,Gulbarga,Gulbarga,28.5,26.0,Zone 4,Zone 4
+2026-02-27 21:34:42,Karnataka,Gulbarga,Gulbarga,,26.0,,
+2026-02-28 10:23:29,Karnataka,Gulbarga,Gulbarga,26.8,35.0,Zone 4,Zone 4
+2026-02-28 10:40:22,Karnataka,Gulbarga,Gulbarga,,35.0,,
+2026-02-28 11:01:50,Karnataka,Gulbarga,Gulbarga,28.8,32.0,Zone 4,Zone 4
+2026-02-28 11:28:49,Karnataka,Gulbarga,Gulbarga,28.8,32.0,Zone 4,Zone 4
+2026-02-28 12:24:11,Karnataka,Gulbarga,Gulbarga,30.9,,,
+2026-02-28 12:54:15,Karnataka,Gulbarga,Gulbarga,31.4,25.0,Zone 4,Zone 4
+2026-02-28 13:05:58,Karnataka,Gulbarga,Gulbarga,31.4,25.0,Zone 4,Zone 4
+2026-02-28 13:22:01,Karnataka,Gulbarga,Gulbarga,31.4,25.0,Zone 4,Zone 4
+2026-02-28 13:55:20,Karnataka,Gulbarga,Gulbarga,32.5,24.0,Zone 4,Zone 4
+2026-02-28 14:11:27,Karnataka,Gulbarga,Gulbarga,32.5,24.0,Zone 4,Zone 4
+2026-02-28 16:05:50,Karnataka,Gulbarga,Gulbarga,32.9,22.0,Zone 4,Zone 4
+2026-02-28 16:24:02,Karnataka,Gulbarga,Gulbarga,32.9,22.0,Zone 4,Zone 4
+2026-02-28 16:47:25,Karnataka,Gulbarga,Gulbarga,33.1,21.0,Zone 4,Zone 4
+2026-02-28 16:58:47,Karnataka,Gulbarga,Gulbarga,33.1,21.0,Zone 4,Zone 4
+2026-02-28 17:16:20,Karnataka,Gulbarga,Gulbarga,33.1,21.0,Zone 4,Zone 4
+2026-02-28 18:08:34,Karnataka,Gulbarga,Gulbarga,32.7,21.0,Zone 4,Zone 4
+2026-02-28 18:34:40,Karnataka,Gulbarga,Gulbarga,,21.0,,
+2026-02-28 19:04:58,Karnataka,Gulbarga,Gulbarga,31.1,26.0,Zone 4,Zone 4
+2026-02-28 19:15:59,Karnataka,Gulbarga,Gulbarga,31.1,26.0,Zone 4,Zone 4
+2026-02-28 21:52:48,Karnataka,Gulbarga,Gulbarga,27.2,37.0,Zone 4,Zone 4
+2026-02-28 22:08:33,Karnataka,Gulbarga,Gulbarga,27.2,37.0,Zone 4,Zone 4
+2026-02-28 22:48:28,Karnataka,Gulbarga,Gulbarga,,36.0,,
+2026-02-28 23:01:04,Karnataka,Gulbarga,Gulbarga,,36.0,,
+2026-02-28 23:18:48,Karnataka,Gulbarga,Gulbarga,,36.0,,
+2026-03-01 09:57:12,Karnataka,Gulbarga,Gulbarga,26.6,40.0,Zone 4,Zone 4
+2026-03-01 10:39:32,Karnataka,Gulbarga,Gulbarga,,40.0,,
+2026-03-01 11:19:45,Karnataka,Gulbarga,Gulbarga,28.9,35.0,Zone 4,Zone 4
+2026-03-01 11:39:49,Karnataka,Gulbarga,Gulbarga,,35.0,,
+2026-03-01 12:11:55,Karnataka,Gulbarga,Gulbarga,30.6,31.0,Zone 4,Zone 4
+2026-03-01 12:42:15,Karnataka,Gulbarga,Gulbarga,31.4,30.0,Zone 4,Zone 4
+2026-03-01 13:01:44,Karnataka,Gulbarga,Gulbarga,31.4,30.0,Zone 4,Zone 4
+2026-03-01 13:24:26,Karnataka,Gulbarga,Gulbarga,31.4,30.0,Zone 4,Zone 4
+2026-03-01 14:13:31,Karnataka,Gulbarga,Gulbarga,32.3,25.0,Zone 4,Zone 4
+2026-03-01 14:57:15,Karnataka,Gulbarga,Gulbarga,32.6,24.0,Zone 4,Zone 4
+2026-03-01 15:10:01,Karnataka,Gulbarga,Gulbarga,32.6,24.0,Zone 4,Zone 4
+2026-03-01 15:52:17,Karnataka,Gulbarga,Gulbarga,32.8,23.0,Zone 4,Zone 4
+2026-03-01 16:07:08,Karnataka,Gulbarga,Gulbarga,32.8,23.0,Zone 4,Zone 4
+2026-03-01 18:11:07,Karnataka,Gulbarga,Gulbarga,32.6,25.0,Zone 4,Zone 4
+2026-03-01 18:38:13,Karnataka,Gulbarga,Gulbarga,,25.0,,
+2026-03-01 19:07:34,Karnataka,Gulbarga,Gulbarga,31.2,27.0,Zone 4,Zone 4
+2026-03-01 19:28:34,Karnataka,Gulbarga,Gulbarga,31.2,27.0,Zone 4,Zone 4
+2026-03-01 19:52:13,Karnataka,Gulbarga,Gulbarga,30.4,29.0,Zone 4,Zone 4
+2026-03-01 20:05:16,Karnataka,Gulbarga,Gulbarga,30.4,29.0,Zone 4,Zone 4
+2026-03-01 20:25:03,Karnataka,Gulbarga,Gulbarga,30.4,29.0,Zone 4,Zone 4
+2026-03-01 21:53:58,Karnataka,Gulbarga,Gulbarga,28.5,34.0,Zone 4,Zone 4
+2026-03-01 22:11:15,Karnataka,Gulbarga,Gulbarga,28.5,34.0,Zone 4,Zone 4
+2026-03-02 10:26:47,Karnataka,Gulbarga,Gulbarga,28.4,40.0,Zone 4,Zone 4
+2026-03-02 11:21:20,Karnataka,Gulbarga,Gulbarga,29.8,36.0,Zone 4,Zone 4
+2026-03-02 11:31:40,Karnataka,Gulbarga,Gulbarga,,36.0,,
+2026-03-02 12:24:09,Karnataka,Gulbarga,Gulbarga,31.7,29.0,Zone 4,Zone 4
+2026-03-02 12:42:08,Karnataka,Gulbarga,Gulbarga,32.6,26.0,Zone 4,Zone 4
+2026-03-02 13:17:54,Karnataka,Gulbarga,Gulbarga,32.6,26.0,Zone 4,Zone 4
+2026-03-02 13:34:40,Karnataka,Gulbarga,Gulbarga,,26.0,,
+2026-03-02 14:11:10,Karnataka,Gulbarga,Gulbarga,33.4,24.0,Zone 4,Zone 4
+2026-03-02 14:30:37,Karnataka,Gulbarga,Gulbarga,33.4,24.0,Zone 4,Zone 4
+2026-03-02 16:11:16,Karnataka,Gulbarga,Gulbarga,34.0,23.0,Zone 4,Zone 4
+2026-03-02 16:27:49,Karnataka,Gulbarga,Gulbarga,34.0,23.0,Zone 4,Zone 4
+2026-03-02 17:00:37,Karnataka,Gulbarga,Gulbarga,33.6,23.0,Zone 4,Zone 4
+2026-03-02 17:08:13,Karnataka,Gulbarga,Gulbarga,33.6,23.0,Zone 4,Zone 4
+2026-03-02 18:22:49,Karnataka,Gulbarga,Gulbarga,33.5,22.0,Zone 4,Zone 4
+2026-03-02 18:51:32,Karnataka,Gulbarga,Gulbarga,32.5,24.0,Zone 4,Zone 4
+2026-03-02 19:29:20,Karnataka,Gulbarga,Gulbarga,32.5,24.0,Zone 4,Zone 4
+2026-03-03 02:04:25,Karnataka,Gulbarga,Gulbarga,27.0,41.0,Zone 4,Zone 4
+2026-03-03 02:19:54,Karnataka,Gulbarga,Gulbarga,27.0,41.0,Zone 4,Zone 4
+2026-03-03 08:24:15,Karnataka,Gulbarga,Gulbarga,22.4,58.0,Zone 3,Zone 4
+2026-03-03 09:43:01,Karnataka,Gulbarga,Gulbarga,29.0,40.0,Zone 4,Zone 4
+2026-03-03 10:25:33,Karnataka,Gulbarga,Gulbarga,29.0,40.0,Zone 4,Zone 4
+2026-03-03 11:16:39,Karnataka,Gulbarga,Gulbarga,31.1,35.0,Zone 4,Zone 4
+2026-03-03 11:29:14,Karnataka,Gulbarga,Gulbarga,31.1,35.0,Zone 4,Zone 4
+2026-03-03 12:16:04,Karnataka,Gulbarga,Gulbarga,32.2,28.0,Zone 4,Zone 4
+2026-03-03 12:36:25,Karnataka,Gulbarga,Gulbarga,,28.0,,
+2026-03-03 13:11:15,Karnataka,Gulbarga,Gulbarga,33.5,25.0,Zone 4,Zone 4
+2026-03-03 13:34:21,Karnataka,Gulbarga,Gulbarga,,25.0,,
+2026-03-03 14:07:29,Karnataka,Gulbarga,Gulbarga,34.4,21.0,Zone 4,Zone 4
+2026-03-03 14:27:58,Karnataka,Gulbarga,Gulbarga,34.4,21.0,Zone 4,Zone 4
+2026-03-03 15:08:39,Karnataka,Gulbarga,Gulbarga,34.9,18.0,Zone 4,Zone 4
+2026-03-03 15:27:18,Karnataka,Gulbarga,Gulbarga,34.9,18.0,Zone 4,Zone 4
+2026-03-03 16:05:53,Karnataka,Gulbarga,Gulbarga,34.7,18.0,Zone 4,Zone 4
+2026-03-03 16:25:17,Karnataka,Gulbarga,Gulbarga,34.7,18.0,Zone 4,Zone 4
+2026-03-03 17:12:14,Karnataka,Gulbarga,Gulbarga,34.7,18.0,Zone 4,Zone 4
+2026-03-03 18:21:02,Karnataka,Gulbarga,Gulbarga,34.4,17.0,Zone 4,Zone 4
+2026-03-03 18:49:50,Karnataka,Gulbarga,Gulbarga,33.1,20.0,Zone 4,Zone 4
+2026-03-03 19:28:39,Karnataka,Gulbarga,Gulbarga,33.1,20.0,Zone 4,Zone 4
+2026-03-03 20:16:29,Karnataka,Gulbarga,Gulbarga,,25.0,,
+2026-03-03 22:15:29,Karnataka,Gulbarga,Gulbarga,29.0,29.0,Zone 4,Zone 4
+2026-03-04 01:31:12,Karnataka,Gulbarga,Gulbarga,26.7,34.0,Zone 4,Zone 4
+2026-03-04 03:01:28,Karnataka,Gulbarga,Gulbarga,23.0,43.0,Zone 3,Zone 4
+2026-03-04 03:14:14,Karnataka,Gulbarga,Gulbarga,23.0,43.0,Zone 3,Zone 4
+2026-03-04 08:17:07,Karnataka,Gulbarga,Gulbarga,,49.0,,
+2026-03-04 09:37:21,Karnataka,Gulbarga,Gulbarga,,38.0,,
+2026-03-04 10:19:23,Karnataka,Gulbarga,Gulbarga,,35.0,,
+2026-03-04 11:11:24,Karnataka,Gulbarga,Gulbarga,30.8,29.0,Zone 4,Zone 4
+2026-03-04 11:25:38,Karnataka,Gulbarga,Gulbarga,30.8,29.0,Zone 4,Zone 4
+2026-03-04 12:12:33,Karnataka,Gulbarga,Gulbarga,32.6,20.0,Zone 4,Zone 4
+2026-03-04 12:33:31,Karnataka,Gulbarga,Gulbarga,,20.0,,
+2026-03-04 13:06:42,Karnataka,Gulbarga,Gulbarga,33.3,19.0,Zone 4,Zone 4
+2026-03-04 13:18:27,Karnataka,Gulbarga,Gulbarga,33.3,19.0,Zone 4,Zone 4
+2026-03-04 14:05:56,Karnataka,Gulbarga,Gulbarga,34.3,15.0,Zone 4,Zone 4
+2026-03-04 14:24:07,Karnataka,Gulbarga,Gulbarga,34.3,15.0,Zone 4,Zone 4
+2026-03-04 15:07:32,Karnataka,Gulbarga,Gulbarga,34.9,15.0,Zone 4,Zone 4
+2026-03-04 15:24:54,Karnataka,Gulbarga,Gulbarga,34.9,15.0,Zone 4,Zone 4
+2026-03-04 16:03:52,Karnataka,Gulbarga,Gulbarga,35.2,14.0,Zone 4,Zone 4
+2026-03-04 16:21:39,Karnataka,Gulbarga,Gulbarga,35.2,14.0,Zone 4,Zone 4
+2026-03-04 16:58:45,Karnataka,Gulbarga,Gulbarga,34.6,15.0,Zone 4,Zone 4
+2026-03-04 17:10:17,Karnataka,Gulbarga,Gulbarga,34.6,15.0,Zone 4,Zone 4
+2026-03-04 18:19:36,Karnataka,Gulbarga,Gulbarga,33.9,15.0,Zone 4,Zone 4
+2026-03-04 18:48:47,Karnataka,Gulbarga,Gulbarga,32.4,16.0,Zone 4,Zone 4
+2026-03-04 19:26:27,Karnataka,Gulbarga,Gulbarga,32.4,16.0,Zone 4,Zone 4
+2026-03-04 21:07:45,Karnataka,Gulbarga,Gulbarga,29.7,23.0,Zone 4,Zone 4
+2026-03-04 21:37:53,Karnataka,Gulbarga,Gulbarga,,23.0,,
+2026-03-05 01:32:22,Karnataka,Gulbarga,Gulbarga,,34.0,,
+2026-03-05 04:57:39,Karnataka,Gulbarga,Gulbarga,19.7,46.0,Zone 3,Zone 4
+2026-03-05 05:10:24,Karnataka,Gulbarga,Gulbarga,19.7,46.0,Zone 3,Zone 4
+2026-03-05 10:23:50,Karnataka,Gulbarga,Gulbarga,29.2,27.0,Zone 4,Zone 4
+2026-03-05 12:17:08,Karnataka,Gulbarga,Gulbarga,33.1,16.0,Zone 4,Zone 4
+2026-03-05 12:36:20,Karnataka,Gulbarga,Gulbarga,,16.0,,
+2026-03-05 13:10:36,Karnataka,Gulbarga,Gulbarga,34.1,15.0,Zone 4,Zone 4
+2026-03-05 13:22:46,Karnataka,Gulbarga,Gulbarga,34.1,15.0,Zone 4,Zone 4
+2026-03-05 14:07:14,Karnataka,Gulbarga,Gulbarga,34.6,12.0,Zone 4,Zone 4
+2026-03-05 14:27:30,Karnataka,Gulbarga,Gulbarga,34.6,12.0,Zone 4,Zone 4
+2026-03-05 15:09:52,Karnataka,Gulbarga,Gulbarga,35.0,12.0,Zone 4,Zone 4
+2026-03-05 15:28:32,Karnataka,Gulbarga,Gulbarga,35.0,12.0,Zone 4,Zone 4
+2026-03-05 16:06:11,Karnataka,Gulbarga,Gulbarga,35.4,12.0,Zone 4,Zone 4
+2026-03-05 16:25:44,Karnataka,Gulbarga,Gulbarga,35.4,12.0,Zone 4,Zone 4
+2026-03-05 17:12:58,Karnataka,Gulbarga,Gulbarga,34.9,12.0,Zone 4,Zone 4
+2026-03-05 18:52:11,Karnataka,Gulbarga,Gulbarga,32.4,13.0,Zone 4,Zone 4
+2026-03-05 19:30:46,Karnataka,Gulbarga,Gulbarga,32.4,13.0,Zone 4,Zone 4
+2026-03-06 02:35:15,Karnataka,Gulbarga,Gulbarga,,26.0,,
+2026-03-06 03:58:41,Karnataka,Gulbarga,Gulbarga,22.4,27.0,Zone 3,Zone 4
+2026-03-06 08:20:10,Karnataka,Gulbarga,Gulbarga,22.2,29.0,Zone 3,Zone 4
+2026-03-06 10:20:11,Karnataka,Gulbarga,Gulbarga,31.0,15.0,Zone 4,Zone 4
+2026-03-06 11:13:14,Karnataka,Gulbarga,Gulbarga,32.7,14.0,Zone 4,Zone 4
+2026-03-06 11:26:02,Karnataka,Gulbarga,Gulbarga,32.7,14.0,Zone 4,Zone 4
+2026-03-06 12:13:05,Karnataka,Gulbarga,Gulbarga,33.9,11.0,Zone 4,Zone 4
+2026-03-06 12:34:29,Karnataka,Gulbarga,Gulbarga,,11.0,,
+2026-03-06 13:07:20,Karnataka,Gulbarga,Gulbarga,34.4,10.0,Zone 4,Zone 4
+2026-03-06 13:19:38,Karnataka,Gulbarga,Gulbarga,34.4,10.0,Zone 4,Zone 4
+2026-03-06 14:23:25,Karnataka,Gulbarga,Gulbarga,35.2,10.0,Zone 4,Zone 4
+2026-03-06 15:05:43,Karnataka,Gulbarga,Gulbarga,35.1,10.0,Zone 4,Zone 4
+2026-03-06 15:23:50,Karnataka,Gulbarga,Gulbarga,35.1,10.0,Zone 4,Zone 4
+2026-03-06 16:20:48,Karnataka,Gulbarga,Gulbarga,35.4,10.0,Zone 4,Zone 4
+2026-03-06 18:18:13,Karnataka,Gulbarga,Gulbarga,34.0,11.0,Zone 4,Zone 4
+2026-03-06 18:48:04,Karnataka,Gulbarga,Gulbarga,32.7,12.0,Zone 4,Zone 4
+2026-03-06 19:23:34,Karnataka,Gulbarga,Gulbarga,32.7,12.0,Zone 4,Zone 4
+2026-03-06 19:39:21,Karnataka,Gulbarga,Gulbarga,,12.0,,
+2026-03-06 20:05:31,Karnataka,Gulbarga,Gulbarga,30.1,15.0,Zone 4,Zone 4
+2026-03-06 20:38:12,Karnataka,Gulbarga,Gulbarga,,15.0,,
+2026-03-06 21:35:05,Karnataka,Gulbarga,Gulbarga,,18.0,,
+2026-03-07 00:09:50,Karnataka,Gulbarga,Gulbarga,,99.0,,
+2026-03-07 00:30:36,Karnataka,Gulbarga,Gulbarga,,99.0,,
+2026-03-07 01:58:59,Karnataka,Gulbarga,Gulbarga,24.6,27.0,Zone 3,Zone 4
+2026-03-07 02:14:36,Karnataka,Gulbarga,Gulbarga,24.6,27.0,Zone 3,Zone 4
+2026-03-07 02:57:08,Karnataka,Gulbarga,Gulbarga,21.8,33.0,Zone 3,Zone 4
+2026-03-07 03:09:19,Karnataka,Gulbarga,Gulbarga,21.8,33.0,Zone 3,Zone 4
+2026-03-07 03:55:19,Karnataka,Gulbarga,Gulbarga,21.1,33.0,Zone 3,Zone 4
+2026-03-07 04:10:53,Karnataka,Gulbarga,Gulbarga,21.1,33.0,Zone 3,Zone 4
+2026-03-07 07:13:52,Karnataka,Gulbarga,Gulbarga,19.3,,,
+2026-03-07 09:28:36,Karnataka,Gulbarga,Gulbarga,26.6,25.0,Zone 4,Zone 4
+2026-03-07 11:17:12,Karnataka,Gulbarga,Gulbarga,33.3,17.0,Zone 4,Zone 4
+2026-03-07 16:06:26,Karnataka,Gulbarga,Gulbarga,36.0,9.0,Zone 4,Zone 4
+2026-03-07 16:24:42,Karnataka,Gulbarga,Gulbarga,36.0,9.0,Zone 4,Zone 4
+2026-03-07 17:18:04,Karnataka,Gulbarga,Gulbarga,35.9,9.0,Zone 4,Zone 4
+2026-03-07 18:09:48,Karnataka,Gulbarga,Gulbarga,35.7,9.0,Zone 4,Zone 4
+2026-03-07 18:37:08,Karnataka,Gulbarga,Gulbarga,,9.0,,
+2026-03-07 19:51:51,Karnataka,Gulbarga,Gulbarga,31.5,13.0,Zone 4,Zone 4
+2026-03-07 20:05:28,Karnataka,Gulbarga,Gulbarga,31.5,13.0,Zone 4,Zone 4
+2026-03-07 20:25:34,Karnataka,Gulbarga,Gulbarga,31.5,13.0,Zone 4,Zone 4
+2026-03-08 11:11:17,Karnataka,Gulbarga,Gulbarga,30.9,29.0,Zone 4,Zone 4
+2026-03-08 11:24:03,Karnataka,Gulbarga,Gulbarga,30.9,29.0,Zone 4,Zone 4
+2026-03-08 12:09:11,Karnataka,Gulbarga,Gulbarga,33.0,23.0,Zone 4,Zone 4
+2026-03-08 12:27:59,Karnataka,Gulbarga,Gulbarga,33.0,23.0,Zone 4,Zone 4
+2026-03-08 12:59:56,Karnataka,Gulbarga,Gulbarga,34.3,17.0,Zone 4,Zone 4
+2026-03-08 13:09:44,Karnataka,Gulbarga,Gulbarga,34.3,17.0,Zone 4,Zone 4
+2026-03-08 13:58:17,Karnataka,Gulbarga,Gulbarga,36.0,14.0,Zone 4,Zone 4
+2026-03-08 14:14:53,Karnataka,Gulbarga,Gulbarga,36.0,14.0,Zone 4,Zone 4
+2026-03-08 15:52:22,Karnataka,Gulbarga,Gulbarga,36.0,12.0,Zone 4,Zone 4
+2026-03-08 16:07:28,Karnataka,Gulbarga,Gulbarga,36.0,12.0,Zone 4,Zone 4
+2026-03-08 16:49:17,Karnataka,Gulbarga,Gulbarga,35.9,12.0,Zone 4,Zone 4
+2026-03-08 17:01:40,Karnataka,Gulbarga,Gulbarga,35.9,12.0,Zone 4,Zone 4
+2026-03-08 17:18:33,Karnataka,Gulbarga,Gulbarga,35.9,12.0,Zone 4,Zone 4
+2026-03-08 18:11:47,Karnataka,Gulbarga,Gulbarga,35.3,,,
+2026-03-09 10:31:49,Karnataka,Gulbarga,Gulbarga,,31.0,,
+2026-03-09 11:26:07,Karnataka,Gulbarga,Gulbarga,31.2,25.0,Zone 4,Zone 4
+2026-03-09 11:36:43,Karnataka,Gulbarga,Gulbarga,,25.0,,
+2026-03-09 12:28:33,Karnataka,Gulbarga,Gulbarga,33.5,17.0,Zone 4,Zone 4
+2026-03-09 13:06:33,Karnataka,Gulbarga,Gulbarga,34.9,15.0,Zone 4,Zone 4
+2026-03-09 13:22:04,Karnataka,Gulbarga,Gulbarga,34.9,15.0,Zone 4,Zone 4
+2026-03-09 13:36:38,Karnataka,Gulbarga,Gulbarga,,15.0,,
+2026-03-09 14:10:55,Karnataka,Gulbarga,Gulbarga,35.4,13.0,Zone 4,Zone 4
+2026-03-09 15:57:37,Karnataka,Gulbarga,Gulbarga,35.8,13.0,Zone 4,Zone 4
+2026-03-09 16:12:20,Karnataka,Gulbarga,Gulbarga,35.8,13.0,Zone 4,Zone 4
+2026-03-09 16:42:36,Karnataka,Gulbarga,Gulbarga,35.3,12.0,Zone 4,Zone 4
+2026-03-09 17:03:37,Karnataka,Gulbarga,Gulbarga,35.3,12.0,Zone 4,Zone 4
+2026-03-09 17:29:53,Karnataka,Gulbarga,Gulbarga,35.3,12.0,Zone 4,Zone 4
+2026-03-09 18:26:18,Karnataka,Gulbarga,Gulbarga,34.5,14.0,Zone 4,Zone 4
+2026-03-09 18:56:00,Karnataka,Gulbarga,Gulbarga,32.9,17.0,Zone 4,Zone 4
+2026-03-09 19:35:57,Karnataka,Gulbarga,Gulbarga,,17.0,,
+2026-03-09 20:03:56,Karnataka,Gulbarga,Gulbarga,31.4,20.0,Zone 4,Zone 4
+2026-03-09 23:15:02,Karnataka,Gulbarga,Gulbarga,28.4,29.0,Zone 4,Zone 4
+2026-03-09 23:26:59,Karnataka,Gulbarga,Gulbarga,28.4,29.0,Zone 4,Zone 4
+2026-03-10 01:09:38,Karnataka,Gulbarga,Gulbarga,26.4,54.0,Zone 4,Zone 4
+2026-03-10 01:19:24,Karnataka,Gulbarga,Gulbarga,26.4,54.0,Zone 4,Zone 4
+2026-03-10 04:11:11,Karnataka,Gulbarga,Gulbarga,23.5,71.0,Zone 3,Zone 4
+2026-03-10 09:37:41,Karnataka,Gulbarga,Gulbarga,,73.0,,
+2026-03-10 10:21:11,Karnataka,Gulbarga,Gulbarga,27.2,64.0,Zone 4,Zone 5
+2026-03-10 11:26:29,Karnataka,Gulbarga,Gulbarga,28.7,53.0,Zone 4,Zone 5
+2026-03-10 13:22:04,Karnataka,Gulbarga,Gulbarga,32.6,32.0,Zone 4,Zone 4
+2026-03-10 14:08:09,Karnataka,Gulbarga,Gulbarga,33.3,31.0,Zone 4,Zone 5
+2026-03-10 14:28:01,Karnataka,Gulbarga,Gulbarga,33.3,31.0,Zone 4,Zone 5
+2026-03-10 15:11:10,Karnataka,Gulbarga,Gulbarga,33.8,27.0,Zone 4,Zone 4
+2026-03-10 15:27:24,Karnataka,Gulbarga,Gulbarga,33.8,27.0,Zone 4,Zone 4
+2026-03-10 16:07:05,Karnataka,Gulbarga,Gulbarga,34.2,26.0,Zone 4,Zone 4
+2026-03-10 16:25:23,Karnataka,Gulbarga,Gulbarga,34.2,26.0,Zone 4,Zone 4
+2026-03-10 17:01:06,Karnataka,Gulbarga,Gulbarga,33.6,26.0,Zone 4,Zone 4
+2026-03-10 17:12:18,Karnataka,Gulbarga,Gulbarga,33.6,26.0,Zone 4,Zone 4
+2026-03-10 18:24:42,Karnataka,Gulbarga,Gulbarga,33.5,26.0,Zone 4,Zone 4
+2026-03-10 18:53:30,Karnataka,Gulbarga,Gulbarga,32.1,29.0,Zone 4,Zone 4
+2026-03-10 19:31:04,Karnataka,Gulbarga,Gulbarga,32.1,29.0,Zone 4,Zone 4
+2026-03-10 19:58:03,Karnataka,Gulbarga,Gulbarga,31.0,30.0,Zone 4,Zone 4
+2026-03-10 20:30:55,Karnataka,Gulbarga,Gulbarga,31.0,30.0,Zone 4,Zone 4
+2026-03-10 22:34:50,Karnataka,Gulbarga,Gulbarga,,32.0,,
+2026-03-11 01:06:53,Karnataka,Gulbarga,Gulbarga,26.7,34.0,Zone 4,Zone 4
+2026-03-11 01:19:22,Karnataka,Gulbarga,Gulbarga,26.7,34.0,Zone 4,Zone 4
+2026-03-11 02:57:20,Karnataka,Gulbarga,Gulbarga,23.1,45.0,Zone 3,Zone 4
+2026-03-11 03:08:53,Karnataka,Gulbarga,Gulbarga,23.1,45.0,Zone 3,Zone 4
+2026-03-11 08:16:34,Karnataka,Gulbarga,Gulbarga,21.4,50.0,Zone 3,Zone 4
+2026-03-11 11:16:43,Karnataka,Gulbarga,Gulbarga,28.6,37.0,Zone 4,Zone 4
+2026-03-11 11:29:24,Karnataka,Gulbarga,Gulbarga,28.6,37.0,Zone 4,Zone 4
+2026-03-11 14:07:23,Karnataka,Gulbarga,Gulbarga,32.7,25.0,Zone 4,Zone 4
+2026-03-11 14:28:45,Karnataka,Gulbarga,Gulbarga,32.7,25.0,Zone 4,Zone 4
+2026-03-11 15:09:49,Karnataka,Gulbarga,Gulbarga,33.8,24.0,Zone 4,Zone 4
+2026-03-11 15:26:59,Karnataka,Gulbarga,Gulbarga,33.8,24.0,Zone 4,Zone 4
+2026-03-11 16:06:54,Karnataka,Gulbarga,Gulbarga,34.3,21.0,Zone 4,Zone 4
+2026-03-11 16:25:55,Karnataka,Gulbarga,Gulbarga,34.3,21.0,Zone 4,Zone 4
+2026-03-11 17:01:22,Karnataka,Gulbarga,Gulbarga,34.3,21.0,Zone 4,Zone 4
+2026-03-11 17:12:30,Karnataka,Gulbarga,Gulbarga,34.3,21.0,Zone 4,Zone 4
+2026-03-11 18:24:41,Karnataka,Gulbarga,Gulbarga,34.0,19.0,Zone 4,Zone 4
+2026-03-11 18:53:44,Karnataka,Gulbarga,Gulbarga,32.9,22.0,Zone 4,Zone 4
+2026-03-11 19:35:41,Karnataka,Gulbarga,Gulbarga,,22.0,,
+2026-03-11 20:57:17,Karnataka,Gulbarga,Gulbarga,30.5,26.0,Zone 4,Zone 4
+2026-03-11 21:14:45,Karnataka,Gulbarga,Gulbarga,30.5,26.0,Zone 4,Zone 4
+2026-03-11 23:00:58,Karnataka,Gulbarga,Gulbarga,27.4,34.0,Zone 4,Zone 4
+2026-03-11 23:16:53,Karnataka,Gulbarga,Gulbarga,27.4,34.0,Zone 4,Zone 4
+2026-03-12 01:10:44,Karnataka,Gulbarga,Gulbarga,27.7,34.0,Zone 4,Zone 4
+2026-03-12 01:32:22,Karnataka,Gulbarga,Gulbarga,,34.0,,
+2026-03-12 02:01:56,Karnataka,Gulbarga,Gulbarga,24.1,40.0,Zone 3,Zone 4
+2026-03-12 02:16:14,Karnataka,Gulbarga,Gulbarga,24.1,40.0,Zone 3,Zone 4
+2026-03-12 03:00:35,Karnataka,Gulbarga,Gulbarga,23.1,43.0,Zone 3,Zone 4
+2026-03-12 03:13:41,Karnataka,Gulbarga,Gulbarga,23.1,43.0,Zone 3,Zone 4
+2026-03-12 07:17:44,Karnataka,Gulbarga,Gulbarga,,46.0,,
+2026-03-12 09:42:27,Karnataka,Gulbarga,Gulbarga,29.1,34.0,Zone 4,Zone 4
+2026-03-12 10:26:40,Karnataka,Gulbarga,Gulbarga,29.1,34.0,Zone 4,Zone 4
+2026-03-12 11:19:15,Karnataka,Gulbarga,Gulbarga,31.8,27.0,Zone 4,Zone 4
+2026-03-12 11:31:11,Karnataka,Gulbarga,Gulbarga,31.8,27.0,Zone 4,Zone 4
+2026-03-12 12:21:21,Karnataka,Gulbarga,Gulbarga,32.9,21.0,Zone 4,Zone 4
+2026-03-12 12:39:55,Karnataka,Gulbarga,Gulbarga,,21.0,,
+2026-03-12 13:14:38,Karnataka,Gulbarga,Gulbarga,34.2,19.0,Zone 4,Zone 4
+2026-03-12 13:34:50,Karnataka,Gulbarga,Gulbarga,,19.0,,
+2026-03-12 14:09:16,Karnataka,Gulbarga,Gulbarga,34.8,16.0,Zone 4,Zone 4
+2026-03-12 14:29:38,Karnataka,Gulbarga,Gulbarga,34.8,16.0,Zone 4,Zone 4
+2026-03-12 15:10:26,Karnataka,Gulbarga,Gulbarga,35.5,15.0,Zone 4,Zone 4
+2026-03-12 15:27:56,Karnataka,Gulbarga,Gulbarga,35.5,15.0,Zone 4,Zone 4
+2026-03-12 16:24:56,Karnataka,Gulbarga,Gulbarga,35.3,15.0,Zone 4,Zone 4
+2026-03-12 18:23:48,Karnataka,Gulbarga,Gulbarga,35.4,14.0,Zone 4,Zone 4
+2026-03-12 18:53:45,Karnataka,Gulbarga,Gulbarga,33.8,16.0,Zone 4,Zone 4
+2026-03-12 19:32:46,Karnataka,Gulbarga,Gulbarga,,16.0,,
+2026-03-12 20:00:57,Karnataka,Gulbarga,Gulbarga,33.3,15.0,Zone 4,Zone 4
+2026-03-12 21:26:50,Karnataka,Gulbarga,Gulbarga,31.3,21.0,Zone 4,Zone 4
+2026-03-13 00:20:55,Karnataka,Gulbarga,Gulbarga,27.0,,,
+2026-03-13 01:33:07,Karnataka,Gulbarga,Gulbarga,,32.0,,
+2026-03-13 02:20:06,Karnataka,Gulbarga,Gulbarga,24.2,35.0,Zone 3,Zone 4
+2026-03-13 03:14:29,Karnataka,Gulbarga,Gulbarga,23.6,35.0,Zone 3,Zone 4
+2026-03-13 03:53:03,Karnataka,Gulbarga,Gulbarga,23.8,35.0,Zone 3,Zone 4
+2026-03-13 04:08:15,Karnataka,Gulbarga,Gulbarga,23.8,35.0,Zone 3,Zone 4
+2026-03-13 04:56:08,Karnataka,Gulbarga,Gulbarga,23.8,34.0,Zone 3,Zone 4
+2026-03-13 05:09:02,Karnataka,Gulbarga,Gulbarga,23.8,34.0,Zone 3,Zone 4
+2026-03-13 07:19:39,Karnataka,Gulbarga,Gulbarga,20.5,42.0,Zone 3,Zone 4
+2026-03-13 08:19:15,Karnataka,Gulbarga,Gulbarga,22.3,38.0,Zone 3,Zone 4
+2026-03-13 09:40:42,Karnataka,Gulbarga,Gulbarga,,32.0,,
+2026-03-13 10:24:01,Karnataka,Gulbarga,Gulbarga,29.9,29.0,Zone 4,Zone 4
+2026-03-13 11:16:51,Karnataka,Gulbarga,Gulbarga,31.6,26.0,Zone 4,Zone 4
+2026-03-13 11:29:46,Karnataka,Gulbarga,Gulbarga,31.6,26.0,Zone 4,Zone 4
+2026-03-13 12:38:53,Karnataka,Gulbarga,Gulbarga,,20.0,,
+2026-03-13 13:13:47,Karnataka,Gulbarga,Gulbarga,34.7,17.0,Zone 4,Zone 4
+2026-03-13 13:35:17,Karnataka,Gulbarga,Gulbarga,,17.0,,
+2026-03-13 14:06:58,Karnataka,Gulbarga,Gulbarga,35.4,15.0,Zone 4,Zone 4
+2026-03-13 14:26:49,Karnataka,Gulbarga,Gulbarga,35.4,15.0,Zone 4,Zone 4
+2026-03-13 15:07:08,Karnataka,Gulbarga,Gulbarga,35.3,,,
+2026-03-13 15:23:48,Karnataka,Gulbarga,Gulbarga,35.3,,,
+2026-03-13 16:04:16,Karnataka,Gulbarga,Gulbarga,35.8,13.0,Zone 4,Zone 4
+2026-03-13 16:22:21,Karnataka,Gulbarga,Gulbarga,35.8,13.0,Zone 4,Zone 4
+2026-03-13 16:59:49,Karnataka,Gulbarga,Gulbarga,35.8,13.0,Zone 4,Zone 4
+2026-03-13 17:10:25,Karnataka,Gulbarga,Gulbarga,35.8,13.0,Zone 4,Zone 4
+2026-03-13 18:22:56,Karnataka,Gulbarga,Gulbarga,35.6,13.0,Zone 4,Zone 4
+2026-03-13 18:51:44,Karnataka,Gulbarga,Gulbarga,33.7,15.0,Zone 4,Zone 4
+2026-03-13 19:29:40,Karnataka,Gulbarga,Gulbarga,33.7,15.0,Zone 4,Zone 4
+2026-03-13 19:56:27,Karnataka,Gulbarga,Gulbarga,31.6,19.0,Zone 4,Zone 4
+2026-03-13 20:19:12,Karnataka,Gulbarga,Gulbarga,31.6,19.0,Zone 4,Zone 4
+2026-03-13 23:03:42,Karnataka,Gulbarga,Gulbarga,30.8,,,
+2026-03-14 02:20:54,Karnataka,Gulbarga,Gulbarga,28.7,33.0,Zone 4,Zone 4
+2026-03-14 03:00:31,Karnataka,Gulbarga,Gulbarga,28.0,36.0,Zone 4,Zone 4
+2026-03-14 03:14:38,Karnataka,Gulbarga,Gulbarga,28.0,36.0,Zone 4,Zone 4
+2026-03-14 04:56:04,Karnataka,Gulbarga,Gulbarga,24.4,44.0,Zone 3,Zone 4
+2026-03-14 05:09:06,Karnataka,Gulbarga,Gulbarga,24.4,44.0,Zone 3,Zone 4
+2026-03-14 08:18:01,Karnataka,Gulbarga,Gulbarga,24.8,51.0,Zone 3,Zone 4
+2026-03-14 09:38:57,Karnataka,Gulbarga,Gulbarga,,48.0,,
+2026-03-14 10:21:13,Karnataka,Gulbarga,Gulbarga,28.4,44.0,Zone 4,Zone 4
+2026-03-14 11:13:36,Karnataka,Gulbarga,Gulbarga,30.8,35.0,Zone 4,Zone 4
+2026-03-14 11:26:47,Karnataka,Gulbarga,Gulbarga,30.8,35.0,Zone 4,Zone 4
+2026-03-14 13:03:54,Karnataka,Gulbarga,Gulbarga,34.0,20.0,Zone 4,Zone 4
+2026-03-14 13:14:26,Karnataka,Gulbarga,Gulbarga,34.0,20.0,Zone 4,Zone 4
+2026-03-14 15:16:18,Karnataka,Gulbarga,Gulbarga,34.8,21.0,Zone 4,Zone 4
+2026-03-14 15:55:53,Karnataka,Gulbarga,Gulbarga,35.3,17.0,Zone 4,Zone 4
+2026-03-14 16:11:09,Karnataka,Gulbarga,Gulbarga,35.3,17.0,Zone 4,Zone 4
+2026-03-14 17:23:53,Karnataka,Gulbarga,Gulbarga,34.6,18.0,Zone 4,Zone 4
+2026-03-14 22:54:45,Karnataka,Gulbarga,Gulbarga,30.8,22.0,Zone 4,Zone 4
+2026-03-14 23:08:20,Karnataka,Gulbarga,Gulbarga,30.8,22.0,Zone 4,Zone 4
+2026-03-15 00:04:04,Karnataka,Gulbarga,Gulbarga,30.3,23.0,Zone 4,Zone 4
+2026-03-15 00:24:25,Karnataka,Gulbarga,Gulbarga,30.3,23.0,Zone 4,Zone 4
+2026-03-15 01:24:45,Karnataka,Gulbarga,Gulbarga,,26.0,,
+2026-03-15 01:55:08,Karnataka,Gulbarga,Gulbarga,28.9,27.0,Zone 4,Zone 4
+2026-03-15 02:10:57,Karnataka,Gulbarga,Gulbarga,28.9,27.0,Zone 4,Zone 4
+2026-03-15 03:52:53,Karnataka,Gulbarga,Gulbarga,26.4,35.0,Zone 4,Zone 4
+2026-03-15 04:08:52,Karnataka,Gulbarga,Gulbarga,26.4,35.0,Zone 4,Zone 4
+2026-03-15 08:57:31,Karnataka,Gulbarga,Gulbarga,26.8,43.0,Zone 4,Zone 4
+2026-03-15 10:33:48,Karnataka,Gulbarga,Gulbarga,,40.0,,
+2026-03-15 13:01:48,Karnataka,Gulbarga,Gulbarga,33.8,25.0,Zone 4,Zone 4
+2026-03-15 13:13:37,Karnataka,Gulbarga,Gulbarga,33.8,25.0,Zone 4,Zone 4
+2026-03-15 13:32:39,Karnataka,Gulbarga,Gulbarga,,25.0,,
+2026-03-15 14:22:49,Karnataka,Gulbarga,Gulbarga,34.9,24.0,Zone 4,Zone 4
+2026-03-15 15:01:49,Karnataka,Gulbarga,Gulbarga,34.9,24.0,Zone 4,Zone 4
+2026-03-15 15:16:57,Karnataka,Gulbarga,Gulbarga,34.9,24.0,Zone 4,Zone 4
+2026-03-15 16:12:54,Karnataka,Gulbarga,Gulbarga,34.0,25.0,Zone 4,Zone 4
+2026-03-15 17:24:49,Karnataka,Gulbarga,Gulbarga,33.5,21.0,Zone 4,Zone 4
+2026-03-15 18:14:30,Karnataka,Gulbarga,Gulbarga,32.5,29.0,Zone 4,Zone 4
+2026-03-15 20:18:06,Karnataka,Gulbarga,Gulbarga,29.5,36.0,Zone 4,Zone 4
+2026-03-15 21:09:49,Karnataka,Gulbarga,Gulbarga,,50.0,,
+2026-03-15 22:55:39,Karnataka,Gulbarga,Gulbarga,27.0,41.0,Zone 4,Zone 4
+2026-03-15 23:09:47,Karnataka,Gulbarga,Gulbarga,27.0,41.0,Zone 4,Zone 4
+2026-03-16 00:05:01,Karnataka,Gulbarga,Gulbarga,27.2,56.0,Zone 4,Zone 5
+2026-03-16 00:26:11,Karnataka,Gulbarga,Gulbarga,27.2,56.0,Zone 4,Zone 5
+2026-03-16 03:54:28,Karnataka,Gulbarga,Gulbarga,26.5,41.0,Zone 4,Zone 4
+2026-03-16 04:10:00,Karnataka,Gulbarga,Gulbarga,26.5,41.0,Zone 4,Zone 4
+2026-03-16 07:34:50,Karnataka,Gulbarga,Gulbarga,,47.0,,
+2026-03-16 12:26:27,Karnataka,Gulbarga,Gulbarga,31.9,33.0,Zone 4,Zone 4
+2026-03-16 12:42:45,Karnataka,Gulbarga,Gulbarga,32.8,29.0,Zone 4,Zone 4
+2026-03-16 13:43:58,Karnataka,Gulbarga,Gulbarga,33.5,27.0,Zone 4,Zone 4
+2026-03-16 14:23:51,Karnataka,Gulbarga,Gulbarga,33.5,27.0,Zone 4,Zone 4
+2026-03-16 15:15:40,Karnataka,Gulbarga,Gulbarga,34.0,24.0,Zone 4,Zone 4
+2026-03-16 15:34:16,Karnataka,Gulbarga,Gulbarga,,24.0,,
+2026-03-16 16:37:22,Karnataka,Gulbarga,Gulbarga,,23.0,,
+2026-03-16 17:14:24,Karnataka,Gulbarga,Gulbarga,34.2,24.0,Zone 4,Zone 4
+2026-03-16 17:38:26,Karnataka,Gulbarga,Gulbarga,,24.0,,
+2026-03-16 18:34:28,Karnataka,Gulbarga,Gulbarga,,25.0,,
+2026-03-16 19:33:13,Karnataka,Gulbarga,Gulbarga,,27.0,,
+2026-03-16 20:27:57,Karnataka,Gulbarga,Gulbarga,29.4,36.0,Zone 4,Zone 4
+2026-03-16 20:45:48,Karnataka,Gulbarga,Gulbarga,27.9,48.0,Zone 4,Zone 4
+2026-03-16 21:34:59,Karnataka,Gulbarga,Gulbarga,,48.0,,
+2026-03-16 22:11:37,Karnataka,Gulbarga,Gulbarga,27.6,,,
+2026-03-16 23:28:53,Karnataka,Gulbarga,Gulbarga,26.6,46.0,Zone 4,Zone 4
+2026-03-16 23:36:27,Karnataka,Gulbarga,Gulbarga,,46.0,,
+2026-03-17 01:33:05,Karnataka,Gulbarga,Gulbarga,,45.0,,
+2026-03-17 07:22:09,Karnataka,Gulbarga,Gulbarga,23.0,55.0,Zone 3,Zone 4
+2026-03-17 08:22:10,Karnataka,Gulbarga,Gulbarga,24.7,52.0,Zone 3,Zone 4
+2026-03-17 09:47:07,Karnataka,Gulbarga,Gulbarga,27.2,48.0,Zone 4,Zone 4
+2026-03-17 10:32:10,Karnataka,Gulbarga,Gulbarga,,48.0,,
+2026-03-17 11:28:07,Karnataka,Gulbarga,Gulbarga,28.6,43.0,Zone 4,Zone 4
+2026-03-17 11:38:28,Karnataka,Gulbarga,Gulbarga,,43.0,,
+2026-03-17 12:36:04,Karnataka,Gulbarga,Gulbarga,,38.0,,
+2026-03-17 13:09:00,Karnataka,Gulbarga,Gulbarga,31.9,34.0,Zone 4,Zone 4
+2026-03-17 14:20:44,Karnataka,Gulbarga,Gulbarga,33.2,28.0,Zone 4,Zone 4
+2026-03-17 14:34:19,Karnataka,Gulbarga,Gulbarga,,28.0,,
+2026-03-17 15:24:49,Karnataka,Gulbarga,Gulbarga,33.5,25.0,Zone 4,Zone 4
+2026-03-17 15:37:08,Karnataka,Gulbarga,Gulbarga,,25.0,,
+2026-03-17 16:18:49,Karnataka,Gulbarga,Gulbarga,34.1,24.0,Zone 4,Zone 4
+2026-03-17 16:36:44,Karnataka,Gulbarga,Gulbarga,,24.0,,
+2026-03-17 17:12:41,Karnataka,Gulbarga,Gulbarga,33.2,27.0,Zone 4,Zone 4
+2026-03-17 17:24:06,Karnataka,Gulbarga,Gulbarga,33.2,27.0,Zone 4,Zone 4
+2026-03-17 18:34:56,Karnataka,Gulbarga,Gulbarga,,30.0,,
+2026-03-17 20:24:20,Karnataka,Gulbarga,Gulbarga,31.1,34.0,Zone 4,Zone 4
+2026-03-17 20:40:58,Karnataka,Gulbarga,Gulbarga,,34.0,,
+2026-03-17 22:14:16,Karnataka,Gulbarga,Gulbarga,17.3,99.0,Zone 3,Zone 4
+2026-03-17 23:28:08,Karnataka,Gulbarga,Gulbarga,17.8,99.0,Zone 3,Zone 4
+2026-03-17 23:35:27,Karnataka,Gulbarga,Gulbarga,,99.0,,
+2026-03-18 00:30:45,Karnataka,Gulbarga,Gulbarga,18.7,99.0,Zone 3,Zone 4
+2026-03-18 00:50:09,Karnataka,Gulbarga,Gulbarga,19.0,91.0,Zone 3,Zone 4
+2026-03-18 01:26:33,Karnataka,Gulbarga,Gulbarga,19.0,91.0,Zone 3,Zone 4
+2026-03-18 01:36:06,Karnataka,Gulbarga,Gulbarga,,91.0,,
+2026-03-18 02:11:00,Karnataka,Gulbarga,Gulbarga,20.0,74.0,Zone 3,Zone 4
+2026-03-18 02:25:28,Karnataka,Gulbarga,Gulbarga,20.0,74.0,Zone 3,Zone 4
+2026-03-18 04:17:28,Karnataka,Gulbarga,Gulbarga,21.3,60.0,Zone 3,Zone 4
+2026-03-18 05:00:19,Karnataka,Gulbarga,Gulbarga,21.1,62.0,Zone 3,Zone 4
+2026-03-18 05:12:45,Karnataka,Gulbarga,Gulbarga,21.1,62.0,Zone 3,Zone 4
+2026-03-18 07:26:30,Karnataka,Gulbarga,Gulbarga,20.3,66.0,Zone 3,Zone 4
+2026-03-18 11:32:31,Karnataka,Gulbarga,Gulbarga,,45.0,,
+2026-03-18 13:21:22,Karnataka,Gulbarga,Gulbarga,29.0,40.0,Zone 4,Zone 4
+2026-03-18 13:30:01,Karnataka,Gulbarga,Gulbarga,29.0,40.0,Zone 4,Zone 4
+2026-03-18 14:14:24,Karnataka,Gulbarga,Gulbarga,29.6,41.0,Zone 4,Zone 4
+2026-03-18 14:33:33,Karnataka,Gulbarga,Gulbarga,,41.0,,
+2026-03-18 15:23:09,Karnataka,Gulbarga,Gulbarga,30.1,36.0,Zone 4,Zone 4
+2026-03-18 15:37:34,Karnataka,Gulbarga,Gulbarga,,36.0,,
+2026-03-18 16:20:23,Karnataka,Gulbarga,Gulbarga,30.9,32.0,Zone 4,Zone 4
+2026-03-18 18:34:15,Karnataka,Gulbarga,Gulbarga,,47.0,,
+2026-03-18 19:33:40,Karnataka,Gulbarga,Gulbarga,,50.0,,
+2026-03-18 20:31:01,Karnataka,Gulbarga,Gulbarga,26.3,52.0,Zone 4,Zone 4
+2026-03-18 20:50:45,Karnataka,Gulbarga,Gulbarga,25.8,52.0,Zone 4,Zone 4
+2026-03-18 21:43:01,Karnataka,Gulbarga,Gulbarga,25.5,53.0,Zone 4,Zone 4
+2026-03-18 22:11:20,Karnataka,Gulbarga,Gulbarga,25.5,53.0,Zone 4,Zone 4
+2026-03-19 00:39:27,Karnataka,Gulbarga,Gulbarga,,57.0,,
+2026-03-19 00:47:58,Karnataka,Gulbarga,Gulbarga,23.5,59.0,Zone 3,Zone 4
+2026-03-19 01:32:51,Karnataka,Gulbarga,Gulbarga,,59.0,,
+2026-03-19 02:03:47,Karnataka,Gulbarga,Gulbarga,23.2,59.0,Zone 3,Zone 4
+2026-03-19 02:23:20,Karnataka,Gulbarga,Gulbarga,23.2,59.0,Zone 3,Zone 4
+2026-03-19 03:01:59,Karnataka,Gulbarga,Gulbarga,23.0,61.0,Zone 3,Zone 4
+2026-03-19 03:18:05,Karnataka,Gulbarga,Gulbarga,23.0,61.0,Zone 3,Zone 4
+2026-03-19 04:59:06,Karnataka,Gulbarga,Gulbarga,21.9,72.0,Zone 3,Zone 4
+2026-03-19 05:10:06,Karnataka,Gulbarga,Gulbarga,21.9,72.0,Zone 3,Zone 4
+2026-03-19 07:27:36,Karnataka,Gulbarga,Gulbarga,19.0,96.0,Zone 3,Zone 4
+2026-03-19 08:47:47,Karnataka,Gulbarga,Gulbarga,23.9,72.0,Zone 3,Zone 5
+2026-03-19 09:54:30,Karnataka,Gulbarga,Gulbarga,25.5,57.0,Zone 4,Zone 4
+2026-03-19 11:27:15,Karnataka,Gulbarga,Gulbarga,27.9,40.0,Zone 4,Zone 4
+2026-03-19 12:08:05,Karnataka,Gulbarga,Gulbarga,29.0,39.0,Zone 4,Zone 4
+2026-03-19 12:26:13,Karnataka,Gulbarga,Gulbarga,29.0,39.0,Zone 4,Zone 4
+2026-03-19 13:16:06,Karnataka,Gulbarga,Gulbarga,30.9,34.0,Zone 4,Zone 4
+2026-03-19 13:24:54,Karnataka,Gulbarga,Gulbarga,30.9,34.0,Zone 4,Zone 4
+2026-03-19 14:28:26,Karnataka,Gulbarga,Gulbarga,32.0,26.0,Zone 4,Zone 4
+2026-03-19 15:11:34,Karnataka,Gulbarga,Gulbarga,32.1,23.0,Zone 4,Zone 4
+2026-03-19 15:29:07,Karnataka,Gulbarga,Gulbarga,32.1,23.0,Zone 4,Zone 4
+2026-03-19 16:08:17,Karnataka,Gulbarga,Gulbarga,32.7,23.0,Zone 4,Zone 4
+2026-03-19 16:27:00,Karnataka,Gulbarga,Gulbarga,32.7,23.0,Zone 4,Zone 4
+2026-03-19 18:28:17,Karnataka,Gulbarga,Gulbarga,32.0,22.0,Zone 4,Zone 4
+2026-03-19 19:09:55,Karnataka,Gulbarga,Gulbarga,30.5,27.0,Zone 4,Zone 4
+2026-03-19 19:39:31,Karnataka,Gulbarga,Gulbarga,,27.0,,
+2026-03-19 20:31:13,Karnataka,Gulbarga,Gulbarga,27.1,31.0,Zone 4,Zone 4
+2026-03-19 21:23:18,Karnataka,Gulbarga,Gulbarga,29.3,21.0,Zone 4,Zone 4
+2026-03-19 21:34:11,Karnataka,Gulbarga,Gulbarga,,21.0,,
+2026-03-19 22:26:36,Karnataka,Gulbarga,Gulbarga,28.4,24.0,Zone 4,Zone 4
+2026-03-19 23:22:53,Karnataka,Gulbarga,Gulbarga,26.4,34.0,Zone 4,Zone 4
+2026-03-20 00:25:17,Karnataka,Gulbarga,Gulbarga,25.1,42.0,Zone 3,Zone 4
+2026-03-20 02:04:43,Karnataka,Gulbarga,Gulbarga,24.7,41.0,Zone 3,Zone 4
+2026-03-20 02:24:01,Karnataka,Gulbarga,Gulbarga,24.7,41.0,Zone 3,Zone 4
+2026-03-20 03:17:40,Karnataka,Gulbarga,Gulbarga,22.5,57.0,Zone 3,Zone 4
+2026-03-20 03:55:52,Karnataka,Gulbarga,Gulbarga,22.2,58.0,Zone 3,Zone 4
+2026-03-20 04:11:32,Karnataka,Gulbarga,Gulbarga,22.2,58.0,Zone 3,Zone 4
+2026-03-20 04:58:15,Karnataka,Gulbarga,Gulbarga,21.4,61.0,Zone 3,Zone 4
+2026-03-20 05:10:44,Karnataka,Gulbarga,Gulbarga,21.4,61.0,Zone 3,Zone 4
+2026-03-20 08:21:12,Karnataka,Gulbarga,Gulbarga,21.6,74.0,Zone 3,Zone 4
+2026-03-20 10:27:19,Karnataka,Gulbarga,Gulbarga,27.5,39.0,Zone 4,Zone 4
+2026-03-20 12:22:06,Karnataka,Gulbarga,Gulbarga,30.1,30.0,Zone 4,Zone 4
+2026-03-20 12:39:57,Karnataka,Gulbarga,Gulbarga,,30.0,,
+2026-03-20 13:14:24,Karnataka,Gulbarga,Gulbarga,31.2,27.0,Zone 4,Zone 4
+2026-03-20 13:35:03,Karnataka,Gulbarga,Gulbarga,,27.0,,
+2026-03-20 14:07:43,Karnataka,Gulbarga,Gulbarga,31.6,,,
+2026-03-20 14:28:08,Karnataka,Gulbarga,Gulbarga,31.6,,,
+2026-03-20 15:08:42,Karnataka,Gulbarga,Gulbarga,32.1,24.0,Zone 4,Zone 4
+2026-03-20 15:26:33,Karnataka,Gulbarga,Gulbarga,32.1,24.0,Zone 4,Zone 4
+2026-03-20 16:06:16,Karnataka,Gulbarga,Gulbarga,31.8,24.0,Zone 4,Zone 4
+2026-03-20 16:23:12,Karnataka,Gulbarga,Gulbarga,31.8,24.0,Zone 4,Zone 4
+2026-03-20 17:00:22,Karnataka,Gulbarga,Gulbarga,31.8,23.0,Zone 4,Zone 4
+2026-03-20 17:12:03,Karnataka,Gulbarga,Gulbarga,31.8,23.0,Zone 4,Zone 4
+2026-03-20 18:24:10,Karnataka,Gulbarga,Gulbarga,31.5,,,
+2026-03-20 18:51:43,Karnataka,Gulbarga,Gulbarga,30.6,26.0,Zone 4,Zone 4
+2026-03-20 19:31:23,Karnataka,Gulbarga,Gulbarga,30.6,26.0,Zone 4,Zone 4
+2026-03-20 19:57:50,Karnataka,Gulbarga,Gulbarga,29.3,30.0,Zone 4,Zone 4
+2026-03-20 20:22:50,Karnataka,Gulbarga,Gulbarga,29.3,30.0,Zone 4,Zone 4
+2026-03-20 21:40:48,Karnataka,Gulbarga,Gulbarga,,31.0,,
+2026-03-20 22:10:26,Karnataka,Gulbarga,Gulbarga,26.7,37.0,Zone 4,Zone 4
+2026-03-20 23:35:00,Karnataka,Gulbarga,Gulbarga,,40.0,,
+2026-03-21 00:13:59,Karnataka,Gulbarga,Gulbarga,26.4,,,
+2026-03-21 01:06:49,Karnataka,Gulbarga,Gulbarga,26.6,37.0,Zone 4,Zone 4
+2026-03-21 01:18:42,Karnataka,Gulbarga,Gulbarga,26.6,37.0,Zone 4,Zone 4
+2026-03-21 02:17:34,Karnataka,Gulbarga,Gulbarga,23.7,49.0,Zone 3,Zone 4
+2026-03-21 02:58:19,Karnataka,Gulbarga,Gulbarga,25.0,43.0,Zone 3,Zone 4
+2026-03-21 03:10:41,Karnataka,Gulbarga,Gulbarga,25.0,43.0,Zone 3,Zone 4
+2026-03-21 03:56:21,Karnataka,Gulbarga,Gulbarga,25.0,39.0,Zone 3,Zone 4
+2026-03-21 04:11:00,Karnataka,Gulbarga,Gulbarga,25.0,39.0,Zone 3,Zone 4
+2026-03-21 08:14:45,Karnataka,Gulbarga,Gulbarga,23.2,53.0,Zone 3,Zone 4
+2026-03-21 09:33:55,Karnataka,Gulbarga,Gulbarga,,37.0,,
+2026-03-21 10:16:07,Karnataka,Gulbarga,Gulbarga,28.2,34.0,Zone 4,Zone 4
+2026-03-21 11:09:19,Karnataka,Gulbarga,Gulbarga,29.7,32.0,Zone 4,Zone 4
+2026-03-21 11:22:23,Karnataka,Gulbarga,Gulbarga,29.7,32.0,Zone 4,Zone 4
+2026-03-21 12:30:02,Karnataka,Gulbarga,Gulbarga,31.3,30.0,Zone 4,Zone 4
+2026-03-21 13:59:56,Karnataka,Gulbarga,Gulbarga,32.6,24.0,Zone 4,Zone 4
+2026-03-21 14:18:19,Karnataka,Gulbarga,Gulbarga,32.6,24.0,Zone 4,Zone 4
+2026-03-21 14:59:59,Karnataka,Gulbarga,Gulbarga,32.6,23.0,Zone 4,Zone 4
+2026-03-21 15:12:44,Karnataka,Gulbarga,Gulbarga,32.6,23.0,Zone 4,Zone 4
+2026-03-21 15:54:06,Karnataka,Gulbarga,Gulbarga,32.8,21.0,Zone 4,Zone 4
+2026-03-21 16:10:33,Karnataka,Gulbarga,Gulbarga,32.8,21.0,Zone 4,Zone 4
+2026-03-21 16:51:38,Karnataka,Gulbarga,Gulbarga,32.6,22.0,Zone 4,Zone 4
+2026-03-21 17:03:38,Karnataka,Gulbarga,Gulbarga,32.6,22.0,Zone 4,Zone 4
+2026-03-21 17:22:09,Karnataka,Gulbarga,Gulbarga,32.6,22.0,Zone 4,Zone 4
+2026-03-21 18:12:03,Karnataka,Gulbarga,Gulbarga,32.6,22.0,Zone 4,Zone 4
+2026-03-21 18:40:21,Karnataka,Gulbarga,Gulbarga,,22.0,,
+2026-03-21 19:11:21,Karnataka,Gulbarga,Gulbarga,31.5,23.0,Zone 4,Zone 4
+2026-03-21 19:31:40,Karnataka,Gulbarga,Gulbarga,31.5,23.0,Zone 4,Zone 4
+2026-03-21 19:55:13,Karnataka,Gulbarga,Gulbarga,29.9,28.0,Zone 4,Zone 4
+2026-03-21 20:08:25,Karnataka,Gulbarga,Gulbarga,29.9,28.0,Zone 4,Zone 4
+2026-03-21 22:12:50,Karnataka,Gulbarga,Gulbarga,27.6,34.0,Zone 4,Zone 4
+2026-03-21 22:53:53,Karnataka,Gulbarga,Gulbarga,27.8,36.0,Zone 4,Zone 4
+2026-03-21 23:06:34,Karnataka,Gulbarga,Gulbarga,27.8,36.0,Zone 4,Zone 4
+2026-03-21 23:26:36,Karnataka,Gulbarga,Gulbarga,27.8,36.0,Zone 4,Zone 4
+2026-03-22 00:02:40,Karnataka,Gulbarga,Gulbarga,26.1,42.0,Zone 4,Zone 4
+2026-03-22 00:22:05,Karnataka,Gulbarga,Gulbarga,26.1,42.0,Zone 4,Zone 4
+2026-03-22 00:52:43,Karnataka,Gulbarga,Gulbarga,24.7,47.0,Zone 3,Zone 4
+2026-03-22 01:05:08,Karnataka,Gulbarga,Gulbarga,24.7,47.0,Zone 3,Zone 4
+2026-03-22 01:22:05,Karnataka,Gulbarga,Gulbarga,24.7,47.0,Zone 3,Zone 4
+2026-03-22 02:52:54,Karnataka,Gulbarga,Gulbarga,22.8,55.0,Zone 3,Zone 4
+2026-03-22 03:06:01,Karnataka,Gulbarga,Gulbarga,22.8,55.0,Zone 3,Zone 4
+2026-03-22 03:24:10,Karnataka,Gulbarga,Gulbarga,22.8,55.0,Zone 3,Zone 4
+2026-03-22 05:25:51,Karnataka,Gulbarga,Gulbarga,22.0,60.0,Zone 3,Zone 4
+2026-03-22 07:27:07,Karnataka,Gulbarga,Gulbarga,20.7,66.0,Zone 3,Zone 4
+2026-03-22 09:49:30,Karnataka,Gulbarga,Gulbarga,28.5,53.0,Zone 4,Zone 5
+2026-03-22 10:41:00,Karnataka,Gulbarga,Gulbarga,,53.0,,
+2026-03-22 11:22:34,Karnataka,Gulbarga,Gulbarga,30.7,36.0,Zone 4,Zone 4
+2026-03-22 12:00:03,Karnataka,Gulbarga,Gulbarga,,32.0,,
+2026-03-22 12:16:53,Karnataka,Gulbarga,Gulbarga,,32.0,,
+2026-03-22 12:56:15,Karnataka,Gulbarga,Gulbarga,,29.0,,
+2026-03-22 13:07:33,Karnataka,Gulbarga,Gulbarga,,29.0,,
+2026-03-22 13:30:48,Karnataka,Gulbarga,Gulbarga,,29.0,,
+2026-03-22 14:01:54,Karnataka,Gulbarga,Gulbarga,33.0,26.0,Zone 4,Zone 4
+2026-03-22 14:20:13,Karnataka,Gulbarga,Gulbarga,33.0,26.0,Zone 4,Zone 4
+2026-03-22 15:14:16,Karnataka,Gulbarga,Gulbarga,33.7,,,
+2026-03-22 16:51:59,Karnataka,Gulbarga,Gulbarga,33.4,23.0,Zone 4,Zone 4
+2026-03-22 17:04:20,Karnataka,Gulbarga,Gulbarga,33.4,23.0,Zone 4,Zone 4
+2026-03-22 17:23:02,Karnataka,Gulbarga,Gulbarga,33.4,23.0,Zone 4,Zone 4
+2026-03-22 18:14:10,Karnataka,Gulbarga,Gulbarga,32.4,25.0,Zone 4,Zone 4
+2026-03-22 19:13:04,Karnataka,Gulbarga,Gulbarga,31.6,27.0,Zone 4,Zone 4
+2026-03-22 19:33:14,Karnataka,Gulbarga,Gulbarga,,27.0,,
+2026-03-22 19:55:52,Karnataka,Gulbarga,Gulbarga,30.0,29.0,Zone 4,Zone 4
+2026-03-22 20:10:48,Karnataka,Gulbarga,Gulbarga,30.0,29.0,Zone 4,Zone 4
+2026-03-22 20:53:52,Karnataka,Gulbarga,Gulbarga,28.4,37.0,Zone 4,Zone 4
+2026-03-22 21:06:49,Karnataka,Gulbarga,Gulbarga,28.4,37.0,Zone 4,Zone 4
+2026-03-22 21:25:58,Karnataka,Gulbarga,Gulbarga,28.4,37.0,Zone 4,Zone 4
+2026-03-22 21:57:35,Karnataka,Gulbarga,Gulbarga,28.6,40.0,Zone 4,Zone 4
+2026-03-22 22:13:16,Karnataka,Gulbarga,Gulbarga,28.6,40.0,Zone 4,Zone 4
+2026-03-22 22:53:16,Karnataka,Gulbarga,Gulbarga,28.1,41.0,Zone 4,Zone 4
+2026-03-22 23:06:14,Karnataka,Gulbarga,Gulbarga,28.1,41.0,Zone 4,Zone 4
+2026-03-22 23:26:48,Karnataka,Gulbarga,Gulbarga,28.1,41.0,Zone 4,Zone 4
+2026-03-23 00:03:13,Karnataka,Gulbarga,Gulbarga,27.2,41.0,Zone 4,Zone 4
+2026-03-23 00:23:08,Karnataka,Gulbarga,Gulbarga,27.2,41.0,Zone 4,Zone 4
+2026-03-23 00:53:54,Karnataka,Gulbarga,Gulbarga,26.2,46.0,Zone 4,Zone 4
+2026-03-23 01:06:19,Karnataka,Gulbarga,Gulbarga,26.2,46.0,Zone 4,Zone 4
+2026-03-23 01:23:08,Karnataka,Gulbarga,Gulbarga,26.2,46.0,Zone 4,Zone 4
+2026-03-23 01:53:53,Karnataka,Gulbarga,Gulbarga,,47.0,,
+2026-03-23 02:10:50,Karnataka,Gulbarga,Gulbarga,,47.0,,
+2026-03-23 04:55:30,Karnataka,Gulbarga,Gulbarga,,63.0,,
+2026-03-23 05:09:16,Karnataka,Gulbarga,Gulbarga,,63.0,,
+2026-03-23 07:28:26,Karnataka,Gulbarga,Gulbarga,23.4,,,
+2026-03-23 10:53:45,Karnataka,Gulbarga,Gulbarga,30.9,43.0,Zone 4,Zone 5
+2026-03-23 11:39:59,Karnataka,Gulbarga,Gulbarga,,43.0,,
+2026-03-23 14:41:12,Karnataka,Gulbarga,Gulbarga,,30.0,,
+2026-03-23 15:11:56,Karnataka,Gulbarga,Gulbarga,,26.0,,
+2026-03-23 16:21:54,Karnataka,Gulbarga,Gulbarga,34.4,27.0,Zone 4,Zone 4
+2026-03-23 16:35:46,Karnataka,Gulbarga,Gulbarga,,27.0,,
+2026-03-23 17:13:20,Karnataka,Gulbarga,Gulbarga,33.5,26.0,Zone 4,Zone 4
+2026-03-23 17:23:54,Karnataka,Gulbarga,Gulbarga,33.5,26.0,Zone 4,Zone 4
+2026-03-23 18:30:57,Karnataka,Gulbarga,Gulbarga,33.2,28.0,Zone 4,Zone 4
+2026-03-23 20:39:22,Karnataka,Gulbarga,Gulbarga,,36.0,,
+2026-03-23 21:23:25,Karnataka,Gulbarga,Gulbarga,30.4,37.0,Zone 4,Zone 4
+2026-03-23 22:02:57,Karnataka,Gulbarga,Gulbarga,28.7,44.0,Zone 4,Zone 4
+2026-03-23 22:29:22,Karnataka,Gulbarga,Gulbarga,28.7,44.0,Zone 4,Zone 4
+2026-03-23 23:59:07,Karnataka,Gulbarga,Gulbarga,25.9,62.0,Zone 4,Zone 5
+2026-03-24 00:20:24,Karnataka,Gulbarga,Gulbarga,25.9,62.0,Zone 4,Zone 5
+2026-03-24 01:02:32,Karnataka,Gulbarga,Gulbarga,25.9,61.0,Zone 4,Zone 5
+2026-03-24 01:17:06,Karnataka,Gulbarga,Gulbarga,25.9,61.0,Zone 4,Zone 5
+2026-03-24 01:36:45,Karnataka,Gulbarga,Gulbarga,,61.0,,
+2026-03-24 02:23:58,Karnataka,Gulbarga,Gulbarga,25.7,,,
+2026-03-24 03:04:33,Karnataka,Gulbarga,Gulbarga,25.5,65.0,Zone 4,Zone 5
+2026-03-24 03:19:32,Karnataka,Gulbarga,Gulbarga,25.5,65.0,Zone 4,Zone 5
+2026-03-24 04:00:08,Karnataka,Gulbarga,Gulbarga,23.3,81.0,Zone 3,Zone 5
+2026-03-24 04:16:27,Karnataka,Gulbarga,Gulbarga,23.3,81.0,Zone 3,Zone 5
+2026-03-24 05:00:43,Karnataka,Gulbarga,Gulbarga,22.7,90.0,Zone 3,Zone 5
+2026-03-24 05:13:45,Karnataka,Gulbarga,Gulbarga,22.7,90.0,Zone 3,Zone 5
+2026-03-24 07:20:02,Karnataka,Gulbarga,Gulbarga,23.6,84.0,Zone 3,Zone 5
+2026-03-24 10:33:44,Karnataka,Gulbarga,Gulbarga,,48.0,,
+2026-03-24 11:28:53,Karnataka,Gulbarga,Gulbarga,31.0,40.0,Zone 4,Zone 5
+2026-03-24 11:40:31,Karnataka,Gulbarga,Gulbarga,,40.0,,
+2026-03-24 12:37:39,Karnataka,Gulbarga,Gulbarga,,33.0,,
+2026-03-24 14:19:27,Karnataka,Gulbarga,Gulbarga,,29.0,,
+2026-03-24 14:35:07,Karnataka,Gulbarga,Gulbarga,,29.0,,
+2026-03-24 15:25:00,Karnataka,Gulbarga,Gulbarga,33.4,29.0,Zone 4,Zone 4
+2026-03-24 15:37:00,Karnataka,Gulbarga,Gulbarga,,29.0,,
+2026-03-24 16:20:30,Karnataka,Gulbarga,Gulbarga,33.6,28.0,Zone 4,Zone 4
+2026-03-24 16:38:02,Karnataka,Gulbarga,Gulbarga,,28.0,,
+2026-03-24 17:14:14,Karnataka,Gulbarga,Gulbarga,33.5,28.0,Zone 4,Zone 4
+2026-03-24 17:38:18,Karnataka,Gulbarga,Gulbarga,,28.0,,
+2026-03-24 18:35:31,Karnataka,Gulbarga,Gulbarga,,31.0,,
+2026-03-24 19:30:51,Karnataka,Gulbarga,Gulbarga,,66.0,,
+2026-03-24 20:43:41,Karnataka,Gulbarga,Gulbarga,26.4,64.0,Zone 4,Zone 5
+2026-03-24 21:35:18,Karnataka,Gulbarga,Gulbarga,,64.0,,
+2026-03-24 23:25:21,Karnataka,Gulbarga,Gulbarga,25.6,,,
+2026-03-25 00:29:51,Karnataka,Gulbarga,Gulbarga,24.2,72.0,Zone 3,Zone 5
+2026-03-25 04:14:13,Karnataka,Gulbarga,Gulbarga,22.0,,,
+2026-03-25 05:00:00,Karnataka,Gulbarga,Gulbarga,22.0,88.0,Zone 3,Zone 5
+2026-03-25 05:12:23,Karnataka,Gulbarga,Gulbarga,22.0,88.0,Zone 3,Zone 5
+2026-03-25 07:25:35,Karnataka,Gulbarga,Gulbarga,21.7,91.0,Zone 3,Zone 5
+2026-03-25 08:27:45,Karnataka,Gulbarga,Gulbarga,,91.0,,
+2026-03-25 09:50:14,Karnataka,Gulbarga,Gulbarga,28.1,53.0,Zone 4,Zone 5
+2026-03-25 10:35:00,Karnataka,Gulbarga,Gulbarga,,53.0,,
+2026-03-25 11:29:51,Karnataka,Gulbarga,Gulbarga,29.8,45.0,Zone 4,Zone 5
+2026-03-25 11:42:41,Karnataka,Gulbarga,Gulbarga,31.3,43.0,Zone 4,Zone 5
+2026-03-25 12:39:12,Karnataka,Gulbarga,Gulbarga,,43.0,,
+2026-03-25 13:08:43,Karnataka,Gulbarga,Gulbarga,32.6,39.0,Zone 4,Zone 5
+2026-03-25 14:16:01,Karnataka,Gulbarga,Gulbarga,33.4,34.0,Zone 4,Zone 5
+2026-03-25 14:34:44,Karnataka,Gulbarga,Gulbarga,,34.0,,
+2026-03-25 15:23:08,Karnataka,Gulbarga,Gulbarga,33.8,28.0,Zone 4,Zone 4
+2026-03-25 15:35:56,Karnataka,Gulbarga,Gulbarga,,28.0,,
+2026-03-25 16:16:06,Karnataka,Gulbarga,Gulbarga,34.5,27.0,Zone 4,Zone 4
+2026-03-25 16:34:43,Karnataka,Gulbarga,Gulbarga,,27.0,,
+2026-03-25 19:15:28,Karnataka,Gulbarga,Gulbarga,30.0,32.0,Zone 4,Zone 4
+2026-03-25 20:27:15,Karnataka,Gulbarga,Gulbarga,28.5,40.0,Zone 4,Zone 4
+2026-03-25 21:39:19,Karnataka,Gulbarga,Gulbarga,,40.0,,
+2026-03-25 22:15:41,Karnataka,Gulbarga,Gulbarga,28.4,,,
+2026-03-25 23:27:20,Karnataka,Gulbarga,Gulbarga,28.6,43.0,Zone 4,Zone 4
+2026-03-25 23:36:07,Karnataka,Gulbarga,Gulbarga,,43.0,,
+2026-03-26 00:23:54,Karnataka,Gulbarga,Gulbarga,25.8,59.0,Zone 4,Zone 4
+2026-03-26 00:41:08,Karnataka,Gulbarga,Gulbarga,,59.0,,
+2026-03-26 01:15:48,Karnataka,Gulbarga,Gulbarga,25.6,65.0,Zone 4,Zone 5
+2026-03-26 01:35:30,Karnataka,Gulbarga,Gulbarga,,65.0,,
+2026-03-26 05:02:45,Karnataka,Gulbarga,Gulbarga,24.2,71.0,Zone 3,Zone 4
+2026-03-26 05:17:22,Karnataka,Gulbarga,Gulbarga,24.2,71.0,Zone 3,Zone 4
+2026-03-26 10:34:12,Karnataka,Gulbarga,Gulbarga,,39.0,,
+2026-03-26 12:19:13,Karnataka,Gulbarga,Gulbarga,32.8,32.0,Zone 4,Zone 4
+2026-03-26 12:34:24,Karnataka,Gulbarga,Gulbarga,,32.0,,
+2026-03-26 13:38:47,Karnataka,Gulbarga,Gulbarga,,28.0,,
+2026-03-26 14:21:38,Karnataka,Gulbarga,Gulbarga,34.4,27.0,Zone 4,Zone 4
+2026-03-26 15:10:06,Karnataka,Gulbarga,Gulbarga,35.0,23.0,Zone 4,Zone 4
+2026-03-26 15:29:29,Karnataka,Gulbarga,Gulbarga,35.0,23.0,Zone 4,Zone 4
+2026-03-26 16:26:38,Karnataka,Gulbarga,Gulbarga,35.2,24.0,Zone 4,Zone 4
+2026-03-26 16:38:20,Karnataka,Gulbarga,Gulbarga,,24.0,,
+2026-03-26 18:37:59,Karnataka,Gulbarga,Gulbarga,,24.0,,
+2026-03-26 19:38:55,Karnataka,Gulbarga,Gulbarga,,31.0,,
+2026-03-26 21:24:37,Karnataka,Gulbarga,Gulbarga,30.5,34.0,Zone 4,Zone 4
+2026-03-26 21:50:14,Karnataka,Gulbarga,Gulbarga,29.7,35.0,Zone 4,Zone 4
+2026-03-26 23:31:04,Karnataka,Gulbarga,Gulbarga,27.4,44.0,Zone 4,Zone 4
+2026-03-27 00:08:11,Karnataka,Gulbarga,Gulbarga,26.7,51.0,Zone 4,Zone 4
+2026-03-27 02:18:51,Karnataka,Gulbarga,Gulbarga,25.7,54.0,Zone 4,Zone 4
+2026-03-27 02:59:52,Karnataka,Gulbarga,Gulbarga,,60.0,,
+2026-03-27 03:11:54,Karnataka,Gulbarga,Gulbarga,,60.0,,
+2026-03-27 05:00:40,Karnataka,Gulbarga,Gulbarga,,65.0,,
+2026-03-27 05:13:40,Karnataka,Gulbarga,Gulbarga,,65.0,,
+2026-03-27 07:33:27,Karnataka,Gulbarga,Gulbarga,,68.0,,
+2026-03-27 10:36:40,Karnataka,Gulbarga,Gulbarga,,35.0,,
+2026-03-27 12:19:30,Karnataka,Gulbarga,Gulbarga,33.5,28.0,Zone 4,Zone 4
+2026-03-27 12:34:08,Karnataka,Gulbarga,Gulbarga,,28.0,,
+2026-03-27 13:34:55,Karnataka,Gulbarga,Gulbarga,,25.0,,
+2026-03-27 14:17:32,Karnataka,Gulbarga,Gulbarga,35.0,24.0,Zone 4,Zone 4
+2026-03-27 14:37:08,Karnataka,Gulbarga,Gulbarga,,24.0,,
+2026-03-27 16:34:07,Karnataka,Gulbarga,Gulbarga,,20.0,,
+2026-03-27 18:29:51,Karnataka,Gulbarga,Gulbarga,34.8,21.0,Zone 4,Zone 4
+2026-03-27 18:58:21,Karnataka,Gulbarga,Gulbarga,,22.0,,
+2026-03-27 21:21:31,Karnataka,Gulbarga,Gulbarga,27.2,45.0,Zone 4,Zone 4
+2026-03-27 22:01:51,Karnataka,Gulbarga,Gulbarga,28.3,43.0,Zone 4,Zone 4
+2026-03-27 22:22:46,Karnataka,Gulbarga,Gulbarga,28.3,43.0,Zone 4,Zone 4
+2026-03-27 23:01:24,Karnataka,Gulbarga,Gulbarga,26.3,52.0,Zone 4,Zone 4
+2026-03-27 23:18:25,Karnataka,Gulbarga,Gulbarga,26.3,52.0,Zone 4,Zone 4
+2026-03-28 00:02:52,Karnataka,Gulbarga,Gulbarga,26.4,52.0,Zone 4,Zone 4
+2026-03-28 00:23:02,Karnataka,Gulbarga,Gulbarga,26.4,52.0,Zone 4,Zone 4
+2026-03-28 03:01:55,Karnataka,Gulbarga,Gulbarga,25.2,63.0,Zone 4,Zone 4
+2026-03-28 03:19:48,Karnataka,Gulbarga,Gulbarga,25.2,63.0,Zone 4,Zone 4
+2026-03-28 03:59:59,Karnataka,Gulbarga,Gulbarga,24.9,66.0,Zone 4,Zone 5
+2026-03-28 04:18:01,Karnataka,Gulbarga,Gulbarga,24.9,66.0,Zone 4,Zone 5
+2026-03-28 05:13:12,Karnataka,Gulbarga,Gulbarga,,75.0,,
+2026-03-28 09:49:29,Karnataka,Gulbarga,Gulbarga,27.1,49.0,Zone 4,Zone 4
+2026-03-28 10:33:30,Karnataka,Gulbarga,Gulbarga,,49.0,,
+2026-03-28 11:25:46,Karnataka,Gulbarga,Gulbarga,29.6,41.0,Zone 4,Zone 4
+2026-03-28 11:37:13,Karnataka,Gulbarga,Gulbarga,,41.0,,
+2026-03-28 12:26:15,Karnataka,Gulbarga,Gulbarga,32.2,29.0,Zone 4,Zone 4
+2026-03-28 13:01:35,Karnataka,Gulbarga,Gulbarga,32.8,27.0,Zone 4,Zone 4
+2026-03-28 13:14:15,Karnataka,Gulbarga,Gulbarga,32.8,27.0,Zone 4,Zone 4
+2026-03-28 13:34:29,Karnataka,Gulbarga,Gulbarga,,27.0,,
+2026-03-28 14:06:40,Karnataka,Gulbarga,Gulbarga,34.4,20.0,Zone 4,Zone 4
+2026-03-28 14:26:29,Karnataka,Gulbarga,Gulbarga,34.4,20.0,Zone 4,Zone 4
+2026-03-28 15:05:15,Karnataka,Gulbarga,Gulbarga,34.6,21.0,Zone 4,Zone 4
+2026-03-28 15:20:27,Karnataka,Gulbarga,Gulbarga,34.6,21.0,Zone 4,Zone 4
+2026-03-28 22:00:44,Karnataka,Gulbarga,Gulbarga,30.8,24.0,Zone 4,Zone 4
+2026-03-28 22:18:19,Karnataka,Gulbarga,Gulbarga,30.8,24.0,Zone 4,Zone 4
+2026-03-29 00:27:45,Karnataka,Gulbarga,Gulbarga,27.2,38.0,Zone 4,Zone 4
+2026-03-29 02:58:39,Karnataka,Gulbarga,Gulbarga,26.4,38.0,Zone 4,Zone 4
+2026-03-29 03:10:40,Karnataka,Gulbarga,Gulbarga,26.4,38.0,Zone 4,Zone 4
+2026-03-29 07:35:54,Karnataka,Gulbarga,Gulbarga,,48.0,,
+2026-03-29 10:40:10,Karnataka,Gulbarga,Gulbarga,,31.0,,
+2026-03-29 10:57:34,Karnataka,Gulbarga,Gulbarga,31.4,29.0,Zone 4,Zone 4
+2026-03-29 12:16:32,Karnataka,Gulbarga,Gulbarga,32.9,26.0,Zone 4,Zone 4
+2026-03-29 12:30:45,Karnataka,Gulbarga,Gulbarga,32.9,26.0,Zone 4,Zone 4
+2026-03-29 13:25:50,Karnataka,Gulbarga,Gulbarga,34.6,22.0,Zone 4,Zone 4
+2026-03-29 13:28:17,Karnataka,Gulbarga,Gulbarga,34.6,22.0,Zone 4,Zone 4
+2026-03-29 14:07:38,Karnataka,Gulbarga,Gulbarga,34.9,21.0,Zone 4,Zone 4
+2026-03-29 14:25:15,Karnataka,Gulbarga,Gulbarga,34.9,21.0,Zone 4,Zone 4
+2026-03-29 15:05:04,Karnataka,Gulbarga,Gulbarga,35.8,18.0,Zone 4,Zone 4
+2026-03-29 15:20:57,Karnataka,Gulbarga,Gulbarga,35.8,18.0,Zone 4,Zone 4
+2026-03-29 16:00:52,Karnataka,Gulbarga,Gulbarga,36.2,17.0,Zone 4,Zone 4
+2026-03-29 16:19:24,Karnataka,Gulbarga,Gulbarga,36.2,17.0,Zone 4,Zone 4
+2026-03-29 16:57:12,Karnataka,Gulbarga,Gulbarga,35.4,18.0,Zone 4,Zone 4
+2026-03-29 17:09:33,Karnataka,Gulbarga,Gulbarga,35.4,18.0,Zone 4,Zone 4
+2026-03-29 20:59:43,Karnataka,Gulbarga,Gulbarga,31.4,27.0,Zone 4,Zone 4
+2026-03-29 21:14:53,Karnataka,Gulbarga,Gulbarga,31.4,27.0,Zone 4,Zone 4
+2026-03-29 22:02:38,Karnataka,Gulbarga,Gulbarga,31.6,53.0,Zone 4,Zone 5
+2026-03-29 22:19:24,Karnataka,Gulbarga,Gulbarga,31.6,53.0,Zone 4,Zone 5
+2026-03-29 22:58:30,Karnataka,Gulbarga,Gulbarga,30.2,30.0,Zone 4,Zone 4
+2026-03-29 23:12:51,Karnataka,Gulbarga,Gulbarga,30.2,30.0,Zone 4,Zone 4
+2026-03-30 00:29:59,Karnataka,Gulbarga,Gulbarga,28.7,37.0,Zone 4,Zone 4
+2026-03-30 02:17:40,Karnataka,Gulbarga,Gulbarga,27.7,39.0,Zone 4,Zone 4
+2026-03-30 04:15:03,Karnataka,Gulbarga,Gulbarga,26.8,43.0,Zone 4,Zone 4
+2026-03-30 05:14:42,Karnataka,Gulbarga,Gulbarga,25.6,49.0,Zone 4,Zone 4
+2026-03-30 13:28:56,Karnataka,Gulbarga,Gulbarga,33.5,28.0,Zone 4,Zone 4
+2026-03-30 14:56:14,Karnataka,Gulbarga,Gulbarga,,25.0,,
+2026-03-30 16:19:01,Karnataka,Gulbarga,Gulbarga,36.2,,,
+2026-03-30 16:30:49,Karnataka,Gulbarga,Gulbarga,36.2,,,
+2026-03-30 17:28:16,Karnataka,Gulbarga,Gulbarga,36.0,21.0,Zone 4,Zone 4
+2026-03-30 17:33:58,Karnataka,Gulbarga,Gulbarga,,21.0,,
+2026-03-30 18:45:25,Karnataka,Gulbarga,Gulbarga,32.4,28.0,Zone 4,Zone 4
+2026-03-30 19:30:10,Karnataka,Gulbarga,Gulbarga,32.4,28.0,Zone 4,Zone 4
+2026-03-30 20:32:50,Karnataka,Gulbarga,Gulbarga,,34.0,,
+2026-03-30 22:07:33,Karnataka,Gulbarga,Gulbarga,30.2,34.0,Zone 4,Zone 4
+2026-03-30 22:24:21,Karnataka,Gulbarga,Gulbarga,30.2,34.0,Zone 4,Zone 4
+2026-03-30 23:04:44,Karnataka,Gulbarga,Gulbarga,28.2,42.0,Zone 4,Zone 4
+2026-03-30 23:23:57,Karnataka,Gulbarga,Gulbarga,28.2,42.0,Zone 4,Zone 4
+2026-03-31 00:27:14,Karnataka,Gulbarga,Gulbarga,27.7,45.0,Zone 4,Zone 4
+2026-03-31 02:29:13,Karnataka,Gulbarga,Gulbarga,25.2,54.0,Zone 4,Zone 4
+2026-03-31 03:24:57,Karnataka,Gulbarga,Gulbarga,24.0,,,
+2026-03-31 04:22:07,Karnataka,Gulbarga,Gulbarga,23.4,61.0,Zone 3,Zone 4
+2026-03-31 05:18:56,Karnataka,Gulbarga,Gulbarga,23.2,63.0,Zone 3,Zone 4
+2026-03-31 07:34:24,Karnataka,Gulbarga,Gulbarga,,70.0,,
+2026-03-31 10:38:02,Karnataka,Gulbarga,Gulbarga,,44.0,,
+2026-03-31 12:23:42,Karnataka,Gulbarga,Gulbarga,30.5,38.0,Zone 4,Zone 4
+2026-03-31 12:39:25,Karnataka,Gulbarga,Gulbarga,,38.0,,
+2026-03-31 15:15:28,Karnataka,Gulbarga,Gulbarga,,30.0,,
+2026-03-31 15:35:23,Karnataka,Gulbarga,Gulbarga,,30.0,,
+2026-03-31 16:37:19,Karnataka,Gulbarga,Gulbarga,,27.0,,
+2026-03-31 23:25:37,Karnataka,Gulbarga,Gulbarga,29.5,42.0,Zone 4,Zone 4
+2026-03-31 23:33:27,Karnataka,Gulbarga,Gulbarga,,42.0,,
+2026-04-01 01:27:07,Karnataka,Gulbarga,Gulbarga,26.5,53.0,Zone 4,Zone 4
+2026-04-01 01:38:56,Karnataka,Gulbarga,Gulbarga,,53.0,,
+2026-04-01 02:38:27,Karnataka,Gulbarga,Gulbarga,,52.0,,
+2026-04-01 03:37:41,Karnataka,Gulbarga,Gulbarga,,54.0,,
+2026-04-01 04:21:43,Karnataka,Gulbarga,Gulbarga,24.4,64.0,Zone 3,Zone 4
+2026-04-01 11:33:27,Karnataka,Gulbarga,Gulbarga,,44.0,,
+2026-04-02 12:23:41,Karnataka,Gulbarga,Gulbarga,32.1,29.0,Zone 4,Zone 4
+2026-04-08 12:29:31,Karnataka,Gulbarga,Gulbarga,33.9,19.0,Zone 4,Zone 4
+2026-04-09 23:13:21,Karnataka,Gulbarga,Gulbarga,28.2,25.0,Zone 4,Zone 4
+2026-04-10 00:32:30,Karnataka,Gulbarga,Gulbarga,,28.0,,
+2026-04-10 02:56:45,Karnataka,Gulbarga,Gulbarga,21.9,36.0,Zone 3,Zone 4
+2026-04-10 03:14:24,Karnataka,Gulbarga,Gulbarga,21.9,36.0,Zone 3,Zone 4
+2026-04-10 11:38:01,Karnataka,Gulbarga,Gulbarga,,19.0,,
+2026-04-11 18:23:03,Karnataka,Gulbarga,Gulbarga,36.7,20.0,Zone 4,Zone 4
+2026-04-11 20:37:40,Karnataka,Gulbarga,Gulbarga,,26.0,,
+2026-04-12 02:00:27,Karnataka,Gulbarga,Gulbarga,30.9,35.0,Zone 4,Zone 4
+2026-04-12 02:19:42,Karnataka,Gulbarga,Gulbarga,30.9,35.0,Zone 4,Zone 4
+2026-04-12 04:00:04,Karnataka,Gulbarga,Gulbarga,,42.0,,
+2026-04-12 04:16:27,Karnataka,Gulbarga,Gulbarga,,42.0,,
+2026-04-12 10:52:27,Karnataka,Gulbarga,Gulbarga,33.6,35.0,Zone 4,Zone 5
+2026-04-12 11:32:40,Karnataka,Gulbarga,Gulbarga,,35.0,,
+2026-04-12 13:10:27,Karnataka,Gulbarga,Gulbarga,36.7,23.0,Zone 4,Zone 5
+2026-04-12 14:14:43,Karnataka,Gulbarga,Gulbarga,37.0,20.0,Zone 4,Zone 4
+2026-04-12 14:33:16,Karnataka,Gulbarga,Gulbarga,,20.0,,
+2026-04-12 15:13:56,Karnataka,Gulbarga,Gulbarga,38.6,18.0,Zone 4,Zone 4
+2026-04-12 15:26:41,Karnataka,Gulbarga,Gulbarga,38.6,18.0,Zone 4,Zone 4
+2026-04-12 16:07:33,Karnataka,Gulbarga,Gulbarga,37.8,19.0,Zone 4,Zone 4
+2026-04-12 16:24:45,Karnataka,Gulbarga,Gulbarga,37.8,19.0,Zone 4,Zone 4
+2026-04-12 17:03:30,Karnataka,Gulbarga,Gulbarga,38.0,18.0,Zone 4,Zone 4
+2026-04-12 17:14:34,Karnataka,Gulbarga,Gulbarga,38.0,18.0,Zone 4,Zone 4
+2026-04-12 18:26:31,Karnataka,Gulbarga,Gulbarga,37.2,19.0,Zone 4,Zone 4
+2026-04-12 19:30:46,Karnataka,Gulbarga,Gulbarga,,21.0,,
+2026-04-12 19:53:20,Karnataka,Gulbarga,Gulbarga,34.4,24.0,Zone 4,Zone 4
+2026-04-12 20:15:36,Karnataka,Gulbarga,Gulbarga,34.4,24.0,Zone 4,Zone 4
+2026-04-12 22:06:27,Karnataka,Gulbarga,Gulbarga,33.9,26.0,Zone 4,Zone 4
+2026-04-12 22:26:22,Karnataka,Gulbarga,Gulbarga,33.9,26.0,Zone 4,Zone 4
+2026-04-12 23:18:36,Karnataka,Gulbarga,Gulbarga,32.7,29.0,Zone 4,Zone 4
+2026-04-13 01:20:38,Karnataka,Gulbarga,Gulbarga,31.1,31.0,Zone 4,Zone 4
+2026-04-13 02:03:43,Karnataka,Gulbarga,Gulbarga,31.2,31.0,Zone 4,Zone 4
+2026-04-13 02:20:56,Karnataka,Gulbarga,Gulbarga,31.2,31.0,Zone 4,Zone 4
+2026-04-13 04:01:29,Karnataka,Gulbarga,Gulbarga,30.0,38.0,Zone 4,Zone 4
+2026-04-13 05:03:12,Karnataka,Gulbarga,Gulbarga,30.0,37.0,Zone 4,Zone 4
+2026-04-13 05:19:57,Karnataka,Gulbarga,Gulbarga,30.0,37.0,Zone 4,Zone 4
+2026-04-13 09:18:53,Karnataka,Gulbarga,Gulbarga,31.0,39.0,Zone 4,Zone 5
+2026-04-13 11:09:55,Karnataka,Gulbarga,Gulbarga,33.8,33.0,Zone 4,Zone 5
+2026-04-13 11:55:59,Karnataka,Gulbarga,Gulbarga,35.7,28.0,Zone 4,Zone 5
+2026-04-13 13:30:58,Karnataka,Gulbarga,Gulbarga,,26.0,,
+2026-04-13 14:05:08,Karnataka,Gulbarga,Gulbarga,37.4,24.0,Zone 4,Zone 5
+2026-04-13 15:28:22,Karnataka,Gulbarga,Gulbarga,38.6,21.0,Zone 4,Zone 5
+2026-04-13 15:50:52,Karnataka,Gulbarga,Gulbarga,38.0,20.0,Zone 4,Zone 5
+2026-04-13 18:50:56,Karnataka,Gulbarga,Gulbarga,36.0,26.0,Zone 4,Zone 5
+2026-04-13 19:35:51,Karnataka,Gulbarga,Gulbarga,,26.0,,
+2026-04-13 22:47:53,Karnataka,Gulbarga,Gulbarga,33.1,32.0,Zone 4,Zone 4
+2026-04-14 01:36:09,Karnataka,Gulbarga,Gulbarga,,29.0,,
+2026-04-14 03:15:55,Karnataka,Gulbarga,Gulbarga,30.5,31.0,Zone 4,Zone 4
+2026-04-14 04:12:59,Karnataka,Gulbarga,Gulbarga,28.8,34.0,Zone 4,Zone 4
+2026-04-14 10:53:32,Karnataka,Gulbarga,Gulbarga,35.3,20.0,Zone 4,Zone 4
+2026-04-14 11:38:56,Karnataka,Gulbarga,Gulbarga,,20.0,,
+2026-04-14 13:45:17,Karnataka,Gulbarga,Gulbarga,38.6,15.0,Zone 4,Zone 4
+2026-04-14 14:47:25,Karnataka,Gulbarga,Gulbarga,39.7,14.0,Zone 4,Zone 4
+2026-04-14 15:30:56,Karnataka,Gulbarga,Gulbarga,,14.0,,
+2026-04-14 16:32:56,Karnataka,Gulbarga,Gulbarga,,14.0,,
+2026-04-14 16:45:39,Karnataka,Gulbarga,Gulbarga,39.3,14.0,Zone 4,Zone 4
+2026-04-14 17:35:00,Karnataka,Gulbarga,Gulbarga,,14.0,,
+2026-04-14 18:14:28,Karnataka,Gulbarga,Gulbarga,38.6,14.0,Zone 4,Zone 4
+2026-04-14 21:36:47,Karnataka,Gulbarga,Gulbarga,,27.0,,
+2026-04-14 23:17:58,Karnataka,Gulbarga,Gulbarga,33.5,32.0,Zone 4,Zone 5
+2026-04-14 23:34:55,Karnataka,Gulbarga,Gulbarga,,32.0,,
+2026-04-15 01:35:48,Karnataka,Gulbarga,Gulbarga,,40.0,,
+2026-04-15 02:36:14,Karnataka,Gulbarga,Gulbarga,,36.0,,
+2026-04-15 03:19:45,Karnataka,Gulbarga,Gulbarga,31.4,35.0,Zone 4,Zone 4
+2026-04-15 03:34:08,Karnataka,Gulbarga,Gulbarga,,35.0,,
+2026-04-15 04:13:47,Karnataka,Gulbarga,Gulbarga,30.9,32.0,Zone 4,Zone 4
+2026-04-15 04:29:16,Karnataka,Gulbarga,Gulbarga,30.9,32.0,Zone 4,Zone 4
+2026-04-15 05:11:24,Karnataka,Gulbarga,Gulbarga,30.5,29.0,Zone 4,Zone 4
+2026-04-15 05:26:40,Karnataka,Gulbarga,Gulbarga,30.5,29.0,Zone 4,Zone 4
+2026-04-15 09:05:45,Karnataka,Gulbarga,Gulbarga,32.0,28.0,Zone 4,Zone 4
+2026-04-15 10:52:45,Karnataka,Gulbarga,Gulbarga,34.4,24.0,Zone 4,Zone 4
+2026-04-15 12:59:08,Karnataka,Gulbarga,Gulbarga,36.9,22.0,Zone 4,Zone 5
+2026-04-15 13:33:51,Karnataka,Gulbarga,Gulbarga,,22.0,,
+2026-04-15 15:18:35,Karnataka,Gulbarga,Gulbarga,38.5,17.0,Zone 4,Zone 4
+2026-04-15 16:29:22,Karnataka,Gulbarga,Gulbarga,38.3,19.0,Zone 4,Zone 5
+2026-04-15 17:27:28,Karnataka,Gulbarga,Gulbarga,38.4,19.0,Zone 4,Zone 5
+2026-04-15 18:13:13,Karnataka,Gulbarga,Gulbarga,38.0,18.0,Zone 4,Zone 4
+2026-04-15 20:21:30,Karnataka,Gulbarga,Gulbarga,36.0,26.0,Zone 4,Zone 5
+2026-04-15 20:36:03,Karnataka,Gulbarga,Gulbarga,,26.0,,
+2026-04-15 22:32:36,Karnataka,Gulbarga,Gulbarga,,29.0,,
+2026-04-15 23:13:53,Karnataka,Gulbarga,Gulbarga,33.2,31.0,Zone 4,Zone 4
+2026-04-16 01:12:24,Karnataka,Gulbarga,Gulbarga,30.1,31.0,Zone 4,Zone 4
+2026-04-16 01:33:29,Karnataka,Gulbarga,Gulbarga,,31.0,,
+2026-04-16 02:35:37,Karnataka,Gulbarga,Gulbarga,,30.0,,
+2026-04-16 03:20:08,Karnataka,Gulbarga,Gulbarga,29.1,33.0,Zone 4,Zone 4
+2026-04-16 03:33:12,Karnataka,Gulbarga,Gulbarga,,33.0,,
+2026-04-16 04:10:33,Karnataka,Gulbarga,Gulbarga,28.6,28.0,Zone 4,Zone 4
+2026-04-16 04:26:20,Karnataka,Gulbarga,Gulbarga,28.6,28.0,Zone 4,Zone 4
+2026-04-16 09:12:16,Karnataka,Gulbarga,Gulbarga,32.4,21.0,Zone 4,Zone 4
+2026-04-16 11:43:12,Karnataka,Gulbarga,Gulbarga,37.1,15.0,Zone 4,Zone 4
+2026-04-16 14:47:21,Karnataka,Gulbarga,Gulbarga,38.9,14.0,Zone 4,Zone 4
+2026-04-16 15:31:46,Karnataka,Gulbarga,Gulbarga,,14.0,,
+2026-04-16 16:32:44,Karnataka,Gulbarga,Gulbarga,,14.0,,
+2026-04-16 17:34:57,Karnataka,Gulbarga,Gulbarga,,14.0,,
+2026-04-16 18:17:07,Karnataka,Gulbarga,Gulbarga,38.4,16.0,Zone 4,Zone 4
+2026-04-16 20:24:07,Karnataka,Gulbarga,Gulbarga,36.3,20.0,Zone 4,Zone 4
+2026-04-16 20:35:42,Karnataka,Gulbarga,Gulbarga,,20.0,,
+2026-04-16 23:37:50,Karnataka,Gulbarga,Gulbarga,,24.0,,
+2026-04-17 01:19:30,Karnataka,Gulbarga,Gulbarga,33.0,29.0,Zone 4,Zone 4
+2026-04-17 03:12:38,Karnataka,Gulbarga,Gulbarga,31.9,32.0,Zone 4,Zone 4
+2026-04-17 03:26:34,Karnataka,Gulbarga,Gulbarga,31.9,32.0,Zone 4,Zone 4
+2026-04-17 04:08:22,Karnataka,Gulbarga,Gulbarga,31.2,34.0,Zone 4,Zone 4
+2026-04-17 04:27:33,Karnataka,Gulbarga,Gulbarga,31.2,34.0,Zone 4,Zone 4
+2026-04-17 05:10:34,Karnataka,Gulbarga,Gulbarga,30.3,37.0,Zone 4,Zone 4
+2026-04-17 05:25:17,Karnataka,Gulbarga,Gulbarga,30.3,37.0,Zone 4,Zone 4
+2026-04-17 07:42:50,Karnataka,Gulbarga,Gulbarga,29.0,38.0,Zone 4,Zone 4
+2026-04-17 09:08:59,Karnataka,Gulbarga,Gulbarga,29.6,34.0,Zone 4,Zone 4

@@ -1,0 +1,147 @@
+logged_at_ist,state,district,station,Ta_C,RH_pct,zone_light,zone_hard
+2026-01-21 09:56:03,Rajasthan,Hanumangarh,Hanumangarh,9.1,96.0,Zone 2,Zone 3
+2026-01-21 10:39:37,Rajasthan,Hanumangarh,Hanumangarh,13.2,95.0,Zone 2,Zone 4
+2026-01-21 10:44:59,Rajasthan,Hanumangarh,Hanumangarh,13.2,95.0,Zone 2,Zone 4
+2026-01-21 11:35:32,Rajasthan,Hanumangarh,Hanumangarh,16.7,84.0,Zone 3,Zone 4
+2026-01-21 11:44:04,Rajasthan,Hanumangarh,Hanumangarh,16.7,,,
+2026-01-21 12:39:37,Rajasthan,Hanumangarh,Hanumangarh,18.5,77.0,Zone 3,Zone 4
+2026-01-21 12:44:48,Rajasthan,Hanumangarh,Hanumangarh,18.5,,,
+2026-01-21 14:38:36,Rajasthan,Hanumangarh,Hanumangarh,22.3,56.0,Zone 3,Zone 4
+2026-01-21 14:45:04,Rajasthan,Hanumangarh,Hanumangarh,22.3,,,
+2026-01-21 16:35:49,Rajasthan,Hanumangarh,Hanumangarh,23.2,49.0,Zone 3,Zone 4
+2026-01-21 16:40:44,Rajasthan,Hanumangarh,Hanumangarh,23.2,49.0,Zone 3,Zone 4
+2026-01-21 17:35:20,Rajasthan,Hanumangarh,Hanumangarh,21.7,55.0,Zone 3,Zone 4
+2026-01-21 17:45:32,Rajasthan,Hanumangarh,Hanumangarh,21.7,,,
+2026-01-22 09:52:39,Rajasthan,Hanumangarh,Hanumangarh,12.7,87.0,Zone 2,Zone 4
+2026-01-22 09:57:44,Rajasthan,Hanumangarh,Hanumangarh,12.7,87.0,Zone 2,Zone 4
+2026-01-22 10:40:02,Rajasthan,Hanumangarh,Hanumangarh,15.6,81.0,Zone 3,Zone 4
+2026-01-22 10:45:26,Rajasthan,Hanumangarh,Hanumangarh,15.6,81.0,Zone 3,Zone 4
+2026-01-22 11:35:11,Rajasthan,Hanumangarh,Hanumangarh,18.0,73.0,Zone 3,Zone 4
+2026-01-22 11:43:29,Rajasthan,Hanumangarh,Hanumangarh,18.0,,,
+2026-01-22 12:38:31,Rajasthan,Hanumangarh,Hanumangarh,20.0,66.0,Zone 3,Zone 4
+2026-01-22 12:44:22,Rajasthan,Hanumangarh,Hanumangarh,20.0,66.0,Zone 3,Zone 4
+2026-01-22 13:34:52,Rajasthan,Hanumangarh,Hanumangarh,20.6,66.0,Zone 3,Zone 4
+2026-01-22 13:42:34,Rajasthan,Hanumangarh,Hanumangarh,21.7,65.0,Zone 3,Zone 4
+2026-01-22 14:39:04,Rajasthan,Hanumangarh,Hanumangarh,21.5,69.0,Zone 3,Zone 4
+2026-01-22 14:45:07,Rajasthan,Hanumangarh,Hanumangarh,21.5,69.0,Zone 3,Zone 4
+2026-01-22 15:42:04,Rajasthan,Hanumangarh,Hanumangarh,21.7,,,
+2026-01-23 09:49:09,Rajasthan,Hanumangarh,Hanumangarh,12.3,89.0,Zone 2,Zone 4
+2026-01-23 09:55:00,Rajasthan,Hanumangarh,Hanumangarh,12.3,89.0,Zone 2,Zone 4
+2026-01-23 10:38:57,Rajasthan,Hanumangarh,Hanumangarh,13.4,84.0,Zone 2,Zone 4
+2026-01-23 10:44:04,Rajasthan,Hanumangarh,Hanumangarh,13.4,84.0,Zone 2,Zone 4
+2026-01-23 11:35:01,Rajasthan,Hanumangarh,Hanumangarh,14.5,69.0,Zone 2,Zone 4
+2026-01-23 11:43:02,Rajasthan,Hanumangarh,Hanumangarh,14.6,64.0,Zone 2,Zone 4
+2026-01-23 12:37:38,Rajasthan,Hanumangarh,Hanumangarh,15.3,57.0,Zone 2,Zone 4
+2026-01-23 12:42:24,Rajasthan,Hanumangarh,Hanumangarh,15.3,57.0,Zone 2,Zone 4
+2026-01-23 13:34:39,Rajasthan,Hanumangarh,Hanumangarh,16.5,51.0,Zone 3,Zone 4
+2026-01-23 13:41:53,Rajasthan,Hanumangarh,Hanumangarh,16.7,47.0,Zone 3,Zone 4
+2026-01-23 14:37:11,Rajasthan,Hanumangarh,Hanumangarh,17.7,39.0,Zone 3,Zone 4
+2026-01-23 14:43:22,Rajasthan,Hanumangarh,Hanumangarh,17.7,39.0,Zone 3,Zone 4
+2026-01-23 15:34:41,Rajasthan,Hanumangarh,Hanumangarh,16.7,40.0,Zone 3,Zone 4
+2026-01-23 15:40:25,Rajasthan,Hanumangarh,Hanumangarh,16.2,40.0,Zone 2,Zone 4
+2026-01-23 16:35:32,Rajasthan,Hanumangarh,Hanumangarh,15.6,38.0,Zone 2,Zone 4
+2026-01-23 16:39:46,Rajasthan,Hanumangarh,Hanumangarh,15.5,42.0,Zone 2,Zone 4
+2026-01-23 17:35:40,Rajasthan,Hanumangarh,Hanumangarh,14.9,46.0,Zone 2,Zone 4
+2026-01-23 17:45:31,Rajasthan,Hanumangarh,Hanumangarh,14.9,,,
+2026-01-24 09:44:59,Rajasthan,Hanumangarh,Hanumangarh,11.0,64.0,Zone 2,Zone 3
+2026-01-24 09:49:47,Rajasthan,Hanumangarh,Hanumangarh,11.0,64.0,Zone 2,Zone 3
+2026-01-24 10:35:34,Rajasthan,Hanumangarh,Hanumangarh,13.3,58.0,Zone 2,Zone 4
+2026-01-24 10:39:57,Rajasthan,Hanumangarh,Hanumangarh,12.8,58.0,Zone 2,Zone 4
+2026-01-24 11:34:21,Rajasthan,Hanumangarh,Hanumangarh,13.4,54.0,Zone 2,Zone 4
+2026-01-24 11:42:08,Rajasthan,Hanumangarh,Hanumangarh,13.8,52.0,Zone 2,Zone 4
+2026-01-24 12:35:07,Rajasthan,Hanumangarh,Hanumangarh,14.1,46.0,Zone 2,Zone 4
+2026-01-24 12:39:01,Rajasthan,Hanumangarh,Hanumangarh,14.6,47.0,Zone 2,Zone 4
+2026-01-24 13:34:39,Rajasthan,Hanumangarh,Hanumangarh,15.5,46.0,Zone 2,Zone 4
+2026-01-24 13:40:44,Rajasthan,Hanumangarh,Hanumangarh,15.0,45.0,Zone 2,Zone 4
+2026-01-24 14:33:59,Rajasthan,Hanumangarh,Hanumangarh,15.2,46.0,Zone 2,Zone 4
+2026-01-24 14:38:51,Rajasthan,Hanumangarh,Hanumangarh,15.4,46.0,Zone 2,Zone 4
+2026-01-24 15:34:14,Rajasthan,Hanumangarh,Hanumangarh,14.6,47.0,Zone 2,Zone 4
+2026-01-24 15:38:46,Rajasthan,Hanumangarh,Hanumangarh,15.0,48.0,Zone 2,Zone 4
+2026-01-24 16:34:19,Rajasthan,Hanumangarh,Hanumangarh,14.1,50.0,Zone 2,Zone 4
+2026-01-24 16:37:51,Rajasthan,Hanumangarh,Hanumangarh,14.4,52.0,Zone 2,Zone 4
+2026-01-24 17:34:48,Rajasthan,Hanumangarh,Hanumangarh,13.2,57.0,Zone 2,Zone 4
+2026-01-24 17:42:45,Rajasthan,Hanumangarh,Hanumangarh,13.0,57.0,Zone 2,Zone 4
+2026-01-24 18:43:00,Rajasthan,Hanumangarh,Hanumangarh,11.2,63.0,Zone 2,Zone 3
+2026-01-24 18:46:54,Rajasthan,Hanumangarh,Hanumangarh,11.2,63.0,Zone 2,Zone 3
+2026-01-24 19:34:16,Rajasthan,Hanumangarh,Hanumangarh,9.7,70.0,Zone 2,Zone 3
+2026-01-24 19:38:06,Rajasthan,Hanumangarh,Hanumangarh,9.7,70.0,Zone 2,Zone 3
+2026-01-24 20:34:23,Rajasthan,Hanumangarh,Hanumangarh,8.4,79.0,Zone 2,Zone 3
+2026-01-24 20:37:58,Rajasthan,Hanumangarh,Hanumangarh,8.4,79.0,Zone 2,Zone 3
+2026-01-24 21:34:17,Rajasthan,Hanumangarh,Hanumangarh,7.7,86.0,Zone 2,Zone 3
+2026-01-24 21:44:13,Rajasthan,Hanumangarh,Hanumangarh,7.9,87.0,Zone 2,Zone 3
+2026-01-24 22:34:16,Rajasthan,Hanumangarh,Hanumangarh,,87.0,,
+2026-01-24 22:38:03,Rajasthan,Hanumangarh,Hanumangarh,8.5,83.0,Zone 2,Zone 3
+2026-01-24 23:34:48,Rajasthan,Hanumangarh,Hanumangarh,,83.0,,
+2026-01-25 10:00:12,Rajasthan,Hanumangarh,Hanumangarh,10.6,86.0,Zone 2,Zone 3
+2026-01-25 10:41:03,Rajasthan,Hanumangarh,Hanumangarh,13.0,74.0,Zone 2,Zone 4
+2026-01-25 10:45:10,Rajasthan,Hanumangarh,Hanumangarh,13.9,69.0,Zone 2,Zone 4
+2026-01-25 11:34:42,Rajasthan,Hanumangarh,Hanumangarh,15.4,63.0,Zone 3,Zone 4
+2026-01-25 11:42:25,Rajasthan,Hanumangarh,Hanumangarh,15.4,,,
+2026-01-25 12:40:18,Rajasthan,Hanumangarh,Hanumangarh,16.6,55.0,Zone 3,Zone 4
+2026-01-25 13:34:25,Rajasthan,Hanumangarh,Hanumangarh,18.8,48.0,Zone 3,Zone 4
+2026-01-25 13:41:00,Rajasthan,Hanumangarh,Hanumangarh,18.8,48.0,Zone 3,Zone 4
+2026-01-25 14:34:18,Rajasthan,Hanumangarh,Hanumangarh,20.0,44.0,Zone 3,Zone 4
+2026-01-25 14:39:23,Rajasthan,Hanumangarh,Hanumangarh,19.9,46.0,Zone 3,Zone 4
+2026-01-25 15:34:17,Rajasthan,Hanumangarh,Hanumangarh,19.3,47.0,Zone 3,Zone 4
+2026-01-25 15:38:51,Rajasthan,Hanumangarh,Hanumangarh,18.3,49.0,Zone 3,Zone 4
+2026-01-25 16:33:55,Rajasthan,Hanumangarh,Hanumangarh,18.7,51.0,Zone 3,Zone 4
+2026-01-25 16:37:50,Rajasthan,Hanumangarh,Hanumangarh,18.7,51.0,Zone 3,Zone 4
+2026-01-25 17:44:02,Rajasthan,Hanumangarh,Hanumangarh,16.9,57.0,Zone 3,Zone 4
+2026-01-25 18:47:56,Rajasthan,Hanumangarh,Hanumangarh,12.2,73.0,Zone 2,Zone 4
+2026-01-25 19:34:22,Rajasthan,Hanumangarh,Hanumangarh,10.5,81.0,Zone 2,Zone 3
+2026-01-25 19:38:18,Rajasthan,Hanumangarh,Hanumangarh,10.5,81.0,Zone 2,Zone 3
+2026-01-25 20:34:29,Rajasthan,Hanumangarh,Hanumangarh,9.6,85.0,Zone 2,Zone 3
+2026-01-25 20:38:10,Rajasthan,Hanumangarh,Hanumangarh,9.6,85.0,Zone 2,Zone 3
+2026-01-26 09:14:29,Rajasthan,Hanumangarh,Hanumangarh,4.2,,,
+2026-01-26 09:56:39,Rajasthan,Hanumangarh,Hanumangarh,9.9,,,
+2026-01-26 10:02:15,Rajasthan,Hanumangarh,Hanumangarh,10.8,94.0,Zone 2,Zone 4
+2026-01-26 10:43:15,Rajasthan,Hanumangarh,Hanumangarh,14.4,77.0,Zone 2,Zone 4
+2026-01-26 10:47:49,Rajasthan,Hanumangarh,Hanumangarh,14.4,77.0,Zone 2,Zone 4
+2026-01-26 11:36:08,Rajasthan,Hanumangarh,Hanumangarh,16.3,71.0,Zone 3,Zone 4
+2026-01-26 11:45:19,Rajasthan,Hanumangarh,Hanumangarh,17.0,68.0,Zone 3,Zone 4
+2026-01-26 12:39:21,Rajasthan,Hanumangarh,Hanumangarh,17.3,62.0,Zone 3,Zone 4
+2026-01-26 12:45:13,Rajasthan,Hanumangarh,Hanumangarh,17.3,62.0,Zone 3,Zone 4
+2026-01-26 13:34:37,Rajasthan,Hanumangarh,Hanumangarh,18.3,58.0,Zone 3,Zone 4
+2026-01-26 13:43:10,Rajasthan,Hanumangarh,Hanumangarh,17.8,60.0,Zone 3,Zone 4
+2026-01-26 14:39:22,Rajasthan,Hanumangarh,Hanumangarh,18.5,58.0,Zone 3,Zone 4
+2026-01-26 14:46:06,Rajasthan,Hanumangarh,Hanumangarh,18.5,58.0,Zone 3,Zone 4
+2026-01-26 15:36:17,Rajasthan,Hanumangarh,Hanumangarh,18.7,59.0,Zone 3,Zone 4
+2026-01-26 15:41:15,Rajasthan,Hanumangarh,Hanumangarh,18.0,58.0,Zone 3,Zone 4
+2026-01-26 16:35:12,Rajasthan,Hanumangarh,Hanumangarh,17.4,64.0,Zone 3,Zone 4
+2026-01-26 16:39:48,Rajasthan,Hanumangarh,Hanumangarh,17.3,63.0,Zone 3,Zone 4
+2026-01-26 17:35:21,Rajasthan,Hanumangarh,Hanumangarh,16.5,67.0,Zone 3,Zone 4
+2026-01-26 17:46:09,Rajasthan,Hanumangarh,Hanumangarh,16.5,,,
+2026-01-27 09:44:17,Rajasthan,Hanumangarh,Hanumangarh,13.0,90.0,Zone 2,Zone 4
+2026-01-27 09:45:23,Rajasthan,Hanumangarh,Hanumangarh,13.0,90.0,Zone 2,Zone 4
+2026-01-27 11:23:41,Rajasthan,Hanumangarh,Hanumangarh,15.8,84.0,Zone 3,Zone 4
+2026-01-27 11:25:03,Rajasthan,Hanumangarh,Hanumangarh,15.8,84.0,Zone 3,Zone 4
+2026-01-27 12:34:06,Rajasthan,Hanumangarh,Hanumangarh,16.7,82.0,Zone 3,Zone 4
+2026-01-27 12:35:37,Rajasthan,Hanumangarh,Hanumangarh,16.7,82.0,Zone 3,Zone 4
+2026-01-28 09:36:33,Rajasthan,Hanumangarh,Hanumangarh,11.3,97.0,Zone 2,Zone 4
+2026-01-28 09:43:01,Rajasthan,Hanumangarh,Hanumangarh,11.7,97.0,Zone 2,Zone 4
+2026-01-28 11:25:13,Rajasthan,Hanumangarh,Hanumangarh,14.4,95.0,Zone 3,Zone 4
+2026-01-28 11:26:16,Rajasthan,Hanumangarh,Hanumangarh,14.4,95.0,Zone 3,Zone 4
+2026-01-28 12:33:49,Rajasthan,Hanumangarh,Hanumangarh,15.9,85.0,Zone 3,Zone 4
+2026-01-28 12:35:12,Rajasthan,Hanumangarh,Hanumangarh,15.9,85.0,Zone 3,Zone 4
+2026-01-28 14:34:33,Rajasthan,Hanumangarh,Hanumangarh,19.5,69.0,Zone 3,Zone 4
+2026-01-28 14:36:07,Rajasthan,Hanumangarh,Hanumangarh,19.5,69.0,Zone 3,Zone 4
+2026-01-28 16:29:16,Rajasthan,Hanumangarh,Hanumangarh,19.8,60.0,Zone 3,Zone 4
+2026-01-28 16:31:02,Rajasthan,Hanumangarh,Hanumangarh,19.8,60.0,Zone 3,Zone 4
+2026-01-28 17:14:33,Rajasthan,Hanumangarh,Hanumangarh,18.0,68.0,Zone 3,Zone 4
+2026-01-28 17:17:59,Rajasthan,Hanumangarh,Hanumangarh,18.0,68.0,Zone 3,Zone 4
+2026-01-29 10:24:41,Rajasthan,Hanumangarh,Hanumangarh,13.4,95.0,Zone 2,Zone 4
+2026-01-29 10:26:07,Rajasthan,Hanumangarh,Hanumangarh,13.4,95.0,Zone 2,Zone 4
+2026-01-29 13:00:09,Rajasthan,Hanumangarh,Hanumangarh,18.4,65.0,Zone 3,Zone 4
+2026-01-29 13:01:28,Rajasthan,Hanumangarh,Hanumangarh,18.4,65.0,Zone 3,Zone 4
+2026-01-29 15:33:23,Rajasthan,Hanumangarh,Hanumangarh,21.8,53.0,Zone 3,Zone 4
+2026-01-29 15:35:50,Rajasthan,Hanumangarh,Hanumangarh,21.8,53.0,Zone 3,Zone 4
+2026-01-29 17:27:37,Rajasthan,Hanumangarh,Hanumangarh,19.2,60.0,Zone 3,Zone 4
+2026-01-29 17:28:41,Rajasthan,Hanumangarh,Hanumangarh,19.2,60.0,Zone 3,Zone 4
+2026-01-30 10:28:28,Rajasthan,Hanumangarh,Hanumangarh,16.8,86.0,Zone 3,Zone 4
+2026-01-30 10:30:55,Rajasthan,Hanumangarh,Hanumangarh,16.8,86.0,Zone 3,Zone 4
+2026-01-30 13:00:28,Rajasthan,Hanumangarh,Hanumangarh,20.4,58.0,Zone 3,Zone 4
+2026-01-30 13:01:35,Rajasthan,Hanumangarh,Hanumangarh,20.4,58.0,Zone 3,Zone 4
+2026-01-30 15:28:11,Rajasthan,Hanumangarh,Hanumangarh,21.8,51.0,Zone 3,Zone 4
+2026-01-30 15:30:23,Rajasthan,Hanumangarh,Hanumangarh,21.8,51.0,Zone 3,Zone 4
+2026-01-30 16:48:32,Rajasthan,Hanumangarh,Hanumangarh,20.0,57.0,Zone 3,Zone 4
+2026-01-30 17:13:51,Rajasthan,Hanumangarh,Hanumangarh,20.0,57.0,Zone 3,Zone 4

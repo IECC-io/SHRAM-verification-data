@@ -1,0 +1,436 @@
+logged_at_ist,state,district,station,Ta_C,RH_pct,zone_light,zone_hard
+2026-01-28 14:34:33,Himachal Pradesh,Chamba,Udaipur,,68.0,,
+2026-01-28 14:36:07,Himachal Pradesh,Chamba,Udaipur,,68.0,,
+2026-02-01 13:21:15,Himachal Pradesh,Chamba,Udaipur,12.0,99.0,Zone 2,Zone 4
+2026-02-01 13:22:32,Himachal Pradesh,Chamba,Udaipur,12.0,99.0,Zone 2,Zone 4
+2026-02-10 14:39:29,Himachal Pradesh,Chamba,Udaipur,,71.0,,
+2026-02-10 16:26:54,Himachal Pradesh,Chamba,Udaipur,19.8,,,
+2026-02-12 14:31:00,Himachal Pradesh,Chamba,Udaipur,,41.0,,
+2026-02-14 16:09:12,Himachal Pradesh,Chamba,Udaipur,,25.0,,
+2026-02-17 11:26:17,Himachal Pradesh,Chamba,Udaipur,,79.0,,
+2026-02-17 11:34:32,Himachal Pradesh,Chamba,Udaipur,,79.0,,
+2026-02-17 14:11:01,Himachal Pradesh,Chamba,Udaipur,21.2,59.0,Zone 3,Zone 4
+2026-02-18 11:28:47,Himachal Pradesh,Chamba,Udaipur,12.4,80.0,Zone 2,Zone 4
+2026-02-18 11:40:47,Himachal Pradesh,Chamba,Udaipur,,80.0,,
+2026-02-18 13:38:48,Himachal Pradesh,Chamba,Udaipur,,59.0,,
+2026-02-19 02:05:48,Himachal Pradesh,Chamba,Udaipur,9.6,99.0,Zone 2,Zone 3
+2026-02-19 02:38:35,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-02-19 03:30:59,Himachal Pradesh,Chamba,Udaipur,9.1,99.0,Zone 2,Zone 3
+2026-02-19 11:27:17,Himachal Pradesh,Chamba,Udaipur,,67.0,,
+2026-02-19 11:39:20,Himachal Pradesh,Chamba,Udaipur,,67.0,,
+2026-02-19 12:31:02,Himachal Pradesh,Chamba,Udaipur,20.0,48.0,Zone 3,Zone 4
+2026-02-19 17:33:35,Himachal Pradesh,Chamba,Udaipur,,42.0,,
+2026-02-19 18:28:18,Himachal Pradesh,Chamba,Udaipur,19.5,60.0,Zone 3,Zone 4
+2026-02-19 20:29:40,Himachal Pradesh,Chamba,Udaipur,15.1,84.0,Zone 3,Zone 4
+2026-02-19 21:29:30,Himachal Pradesh,Chamba,Udaipur,13.5,89.0,Zone 2,Zone 4
+2026-02-19 22:18:10,Himachal Pradesh,Chamba,Udaipur,12.6,94.0,Zone 2,Zone 4
+2026-02-19 22:36:16,Himachal Pradesh,Chamba,Udaipur,,94.0,,
+2026-02-20 01:31:40,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-02-20 02:15:35,Himachal Pradesh,Chamba,Udaipur,9.7,99.0,Zone 2,Zone 3
+2026-02-20 04:13:54,Himachal Pradesh,Chamba,Udaipur,8.9,99.0,Zone 2,Zone 3
+2026-02-20 10:25:36,Himachal Pradesh,Chamba,Udaipur,,77.0,,
+2026-02-20 12:22:38,Himachal Pradesh,Chamba,Udaipur,20.5,48.0,Zone 3,Zone 4
+2026-02-20 12:40:44,Himachal Pradesh,Chamba,Udaipur,,48.0,,
+2026-02-20 18:22:21,Himachal Pradesh,Chamba,Udaipur,21.2,,,
+2026-02-20 23:19:34,Himachal Pradesh,Chamba,Udaipur,13.0,99.0,Zone 2,Zone 4
+2026-02-21 01:05:31,Himachal Pradesh,Chamba,Udaipur,11.8,99.0,Zone 2,Zone 4
+2026-02-21 01:11:48,Himachal Pradesh,Chamba,Udaipur,11.8,99.0,Zone 2,Zone 4
+2026-02-21 09:34:56,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-02-21 11:09:40,Himachal Pradesh,Chamba,Udaipur,18.6,68.0,Zone 3,Zone 4
+2026-02-21 11:22:14,Himachal Pradesh,Chamba,Udaipur,18.6,68.0,Zone 3,Zone 4
+2026-02-21 12:07:44,Himachal Pradesh,Chamba,Udaipur,21.2,90.0,Zone 3,Zone 4
+2026-02-21 12:27:08,Himachal Pradesh,Chamba,Udaipur,21.2,90.0,Zone 3,Zone 4
+2026-02-21 13:10:21,Himachal Pradesh,Chamba,Udaipur,23.7,53.0,Zone 3,Zone 4
+2026-02-21 14:13:34,Himachal Pradesh,Chamba,Udaipur,,54.0,,
+2026-02-21 18:09:40,Himachal Pradesh,Chamba,Udaipur,,70.0,,
+2026-02-21 18:38:32,Himachal Pradesh,Chamba,Udaipur,,70.0,,
+2026-02-22 18:11:33,Himachal Pradesh,Chamba,Udaipur,20.4,74.0,Zone 3,Zone 4
+2026-02-22 18:40:37,Himachal Pradesh,Chamba,Udaipur,,74.0,,
+2026-02-23 12:14:22,Himachal Pradesh,Chamba,Udaipur,,51.0,,
+2026-02-24 13:25:56,Himachal Pradesh,Chamba,Udaipur,23.5,52.0,Zone 3,Zone 4
+2026-02-24 13:39:38,Himachal Pradesh,Chamba,Udaipur,,52.0,,
+2026-02-24 14:12:28,Himachal Pradesh,Chamba,Udaipur,24.3,53.0,Zone 3,Zone 4
+2026-02-24 19:12:22,Himachal Pradesh,Chamba,Udaipur,18.0,83.0,Zone 3,Zone 4
+2026-02-24 21:24:50,Himachal Pradesh,Chamba,Udaipur,14.8,96.0,Zone 3,Zone 4
+2026-02-24 21:40:48,Himachal Pradesh,Chamba,Udaipur,,96.0,,
+2026-02-25 11:29:19,Himachal Pradesh,Chamba,Udaipur,18.2,63.0,Zone 3,Zone 4
+2026-02-25 15:22:06,Himachal Pradesh,Chamba,Udaipur,23.9,52.0,Zone 3,Zone 4
+2026-02-25 15:35:32,Himachal Pradesh,Chamba,Udaipur,,52.0,,
+2026-02-26 15:15:25,Himachal Pradesh,Chamba,Udaipur,24.2,53.0,Zone 3,Zone 4
+2026-02-26 16:12:19,Himachal Pradesh,Chamba,Udaipur,23.7,58.0,Zone 3,Zone 4
+2026-02-27 11:20:01,Himachal Pradesh,Chamba,Udaipur,19.8,67.0,Zone 3,Zone 4
+2026-02-27 11:31:20,Himachal Pradesh,Chamba,Udaipur,19.8,67.0,Zone 3,Zone 4
+2026-02-28 12:04:15,Himachal Pradesh,Chamba,Udaipur,21.9,39.0,Zone 3,Zone 4
+2026-02-28 12:24:11,Himachal Pradesh,Chamba,Udaipur,21.9,39.0,Zone 3,Zone 4
+2026-02-28 15:06:30,Himachal Pradesh,Chamba,Udaipur,26.0,32.0,Zone 3,Zone 4
+2026-02-28 16:05:50,Himachal Pradesh,Chamba,Udaipur,25.4,36.0,Zone 3,Zone 4
+2026-02-28 16:24:02,Himachal Pradesh,Chamba,Udaipur,25.4,36.0,Zone 3,Zone 4
+2026-02-28 17:16:20,Himachal Pradesh,Chamba,Udaipur,24.3,43.0,Zone 3,Zone 4
+2026-02-28 18:08:34,Himachal Pradesh,Chamba,Udaipur,20.8,61.0,Zone 3,Zone 4
+2026-02-28 18:34:40,Himachal Pradesh,Chamba,Udaipur,,61.0,,
+2026-02-28 22:08:33,Himachal Pradesh,Chamba,Udaipur,,90.0,,
+2026-03-01 10:39:32,Himachal Pradesh,Chamba,Udaipur,,72.0,,
+2026-03-01 17:17:31,Himachal Pradesh,Chamba,Udaipur,24.3,43.0,Zone 3,Zone 4
+2026-03-01 21:04:01,Himachal Pradesh,Chamba,Udaipur,,82.0,,
+2026-03-01 21:21:42,Himachal Pradesh,Chamba,Udaipur,,82.0,,
+2026-03-02 03:03:43,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-03-02 03:20:28,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-03-02 10:26:47,Himachal Pradesh,Chamba,Udaipur,,68.0,,
+2026-03-02 11:21:20,Himachal Pradesh,Chamba,Udaipur,20.3,49.0,Zone 3,Zone 4
+2026-03-02 11:31:40,Himachal Pradesh,Chamba,Udaipur,,49.0,,
+2026-03-02 14:30:37,Himachal Pradesh,Chamba,Udaipur,,33.0,,
+2026-03-02 15:14:45,Himachal Pradesh,Chamba,Udaipur,26.2,32.0,Zone 4,Zone 4
+2026-03-02 15:33:02,Himachal Pradesh,Chamba,Udaipur,,32.0,,
+2026-03-02 16:11:16,Himachal Pradesh,Chamba,Udaipur,26.1,32.0,Zone 4,Zone 4
+2026-03-02 16:27:49,Himachal Pradesh,Chamba,Udaipur,26.1,32.0,Zone 4,Zone 4
+2026-03-02 19:29:20,Himachal Pradesh,Chamba,Udaipur,19.5,66.0,Zone 3,Zone 4
+2026-03-02 22:11:39,Himachal Pradesh,Chamba,Udaipur,14.2,88.0,Zone 2,Zone 4
+2026-03-02 23:12:35,Himachal Pradesh,Chamba,Udaipur,13.0,94.0,Zone 2,Zone 4
+2026-03-02 23:37:45,Himachal Pradesh,Chamba,Udaipur,,94.0,,
+2026-03-03 07:23:29,Himachal Pradesh,Chamba,Udaipur,8.5,99.0,Zone 2,Zone 3
+2026-03-03 10:25:33,Himachal Pradesh,Chamba,Udaipur,16.7,69.0,Zone 3,Zone 4
+2026-03-03 11:29:14,Himachal Pradesh,Chamba,Udaipur,21.5,44.0,Zone 3,Zone 4
+2026-03-03 14:07:29,Himachal Pradesh,Chamba,Udaipur,27.9,31.0,Zone 4,Zone 4
+2026-03-03 14:27:58,Himachal Pradesh,Chamba,Udaipur,27.9,31.0,Zone 4,Zone 4
+2026-03-03 16:05:53,Himachal Pradesh,Chamba,Udaipur,27.2,36.0,Zone 4,Zone 4
+2026-03-03 16:25:17,Himachal Pradesh,Chamba,Udaipur,27.2,36.0,Zone 4,Zone 4
+2026-03-03 21:14:24,Himachal Pradesh,Chamba,Udaipur,,86.0,,
+2026-03-03 21:41:13,Himachal Pradesh,Chamba,Udaipur,,86.0,,
+2026-03-03 23:11:56,Himachal Pradesh,Chamba,Udaipur,14.0,,,
+2026-03-04 02:12:32,Himachal Pradesh,Chamba,Udaipur,11.9,93.0,Zone 2,Zone 4
+2026-03-04 03:14:14,Himachal Pradesh,Chamba,Udaipur,11.1,99.0,Zone 2,Zone 4
+2026-03-04 10:19:23,Himachal Pradesh,Chamba,Udaipur,18.6,63.0,Zone 3,Zone 4
+2026-03-04 11:25:38,Himachal Pradesh,Chamba,Udaipur,21.8,49.0,Zone 3,Zone 4
+2026-03-04 12:33:31,Himachal Pradesh,Chamba,Udaipur,,31.0,,
+2026-03-05 01:32:22,Himachal Pradesh,Chamba,Udaipur,,96.0,,
+2026-03-05 13:10:36,Himachal Pradesh,Chamba,Udaipur,29.9,30.0,Zone 4,Zone 4
+2026-03-05 13:22:46,Himachal Pradesh,Chamba,Udaipur,29.9,30.0,Zone 4,Zone 4
+2026-03-05 15:09:52,Himachal Pradesh,Chamba,Udaipur,,32.0,,
+2026-03-05 15:28:32,Himachal Pradesh,Chamba,Udaipur,,32.0,,
+2026-03-05 16:25:44,Himachal Pradesh,Chamba,Udaipur,,37.0,,
+2026-03-05 17:12:58,Himachal Pradesh,Chamba,Udaipur,29.9,44.0,Zone 4,Zone 5
+2026-03-06 10:20:11,Himachal Pradesh,Chamba,Udaipur,21.2,64.0,Zone 3,Zone 4
+2026-03-06 11:13:14,Himachal Pradesh,Chamba,Udaipur,24.6,53.0,Zone 3,Zone 4
+2026-03-06 11:26:02,Himachal Pradesh,Chamba,Udaipur,24.6,53.0,Zone 3,Zone 4
+2026-03-06 13:19:38,Himachal Pradesh,Chamba,Udaipur,30.0,36.0,Zone 4,Zone 4
+2026-03-06 16:20:48,Himachal Pradesh,Chamba,Udaipur,29.9,43.0,Zone 4,Zone 5
+2026-03-07 07:13:52,Himachal Pradesh,Chamba,Udaipur,14.0,,,
+2026-03-07 10:32:02,Himachal Pradesh,Chamba,Udaipur,,75.0,,
+2026-03-07 11:17:12,Himachal Pradesh,Chamba,Udaipur,22.1,68.0,Zone 3,Zone 4
+2026-03-07 12:26:26,Himachal Pradesh,Chamba,Udaipur,,60.0,,
+2026-03-07 16:06:26,Himachal Pradesh,Chamba,Udaipur,27.5,64.0,Zone 4,Zone 5
+2026-03-07 16:24:42,Himachal Pradesh,Chamba,Udaipur,27.5,64.0,Zone 4,Zone 5
+2026-03-07 17:18:04,Himachal Pradesh,Chamba,Udaipur,26.7,68.0,Zone 4,Zone 5
+2026-03-07 18:37:08,Himachal Pradesh,Chamba,Udaipur,,76.0,,
+2026-03-08 09:39:34,Himachal Pradesh,Chamba,Udaipur,,88.0,,
+2026-03-08 10:21:55,Himachal Pradesh,Chamba,Udaipur,21.6,,,
+2026-03-08 12:09:11,Himachal Pradesh,Chamba,Udaipur,26.8,43.0,Zone 4,Zone 4
+2026-03-08 12:27:59,Himachal Pradesh,Chamba,Udaipur,26.8,43.0,Zone 4,Zone 4
+2026-03-08 13:09:44,Himachal Pradesh,Chamba,Udaipur,,37.0,,
+2026-03-08 14:14:53,Himachal Pradesh,Chamba,Udaipur,29.5,40.0,Zone 4,Zone 4
+2026-03-08 19:29:45,Himachal Pradesh,Chamba,Udaipur,22.2,70.0,Zone 3,Zone 4
+2026-03-09 10:31:49,Himachal Pradesh,Chamba,Udaipur,,66.0,,
+2026-03-09 13:06:33,Himachal Pradesh,Chamba,Udaipur,28.7,36.0,Zone 4,Zone 4
+2026-03-09 13:22:04,Himachal Pradesh,Chamba,Udaipur,28.7,36.0,Zone 4,Zone 4
+2026-03-09 13:36:38,Himachal Pradesh,Chamba,Udaipur,,36.0,,
+2026-03-09 14:10:55,Himachal Pradesh,Chamba,Udaipur,30.5,28.0,Zone 4,Zone 4
+2026-03-09 17:29:53,Himachal Pradesh,Chamba,Udaipur,29.0,42.0,Zone 4,Zone 4
+2026-03-09 18:26:18,Himachal Pradesh,Chamba,Udaipur,26.4,61.0,Zone 4,Zone 5
+2026-03-09 22:26:22,Himachal Pradesh,Chamba,Udaipur,,86.0,,
+2026-03-10 08:16:46,Himachal Pradesh,Chamba,Udaipur,14.8,99.0,Zone 3,Zone 4
+2026-03-10 10:21:11,Himachal Pradesh,Chamba,Udaipur,20.5,73.0,Zone 3,Zone 4
+2026-03-10 11:26:29,Himachal Pradesh,Chamba,Udaipur,23.7,56.0,Zone 3,Zone 4
+2026-03-10 13:22:04,Himachal Pradesh,Chamba,Udaipur,27.7,44.0,Zone 4,Zone 4
+2026-03-10 15:11:10,Himachal Pradesh,Chamba,Udaipur,28.1,45.0,Zone 4,Zone 4
+2026-03-10 15:27:24,Himachal Pradesh,Chamba,Udaipur,28.1,45.0,Zone 4,Zone 4
+2026-03-10 16:07:05,Himachal Pradesh,Chamba,Udaipur,27.6,49.0,Zone 4,Zone 4
+2026-03-10 16:25:23,Himachal Pradesh,Chamba,Udaipur,27.6,49.0,Zone 4,Zone 4
+2026-03-10 18:24:42,Himachal Pradesh,Chamba,Udaipur,24.5,67.0,Zone 3,Zone 4
+2026-03-10 22:34:50,Himachal Pradesh,Chamba,Udaipur,,89.0,,
+2026-03-11 09:38:10,Himachal Pradesh,Chamba,Udaipur,,92.0,,
+2026-03-11 10:22:26,Himachal Pradesh,Chamba,Udaipur,,84.0,,
+2026-03-11 11:16:43,Himachal Pradesh,Chamba,Udaipur,19.7,83.0,Zone 3,Zone 4
+2026-03-11 11:29:24,Himachal Pradesh,Chamba,Udaipur,19.7,83.0,Zone 3,Zone 4
+2026-03-11 14:07:23,Himachal Pradesh,Chamba,Udaipur,22.4,69.0,Zone 3,Zone 4
+2026-03-11 14:28:45,Himachal Pradesh,Chamba,Udaipur,22.4,69.0,Zone 3,Zone 4
+2026-03-11 19:35:41,Himachal Pradesh,Chamba,Udaipur,,91.0,,
+2026-03-11 22:18:01,Himachal Pradesh,Chamba,Udaipur,15.8,95.0,Zone 3,Zone 4
+2026-03-11 23:16:53,Himachal Pradesh,Chamba,Udaipur,15.8,95.0,Zone 3,Zone 4
+2026-03-12 04:07:41,Himachal Pradesh,Chamba,Udaipur,13.9,99.0,Zone 2,Zone 4
+2026-03-12 07:17:44,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-03-12 10:26:40,Himachal Pradesh,Chamba,Udaipur,14.2,99.0,Zone 3,Zone 4
+2026-03-12 11:19:15,Himachal Pradesh,Chamba,Udaipur,14.2,99.0,Zone 3,Zone 4
+2026-03-12 11:31:11,Himachal Pradesh,Chamba,Udaipur,14.2,99.0,Zone 3,Zone 4
+2026-03-12 13:14:38,Himachal Pradesh,Chamba,Udaipur,16.2,99.0,Zone 3,Zone 4
+2026-03-12 13:34:50,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-03-12 15:27:56,Himachal Pradesh,Chamba,Udaipur,19.7,80.0,Zone 3,Zone 4
+2026-03-12 16:24:56,Himachal Pradesh,Chamba,Udaipur,19.9,,,
+2026-03-12 18:23:48,Himachal Pradesh,Chamba,Udaipur,17.9,97.0,Zone 3,Zone 4
+2026-03-12 21:26:50,Himachal Pradesh,Chamba,Udaipur,14.0,99.0,Zone 2,Zone 4
+2026-03-13 04:08:15,Himachal Pradesh,Chamba,Udaipur,12.0,,,
+2026-03-13 05:09:02,Himachal Pradesh,Chamba,Udaipur,11.6,,,
+2026-03-13 08:19:15,Himachal Pradesh,Chamba,Udaipur,11.5,,,
+2026-03-13 14:26:49,Himachal Pradesh,Chamba,Udaipur,26.8,42.0,Zone 4,Zone 4
+2026-03-13 15:07:08,Himachal Pradesh,Chamba,Udaipur,26.9,40.0,Zone 4,Zone 4
+2026-03-13 15:23:48,Himachal Pradesh,Chamba,Udaipur,26.9,40.0,Zone 4,Zone 4
+2026-03-13 17:10:25,Himachal Pradesh,Chamba,Udaipur,24.7,57.0,Zone 3,Zone 4
+2026-03-13 18:22:56,Himachal Pradesh,Chamba,Udaipur,21.9,66.0,Zone 3,Zone 4
+2026-03-13 19:29:40,Himachal Pradesh,Chamba,Udaipur,18.9,77.0,Zone 3,Zone 4
+2026-03-13 23:03:42,Himachal Pradesh,Chamba,Udaipur,,97.0,,
+2026-03-13 23:34:00,Himachal Pradesh,Chamba,Udaipur,,97.0,,
+2026-03-14 02:20:54,Himachal Pradesh,Chamba,Udaipur,12.4,89.0,Zone 2,Zone 4
+2026-03-14 05:09:06,Himachal Pradesh,Chamba,Udaipur,11.8,99.0,Zone 2,Zone 4
+2026-03-14 08:18:01,Himachal Pradesh,Chamba,Udaipur,12.1,99.0,Zone 2,Zone 4
+2026-03-14 12:11:43,Himachal Pradesh,Chamba,Udaipur,23.6,,,
+2026-03-14 15:16:18,Himachal Pradesh,Chamba,Udaipur,26.5,40.0,Zone 4,Zone 4
+2026-03-14 17:05:00,Himachal Pradesh,Chamba,Udaipur,26.0,46.0,Zone 4,Zone 4
+2026-03-14 17:23:53,Himachal Pradesh,Chamba,Udaipur,26.0,46.0,Zone 4,Zone 4
+2026-03-14 19:13:54,Himachal Pradesh,Chamba,Udaipur,22.2,44.0,Zone 3,Zone 4
+2026-03-14 19:33:47,Himachal Pradesh,Chamba,Udaipur,,44.0,,
+2026-03-15 13:32:39,Himachal Pradesh,Chamba,Udaipur,,84.0,,
+2026-03-15 14:03:42,Himachal Pradesh,Chamba,Udaipur,15.0,97.0,Zone 3,Zone 4
+2026-03-15 14:22:49,Himachal Pradesh,Chamba,Udaipur,15.0,97.0,Zone 3,Zone 4
+2026-03-15 15:16:57,Himachal Pradesh,Chamba,Udaipur,,92.0,,
+2026-03-15 16:12:54,Himachal Pradesh,Chamba,Udaipur,15.0,93.0,Zone 3,Zone 4
+2026-03-16 12:26:27,Himachal Pradesh,Chamba,Udaipur,9.0,99.0,Zone 2,Zone 3
+2026-03-16 14:23:51,Himachal Pradesh,Chamba,Udaipur,9.9,,,
+2026-03-16 16:37:22,Himachal Pradesh,Chamba,Udaipur,,87.0,,
+2026-03-16 19:33:13,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-03-16 21:34:59,Himachal Pradesh,Chamba,Udaipur,,63.0,,
+2026-03-16 23:28:53,Himachal Pradesh,Chamba,Udaipur,7.2,99.0,Zone 2,Zone 3
+2026-03-16 23:36:27,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-03-17 03:07:23,Himachal Pradesh,Chamba,Udaipur,6.1,,,
+2026-03-17 03:22:06,Himachal Pradesh,Chamba,Udaipur,6.1,,,
+2026-03-17 04:17:14,Himachal Pradesh,Chamba,Udaipur,5.9,,,
+2026-03-17 10:32:10,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-03-17 13:09:00,Himachal Pradesh,Chamba,Udaipur,18.1,55.0,Zone 3,Zone 4
+2026-03-17 14:20:44,Himachal Pradesh,Chamba,Udaipur,18.9,61.0,Zone 3,Zone 4
+2026-03-17 14:34:19,Himachal Pradesh,Chamba,Udaipur,,61.0,,
+2026-03-17 16:18:49,Himachal Pradesh,Chamba,Udaipur,21.2,49.0,Zone 3,Zone 4
+2026-03-17 16:36:44,Himachal Pradesh,Chamba,Udaipur,,49.0,,
+2026-03-17 17:12:41,Himachal Pradesh,Chamba,Udaipur,19.2,77.0,Zone 3,Zone 4
+2026-03-17 17:24:06,Himachal Pradesh,Chamba,Udaipur,19.2,77.0,Zone 3,Zone 4
+2026-03-17 18:34:56,Himachal Pradesh,Chamba,Udaipur,,86.0,,
+2026-03-17 19:16:45,Himachal Pradesh,Chamba,Udaipur,13.6,92.0,Zone 2,Zone 4
+2026-03-17 21:34:32,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-03-17 23:28:08,Himachal Pradesh,Chamba,Udaipur,10.7,99.0,Zone 2,Zone 3
+2026-03-17 23:35:27,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-03-18 00:30:45,Himachal Pradesh,Chamba,Udaipur,10.7,99.0,Zone 2,Zone 3
+2026-03-18 03:06:13,Himachal Pradesh,Chamba,Udaipur,10.7,99.0,Zone 2,Zone 3
+2026-03-18 03:21:09,Himachal Pradesh,Chamba,Udaipur,10.7,99.0,Zone 2,Zone 3
+2026-03-18 07:26:30,Himachal Pradesh,Chamba,Udaipur,11.0,99.0,Zone 2,Zone 4
+2026-03-18 11:32:31,Himachal Pradesh,Chamba,Udaipur,,86.0,,
+2026-03-18 13:21:22,Himachal Pradesh,Chamba,Udaipur,16.8,89.0,Zone 3,Zone 4
+2026-03-18 13:30:01,Himachal Pradesh,Chamba,Udaipur,16.8,89.0,Zone 3,Zone 4
+2026-03-18 17:13:51,Himachal Pradesh,Chamba,Udaipur,13.1,99.0,Zone 2,Zone 4
+2026-03-18 17:38:52,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-03-18 23:30:26,Himachal Pradesh,Chamba,Udaipur,11.0,,,
+2026-03-19 04:12:55,Himachal Pradesh,Chamba,Udaipur,11.0,,,
+2026-03-19 11:27:15,Himachal Pradesh,Chamba,Udaipur,13.4,99.0,Zone 2,Zone 4
+2026-03-19 17:04:43,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-03-19 17:16:14,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-03-19 21:23:18,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-03-19 21:34:11,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-03-19 23:22:53,Himachal Pradesh,Chamba,Udaipur,13.2,,,
+2026-03-20 00:25:17,Himachal Pradesh,Chamba,Udaipur,13.1,,,
+2026-03-20 02:24:01,Himachal Pradesh,Chamba,Udaipur,12.8,,,
+2026-03-20 03:03:12,Himachal Pradesh,Chamba,Udaipur,12.7,,,
+2026-03-20 03:17:40,Himachal Pradesh,Chamba,Udaipur,12.7,,,
+2026-03-20 10:27:19,Himachal Pradesh,Chamba,Udaipur,10.9,,,
+2026-03-20 11:20:30,Himachal Pradesh,Chamba,Udaipur,10.8,,,
+2026-03-20 15:08:42,Himachal Pradesh,Chamba,Udaipur,11.7,,,
+2026-03-20 15:26:33,Himachal Pradesh,Chamba,Udaipur,11.7,,,
+2026-03-20 17:12:03,Himachal Pradesh,Chamba,Udaipur,12.1,,,
+2026-03-20 18:24:10,Himachal Pradesh,Chamba,Udaipur,11.8,,,
+2026-03-20 19:31:23,Himachal Pradesh,Chamba,Udaipur,11.0,,,
+2026-03-20 20:22:50,Himachal Pradesh,Chamba,Udaipur,10.4,,,
+2026-03-20 21:09:22,Himachal Pradesh,Chamba,Udaipur,9.8,,,
+2026-03-21 00:13:59,Himachal Pradesh,Chamba,Udaipur,8.4,,,
+2026-03-21 02:17:34,Himachal Pradesh,Chamba,Udaipur,7.6,,,
+2026-03-21 04:11:00,Himachal Pradesh,Chamba,Udaipur,7.1,,,
+2026-03-21 05:10:06,Himachal Pradesh,Chamba,Udaipur,6.9,,,
+2026-03-21 08:14:45,Himachal Pradesh,Chamba,Udaipur,6.4,,,
+2026-03-21 17:03:38,Himachal Pradesh,Chamba,Udaipur,19.9,65.0,Zone 3,Zone 4
+2026-03-21 17:22:09,Himachal Pradesh,Chamba,Udaipur,19.9,65.0,Zone 3,Zone 4
+2026-03-21 18:12:03,Himachal Pradesh,Chamba,Udaipur,18.5,80.0,Zone 3,Zone 4
+2026-03-21 18:40:21,Himachal Pradesh,Chamba,Udaipur,,80.0,,
+2026-03-21 19:11:21,Himachal Pradesh,Chamba,Udaipur,,93.0,,
+2026-03-21 19:31:40,Himachal Pradesh,Chamba,Udaipur,,93.0,,
+2026-03-22 02:09:44,Himachal Pradesh,Chamba,Udaipur,9.8,,,
+2026-03-22 14:20:13,Himachal Pradesh,Chamba,Udaipur,,62.0,,
+2026-03-22 15:14:16,Himachal Pradesh,Chamba,Udaipur,,62.0,,
+2026-03-22 18:14:10,Himachal Pradesh,Chamba,Udaipur,21.0,76.0,Zone 3,Zone 4
+2026-03-22 19:13:04,Himachal Pradesh,Chamba,Udaipur,,85.0,,
+2026-03-22 19:33:14,Himachal Pradesh,Chamba,Udaipur,,85.0,,
+2026-03-22 21:25:58,Himachal Pradesh,Chamba,Udaipur,16.1,99.0,Zone 3,Zone 4
+2026-03-23 00:03:13,Himachal Pradesh,Chamba,Udaipur,13.5,99.0,Zone 2,Zone 4
+2026-03-23 00:23:08,Himachal Pradesh,Chamba,Udaipur,13.5,99.0,Zone 2,Zone 4
+2026-03-23 01:06:19,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-03-23 01:23:08,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-03-23 02:10:50,Himachal Pradesh,Chamba,Udaipur,13.0,,,
+2026-03-23 03:06:37,Himachal Pradesh,Chamba,Udaipur,12.9,,,
+2026-03-23 03:26:42,Himachal Pradesh,Chamba,Udaipur,12.9,,,
+2026-03-23 04:08:34,Himachal Pradesh,Chamba,Udaipur,12.6,,,
+2026-03-23 11:39:59,Himachal Pradesh,Chamba,Udaipur,,72.0,,
+2026-03-23 18:30:57,Himachal Pradesh,Chamba,Udaipur,15.7,99.0,Zone 3,Zone 4
+2026-03-23 19:13:47,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-03-23 22:02:57,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-03-23 22:29:22,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-03-24 01:17:06,Himachal Pradesh,Chamba,Udaipur,13.3,,,
+2026-03-24 02:06:18,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-03-24 02:23:58,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-03-24 03:04:33,Himachal Pradesh,Chamba,Udaipur,11.4,99.0,Zone 2,Zone 4
+2026-03-24 03:19:32,Himachal Pradesh,Chamba,Udaipur,11.4,99.0,Zone 2,Zone 4
+2026-03-24 08:22:53,Himachal Pradesh,Chamba,Udaipur,10.9,,,
+2026-03-24 11:28:53,Himachal Pradesh,Chamba,Udaipur,20.7,60.0,Zone 3,Zone 4
+2026-03-24 11:40:31,Himachal Pradesh,Chamba,Udaipur,,60.0,,
+2026-03-24 12:37:39,Himachal Pradesh,Chamba,Udaipur,,54.0,,
+2026-03-24 13:09:37,Himachal Pradesh,Chamba,Udaipur,,54.0,,
+2026-03-24 18:35:31,Himachal Pradesh,Chamba,Udaipur,,76.0,,
+2026-03-24 19:30:51,Himachal Pradesh,Chamba,Udaipur,18.6,,,
+2026-03-25 00:29:51,Himachal Pradesh,Chamba,Udaipur,12.8,99.0,Zone 2,Zone 4
+2026-03-25 02:27:02,Himachal Pradesh,Chamba,Udaipur,11.5,99.0,Zone 2,Zone 4
+2026-03-25 03:06:20,Himachal Pradesh,Chamba,Udaipur,11.0,99.0,Zone 2,Zone 4
+2026-03-25 03:20:13,Himachal Pradesh,Chamba,Udaipur,11.0,99.0,Zone 2,Zone 4
+2026-03-25 07:25:35,Himachal Pradesh,Chamba,Udaipur,9.5,,,
+2026-03-25 13:08:43,Himachal Pradesh,Chamba,Udaipur,25.1,47.0,Zone 3,Zone 4
+2026-03-25 15:23:08,Himachal Pradesh,Chamba,Udaipur,,57.0,,
+2026-03-25 15:35:56,Himachal Pradesh,Chamba,Udaipur,,57.0,,
+2026-03-25 17:11:06,Himachal Pradesh,Chamba,Udaipur,23.8,66.0,Zone 3,Zone 4
+2026-03-25 17:24:09,Himachal Pradesh,Chamba,Udaipur,23.8,66.0,Zone 3,Zone 4
+2026-03-25 20:27:15,Himachal Pradesh,Chamba,Udaipur,19.3,88.0,Zone 3,Zone 4
+2026-03-25 23:27:20,Himachal Pradesh,Chamba,Udaipur,16.5,99.0,Zone 3,Zone 4
+2026-03-25 23:36:07,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-03-26 03:07:05,Himachal Pradesh,Chamba,Udaipur,18.6,71.0,Zone 3,Zone 4
+2026-03-26 03:22:03,Himachal Pradesh,Chamba,Udaipur,18.6,71.0,Zone 3,Zone 4
+2026-03-26 07:32:33,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-03-26 14:21:38,Himachal Pradesh,Chamba,Udaipur,24.7,55.0,Zone 3,Zone 4
+2026-03-26 17:19:23,Himachal Pradesh,Chamba,Udaipur,23.6,71.0,Zone 3,Zone 4
+2026-03-26 18:37:59,Himachal Pradesh,Chamba,Udaipur,,76.0,,
+2026-03-27 01:28:23,Himachal Pradesh,Chamba,Udaipur,13.4,99.0,Zone 2,Zone 4
+2026-03-27 03:11:54,Himachal Pradesh,Chamba,Udaipur,12.5,99.0,Zone 2,Zone 4
+2026-03-27 12:19:30,Himachal Pradesh,Chamba,Udaipur,24.3,61.0,Zone 3,Zone 4
+2026-03-27 12:34:08,Himachal Pradesh,Chamba,Udaipur,,61.0,,
+2026-03-27 14:17:32,Himachal Pradesh,Chamba,Udaipur,,56.0,,
+2026-03-27 14:37:08,Himachal Pradesh,Chamba,Udaipur,,56.0,,
+2026-03-27 16:34:07,Himachal Pradesh,Chamba,Udaipur,,60.0,,
+2026-03-27 17:10:45,Himachal Pradesh,Chamba,Udaipur,25.4,,,
+2026-03-27 17:23:20,Himachal Pradesh,Chamba,Udaipur,25.4,,,
+2026-03-27 18:29:51,Himachal Pradesh,Chamba,Udaipur,23.8,64.0,Zone 3,Zone 4
+2026-03-27 21:21:31,Himachal Pradesh,Chamba,Udaipur,17.1,94.0,Zone 3,Zone 4
+2026-03-27 23:18:25,Himachal Pradesh,Chamba,Udaipur,15.3,99.0,Zone 3,Zone 4
+2026-03-28 00:23:02,Himachal Pradesh,Chamba,Udaipur,14.6,99.0,Zone 3,Zone 4
+2026-03-28 05:13:12,Himachal Pradesh,Chamba,Udaipur,12.5,66.0,Zone 2,Zone 4
+2026-03-28 13:14:15,Himachal Pradesh,Chamba,Udaipur,24.3,,,
+2026-03-28 14:06:40,Himachal Pradesh,Chamba,Udaipur,,72.0,,
+2026-03-28 14:26:29,Himachal Pradesh,Chamba,Udaipur,,72.0,,
+2026-03-28 17:08:35,Himachal Pradesh,Chamba,Udaipur,23.9,74.0,Zone 3,Zone 5
+2026-03-29 05:12:29,Himachal Pradesh,Chamba,Udaipur,16.4,99.0,Zone 3,Zone 4
+2026-03-29 15:05:04,Himachal Pradesh,Chamba,Udaipur,24.6,68.0,Zone 4,Zone 4
+2026-03-29 15:20:57,Himachal Pradesh,Chamba,Udaipur,24.6,68.0,Zone 4,Zone 4
+2026-03-29 19:22:33,Himachal Pradesh,Chamba,Udaipur,19.8,90.0,Zone 3,Zone 4
+2026-03-29 19:38:37,Himachal Pradesh,Chamba,Udaipur,,90.0,,
+2026-03-30 02:17:40,Himachal Pradesh,Chamba,Udaipur,14.6,99.0,Zone 3,Zone 4
+2026-03-30 05:14:42,Himachal Pradesh,Chamba,Udaipur,13.3,,,
+2026-03-30 20:32:50,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-03-30 23:04:44,Himachal Pradesh,Chamba,Udaipur,14.4,,,
+2026-03-30 23:23:57,Himachal Pradesh,Chamba,Udaipur,14.4,,,
+2026-03-31 05:03:43,Himachal Pradesh,Chamba,Udaipur,11.9,,,
+2026-03-31 05:18:56,Himachal Pradesh,Chamba,Udaipur,11.9,,,
+2026-03-31 15:35:23,Himachal Pradesh,Chamba,Udaipur,,53.0,,
+2026-03-31 21:41:25,Himachal Pradesh,Chamba,Udaipur,,93.0,,
+2026-04-01 01:27:07,Himachal Pradesh,Chamba,Udaipur,20.3,51.0,Zone 3,Zone 4
+2026-04-01 01:38:56,Himachal Pradesh,Chamba,Udaipur,,51.0,,
+2026-04-01 02:38:27,Himachal Pradesh,Chamba,Udaipur,,83.0,,
+2026-04-01 03:07:22,Himachal Pradesh,Chamba,Udaipur,15.2,92.0,Zone 3,Zone 4
+2026-04-01 03:37:41,Himachal Pradesh,Chamba,Udaipur,,92.0,,
+2026-04-01 04:21:43,Himachal Pradesh,Chamba,Udaipur,14.7,,,
+2026-04-01 05:03:00,Himachal Pradesh,Chamba,Udaipur,,92.0,,
+2026-04-01 05:15:16,Himachal Pradesh,Chamba,Udaipur,14.5,92.0,Zone 3,Zone 4
+2026-04-01 09:08:46,Himachal Pradesh,Chamba,Udaipur,19.7,74.0,Zone 3,Zone 4
+2026-04-01 11:33:27,Himachal Pradesh,Chamba,Udaipur,,58.0,,
+2026-04-02 12:23:41,Himachal Pradesh,Chamba,Udaipur,23.4,67.0,Zone 3,Zone 4
+2026-04-04 12:46:27,Himachal Pradesh,Chamba,Udaipur,14.1,,,
+2026-04-04 13:19:21,Himachal Pradesh,Chamba,Udaipur,14.1,,,
+2026-04-10 10:54:28,Himachal Pradesh,Chamba,Udaipur,20.0,59.0,Zone 3,Zone 4
+2026-04-10 11:38:01,Himachal Pradesh,Chamba,Udaipur,,59.0,,
+2026-04-11 18:23:03,Himachal Pradesh,Chamba,Udaipur,20.3,75.0,Zone 3,Zone 4
+2026-04-11 18:50:15,Himachal Pradesh,Chamba,Udaipur,,94.0,,
+2026-04-11 19:25:41,Himachal Pradesh,Chamba,Udaipur,,94.0,,
+2026-04-11 22:22:37,Himachal Pradesh,Chamba,Udaipur,14.6,,,
+2026-04-12 09:10:43,Himachal Pradesh,Chamba,Udaipur,14.0,99.0,Zone 2,Zone 4
+2026-04-12 11:32:40,Himachal Pradesh,Chamba,Udaipur,,67.0,,
+2026-04-12 12:41:23,Himachal Pradesh,Chamba,Udaipur,24.5,54.0,Zone 3,Zone 4
+2026-04-12 13:10:27,Himachal Pradesh,Chamba,Udaipur,24.5,54.0,Zone 3,Zone 4
+2026-04-12 14:14:43,Himachal Pradesh,Chamba,Udaipur,25.5,48.0,Zone 4,Zone 4
+2026-04-12 14:33:16,Himachal Pradesh,Chamba,Udaipur,,48.0,,
+2026-04-12 15:13:56,Himachal Pradesh,Chamba,Udaipur,25.5,49.0,Zone 4,Zone 4
+2026-04-12 15:26:41,Himachal Pradesh,Chamba,Udaipur,25.5,49.0,Zone 4,Zone 4
+2026-04-12 16:07:33,Himachal Pradesh,Chamba,Udaipur,25.4,48.0,Zone 4,Zone 4
+2026-04-12 16:24:45,Himachal Pradesh,Chamba,Udaipur,25.4,48.0,Zone 4,Zone 4
+2026-04-12 17:14:34,Himachal Pradesh,Chamba,Udaipur,25.0,45.0,Zone 3,Zone 4
+2026-04-12 18:26:31,Himachal Pradesh,Chamba,Udaipur,24.6,52.0,Zone 3,Zone 4
+2026-04-12 18:52:49,Himachal Pradesh,Chamba,Udaipur,20.7,75.0,Zone 3,Zone 4
+2026-04-12 19:30:46,Himachal Pradesh,Chamba,Udaipur,,75.0,,
+2026-04-12 21:35:31,Himachal Pradesh,Chamba,Udaipur,15.3,99.0,Zone 3,Zone 4
+2026-04-12 22:06:27,Himachal Pradesh,Chamba,Udaipur,15.3,99.0,Zone 3,Zone 4
+2026-04-12 22:26:22,Himachal Pradesh,Chamba,Udaipur,15.3,99.0,Zone 3,Zone 4
+2026-04-12 23:04:28,Himachal Pradesh,Chamba,Udaipur,14.2,99.0,Zone 3,Zone 4
+2026-04-12 23:18:36,Himachal Pradesh,Chamba,Udaipur,14.2,99.0,Zone 3,Zone 4
+2026-04-13 00:13:25,Himachal Pradesh,Chamba,Udaipur,13.4,99.0,Zone 2,Zone 4
+2026-04-13 00:35:23,Himachal Pradesh,Chamba,Udaipur,13.2,99.0,Zone 2,Zone 4
+2026-04-13 01:09:03,Himachal Pradesh,Chamba,Udaipur,13.2,99.0,Zone 2,Zone 4
+2026-04-13 01:20:38,Himachal Pradesh,Chamba,Udaipur,13.2,99.0,Zone 2,Zone 4
+2026-04-13 04:01:29,Himachal Pradesh,Chamba,Udaipur,11.8,99.0,Zone 2,Zone 4
+2026-04-13 05:03:12,Himachal Pradesh,Chamba,Udaipur,11.3,99.0,Zone 2,Zone 4
+2026-04-13 05:19:57,Himachal Pradesh,Chamba,Udaipur,11.3,99.0,Zone 2,Zone 4
+2026-04-13 07:55:31,Himachal Pradesh,Chamba,Udaipur,,14.0,,
+2026-04-13 09:18:53,Himachal Pradesh,Chamba,Udaipur,15.5,97.0,Zone 3,Zone 4
+2026-04-13 11:09:55,Himachal Pradesh,Chamba,Udaipur,22.5,64.0,Zone 3,Zone 4
+2026-04-13 15:28:22,Himachal Pradesh,Chamba,Udaipur,27.1,42.0,Zone 4,Zone 4
+2026-04-13 15:50:52,Himachal Pradesh,Chamba,Udaipur,27.2,41.0,Zone 4,Zone 4
+2026-04-13 16:48:00,Himachal Pradesh,Chamba,Udaipur,26.6,47.0,Zone 4,Zone 4
+2026-04-13 17:25:55,Himachal Pradesh,Chamba,Udaipur,26.6,47.0,Zone 4,Zone 4
+2026-04-13 18:50:56,Himachal Pradesh,Chamba,Udaipur,,68.0,,
+2026-04-13 19:35:51,Himachal Pradesh,Chamba,Udaipur,,68.0,,
+2026-04-13 21:14:21,Himachal Pradesh,Chamba,Udaipur,17.7,94.0,Zone 3,Zone 4
+2026-04-14 10:53:32,Himachal Pradesh,Chamba,Udaipur,23.8,64.0,Zone 3,Zone 4
+2026-04-14 11:38:56,Himachal Pradesh,Chamba,Udaipur,,64.0,,
+2026-04-14 12:57:35,Himachal Pradesh,Chamba,Udaipur,27.7,47.0,Zone 4,Zone 4
+2026-04-14 13:45:17,Himachal Pradesh,Chamba,Udaipur,28.3,46.0,Zone 4,Zone 4
+2026-04-14 14:47:25,Himachal Pradesh,Chamba,Udaipur,28.9,44.0,Zone 4,Zone 4
+2026-04-14 15:30:56,Himachal Pradesh,Chamba,Udaipur,,44.0,,
+2026-04-14 16:32:56,Himachal Pradesh,Chamba,Udaipur,,43.0,,
+2026-04-14 17:35:00,Himachal Pradesh,Chamba,Udaipur,,41.0,,
+2026-04-14 18:14:28,Himachal Pradesh,Chamba,Udaipur,27.7,49.0,Zone 4,Zone 4
+2026-04-14 20:20:42,Himachal Pradesh,Chamba,Udaipur,,82.0,,
+2026-04-14 20:28:39,Himachal Pradesh,Chamba,Udaipur,,82.0,,
+2026-04-14 21:36:47,Himachal Pradesh,Chamba,Udaipur,,92.0,,
+2026-04-14 21:50:41,Himachal Pradesh,Chamba,Udaipur,17.3,94.0,Zone 3,Zone 4
+2026-04-15 02:36:14,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-04-15 03:19:45,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-04-15 03:34:08,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-04-15 04:13:47,Himachal Pradesh,Chamba,Udaipur,12.8,99.0,Zone 2,Zone 4
+2026-04-15 04:29:16,Himachal Pradesh,Chamba,Udaipur,12.8,99.0,Zone 2,Zone 4
+2026-04-15 07:39:09,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-04-15 09:05:45,Himachal Pradesh,Chamba,Udaipur,17.3,87.0,Zone 3,Zone 4
+2026-04-15 10:52:45,Himachal Pradesh,Chamba,Udaipur,24.5,59.0,Zone 3,Zone 4
+2026-04-15 12:59:08,Himachal Pradesh,Chamba,Udaipur,28.4,45.0,Zone 4,Zone 4
+2026-04-15 13:33:51,Himachal Pradesh,Chamba,Udaipur,,45.0,,
+2026-04-15 15:18:35,Himachal Pradesh,Chamba,Udaipur,29.4,43.0,Zone 4,Zone 4
+2026-04-15 16:29:22,Himachal Pradesh,Chamba,Udaipur,29.2,41.0,Zone 4,Zone 4
+2026-04-15 17:27:28,Himachal Pradesh,Chamba,Udaipur,29.3,39.0,Zone 4,Zone 4
+2026-04-15 18:13:13,Himachal Pradesh,Chamba,Udaipur,28.8,40.0,Zone 4,Zone 4
+2026-04-15 20:21:30,Himachal Pradesh,Chamba,Udaipur,21.0,77.0,Zone 3,Zone 4
+2026-04-15 20:36:03,Himachal Pradesh,Chamba,Udaipur,,77.0,,
+2026-04-16 01:12:24,Himachal Pradesh,Chamba,Udaipur,15.6,99.0,Zone 3,Zone 4
+2026-04-16 01:33:29,Himachal Pradesh,Chamba,Udaipur,,99.0,,
+2026-04-16 10:59:47,Himachal Pradesh,Chamba,Udaipur,24.8,59.0,Zone 3,Zone 4
+2026-04-16 11:43:12,Himachal Pradesh,Chamba,Udaipur,27.7,46.0,Zone 4,Zone 4
+2026-04-16 14:47:21,Himachal Pradesh,Chamba,Udaipur,30.6,35.0,Zone 4,Zone 4
+2026-04-16 15:31:46,Himachal Pradesh,Chamba,Udaipur,,35.0,,
+2026-04-16 16:32:44,Himachal Pradesh,Chamba,Udaipur,,35.0,,
+2026-04-16 17:34:57,Himachal Pradesh,Chamba,Udaipur,,37.0,,
+2026-04-16 18:17:07,Himachal Pradesh,Chamba,Udaipur,27.5,55.0,Zone 4,Zone 5
+2026-04-16 20:24:07,Himachal Pradesh,Chamba,Udaipur,20.8,77.0,Zone 3,Zone 4
+2026-04-16 20:35:42,Himachal Pradesh,Chamba,Udaipur,,77.0,,

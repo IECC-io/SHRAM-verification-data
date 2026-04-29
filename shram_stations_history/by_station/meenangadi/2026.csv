@@ -1,0 +1,149 @@
+logged_at_ist,state,district,station,Ta_C,RH_pct,zone_light,zone_hard
+2026-01-22 00:41:10,Kerala,Wayanad,Meenangadi,16.7,,,
+2026-01-22 00:45:21,Kerala,Wayanad,Meenangadi,16.7,,,
+2026-01-22 10:40:02,Kerala,Wayanad,Meenangadi,21.5,100.0,Zone 3,Zone 5
+2026-01-22 10:45:26,Kerala,Wayanad,Meenangadi,21.5,,,
+2026-01-23 00:38:15,Kerala,Wayanad,Meenangadi,15.3,100.0,Zone 3,Zone 4
+2026-01-23 00:42:02,Kerala,Wayanad,Meenangadi,15.3,100.0,Zone 3,Zone 4
+2026-01-23 01:34:34,Kerala,Wayanad,Meenangadi,,100.0,,
+2026-01-23 01:40:32,Kerala,Wayanad,Meenangadi,,100.0,,
+2026-01-24 00:37:35,Kerala,Wayanad,Meenangadi,16.5,100.0,Zone 3,Zone 4
+2026-01-24 00:42:23,Kerala,Wayanad,Meenangadi,16.5,,,
+2026-01-25 00:33:57,Kerala,Wayanad,Meenangadi,20.4,100.0,Zone 3,Zone 5
+2026-01-25 00:37:40,Kerala,Wayanad,Meenangadi,20.4,100.0,Zone 3,Zone 5
+2026-01-26 00:34:02,Kerala,Wayanad,Meenangadi,18.8,100.0,Zone 3,Zone 4
+2026-01-26 00:37:40,Kerala,Wayanad,Meenangadi,18.8,100.0,Zone 3,Zone 4
+2026-01-27 00:34:20,Kerala,Wayanad,Meenangadi,19.6,100.0,Zone 3,Zone 4
+2026-01-27 00:36:14,Kerala,Wayanad,Meenangadi,19.6,100.0,Zone 3,Zone 4
+2026-01-28 00:47:52,Kerala,Wayanad,Meenangadi,21.5,,,
+2026-01-28 00:49:10,Kerala,Wayanad,Meenangadi,21.5,,,
+2026-01-30 01:11:53,Kerala,Wayanad,Meenangadi,19.4,,,
+2026-01-30 01:15:20,Kerala,Wayanad,Meenangadi,19.4,,,
+2026-02-01 00:30:37,Kerala,Wayanad,Meenangadi,16.8,100.0,Zone 3,Zone 4
+2026-02-01 00:32:15,Kerala,Wayanad,Meenangadi,16.8,100.0,Zone 3,Zone 4
+2026-02-01 01:08:57,Kerala,Wayanad,Meenangadi,16.8,,,
+2026-02-02 00:35:16,Kerala,Wayanad,Meenangadi,20.2,100.0,Zone 3,Zone 5
+2026-02-02 00:36:17,Kerala,Wayanad,Meenangadi,20.2,100.0,Zone 3,Zone 5
+2026-02-08 00:35:09,Kerala,Wayanad,Meenangadi,16.0,100.0,Zone 3,Zone 4
+2026-02-08 00:36:58,Kerala,Wayanad,Meenangadi,16.0,100.0,Zone 3,Zone 4
+2026-02-09 00:22:10,Kerala,Wayanad,Meenangadi,18.5,100.0,Zone 3,Zone 4
+2026-02-09 00:52:47,Kerala,Wayanad,Meenangadi,18.5,,,
+2026-02-09 01:04:13,Kerala,Wayanad,Meenangadi,18.5,,,
+2026-02-11 00:47:32,Kerala,Wayanad,Meenangadi,18.4,,,
+2026-02-11 01:11:26,Kerala,Wayanad,Meenangadi,18.4,,,
+2026-02-13 00:29:14,Kerala,Wayanad,Meenangadi,17.4,100.0,Zone 3,Zone 4
+2026-02-13 01:06:21,Kerala,Wayanad,Meenangadi,17.4,,,
+2026-02-13 09:52:59,Kerala,Wayanad,Meenangadi,18.0,,,
+2026-02-14 00:57:34,Kerala,Wayanad,Meenangadi,19.2,,,
+2026-02-14 01:10:59,Kerala,Wayanad,Meenangadi,19.2,,,
+2026-02-15 00:51:48,Kerala,Wayanad,Meenangadi,18.8,,,
+2026-02-15 01:03:48,Kerala,Wayanad,Meenangadi,18.8,,,
+2026-02-16 00:52:49,Kerala,Wayanad,Meenangadi,19.7,,,
+2026-02-16 01:05:24,Kerala,Wayanad,Meenangadi,19.7,,,
+2026-02-17 00:31:22,Kerala,Wayanad,Meenangadi,19.9,100.0,Zone 3,Zone 5
+2026-02-17 01:01:02,Kerala,Wayanad,Meenangadi,19.9,,,
+2026-02-17 01:09:45,Kerala,Wayanad,Meenangadi,19.9,,,
+2026-02-18 00:23:47,Kerala,Wayanad,Meenangadi,19.2,100.0,Zone 3,Zone 4
+2026-02-18 01:01:23,Kerala,Wayanad,Meenangadi,19.2,,,
+2026-02-18 01:15:03,Kerala,Wayanad,Meenangadi,19.2,,,
+2026-02-19 01:02:01,Kerala,Wayanad,Meenangadi,19.3,,,
+2026-02-19 01:15:21,Kerala,Wayanad,Meenangadi,19.3,,,
+2026-02-20 00:56:23,Kerala,Wayanad,Meenangadi,19.6,,,
+2026-02-20 01:07:48,Kerala,Wayanad,Meenangadi,19.6,,,
+2026-02-21 00:32:00,Kerala,Wayanad,Meenangadi,21.6,100.0,Zone 3,Zone 5
+2026-02-21 01:05:31,Kerala,Wayanad,Meenangadi,21.6,,,
+2026-02-21 01:11:48,Kerala,Wayanad,Meenangadi,21.6,,,
+2026-02-22 00:51:46,Kerala,Wayanad,Meenangadi,21.4,,,
+2026-02-22 01:03:45,Kerala,Wayanad,Meenangadi,21.4,,,
+2026-02-23 00:52:01,Kerala,Wayanad,Meenangadi,22.9,,,
+2026-02-23 01:04:36,Kerala,Wayanad,Meenangadi,22.9,,,
+2026-02-24 00:42:35,Kerala,Wayanad,Meenangadi,20.5,,,
+2026-02-25 00:27:36,Kerala,Wayanad,Meenangadi,20.5,100.0,Zone 3,Zone 5
+2026-02-25 00:45:23,Kerala,Wayanad,Meenangadi,20.5,,,
+2026-03-10 00:35:59,Kerala,Wayanad,Meenangadi,22.7,100.0,Zone 3,Zone 5
+2026-03-10 01:09:38,Kerala,Wayanad,Meenangadi,22.7,,,
+2026-03-11 00:33:52,Kerala,Wayanad,Meenangadi,19.4,100.0,Zone 3,Zone 4
+2026-03-11 01:06:53,Kerala,Wayanad,Meenangadi,19.4,,,
+2026-03-12 00:58:11,Kerala,Wayanad,Meenangadi,21.4,,,
+2026-03-12 01:10:44,Kerala,Wayanad,Meenangadi,21.4,,,
+2026-03-13 00:37:19,Kerala,Wayanad,Meenangadi,21.2,100.0,Zone 3,Zone 5
+2026-03-13 01:11:42,Kerala,Wayanad,Meenangadi,21.2,,,
+2026-03-13 19:29:40,Kerala,Wayanad,Meenangadi,26.3,100.0,Zone 4,Zone 5
+2026-03-14 00:29:57,Kerala,Wayanad,Meenangadi,23.0,100.0,Zone 3,Zone 5
+2026-03-14 01:00:00,Kerala,Wayanad,Meenangadi,23.0,,,
+2026-03-14 01:10:51,Kerala,Wayanad,Meenangadi,23.0,,,
+2026-03-15 00:24:25,Kerala,Wayanad,Meenangadi,22.6,100.0,Zone 3,Zone 5
+2026-03-15 00:55:30,Kerala,Wayanad,Meenangadi,22.6,,,
+2026-03-15 01:06:50,Kerala,Wayanad,Meenangadi,22.6,,,
+2026-03-16 00:56:46,Kerala,Wayanad,Meenangadi,20.3,,,
+2026-03-16 01:07:45,Kerala,Wayanad,Meenangadi,20.3,,,
+2026-03-16 19:33:13,Kerala,Wayanad,Meenangadi,,100.0,,
+2026-03-17 00:36:50,Kerala,Wayanad,Meenangadi,18.5,100.0,Zone 3,Zone 4
+2026-03-17 00:50:02,Kerala,Wayanad,Meenangadi,18.5,,,
+2026-03-18 00:30:45,Kerala,Wayanad,Meenangadi,20.7,100.0,Zone 3,Zone 5
+2026-03-18 00:50:09,Kerala,Wayanad,Meenangadi,20.7,,,
+2026-03-19 00:39:27,Kerala,Wayanad,Meenangadi,20.4,100.0,Zone 3,Zone 5
+2026-03-19 00:47:58,Kerala,Wayanad,Meenangadi,20.4,,,
+2026-03-20 01:01:11,Kerala,Wayanad,Meenangadi,20.6,,,
+2026-03-20 01:15:04,Kerala,Wayanad,Meenangadi,20.6,,,
+2026-03-21 00:36:14,Kerala,Wayanad,Meenangadi,19.9,100.0,Zone 3,Zone 5
+2026-03-21 01:06:49,Kerala,Wayanad,Meenangadi,19.9,,,
+2026-03-22 00:52:43,Kerala,Wayanad,Meenangadi,20.7,,,
+2026-03-22 01:05:08,Kerala,Wayanad,Meenangadi,20.7,,,
+2026-03-23 00:53:54,Kerala,Wayanad,Meenangadi,22.6,,,
+2026-03-23 01:06:19,Kerala,Wayanad,Meenangadi,22.6,,,
+2026-03-24 01:02:32,Kerala,Wayanad,Meenangadi,21.8,,,
+2026-03-25 00:29:51,Kerala,Wayanad,Meenangadi,20.7,100.0,Zone 3,Zone 5
+2026-03-25 00:49:49,Kerala,Wayanad,Meenangadi,20.7,,,
+2026-03-26 00:23:54,Kerala,Wayanad,Meenangadi,23.9,100.0,Zone 4,Zone 5
+2026-03-26 00:41:08,Kerala,Wayanad,Meenangadi,23.9,100.0,Zone 4,Zone 5
+2026-03-26 01:15:48,Kerala,Wayanad,Meenangadi,23.9,,,
+2026-03-27 00:49:26,Kerala,Wayanad,Meenangadi,24.0,,,
+2026-03-28 00:56:31,Kerala,Wayanad,Meenangadi,24.2,,,
+2026-03-28 01:11:36,Kerala,Wayanad,Meenangadi,24.2,,,
+2026-03-29 00:27:45,Kerala,Wayanad,Meenangadi,20.6,100.0,Zone 3,Zone 5
+2026-03-29 00:58:42,Kerala,Wayanad,Meenangadi,20.6,,,
+2026-03-29 01:09:47,Kerala,Wayanad,Meenangadi,20.6,,,
+2026-03-29 10:57:34,Kerala,Wayanad,Meenangadi,27.0,100.0,Zone 4,Zone 5
+2026-03-30 00:29:59,Kerala,Wayanad,Meenangadi,23.5,100.0,Zone 3,Zone 5
+2026-03-30 01:01:31,Kerala,Wayanad,Meenangadi,23.5,,,
+2026-03-30 01:11:13,Kerala,Wayanad,Meenangadi,23.5,,,
+2026-03-31 00:27:14,Kerala,Wayanad,Meenangadi,21.4,100.0,Zone 3,Zone 5
+2026-04-01 00:28:57,Kerala,Wayanad,Meenangadi,23.5,100.0,Zone 3,Zone 5
+2026-04-01 00:47:44,Kerala,Wayanad,Meenangadi,23.5,,,
+2026-04-03 00:24:38,Kerala,Wayanad,Meenangadi,24.0,100.0,Zone 4,Zone 5
+2026-04-03 01:03:50,Kerala,Wayanad,Meenangadi,24.0,,,
+2026-04-04 00:33:21,Kerala,Wayanad,Meenangadi,21.6,100.0,Zone 3,Zone 5
+2026-04-04 01:08:33,Kerala,Wayanad,Meenangadi,21.6,,,
+2026-04-06 00:31:20,Kerala,Wayanad,Meenangadi,23.0,100.0,Zone 3,Zone 5
+2026-04-06 01:03:27,Kerala,Wayanad,Meenangadi,23.0,,,
+2026-04-06 01:12:40,Kerala,Wayanad,Meenangadi,23.0,,,
+2026-04-07 00:26:26,Kerala,Wayanad,Meenangadi,23.1,100.0,Zone 3,Zone 5
+2026-04-07 00:46:20,Kerala,Wayanad,Meenangadi,23.1,,,
+2026-04-08 00:33:17,Kerala,Wayanad,Meenangadi,21.1,100.0,Zone 3,Zone 5
+2026-04-08 01:12:34,Kerala,Wayanad,Meenangadi,21.1,,,
+2026-04-10 00:32:30,Kerala,Wayanad,Meenangadi,23.0,100.0,Zone 3,Zone 5
+2026-04-10 00:54:54,Kerala,Wayanad,Meenangadi,23.0,,,
+2026-04-11 00:39:50,Kerala,Wayanad,Meenangadi,23.6,100.0,Zone 4,Zone 5
+2026-04-11 01:13:08,Kerala,Wayanad,Meenangadi,23.6,,,
+2026-04-11 09:54:49,Kerala,Wayanad,Meenangadi,25.2,,,
+2026-04-12 00:32:44,Kerala,Wayanad,Meenangadi,22.9,100.0,Zone 3,Zone 5
+2026-04-12 01:04:33,Kerala,Wayanad,Meenangadi,22.9,,,
+2026-04-12 01:13:24,Kerala,Wayanad,Meenangadi,22.9,,,
+2026-04-13 00:35:23,Kerala,Wayanad,Meenangadi,23.6,100.0,Zone 4,Zone 5
+2026-04-13 01:09:03,Kerala,Wayanad,Meenangadi,23.6,,,
+2026-04-15 01:10:15,Kerala,Wayanad,Meenangadi,24.4,,,
+2026-04-16 01:12:24,Kerala,Wayanad,Meenangadi,24.3,,,
+2026-04-18 00:27:40,Kerala,Wayanad,Meenangadi,24.6,100.0,Zone 4,Zone 5
+2026-04-18 00:47:12,Kerala,Wayanad,Meenangadi,24.6,,,
+2026-04-19 00:36:25,Kerala,Wayanad,Meenangadi,25.6,100.0,Zone 4,Zone 5
+2026-04-19 01:10:29,Kerala,Wayanad,Meenangadi,25.6,,,
+2026-04-20 00:36:16,Kerala,Wayanad,Meenangadi,21.0,100.0,Zone 3,Zone 5
+2026-04-20 01:10:48,Kerala,Wayanad,Meenangadi,21.0,,,
+2026-04-21 00:32:14,Kerala,Wayanad,Meenangadi,21.2,100.0,Zone 3,Zone 5
+2026-04-22 00:51:57,Kerala,Wayanad,Meenangadi,23.9,,,
+2026-04-22 00:56:36,Kerala,Wayanad,Meenangadi,23.9,,,
+2026-04-23 00:51:27,Kerala,Wayanad,Meenangadi,21.2,,,
+2026-04-24 00:35:55,Kerala,Wayanad,Meenangadi,24.0,100.0,Zone 4,Zone 5
+2026-04-24 00:59:13,Kerala,Wayanad,Meenangadi,24.0,,,
+2026-04-25 01:05:42,Kerala,Wayanad,Meenangadi,21.6,,,

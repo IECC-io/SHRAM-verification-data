@@ -1,0 +1,458 @@
+logged_at_ist,state,district,station,Ta_C,RH_pct,zone_light,zone_hard
+2026-01-22 00:45:21,West Bengal,Durgapur,Kzi Airport,12.9,53.0,Zone 2,Zone 4
+2026-01-22 01:37:18,West Bengal,Durgapur,Kzi Airport,12.7,54.0,Zone 2,Zone 4
+2026-01-22 01:43:44,West Bengal,Durgapur,Kzi Airport,12.7,,,
+2026-01-22 02:37:50,West Bengal,Durgapur,Kzi Airport,,56.0,,
+2026-01-24 00:42:23,West Bengal,Durgapur,Kzi Airport,9.9,49.0,Zone 2,Zone 3
+2026-01-24 01:34:30,West Bengal,Durgapur,Kzi Airport,,49.0,,
+2026-01-24 01:39:53,West Bengal,Durgapur,Kzi Airport,,49.0,,
+2026-01-25 01:34:44,West Bengal,Durgapur,Kzi Airport,,53.0,,
+2026-01-25 01:38:53,West Bengal,Durgapur,Kzi Airport,11.7,56.0,Zone 2,Zone 4
+2026-01-25 02:38:10,West Bengal,Durgapur,Kzi Airport,,57.0,,
+2026-01-26 01:34:37,West Bengal,Durgapur,Kzi Airport,,61.0,,
+2026-01-26 01:39:52,West Bengal,Durgapur,Kzi Airport,13.0,65.0,Zone 2,Zone 4
+2026-01-26 02:34:16,West Bengal,Durgapur,Kzi Airport,,67.0,,
+2026-01-26 02:38:16,West Bengal,Durgapur,Kzi Airport,,67.0,,
+2026-01-27 02:24:36,West Bengal,Durgapur,Kzi Airport,13.7,68.0,Zone 2,Zone 4
+2026-01-27 02:25:20,West Bengal,Durgapur,Kzi Airport,13.7,68.0,Zone 2,Zone 4
+2026-01-28 00:47:52,West Bengal,Durgapur,Kzi Airport,14.2,54.0,Zone 2,Zone 4
+2026-01-28 00:49:10,West Bengal,Durgapur,Kzi Airport,14.2,54.0,Zone 2,Zone 4
+2026-01-29 00:47:14,West Bengal,Durgapur,Kzi Airport,15.3,59.0,Zone 2,Zone 4
+2026-01-29 02:32:46,West Bengal,Durgapur,Kzi Airport,,59.0,,
+2026-01-29 02:33:56,West Bengal,Durgapur,Kzi Airport,,59.0,,
+2026-01-30 01:11:53,West Bengal,Durgapur,Kzi Airport,17.6,49.0,Zone 3,Zone 4
+2026-01-30 01:15:20,West Bengal,Durgapur,Kzi Airport,17.6,49.0,Zone 3,Zone 4
+2026-01-30 02:27:47,West Bengal,Durgapur,Kzi Airport,17.1,51.0,Zone 3,Zone 4
+2026-01-30 02:28:43,West Bengal,Durgapur,Kzi Airport,17.1,51.0,Zone 3,Zone 4
+2026-02-01 01:08:57,West Bengal,Durgapur,Kzi Airport,12.2,57.0,Zone 2,Zone 4
+2026-02-02 02:24:37,West Bengal,Durgapur,Kzi Airport,12.5,68.0,Zone 2,Zone 4
+2026-02-02 02:25:30,West Bengal,Durgapur,Kzi Airport,12.5,68.0,Zone 2,Zone 4
+2026-02-04 01:35:58,West Bengal,Durgapur,Kzi Airport,,51.0,,
+2026-02-04 01:36:40,West Bengal,Durgapur,Kzi Airport,,52.0,,
+2026-02-05 01:24:13,West Bengal,Durgapur,Kzi Airport,14.2,53.0,Zone 2,Zone 4
+2026-02-05 01:26:01,West Bengal,Durgapur,Kzi Airport,14.2,53.0,Zone 2,Zone 4
+2026-02-05 02:35:46,West Bengal,Durgapur,Kzi Airport,,54.0,,
+2026-02-06 01:22:13,West Bengal,Durgapur,Kzi Airport,12.8,45.0,Zone 2,Zone 4
+2026-02-06 01:24:00,West Bengal,Durgapur,Kzi Airport,12.8,45.0,Zone 2,Zone 4
+2026-02-07 01:22:07,West Bengal,Durgapur,Kzi Airport,11.3,52.0,Zone 2,Zone 3
+2026-02-09 00:52:47,West Bengal,Durgapur,Kzi Airport,14.6,36.0,Zone 2,Zone 4
+2026-02-09 01:04:13,West Bengal,Durgapur,Kzi Airport,14.6,36.0,Zone 2,Zone 4
+2026-02-09 01:21:33,West Bengal,Durgapur,Kzi Airport,14.6,36.0,Zone 2,Zone 4
+2026-02-09 01:53:02,West Bengal,Durgapur,Kzi Airport,12.9,,,
+2026-02-10 01:18:19,West Bengal,Durgapur,Kzi Airport,12.0,41.0,Zone 2,Zone 4
+2026-02-10 01:32:15,West Bengal,Durgapur,Kzi Airport,,41.0,,
+2026-02-12 00:48:45,West Bengal,Durgapur,Kzi Airport,12.7,38.0,Zone 2,Zone 4
+2026-02-12 01:26:46,West Bengal,Durgapur,Kzi Airport,12.7,38.0,Zone 2,Zone 4
+2026-02-12 01:34:48,West Bengal,Durgapur,Kzi Airport,,38.0,,
+2026-02-13 01:06:21,West Bengal,Durgapur,Kzi Airport,12.5,39.0,Zone 2,Zone 4
+2026-02-13 01:23:58,West Bengal,Durgapur,Kzi Airport,12.5,39.0,Zone 2,Zone 4
+2026-02-14 00:57:34,West Bengal,Durgapur,Kzi Airport,14.5,39.0,Zone 2,Zone 4
+2026-02-14 01:10:59,West Bengal,Durgapur,Kzi Airport,14.5,39.0,Zone 2,Zone 4
+2026-02-14 01:33:14,West Bengal,Durgapur,Kzi Airport,,39.0,,
+2026-02-14 02:23:36,West Bengal,Durgapur,Kzi Airport,13.2,42.0,Zone 2,Zone 4
+2026-02-15 00:51:48,West Bengal,Durgapur,Kzi Airport,13.6,40.0,Zone 2,Zone 4
+2026-02-15 01:03:48,West Bengal,Durgapur,Kzi Airport,13.6,40.0,Zone 2,Zone 4
+2026-02-15 01:21:17,West Bengal,Durgapur,Kzi Airport,13.6,40.0,Zone 2,Zone 4
+2026-02-15 01:52:09,West Bengal,Durgapur,Kzi Airport,13.8,,,
+2026-02-16 00:52:49,West Bengal,Durgapur,Kzi Airport,13.2,47.0,Zone 2,Zone 4
+2026-02-16 01:05:24,West Bengal,Durgapur,Kzi Airport,13.2,47.0,Zone 2,Zone 4
+2026-02-16 01:22:18,West Bengal,Durgapur,Kzi Airport,13.2,47.0,Zone 2,Zone 4
+2026-02-17 01:01:02,West Bengal,Durgapur,Kzi Airport,14.7,52.0,Zone 2,Zone 4
+2026-02-17 01:09:45,West Bengal,Durgapur,Kzi Airport,14.7,52.0,Zone 2,Zone 4
+2026-02-17 01:57:13,West Bengal,Durgapur,Kzi Airport,14.7,,,
+2026-02-18 01:01:23,West Bengal,Durgapur,Kzi Airport,17.2,35.0,Zone 3,Zone 4
+2026-02-18 01:15:03,West Bengal,Durgapur,Kzi Airport,17.2,35.0,Zone 3,Zone 4
+2026-02-18 01:33:01,West Bengal,Durgapur,Kzi Airport,,35.0,,
+2026-02-18 02:22:39,West Bengal,Durgapur,Kzi Airport,18.0,36.0,Zone 3,Zone 4
+2026-02-19 01:02:01,West Bengal,Durgapur,Kzi Airport,15.4,45.0,Zone 2,Zone 4
+2026-02-19 01:15:21,West Bengal,Durgapur,Kzi Airport,15.4,45.0,Zone 2,Zone 4
+2026-02-19 01:36:35,West Bengal,Durgapur,Kzi Airport,,45.0,,
+2026-02-19 02:38:35,West Bengal,Durgapur,Kzi Airport,,47.0,,
+2026-02-20 00:56:23,West Bengal,Durgapur,Kzi Airport,18.4,44.0,Zone 3,Zone 4
+2026-02-20 01:07:48,West Bengal,Durgapur,Kzi Airport,18.4,44.0,Zone 3,Zone 4
+2026-02-20 01:31:40,West Bengal,Durgapur,Kzi Airport,,44.0,,
+2026-02-20 01:59:11,West Bengal,Durgapur,Kzi Airport,17.9,,,
+2026-02-21 01:05:31,West Bengal,Durgapur,Kzi Airport,19.3,45.0,Zone 3,Zone 4
+2026-02-21 01:11:48,West Bengal,Durgapur,Kzi Airport,19.3,45.0,Zone 3,Zone 4
+2026-02-21 01:57:58,West Bengal,Durgapur,Kzi Airport,16.8,,,
+2026-02-22 01:51:05,West Bengal,Durgapur,Kzi Airport,17.5,,,
+2026-02-23 00:52:01,West Bengal,Durgapur,Kzi Airport,18.7,43.0,Zone 3,Zone 4
+2026-02-23 01:04:36,West Bengal,Durgapur,Kzi Airport,18.7,43.0,Zone 3,Zone 4
+2026-02-23 01:22:01,West Bengal,Durgapur,Kzi Airport,18.7,43.0,Zone 3,Zone 4
+2026-02-23 01:52:55,West Bengal,Durgapur,Kzi Airport,19.7,,,
+2026-02-24 00:42:35,West Bengal,Durgapur,Kzi Airport,22.3,48.0,Zone 3,Zone 4
+2026-02-24 01:31:47,West Bengal,Durgapur,Kzi Airport,,48.0,,
+2026-02-24 02:28:13,West Bengal,Durgapur,Kzi Airport,22.7,44.0,Zone 3,Zone 4
+2026-02-25 00:45:23,West Bengal,Durgapur,Kzi Airport,20.0,55.0,Zone 3,Zone 4
+2026-02-25 01:19:35,West Bengal,Durgapur,Kzi Airport,20.0,55.0,Zone 3,Zone 4
+2026-02-25 01:31:26,West Bengal,Durgapur,Kzi Airport,20.0,55.0,Zone 3,Zone 4
+2026-02-26 00:48:22,West Bengal,Durgapur,Kzi Airport,16.5,43.0,Zone 3,Zone 4
+2026-02-26 01:32:06,West Bengal,Durgapur,Kzi Airport,,43.0,,
+2026-02-27 00:58:14,West Bengal,Durgapur,Kzi Airport,15.4,35.0,Zone 2,Zone 4
+2026-02-27 01:12:08,West Bengal,Durgapur,Kzi Airport,15.4,35.0,Zone 2,Zone 4
+2026-02-27 01:35:35,West Bengal,Durgapur,Kzi Airport,,35.0,,
+2026-02-28 01:01:46,West Bengal,Durgapur,Kzi Airport,15.7,31.0,Zone 2,Zone 4
+2026-02-28 01:11:01,West Bengal,Durgapur,Kzi Airport,15.7,31.0,Zone 2,Zone 4
+2026-02-28 01:54:56,West Bengal,Durgapur,Kzi Airport,14.6,,,
+2026-03-01 00:49:17,West Bengal,Durgapur,Kzi Airport,17.5,41.0,Zone 3,Zone 4
+2026-03-01 00:59:39,West Bengal,Durgapur,Kzi Airport,17.5,41.0,Zone 3,Zone 4
+2026-03-01 01:16:07,West Bengal,Durgapur,Kzi Airport,17.5,41.0,Zone 3,Zone 4
+2026-03-02 00:51:12,West Bengal,Durgapur,Kzi Airport,22.5,35.0,Zone 3,Zone 4
+2026-03-02 01:01:33,West Bengal,Durgapur,Kzi Airport,22.5,35.0,Zone 3,Zone 4
+2026-03-02 01:18:18,West Bengal,Durgapur,Kzi Airport,22.5,35.0,Zone 3,Zone 4
+2026-03-02 01:53:10,West Bengal,Durgapur,Kzi Airport,21.5,,,
+2026-03-03 00:54:00,West Bengal,Durgapur,Kzi Airport,15.6,26.0,Zone 2,Zone 4
+2026-03-03 01:07:45,West Bengal,Durgapur,Kzi Airport,15.6,26.0,Zone 2,Zone 4
+2026-03-03 01:31:41,West Bengal,Durgapur,Kzi Airport,,26.0,,
+2026-03-04 00:56:58,West Bengal,Durgapur,Kzi Airport,16.9,26.0,Zone 2,Zone 4
+2026-03-04 01:31:12,West Bengal,Durgapur,Kzi Airport,16.9,26.0,Zone 2,Zone 4
+2026-03-04 01:59:46,West Bengal,Durgapur,Kzi Airport,16.5,,,
+2026-03-05 00:54:45,West Bengal,Durgapur,Kzi Airport,17.6,46.0,Zone 3,Zone 4
+2026-03-05 01:06:53,West Bengal,Durgapur,Kzi Airport,17.6,46.0,Zone 3,Zone 4
+2026-03-05 01:32:22,West Bengal,Durgapur,Kzi Airport,,46.0,,
+2026-03-05 01:59:34,West Bengal,Durgapur,Kzi Airport,17.5,,,
+2026-03-06 00:59:40,West Bengal,Durgapur,Kzi Airport,20.7,44.0,Zone 3,Zone 4
+2026-03-06 01:37:04,West Bengal,Durgapur,Kzi Airport,20.4,45.0,Zone 3,Zone 4
+2026-03-06 02:35:15,West Bengal,Durgapur,Kzi Airport,,47.0,,
+2026-03-07 01:02:35,West Bengal,Durgapur,Kzi Airport,21.4,56.0,Zone 3,Zone 4
+2026-03-07 01:11:15,West Bengal,Durgapur,Kzi Airport,21.4,56.0,Zone 3,Zone 4
+2026-03-07 01:58:59,West Bengal,Durgapur,Kzi Airport,21.6,,,
+2026-03-08 00:50:05,West Bengal,Durgapur,Kzi Airport,24.3,66.0,Zone 3,Zone 4
+2026-03-08 01:00:53,West Bengal,Durgapur,Kzi Airport,24.3,66.0,Zone 3,Zone 4
+2026-03-08 01:17:53,West Bengal,Durgapur,Kzi Airport,24.3,66.0,Zone 3,Zone 4
+2026-03-08 01:52:07,West Bengal,Durgapur,Kzi Airport,24.1,,,
+2026-03-09 01:02:57,West Bengal,Durgapur,Kzi Airport,24.7,72.0,Zone 4,Zone 5
+2026-03-09 01:19:31,West Bengal,Durgapur,Kzi Airport,24.7,72.0,Zone 4,Zone 5
+2026-03-09 01:52:41,West Bengal,Durgapur,Kzi Airport,24.4,,,
+2026-03-10 01:09:38,West Bengal,Durgapur,Kzi Airport,23.0,68.0,Zone 3,Zone 4
+2026-03-10 01:19:24,West Bengal,Durgapur,Kzi Airport,23.0,68.0,Zone 3,Zone 4
+2026-03-11 01:06:53,West Bengal,Durgapur,Kzi Airport,24.7,66.0,Zone 4,Zone 4
+2026-03-11 01:19:22,West Bengal,Durgapur,Kzi Airport,24.7,66.0,Zone 4,Zone 4
+2026-03-11 02:00:41,West Bengal,Durgapur,Kzi Airport,24.5,,,
+2026-03-12 00:58:11,West Bengal,Durgapur,Kzi Airport,22.8,79.0,Zone 3,Zone 5
+2026-03-12 01:10:44,West Bengal,Durgapur,Kzi Airport,22.8,79.0,Zone 3,Zone 5
+2026-03-12 01:32:22,West Bengal,Durgapur,Kzi Airport,,79.0,,
+2026-03-13 01:11:42,West Bengal,Durgapur,Kzi Airport,24.5,85.0,Zone 4,Zone 5
+2026-03-13 01:33:07,West Bengal,Durgapur,Kzi Airport,,85.0,,
+2026-03-14 01:00:00,West Bengal,Durgapur,Kzi Airport,21.8,44.0,Zone 3,Zone 4
+2026-03-14 01:10:51,West Bengal,Durgapur,Kzi Airport,21.8,44.0,Zone 3,Zone 4
+2026-03-15 00:55:30,West Bengal,Durgapur,Kzi Airport,25.1,76.0,Zone 4,Zone 5
+2026-03-15 01:06:50,West Bengal,Durgapur,Kzi Airport,25.1,76.0,Zone 4,Zone 5
+2026-03-15 01:24:45,West Bengal,Durgapur,Kzi Airport,25.1,76.0,Zone 4,Zone 5
+2026-03-15 01:55:08,West Bengal,Durgapur,Kzi Airport,24.9,,,
+2026-03-16 00:56:46,West Bengal,Durgapur,Kzi Airport,22.9,43.0,Zone 3,Zone 4
+2026-03-16 01:07:45,West Bengal,Durgapur,Kzi Airport,22.9,43.0,Zone 3,Zone 4
+2026-03-16 01:55:57,West Bengal,Durgapur,Kzi Airport,22.7,,,
+2026-03-17 00:50:02,West Bengal,Durgapur,Kzi Airport,22.1,40.0,Zone 3,Zone 4
+2026-03-17 01:33:05,West Bengal,Durgapur,Kzi Airport,,40.0,,
+2026-03-17 02:23:56,West Bengal,Durgapur,Kzi Airport,22.5,41.0,Zone 3,Zone 4
+2026-03-18 00:50:09,West Bengal,Durgapur,Kzi Airport,24.6,67.0,Zone 3,Zone 4
+2026-03-18 01:26:33,West Bengal,Durgapur,Kzi Airport,24.6,67.0,Zone 3,Zone 4
+2026-03-18 01:36:06,West Bengal,Durgapur,Kzi Airport,,67.0,,
+2026-03-19 00:47:58,West Bengal,Durgapur,Kzi Airport,24.3,54.0,Zone 3,Zone 4
+2026-03-19 01:32:51,West Bengal,Durgapur,Kzi Airport,,54.0,,
+2026-03-19 02:23:20,West Bengal,Durgapur,Kzi Airport,22.2,59.0,Zone 3,Zone 4
+2026-03-20 01:01:11,West Bengal,Durgapur,Kzi Airport,24.8,70.0,Zone 4,Zone 5
+2026-03-20 01:15:04,West Bengal,Durgapur,Kzi Airport,24.8,70.0,Zone 4,Zone 5
+2026-03-20 01:34:09,West Bengal,Durgapur,Kzi Airport,,70.0,,
+2026-03-20 02:24:01,West Bengal,Durgapur,Kzi Airport,23.8,58.0,Zone 3,Zone 4
+2026-03-21 01:06:49,West Bengal,Durgapur,Kzi Airport,20.7,67.0,Zone 3,Zone 4
+2026-03-21 01:18:42,West Bengal,Durgapur,Kzi Airport,20.7,67.0,Zone 3,Zone 4
+2026-03-21 01:59:25,West Bengal,Durgapur,Kzi Airport,20.7,,,
+2026-03-22 00:52:43,West Bengal,Durgapur,Kzi Airport,16.6,80.0,Zone 3,Zone 4
+2026-03-22 01:05:08,West Bengal,Durgapur,Kzi Airport,16.6,80.0,Zone 3,Zone 4
+2026-03-22 01:22:05,West Bengal,Durgapur,Kzi Airport,16.6,80.0,Zone 3,Zone 4
+2026-03-22 01:53:20,West Bengal,Durgapur,Kzi Airport,16.2,,,
+2026-03-23 00:53:54,West Bengal,Durgapur,Kzi Airport,18.8,68.0,Zone 3,Zone 4
+2026-03-23 01:06:19,West Bengal,Durgapur,Kzi Airport,18.8,68.0,Zone 3,Zone 4
+2026-03-23 01:23:08,West Bengal,Durgapur,Kzi Airport,18.8,68.0,Zone 3,Zone 4
+2026-03-23 01:53:53,West Bengal,Durgapur,Kzi Airport,18.7,,,
+2026-03-24 01:02:32,West Bengal,Durgapur,Kzi Airport,20.1,58.0,Zone 3,Zone 4
+2026-03-24 01:17:06,West Bengal,Durgapur,Kzi Airport,20.1,58.0,Zone 3,Zone 4
+2026-03-24 01:36:45,West Bengal,Durgapur,Kzi Airport,,58.0,,
+2026-03-24 02:23:58,West Bengal,Durgapur,Kzi Airport,19.4,64.0,Zone 3,Zone 4
+2026-03-25 00:49:49,West Bengal,Durgapur,Kzi Airport,24.4,54.0,Zone 3,Zone 4
+2026-03-25 01:25:39,West Bengal,Durgapur,Kzi Airport,24.4,54.0,Zone 3,Zone 4
+2026-03-25 01:35:59,West Bengal,Durgapur,Kzi Airport,,54.0,,
+2026-03-25 02:27:02,West Bengal,Durgapur,Kzi Airport,,61.0,,
+2026-03-26 01:15:48,West Bengal,Durgapur,Kzi Airport,24.4,56.0,Zone 3,Zone 4
+2026-03-26 01:35:30,West Bengal,Durgapur,Kzi Airport,,56.0,,
+2026-03-26 02:25:03,West Bengal,Durgapur,Kzi Airport,23.7,63.0,Zone 3,Zone 4
+2026-03-27 00:49:26,West Bengal,Durgapur,Kzi Airport,26.0,55.0,Zone 4,Zone 4
+2026-03-27 01:28:23,West Bengal,Durgapur,Kzi Airport,26.0,55.0,Zone 4,Zone 4
+2026-03-28 00:56:31,West Bengal,Durgapur,Kzi Airport,25.2,34.0,Zone 3,Zone 4
+2026-03-28 01:11:36,West Bengal,Durgapur,Kzi Airport,25.2,34.0,Zone 3,Zone 4
+2026-03-28 01:33:50,West Bengal,Durgapur,Kzi Airport,,34.0,,
+2026-03-28 02:24:01,West Bengal,Durgapur,Kzi Airport,24.3,37.0,Zone 3,Zone 4
+2026-03-29 00:58:42,West Bengal,Durgapur,Kzi Airport,22.1,66.0,Zone 3,Zone 4
+2026-03-29 01:09:47,West Bengal,Durgapur,Kzi Airport,22.1,66.0,Zone 3,Zone 4
+2026-03-29 01:57:21,West Bengal,Durgapur,Kzi Airport,21.7,,,
+2026-03-30 01:01:31,West Bengal,Durgapur,Kzi Airport,24.1,76.0,Zone 3,Zone 5
+2026-03-30 01:11:13,West Bengal,Durgapur,Kzi Airport,24.1,76.0,Zone 3,Zone 5
+2026-03-30 01:59:16,West Bengal,Durgapur,Kzi Airport,24.0,,,
+2026-03-31 01:26:21,West Bengal,Durgapur,Kzi Airport,22.6,72.0,Zone 3,Zone 4
+2026-03-31 02:29:13,West Bengal,Durgapur,Kzi Airport,22.7,74.0,Zone 3,Zone 4
+2026-04-01 00:47:44,West Bengal,Durgapur,Kzi Airport,21.6,77.0,Zone 3,Zone 4
+2026-04-01 01:27:07,West Bengal,Durgapur,Kzi Airport,21.6,77.0,Zone 3,Zone 4
+2026-04-01 01:38:56,West Bengal,Durgapur,Kzi Airport,21.0,78.0,Zone 3,Zone 4
+2026-04-01 02:38:27,West Bengal,Durgapur,Kzi Airport,,79.0,,
+2026-04-03 01:03:50,West Bengal,Durgapur,Kzi Airport,27.1,37.0,Zone 4,Zone 4
+2026-04-03 01:19:52,West Bengal,Durgapur,Kzi Airport,27.1,37.0,Zone 4,Zone 4
+2026-04-03 01:36:25,West Bengal,Durgapur,Kzi Airport,,37.0,,
+2026-04-03 02:22:37,West Bengal,Durgapur,Kzi Airport,25.4,41.0,Zone 3,Zone 4
+2026-04-04 01:08:33,West Bengal,Durgapur,Kzi Airport,28.0,36.0,Zone 4,Zone 4
+2026-04-04 01:20:40,West Bengal,Durgapur,Kzi Airport,28.0,36.0,Zone 4,Zone 4
+2026-04-05 01:00:05,West Bengal,Durgapur,Kzi Airport,27.4,40.0,Zone 4,Zone 4
+2026-04-05 01:10:39,West Bengal,Durgapur,Kzi Airport,27.4,40.0,Zone 4,Zone 4
+2026-04-05 01:58:29,West Bengal,Durgapur,Kzi Airport,26.8,,,
+2026-04-06 01:03:27,West Bengal,Durgapur,Kzi Airport,24.4,46.0,Zone 3,Zone 4
+2026-04-06 01:12:40,West Bengal,Durgapur,Kzi Airport,24.4,46.0,Zone 3,Zone 4
+2026-04-07 00:46:20,West Bengal,Durgapur,Kzi Airport,22.5,67.0,Zone 3,Zone 4
+2026-04-07 01:23:42,West Bengal,Durgapur,Kzi Airport,22.5,67.0,Zone 3,Zone 4
+2026-04-07 01:38:41,West Bengal,Durgapur,Kzi Airport,22.4,68.0,Zone 3,Zone 4
+2026-04-07 02:39:58,West Bengal,Durgapur,Kzi Airport,,69.0,,
+2026-04-08 02:31:21,West Bengal,Durgapur,Kzi Airport,,76.0,,
+2026-04-09 01:29:45,West Bengal,Durgapur,Kzi Airport,20.8,85.0,Zone 3,Zone 4
+2026-04-09 01:34:23,West Bengal,Durgapur,Kzi Airport,,85.0,,
+2026-04-09 02:29:38,West Bengal,Durgapur,Kzi Airport,20.7,85.0,Zone 3,Zone 4
+2026-04-10 00:54:54,West Bengal,Durgapur,Kzi Airport,23.1,80.0,Zone 3,Zone 5
+2026-04-10 01:36:50,West Bengal,Durgapur,Kzi Airport,,80.0,,
+2026-04-10 01:59:25,West Bengal,Durgapur,Kzi Airport,23.0,,,
+2026-04-11 01:13:08,West Bengal,Durgapur,Kzi Airport,19.7,48.0,Zone 3,Zone 4
+2026-04-11 01:36:00,West Bengal,Durgapur,Kzi Airport,,48.0,,
+2026-04-13 01:09:03,West Bengal,Durgapur,Kzi Airport,26.2,,,
+2026-04-13 01:20:38,West Bengal,Durgapur,Kzi Airport,26.2,,,
+2026-04-14 01:43:03,West Bengal,Durgapur,Kzi Airport,25.9,,,
+2026-04-15 01:10:15,West Bengal,Durgapur,Kzi Airport,26.6,,,
+2026-04-15 05:26:40,West Bengal,Durgapur,Kzi Airport,22.9,72.0,Zone 3,Zone 4
+2026-04-15 07:39:09,West Bengal,Durgapur,Kzi Airport,27.0,63.0,Zone 4,Zone 5
+2026-04-15 10:52:45,West Bengal,Durgapur,Kzi Airport,34.4,,,
+2026-04-15 12:59:08,West Bengal,Durgapur,Kzi Airport,37.0,,,
+2026-04-15 13:33:51,West Bengal,Durgapur,Kzi Airport,37.1,,,
+2026-04-15 14:47:47,West Bengal,Durgapur,Kzi Airport,37.6,,,
+2026-04-15 15:18:35,West Bengal,Durgapur,Kzi Airport,37.3,,,
+2026-04-15 16:29:22,West Bengal,Durgapur,Kzi Airport,37.3,,,
+2026-04-15 16:43:30,West Bengal,Durgapur,Kzi Airport,37.1,,,
+2026-04-15 17:27:28,West Bengal,Durgapur,Kzi Airport,36.3,,,
+2026-04-15 18:13:13,West Bengal,Durgapur,Kzi Airport,34.4,,,
+2026-04-15 18:50:40,West Bengal,Durgapur,Kzi Airport,34.4,,,
+2026-04-15 20:21:30,West Bengal,Durgapur,Kzi Airport,31.2,,,
+2026-04-15 20:36:03,West Bengal,Durgapur,Kzi Airport,31.2,,,
+2026-04-15 21:45:09,West Bengal,Durgapur,Kzi Airport,29.6,,,
+2026-04-15 22:32:36,West Bengal,Durgapur,Kzi Airport,29.1,24.0,Zone 4,Zone 4
+2026-04-15 23:13:53,West Bengal,Durgapur,Kzi Airport,28.1,69.0,Zone 4,Zone 5
+2026-04-15 23:40:18,West Bengal,Durgapur,Kzi Airport,28.1,,,
+2026-04-16 01:12:24,West Bengal,Durgapur,Kzi Airport,27.6,76.0,Zone 4,Zone 5
+2026-04-16 01:33:29,West Bengal,Durgapur,Kzi Airport,27.6,76.0,Zone 4,Zone 5
+2026-04-16 02:35:37,West Bengal,Durgapur,Kzi Airport,27.6,78.0,Zone 4,Zone 5
+2026-04-16 03:20:08,West Bengal,Durgapur,Kzi Airport,27.6,79.0,Zone 4,Zone 5
+2026-04-16 03:33:12,West Bengal,Durgapur,Kzi Airport,27.6,79.0,Zone 4,Zone 5
+2026-04-16 04:10:33,West Bengal,Durgapur,Kzi Airport,27.5,79.0,Zone 4,Zone 5
+2026-04-16 04:26:20,West Bengal,Durgapur,Kzi Airport,27.5,79.0,Zone 4,Zone 5
+2026-04-16 05:10:43,West Bengal,Durgapur,Kzi Airport,27.4,80.0,Zone 4,Zone 5
+2026-04-16 05:27:35,West Bengal,Durgapur,Kzi Airport,27.4,80.0,Zone 4,Zone 5
+2026-04-16 07:46:52,West Bengal,Durgapur,Kzi Airport,27.7,77.0,Zone 4,Zone 5
+2026-04-16 09:12:16,West Bengal,Durgapur,Kzi Airport,28.7,73.0,Zone 4,Zone 5
+2026-04-16 10:59:47,West Bengal,Durgapur,Kzi Airport,29.8,25.0,Zone 4,Zone 4
+2026-04-16 11:43:12,West Bengal,Durgapur,Kzi Airport,30.7,,,
+2026-04-16 12:58:30,West Bengal,Durgapur,Kzi Airport,31.5,,,
+2026-04-16 13:48:00,West Bengal,Durgapur,Kzi Airport,31.7,,,
+2026-04-16 14:47:21,West Bengal,Durgapur,Kzi Airport,32.1,,,
+2026-04-16 15:31:46,West Bengal,Durgapur,Kzi Airport,32.1,,,
+2026-04-16 16:32:44,West Bengal,Durgapur,Kzi Airport,31.2,,,
+2026-04-16 16:46:22,West Bengal,Durgapur,Kzi Airport,30.9,,,
+2026-04-16 17:34:57,West Bengal,Durgapur,Kzi Airport,30.8,,,
+2026-04-16 18:17:07,West Bengal,Durgapur,Kzi Airport,29.9,,,
+2026-04-16 20:24:07,West Bengal,Durgapur,Kzi Airport,28.1,42.0,Zone 4,Zone 4
+2026-04-16 20:35:42,West Bengal,Durgapur,Kzi Airport,28.1,42.0,Zone 4,Zone 4
+2026-04-16 21:51:46,West Bengal,Durgapur,Kzi Airport,27.2,73.0,Zone 4,Zone 5
+2026-04-16 22:18:59,West Bengal,Durgapur,Kzi Airport,27.1,75.0,Zone 4,Zone 5
+2026-04-16 23:37:50,West Bengal,Durgapur,Kzi Airport,26.9,78.0,Zone 4,Zone 5
+2026-04-16 23:46:21,West Bengal,Durgapur,Kzi Airport,26.9,78.0,Zone 4,Zone 5
+2026-04-17 01:19:30,West Bengal,Durgapur,Kzi Airport,27.0,79.0,Zone 4,Zone 5
+2026-04-17 02:26:58,West Bengal,Durgapur,Kzi Airport,26.0,81.0,Zone 4,Zone 5
+2026-04-17 02:32:33,West Bengal,Durgapur,Kzi Airport,26.0,81.0,Zone 4,Zone 5
+2026-04-17 03:12:38,West Bengal,Durgapur,Kzi Airport,25.5,81.0,Zone 4,Zone 5
+2026-04-17 03:26:34,West Bengal,Durgapur,Kzi Airport,25.5,81.0,Zone 4,Zone 5
+2026-04-17 04:08:22,West Bengal,Durgapur,Kzi Airport,25.5,81.0,Zone 4,Zone 5
+2026-04-17 04:27:33,West Bengal,Durgapur,Kzi Airport,25.5,81.0,Zone 4,Zone 5
+2026-04-17 05:10:34,West Bengal,Durgapur,Kzi Airport,25.7,82.0,Zone 4,Zone 5
+2026-04-17 05:25:17,West Bengal,Durgapur,Kzi Airport,25.7,82.0,Zone 4,Zone 5
+2026-04-17 07:42:50,West Bengal,Durgapur,Kzi Airport,27.8,81.0,Zone 4,Zone 5
+2026-04-17 09:08:59,West Bengal,Durgapur,Kzi Airport,30.0,68.0,Zone 4,Zone 5
+2026-04-17 10:56:53,West Bengal,Durgapur,Kzi Airport,31.1,58.0,Zone 4,Zone 5
+2026-04-17 11:42:19,West Bengal,Durgapur,Kzi Airport,32.0,52.0,Zone 4,Zone 5
+2026-04-17 12:59:18,West Bengal,Durgapur,Kzi Airport,32.7,48.0,Zone 4,Zone 5
+2026-04-17 13:47:05,West Bengal,Durgapur,Kzi Airport,33.1,43.0,Zone 4,Zone 5
+2026-04-17 14:45:52,West Bengal,Durgapur,Kzi Airport,33.6,40.0,Zone 4,Zone 5
+2026-04-17 15:29:08,West Bengal,Durgapur,Kzi Airport,33.5,39.0,Zone 4,Zone 5
+2026-04-17 16:23:55,West Bengal,Durgapur,Kzi Airport,33.3,39.0,Zone 4,Zone 5
+2026-04-17 16:39:12,West Bengal,Durgapur,Kzi Airport,32.8,39.0,Zone 4,Zone 5
+2026-04-17 17:21:26,West Bengal,Durgapur,Kzi Airport,32.4,39.0,Zone 4,Zone 5
+2026-04-17 18:10:46,West Bengal,Durgapur,Kzi Airport,31.1,42.0,Zone 4,Zone 5
+2026-04-17 18:43:17,West Bengal,Durgapur,Kzi Airport,30.8,45.0,Zone 4,Zone 5
+2026-04-17 19:55:23,West Bengal,Durgapur,Kzi Airport,30.1,50.0,Zone 4,Zone 5
+2026-04-17 20:24:35,West Bengal,Durgapur,Kzi Airport,29.9,51.0,Zone 4,Zone 5
+2026-04-17 21:11:56,West Bengal,Durgapur,Kzi Airport,29.4,55.0,Zone 4,Zone 5
+2026-04-17 21:29:20,West Bengal,Durgapur,Kzi Airport,29.4,55.0,Zone 4,Zone 5
+2026-04-17 22:27:22,West Bengal,Durgapur,Kzi Airport,28.5,62.0,Zone 4,Zone 5
+2026-04-17 22:35:26,West Bengal,Durgapur,Kzi Airport,28.5,62.0,Zone 4,Zone 5
+2026-04-17 23:19:15,West Bengal,Durgapur,Kzi Airport,28.0,66.0,Zone 4,Zone 5
+2026-04-17 23:31:04,West Bengal,Durgapur,Kzi Airport,28.0,66.0,Zone 4,Zone 5
+2026-04-18 00:27:40,West Bengal,Durgapur,Kzi Airport,27.2,73.0,Zone 4,Zone 5
+2026-04-18 00:47:12,West Bengal,Durgapur,Kzi Airport,27.1,74.0,Zone 4,Zone 5
+2026-04-18 01:29:10,West Bengal,Durgapur,Kzi Airport,26.7,76.0,Zone 4,Zone 5
+2026-04-18 01:42:25,West Bengal,Durgapur,Kzi Airport,26.7,77.0,Zone 4,Zone 5
+2026-04-18 02:14:52,West Bengal,Durgapur,Kzi Airport,26.5,78.0,Zone 4,Zone 5
+2026-04-18 02:55:38,West Bengal,Durgapur,Kzi Airport,26.3,79.0,Zone 4,Zone 5
+2026-04-18 03:08:55,West Bengal,Durgapur,Kzi Airport,26.4,80.0,Zone 4,Zone 5
+2026-04-18 03:40:50,West Bengal,Durgapur,Kzi Airport,26.5,80.0,Zone 4,Zone 5
+2026-04-18 04:06:56,West Bengal,Durgapur,Kzi Airport,26.5,80.0,Zone 4,Zone 5
+2026-04-18 04:42:40,West Bengal,Durgapur,Kzi Airport,26.5,80.0,Zone 4,Zone 5
+2026-04-18 05:08:09,West Bengal,Durgapur,Kzi Airport,26.5,80.0,Zone 4,Zone 5
+2026-04-18 07:33:33,West Bengal,Durgapur,Kzi Airport,27.1,82.0,Zone 4,Zone 5
+2026-04-18 09:10:42,West Bengal,Durgapur,Kzi Airport,28.5,79.0,Zone 4,Zone 5
+2026-04-18 10:35:47,West Bengal,Durgapur,Kzi Airport,29.6,74.0,Zone 4,Zone 5
+2026-04-18 11:18:29,West Bengal,Durgapur,Kzi Airport,31.2,64.0,Zone 4,Zone 5
+2026-04-18 12:34:34,West Bengal,Durgapur,Kzi Airport,32.6,58.0,Zone 4,Zone 5
+2026-04-18 12:54:42,West Bengal,Durgapur,Kzi Airport,32.8,56.0,Zone 4,Zone 5
+2026-04-18 13:41:35,West Bengal,Durgapur,Kzi Airport,33.9,49.0,Zone 4,Zone 5
+2026-04-18 14:15:17,West Bengal,Durgapur,Kzi Airport,34.5,45.0,Zone 4,Zone 5
+2026-04-18 15:00:05,West Bengal,Durgapur,Kzi Airport,34.7,42.0,Zone 4,Zone 5
+2026-04-18 15:15:26,West Bengal,Durgapur,Kzi Airport,35.3,38.0,Zone 4,Zone 5
+2026-04-18 15:43:12,West Bengal,Durgapur,Kzi Airport,35.3,36.0,Zone 4,Zone 5
+2026-04-18 16:08:53,West Bengal,Durgapur,Kzi Airport,35.7,32.0,Zone 4,Zone 5
+2026-04-18 16:42:52,West Bengal,Durgapur,Kzi Airport,35.5,30.0,Zone 4,Zone 5
+2026-04-18 17:03:58,West Bengal,Durgapur,Kzi Airport,35.5,30.0,Zone 4,Zone 5
+2026-04-18 17:33:08,West Bengal,Durgapur,Kzi Airport,34.5,33.0,Zone 4,Zone 5
+2026-04-18 18:27:20,West Bengal,Durgapur,Kzi Airport,33.1,41.0,Zone 4,Zone 5
+2026-04-18 18:54:24,West Bengal,Durgapur,Kzi Airport,32.4,44.0,Zone 4,Zone 5
+2026-04-18 19:31:48,West Bengal,Durgapur,Kzi Airport,31.8,48.0,Zone 4,Zone 5
+2026-04-18 19:54:00,West Bengal,Durgapur,Kzi Airport,30.9,,,
+2026-04-18 20:21:49,West Bengal,Durgapur,Kzi Airport,30.4,,,
+2026-04-18 20:42:15,West Bengal,Durgapur,Kzi Airport,29.9,,,
+2026-04-18 21:06:37,West Bengal,Durgapur,Kzi Airport,29.9,,,
+2026-04-18 21:37:07,West Bengal,Durgapur,Kzi Airport,29.4,69.0,Zone 4,Zone 5
+2026-04-18 22:07:21,West Bengal,Durgapur,Kzi Airport,28.5,71.0,Zone 4,Zone 5
+2026-04-18 22:28:57,West Bengal,Durgapur,Kzi Airport,28.5,71.0,Zone 4,Zone 5
+2026-04-18 23:06:03,West Bengal,Durgapur,Kzi Airport,28.5,73.0,Zone 4,Zone 5
+2026-04-18 23:20:31,West Bengal,Durgapur,Kzi Airport,28.4,74.0,Zone 4,Zone 5
+2026-04-19 00:14:15,West Bengal,Durgapur,Kzi Airport,27.9,76.0,Zone 4,Zone 5
+2026-04-19 00:36:25,West Bengal,Durgapur,Kzi Airport,27.9,76.0,Zone 4,Zone 5
+2026-04-19 01:10:29,West Bengal,Durgapur,Kzi Airport,27.9,77.0,Zone 4,Zone 5
+2026-04-19 01:21:46,West Bengal,Durgapur,Kzi Airport,27.9,77.0,Zone 4,Zone 5
+2026-04-19 02:04:40,West Bengal,Durgapur,Kzi Airport,27.9,78.0,Zone 4,Zone 5
+2026-04-19 02:21:16,West Bengal,Durgapur,Kzi Airport,27.7,78.0,Zone 4,Zone 5
+2026-04-19 03:03:02,West Bengal,Durgapur,Kzi Airport,27.5,79.0,Zone 4,Zone 5
+2026-04-19 03:18:59,West Bengal,Durgapur,Kzi Airport,27.5,79.0,Zone 4,Zone 5
+2026-04-19 04:02:37,West Bengal,Durgapur,Kzi Airport,27.6,79.0,Zone 4,Zone 5
+2026-04-19 04:20:48,West Bengal,Durgapur,Kzi Airport,27.4,80.0,Zone 4,Zone 5
+2026-04-19 05:03:16,West Bengal,Durgapur,Kzi Airport,27.3,80.0,Zone 4,Zone 5
+2026-04-19 05:19:05,West Bengal,Durgapur,Kzi Airport,27.2,80.0,Zone 4,Zone 5
+2026-04-19 07:54:26,West Bengal,Durgapur,Kzi Airport,28.3,79.0,Zone 4,Zone 5
+2026-04-19 09:16:40,West Bengal,Durgapur,Kzi Airport,30.7,72.0,Zone 4,Zone 5
+2026-04-19 10:57:34,West Bengal,Durgapur,Kzi Airport,32.7,58.0,Zone 4,Zone 5
+2026-04-19 11:37:24,West Bengal,Durgapur,Kzi Airport,34.4,48.0,Zone 4,Zone 5
+2026-04-19 12:46:40,West Bengal,Durgapur,Kzi Airport,35.8,37.0,Zone 4,Zone 5
+2026-04-19 13:16:06,West Bengal,Durgapur,Kzi Airport,36.4,33.0,Zone 4,Zone 5
+2026-04-19 14:22:15,West Bengal,Durgapur,Kzi Airport,37.1,27.0,Zone 4,Zone 5
+2026-04-19 14:35:27,West Bengal,Durgapur,Kzi Airport,37.1,27.0,Zone 4,Zone 5
+2026-04-19 15:15:17,West Bengal,Durgapur,Kzi Airport,36.1,33.0,Zone 4,Zone 5
+2026-04-19 15:30:41,West Bengal,Durgapur,Kzi Airport,36.1,33.0,Zone 4,Zone 5
+2026-04-19 16:08:17,West Bengal,Durgapur,Kzi Airport,34.0,41.0,Zone 4,Zone 5
+2026-04-19 16:26:07,West Bengal,Durgapur,Kzi Airport,34.0,41.0,Zone 4,Zone 5
+2026-04-19 17:04:56,West Bengal,Durgapur,Kzi Airport,33.4,44.0,Zone 4,Zone 5
+2026-04-19 17:17:54,West Bengal,Durgapur,Kzi Airport,32.9,46.0,Zone 4,Zone 5
+2026-04-19 18:26:45,West Bengal,Durgapur,Kzi Airport,32.2,49.0,Zone 4,Zone 5
+2026-04-19 18:53:50,West Bengal,Durgapur,Kzi Airport,31.7,52.0,Zone 4,Zone 5
+2026-04-19 19:30:50,West Bengal,Durgapur,Kzi Airport,31.0,55.0,Zone 4,Zone 5
+2026-04-19 19:54:03,West Bengal,Durgapur,Kzi Airport,30.7,58.0,Zone 4,Zone 5
+2026-04-19 20:16:57,West Bengal,Durgapur,Kzi Airport,30.6,60.0,Zone 4,Zone 5
+2026-04-19 20:42:18,West Bengal,Durgapur,Kzi Airport,29.9,62.0,Zone 4,Zone 5
+2026-04-19 21:07:01,West Bengal,Durgapur,Kzi Airport,29.9,62.0,Zone 4,Zone 5
+2026-04-19 21:37:04,West Bengal,Durgapur,Kzi Airport,,62.0,,
+2026-04-19 22:08:00,West Bengal,Durgapur,Kzi Airport,29.5,68.0,Zone 4,Zone 5
+2026-04-19 22:28:25,West Bengal,Durgapur,Kzi Airport,29.5,68.0,Zone 4,Zone 5
+2026-04-19 23:05:11,West Bengal,Durgapur,Kzi Airport,29.0,70.0,Zone 4,Zone 5
+2026-04-19 23:20:03,West Bengal,Durgapur,Kzi Airport,29.0,70.0,Zone 4,Zone 5
+2026-04-20 01:10:48,West Bengal,Durgapur,Kzi Airport,27.3,77.0,Zone 4,Zone 5
+2026-04-20 01:22:21,West Bengal,Durgapur,Kzi Airport,27.3,77.0,Zone 4,Zone 5
+2026-04-20 02:05:45,West Bengal,Durgapur,Kzi Airport,26.8,78.0,Zone 4,Zone 5
+2026-04-20 02:22:50,West Bengal,Durgapur,Kzi Airport,26.8,78.0,Zone 4,Zone 5
+2026-04-20 03:04:36,West Bengal,Durgapur,Kzi Airport,26.2,80.0,Zone 4,Zone 5
+2026-04-20 03:19:41,West Bengal,Durgapur,Kzi Airport,25.4,80.0,Zone 4,Zone 5
+2026-04-20 04:03:38,West Bengal,Durgapur,Kzi Airport,26.5,82.0,Zone 4,Zone 5
+2026-04-20 04:21:25,West Bengal,Durgapur,Kzi Airport,26.5,82.0,Zone 4,Zone 5
+2026-04-20 05:04:23,West Bengal,Durgapur,Kzi Airport,26.2,83.0,Zone 4,Zone 5
+2026-04-20 05:21:17,West Bengal,Durgapur,Kzi Airport,26.0,84.0,Zone 4,Zone 5
+2026-04-20 07:55:52,West Bengal,Durgapur,Kzi Airport,27.2,85.0,Zone 4,Zone 5
+2026-04-20 09:18:45,West Bengal,Durgapur,Kzi Airport,30.5,67.0,Zone 4,Zone 5
+2026-04-20 11:09:22,West Bengal,Durgapur,Kzi Airport,35.5,37.0,Zone 4,Zone 5
+2026-04-20 13:33:06,West Bengal,Durgapur,Kzi Airport,38.2,20.0,Zone 4,Zone 5
+2026-04-20 14:09:18,West Bengal,Durgapur,Kzi Airport,39.0,12.0,Zone 4,Zone 4
+2026-04-20 16:16:31,West Bengal,Durgapur,Kzi Airport,36.7,18.0,Zone 4,Zone 4
+2026-04-20 16:28:13,West Bengal,Durgapur,Kzi Airport,36.7,18.0,Zone 4,Zone 4
+2026-04-20 17:33:50,West Bengal,Durgapur,Kzi Airport,34.6,28.0,Zone 4,Zone 5
+2026-04-20 19:53:52,West Bengal,Durgapur,Kzi Airport,31.9,43.0,Zone 4,Zone 5
+2026-04-20 20:18:38,West Bengal,Durgapur,Kzi Airport,31.5,46.0,Zone 4,Zone 5
+2026-04-20 21:27:05,West Bengal,Durgapur,Kzi Airport,30.8,53.0,Zone 4,Zone 5
+2026-04-20 22:48:49,West Bengal,Durgapur,Kzi Airport,29.6,59.0,Zone 4,Zone 5
+2026-04-20 23:26:31,West Bengal,Durgapur,Kzi Airport,29.6,59.0,Zone 4,Zone 5
+2026-04-21 02:31:27,West Bengal,Durgapur,Kzi Airport,28.1,,,
+2026-04-21 03:14:48,West Bengal,Durgapur,Kzi Airport,27.6,,,
+2026-04-21 03:29:27,West Bengal,Durgapur,Kzi Airport,27.6,,,
+2026-04-21 04:11:55,West Bengal,Durgapur,Kzi Airport,26.3,,,
+2026-04-21 04:29:23,West Bengal,Durgapur,Kzi Airport,26.3,,,
+2026-04-21 05:11:32,West Bengal,Durgapur,Kzi Airport,26.4,,,
+2026-04-21 05:26:50,West Bengal,Durgapur,Kzi Airport,26.4,,,
+2026-04-21 07:43:44,West Bengal,Durgapur,Kzi Airport,29.4,,,
+2026-04-21 09:09:52,West Bengal,Durgapur,Kzi Airport,33.8,,,
+2026-04-21 10:56:16,West Bengal,Durgapur,Kzi Airport,36.5,,,
+2026-04-21 11:42:38,West Bengal,Durgapur,Kzi Airport,38.1,,,
+2026-04-21 13:16:01,West Bengal,Durgapur,Kzi Airport,39.4,,,
+2026-04-21 13:51:55,West Bengal,Durgapur,Kzi Airport,39.6,,,
+2026-04-21 14:54:09,West Bengal,Durgapur,Kzi Airport,39.8,,,
+2026-04-21 15:36:43,West Bengal,Durgapur,Kzi Airport,39.8,,,
+2026-04-21 16:35:17,West Bengal,Durgapur,Kzi Airport,39.7,,,
+2026-04-21 16:53:24,West Bengal,Durgapur,Kzi Airport,39.2,,,
+2026-04-21 18:15:35,West Bengal,Durgapur,Kzi Airport,34.8,,,
+2026-04-21 18:50:07,West Bengal,Durgapur,Kzi Airport,33.3,,,
+2026-04-21 20:24:13,West Bengal,Durgapur,Kzi Airport,31.5,,,
+2026-04-21 20:42:31,West Bengal,Durgapur,Kzi Airport,31.2,,,
+2026-04-21 21:51:12,West Bengal,Durgapur,Kzi Airport,30.5,,,
+2026-04-21 22:29:09,West Bengal,Durgapur,Kzi Airport,30.3,,,
+2026-04-21 23:09:21,West Bengal,Durgapur,Kzi Airport,29.7,,,
+2026-04-21 23:31:19,West Bengal,Durgapur,Kzi Airport,29.7,,,
+2026-04-22 00:51:57,West Bengal,Durgapur,Kzi Airport,27.6,,,
+2026-04-22 00:56:36,West Bengal,Durgapur,Kzi Airport,27.6,,,
+2026-04-22 02:00:43,West Bengal,Durgapur,Kzi Airport,27.6,67.0,Zone 4,Zone 5
+2026-04-22 02:19:56,West Bengal,Durgapur,Kzi Airport,27.6,67.0,Zone 4,Zone 5
+2026-04-22 03:13:47,West Bengal,Durgapur,Kzi Airport,25.1,71.0,Zone 4,Zone 5
+2026-04-22 03:55:25,West Bengal,Durgapur,Kzi Airport,25.2,73.0,Zone 4,Zone 5
+2026-04-22 04:07:11,West Bengal,Durgapur,Kzi Airport,24.9,75.0,Zone 4,Zone 5
+2026-04-22 04:43:09,West Bengal,Durgapur,Kzi Airport,24.2,76.0,Zone 3,Zone 5
+2026-04-22 05:04:24,West Bengal,Durgapur,Kzi Airport,24.2,76.0,Zone 3,Zone 5
+2026-04-22 07:41:24,West Bengal,Durgapur,Kzi Airport,26.8,83.0,Zone 4,Zone 5
+2026-04-22 09:09:44,West Bengal,Durgapur,Kzi Airport,29.2,81.0,Zone 4,Zone 5
+2026-04-22 10:54:36,West Bengal,Durgapur,Kzi Airport,33.4,,,
+2026-04-22 11:39:34,West Bengal,Durgapur,Kzi Airport,35.5,,,
+2026-04-22 12:59:40,West Bengal,Durgapur,Kzi Airport,37.3,,,
+2026-04-22 13:50:10,West Bengal,Durgapur,Kzi Airport,38.6,,,
+2026-04-22 14:48:49,West Bengal,Durgapur,Kzi Airport,39.0,,,
+2026-04-22 15:36:55,West Bengal,Durgapur,Kzi Airport,38.9,,,
+2026-04-22 16:33:54,West Bengal,Durgapur,Kzi Airport,38.9,,,
+2026-04-22 16:51:52,West Bengal,Durgapur,Kzi Airport,38.6,,,
+2026-04-22 18:13:58,West Bengal,Durgapur,Kzi Airport,34.2,,,
+2026-04-22 18:51:36,West Bengal,Durgapur,Kzi Airport,33.4,,,
+2026-04-22 20:24:36,West Bengal,Durgapur,Kzi Airport,32.1,,,
+2026-04-22 20:41:20,West Bengal,Durgapur,Kzi Airport,32.0,,,
+2026-04-22 21:49:20,West Bengal,Durgapur,Kzi Airport,31.1,,,
+2026-04-22 22:27:14,West Bengal,Durgapur,Kzi Airport,30.8,,,
+2026-04-22 23:07:53,West Bengal,Durgapur,Kzi Airport,29.9,,,
+2026-04-22 23:30:24,West Bengal,Durgapur,Kzi Airport,29.9,,,
+2026-04-23 19:40:01,West Bengal,Durgapur,Kzi Airport,32.6,,,
+2026-04-24 15:18:08,West Bengal,Durgapur,Kzi Airport,37.2,,,
+2026-04-24 19:33:59,West Bengal,Durgapur,Kzi Airport,32.4,,,
+2026-04-24 20:37:39,West Bengal,Durgapur,Kzi Airport,31.3,,,
+2026-04-24 20:49:34,West Bengal,Durgapur,Kzi Airport,31.3,,,
+2026-04-24 22:24:03,West Bengal,Durgapur,Kzi Airport,29.6,,,

@@ -1,0 +1,155 @@
+logged_at_ist,state,district,station,Ta_C,RH_pct,zone_light,zone_hard
+2026-01-21 03:34:30,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,13.6,92.0,Zone 2,Zone 4
+2026-01-21 03:39:30,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,13.5,92.0,Zone 2,Zone 4
+2026-01-21 04:34:10,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,13.1,92.0,Zone 2,Zone 4
+2026-01-21 04:39:01,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,13.0,92.0,Zone 2,Zone 4
+2026-01-21 07:02:47,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,12.1,93.0,Zone 2,Zone 4
+2026-01-21 07:08:27,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,11.8,93.0,Zone 2,Zone 4
+2026-01-21 08:10:40,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,13.0,93.0,Zone 2,Zone 4
+2026-01-21 08:17:18,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,13.0,93.0,Zone 2,Zone 4
+2026-01-21 09:02:51,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,15.4,93.0,Zone 3,Zone 4
+2026-01-21 09:08:28,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,16.3,93.0,Zone 3,Zone 4
+2026-01-21 09:50:12,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,18.2,91.0,Zone 3,Zone 4
+2026-01-21 09:56:03,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,19.1,91.0,Zone 3,Zone 4
+2026-01-21 10:39:37,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,21.3,86.0,Zone 3,Zone 4
+2026-01-21 10:44:59,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,21.3,86.0,Zone 3,Zone 4
+2026-01-21 11:35:32,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,22.8,81.0,Zone 3,Zone 5
+2026-01-21 11:44:04,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,22.8,,,
+2026-01-22 00:41:10,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,13.2,85.0,Zone 2,Zone 4
+2026-01-22 00:45:21,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,13.2,85.0,Zone 2,Zone 4
+2026-01-22 01:37:18,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,12.9,86.0,Zone 2,Zone 4
+2026-01-22 01:43:44,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,12.9,86.0,Zone 2,Zone 4
+2026-01-22 02:37:50,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,12.2,87.0,Zone 2,Zone 4
+2026-01-22 02:43:36,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,12.2,87.0,Zone 2,Zone 4
+2026-01-22 03:35:38,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,12.0,87.0,Zone 2,Zone 4
+2026-01-22 03:40:28,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,12.0,87.0,Zone 2,Zone 4
+2026-01-22 04:36:04,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,11.7,88.0,Zone 2,Zone 4
+2026-01-22 04:40:52,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,11.6,88.0,Zone 2,Zone 4
+2026-01-22 07:02:57,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,10.8,89.0,Zone 2,Zone 4
+2026-01-22 07:07:59,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,10.7,89.0,Zone 2,Zone 3
+2026-01-22 08:13:53,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,11.4,90.0,Zone 2,Zone 4
+2026-01-22 08:21:39,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,11.4,90.0,Zone 2,Zone 4
+2026-01-22 09:03:32,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,15.6,89.0,Zone 3,Zone 4
+2026-01-22 09:09:51,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,16.8,88.0,Zone 3,Zone 4
+2026-01-22 09:52:39,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,19.6,84.0,Zone 3,Zone 4
+2026-01-22 09:57:44,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,19.6,84.0,Zone 3,Zone 4
+2026-01-22 10:40:02,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,21.7,77.0,Zone 3,Zone 4
+2026-01-22 10:45:26,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,21.7,77.0,Zone 3,Zone 4
+2026-01-22 11:35:11,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,23.1,71.0,Zone 3,Zone 4
+2026-01-22 11:43:29,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,23.1,,,
+2026-01-24 16:34:19,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,24.1,64.0,Zone 3,Zone 4
+2026-01-24 16:37:51,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,23.5,65.0,Zone 3,Zone 4
+2026-01-24 17:34:48,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,21.2,71.0,Zone 3,Zone 4
+2026-01-24 17:42:45,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,20.6,73.0,Zone 3,Zone 4
+2026-01-24 18:43:00,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,18.5,77.0,Zone 3,Zone 4
+2026-01-24 18:46:54,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,18.5,77.0,Zone 3,Zone 4
+2026-01-24 19:34:16,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,17.9,80.0,Zone 3,Zone 4
+2026-01-24 19:38:06,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,17.9,80.0,Zone 3,Zone 4
+2026-01-25 00:33:57,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,14.7,90.0,Zone 3,Zone 4
+2026-01-25 00:37:40,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,14.8,90.0,Zone 3,Zone 4
+2026-01-25 01:34:44,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,14.9,91.0,Zone 3,Zone 4
+2026-01-25 01:38:53,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,14.8,91.0,Zone 3,Zone 4
+2026-01-25 02:34:22,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,14.6,91.0,Zone 3,Zone 4
+2026-01-25 02:38:10,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,14.5,92.0,Zone 3,Zone 4
+2026-01-25 03:34:23,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,14.5,92.0,Zone 3,Zone 4
+2026-01-25 03:38:41,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,14.4,92.0,Zone 3,Zone 4
+2026-01-25 04:34:20,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,14.1,92.0,Zone 2,Zone 4
+2026-01-25 04:38:30,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,14.1,92.0,Zone 2,Zone 4
+2026-01-26 00:34:02,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,15.5,90.0,Zone 3,Zone 4
+2026-01-26 00:37:40,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,15.4,90.0,Zone 3,Zone 4
+2026-01-26 01:34:37,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,15.0,91.0,Zone 3,Zone 4
+2026-01-26 01:39:52,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,14.8,91.0,Zone 3,Zone 4
+2026-01-26 02:34:16,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,14.6,91.0,Zone 3,Zone 4
+2026-01-26 02:38:16,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,14.6,91.0,Zone 3,Zone 4
+2026-01-26 03:34:12,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,14.2,92.0,Zone 2,Zone 4
+2026-01-26 03:38:49,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,14.1,92.0,Zone 2,Zone 4
+2026-01-26 04:34:21,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,14.2,92.0,Zone 2,Zone 4
+2026-01-26 04:38:25,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,14.1,92.0,Zone 2,Zone 4
+2026-01-26 07:03:05,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,13.2,93.0,Zone 2,Zone 4
+2026-01-26 07:09:20,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,13.2,93.0,Zone 2,Zone 4
+2026-01-26 08:26:58,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,14.9,93.0,Zone 3,Zone 4
+2026-01-26 09:08:22,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,16.8,93.0,Zone 3,Zone 4
+2026-01-26 09:14:29,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,16.8,93.0,Zone 3,Zone 4
+2026-01-26 09:56:39,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,18.9,91.0,Zone 3,Zone 4
+2026-01-26 10:02:15,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,18.9,91.0,Zone 3,Zone 4
+2026-01-26 10:43:15,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,20.8,88.0,Zone 3,Zone 4
+2026-01-26 10:47:49,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,20.8,88.0,Zone 3,Zone 4
+2026-01-26 11:36:08,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,22.5,82.0,Zone 3,Zone 5
+2026-01-26 11:45:19,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,22.9,79.0,Zone 3,Zone 5
+2026-01-26 12:39:21,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,,79.0,,
+2026-01-26 12:45:13,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,23.2,,,
+2026-01-26 18:48:20,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,18.5,,,
+2026-01-26 18:53:36,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,17.8,,,
+2026-01-26 19:38:06,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,16.6,80.0,Zone 3,Zone 4
+2026-01-26 19:43:57,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,16.6,,,
+2026-01-26 20:37:05,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,15.5,84.0,Zone 3,Zone 4
+2026-01-26 20:42:30,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,15.5,84.0,Zone 3,Zone 4
+2026-01-26 21:36:21,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,15.2,85.0,Zone 3,Zone 4
+2026-01-26 21:43:15,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,14.9,86.0,Zone 3,Zone 4
+2026-01-26 22:38:49,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,14.1,87.0,Zone 2,Zone 4
+2026-01-26 22:44:10,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,14.1,87.0,Zone 2,Zone 4
+2026-01-27 00:34:20,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,13.7,89.0,Zone 2,Zone 4
+2026-01-27 00:36:14,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,13.7,89.0,Zone 2,Zone 4
+2026-01-27 02:24:36,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,12.7,90.0,Zone 2,Zone 4
+2026-01-27 02:25:20,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,12.7,90.0,Zone 2,Zone 4
+2026-01-27 03:17:48,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,12.4,90.0,Zone 2,Zone 4
+2026-01-27 03:19:54,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,12.4,90.0,Zone 2,Zone 4
+2026-01-27 04:19:55,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,12.3,91.0,Zone 2,Zone 4
+2026-01-27 04:22:01,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,12.2,91.0,Zone 2,Zone 4
+2026-01-27 05:13:01,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,12.1,91.0,Zone 2,Zone 4
+2026-01-27 05:17:17,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,12.1,91.0,Zone 2,Zone 4
+2026-01-27 09:44:17,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,18.0,,,
+2026-01-27 09:45:23,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,18.0,,,
+2026-01-27 11:23:41,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,21.3,78.0,Zone 3,Zone 4
+2026-01-27 11:25:03,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,21.3,78.0,Zone 3,Zone 4
+2026-01-27 12:34:06,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,23.7,64.0,Zone 3,Zone 4
+2026-01-27 12:35:37,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,23.7,64.0,Zone 3,Zone 4
+2026-01-27 19:30:25,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,17.2,75.0,Zone 3,Zone 4
+2026-01-27 19:31:59,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,,75.0,,
+2026-01-27 20:34:38,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,16.1,84.0,Zone 3,Zone 4
+2026-01-27 21:26:29,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,15.3,85.0,Zone 3,Zone 4
+2026-01-27 22:32:58,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,14.7,87.0,Zone 3,Zone 4
+2026-01-27 22:34:12,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,14.7,87.0,Zone 3,Zone 4
+2026-01-28 00:47:52,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,13.8,89.0,Zone 2,Zone 4
+2026-01-28 00:49:10,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,13.8,89.0,Zone 2,Zone 4
+2026-01-29 02:32:46,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,14.0,92.0,Zone 2,Zone 4
+2026-01-29 02:33:56,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,14.0,92.0,Zone 2,Zone 4
+2026-01-29 04:28:40,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,13.5,92.0,Zone 2,Zone 4
+2026-01-29 04:30:07,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,13.5,92.0,Zone 2,Zone 4
+2026-01-29 05:21:59,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,13.0,93.0,Zone 2,Zone 4
+2026-01-29 05:23:54,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,13.0,93.0,Zone 2,Zone 4
+2026-02-02 21:35:01,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,16.4,89.0,Zone 3,Zone 4
+2026-02-02 21:36:06,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,16.4,89.0,Zone 3,Zone 4
+2026-02-08 22:13:07,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,14.0,86.0,Zone 2,Zone 4
+2026-02-08 22:53:50,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,14.0,,,
+2026-02-18 11:28:47,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,27.0,70.0,Zone 4,Zone 5
+2026-02-18 11:40:47,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,27.0,70.0,Zone 4,Zone 5
+2026-02-18 12:36:55,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,,67.0,,
+2026-02-18 17:06:40,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,27.0,,,
+2026-02-18 17:33:28,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,,54.0,,
+2026-02-18 18:27:29,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,22.8,63.0,Zone 3,Zone 4
+2026-02-18 19:08:44,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,20.1,72.0,Zone 3,Zone 4
+2026-02-18 19:37:52,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,19.0,76.0,Zone 3,Zone 4
+2026-02-18 20:27:20,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,18.8,77.0,Zone 3,Zone 4
+2026-02-20 22:04:24,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,20.1,86.0,Zone 3,Zone 4
+2026-02-20 22:26:56,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,19.6,86.0,Zone 3,Zone 4
+2026-02-20 23:05:19,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,19.7,87.0,Zone 3,Zone 4
+2026-02-20 23:19:34,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,19.7,87.0,Zone 3,Zone 4
+2026-02-21 00:11:42,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,19.4,88.0,Zone 3,Zone 4
+2026-02-21 00:32:00,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,19.4,88.0,Zone 3,Zone 4
+2026-02-22 16:49:15,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,27.3,,,
+2026-02-22 17:01:38,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,26.9,,,
+2026-02-22 18:11:33,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,24.3,68.0,Zone 3,Zone 4
+2026-02-22 18:40:37,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,21.8,73.0,Zone 3,Zone 4
+2026-02-22 19:11:45,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,20.1,77.0,Zone 3,Zone 4
+2026-02-22 19:31:44,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,20.1,77.0,Zone 3,Zone 4
+2026-02-22 19:53:18,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,20.1,,,
+2026-02-22 20:07:28,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,18.7,80.0,Zone 3,Zone 4
+2026-02-22 20:52:04,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,18.2,82.0,Zone 3,Zone 4
+2026-02-22 21:06:19,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,18.1,83.0,Zone 3,Zone 4
+2026-02-22 21:56:09,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,17.4,85.0,Zone 3,Zone 4
+2026-02-22 22:12:57,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,17.2,86.0,Zone 3,Zone 4
+2026-02-22 22:53:32,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,16.9,87.0,Zone 3,Zone 4
+2026-02-22 23:05:24,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,16.8,87.0,Zone 3,Zone 4
+2026-02-22 23:25:52,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,16.7,87.0,Zone 3,Zone 4
+2026-02-23 00:00:52,Uttar Pradesh,Ballia,Gandhi Mahavidyalaya Mirdha,16.7,,,

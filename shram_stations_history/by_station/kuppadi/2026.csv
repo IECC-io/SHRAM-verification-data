@@ -1,0 +1,1768 @@
+logged_at_ist,state,district,station,Ta_C,RH_pct,zone_light,zone_hard
+2026-01-21 03:39:30,Kerala,Wayanad,Kuppadi,17.2,100.0,Zone 3,Zone 4
+2026-01-21 10:39:37,Kerala,Wayanad,Kuppadi,22.6,60.0,Zone 3,Zone 4
+2026-01-21 10:44:59,Kerala,Wayanad,Kuppadi,22.6,,,
+2026-01-21 11:35:32,Kerala,Wayanad,Kuppadi,25.2,47.0,Zone 3,Zone 4
+2026-01-21 11:44:04,Kerala,Wayanad,Kuppadi,25.2,,,
+2026-01-21 18:48:41,Kerala,Wayanad,Kuppadi,21.6,,,
+2026-01-21 18:53:23,Kerala,Wayanad,Kuppadi,21.6,,,
+2026-01-21 19:39:21,Kerala,Wayanad,Kuppadi,17.8,90.0,Zone 3,Zone 4
+2026-01-21 19:45:39,Kerala,Wayanad,Kuppadi,17.8,90.0,Zone 3,Zone 4
+2026-01-21 20:38:20,Kerala,Wayanad,Kuppadi,17.9,98.0,Zone 3,Zone 4
+2026-01-21 20:43:45,Kerala,Wayanad,Kuppadi,17.9,,,
+2026-01-21 21:38:05,Kerala,Wayanad,Kuppadi,16.9,100.0,Zone 3,Zone 4
+2026-01-21 21:45:18,Kerala,Wayanad,Kuppadi,16.9,100.0,Zone 3,Zone 4
+2026-01-22 00:41:10,Kerala,Wayanad,Kuppadi,15.8,100.0,Zone 3,Zone 4
+2026-01-22 00:45:21,Kerala,Wayanad,Kuppadi,15.8,100.0,Zone 3,Zone 4
+2026-01-22 01:37:18,Kerala,Wayanad,Kuppadi,,100.0,,
+2026-01-22 02:37:50,Kerala,Wayanad,Kuppadi,,100.0,,
+2026-01-22 07:02:57,Kerala,Wayanad,Kuppadi,12.5,100.0,Zone 2,Zone 4
+2026-01-22 07:07:59,Kerala,Wayanad,Kuppadi,12.5,100.0,Zone 2,Zone 4
+2026-01-22 14:39:04,Kerala,Wayanad,Kuppadi,28.4,27.0,Zone 4,Zone 4
+2026-01-22 14:45:07,Kerala,Wayanad,Kuppadi,28.4,,,
+2026-01-22 18:48:50,Kerala,Wayanad,Kuppadi,20.8,44.0,Zone 3,Zone 4
+2026-01-22 18:54:01,Kerala,Wayanad,Kuppadi,20.8,44.0,Zone 3,Zone 4
+2026-01-22 19:40:03,Kerala,Wayanad,Kuppadi,,44.0,,
+2026-01-22 20:38:12,Kerala,Wayanad,Kuppadi,,69.0,,
+2026-01-22 21:37:02,Kerala,Wayanad,Kuppadi,16.1,92.0,Zone 3,Zone 4
+2026-01-22 21:43:32,Kerala,Wayanad,Kuppadi,16.1,,,
+2026-01-22 23:35:34,Kerala,Wayanad,Kuppadi,14.1,94.0,Zone 2,Zone 4
+2026-01-22 23:41:53,Kerala,Wayanad,Kuppadi,14.1,,,
+2026-01-23 03:39:22,Kerala,Wayanad,Kuppadi,12.1,100.0,Zone 2,Zone 4
+2026-01-23 04:34:47,Kerala,Wayanad,Kuppadi,12.5,100.0,Zone 2,Zone 4
+2026-01-23 04:39:54,Kerala,Wayanad,Kuppadi,12.5,100.0,Zone 2,Zone 4
+2026-01-23 12:37:38,Kerala,Wayanad,Kuppadi,26.4,32.0,Zone 4,Zone 4
+2026-01-23 12:42:24,Kerala,Wayanad,Kuppadi,26.4,,,
+2026-01-23 13:34:39,Kerala,Wayanad,Kuppadi,26.7,31.0,Zone 4,Zone 4
+2026-01-23 13:41:53,Kerala,Wayanad,Kuppadi,26.7,,,
+2026-01-23 14:37:11,Kerala,Wayanad,Kuppadi,28.3,29.0,Zone 4,Zone 4
+2026-01-23 14:43:22,Kerala,Wayanad,Kuppadi,28.3,,,
+2026-01-23 18:47:42,Kerala,Wayanad,Kuppadi,21.1,,,
+2026-01-23 18:52:44,Kerala,Wayanad,Kuppadi,21.1,,,
+2026-01-23 20:35:52,Kerala,Wayanad,Kuppadi,17.4,81.0,Zone 3,Zone 4
+2026-01-23 20:41:36,Kerala,Wayanad,Kuppadi,17.4,,,
+2026-01-23 21:35:42,Kerala,Wayanad,Kuppadi,17.5,100.0,Zone 3,Zone 4
+2026-01-23 21:41:54,Kerala,Wayanad,Kuppadi,17.5,,,
+2026-01-23 22:37:30,Kerala,Wayanad,Kuppadi,15.9,100.0,Zone 3,Zone 4
+2026-01-23 22:42:32,Kerala,Wayanad,Kuppadi,15.9,100.0,Zone 3,Zone 4
+2026-01-23 23:35:04,Kerala,Wayanad,Kuppadi,,100.0,,
+2026-01-24 02:34:32,Kerala,Wayanad,Kuppadi,14.5,100.0,Zone 3,Zone 4
+2026-01-24 02:38:42,Kerala,Wayanad,Kuppadi,14.2,100.0,Zone 3,Zone 4
+2026-01-24 03:34:11,Kerala,Wayanad,Kuppadi,,100.0,,
+2026-01-24 03:38:11,Kerala,Wayanad,Kuppadi,,100.0,,
+2026-01-24 07:02:16,Kerala,Wayanad,Kuppadi,11.5,100.0,Zone 2,Zone 4
+2026-01-24 07:07:37,Kerala,Wayanad,Kuppadi,11.5,100.0,Zone 2,Zone 4
+2026-01-24 08:07:20,Kerala,Wayanad,Kuppadi,13.5,100.0,Zone 2,Zone 4
+2026-01-24 08:14:18,Kerala,Wayanad,Kuppadi,13.5,100.0,Zone 2,Zone 4
+2026-01-24 13:34:39,Kerala,Wayanad,Kuppadi,27.5,42.0,Zone 4,Zone 4
+2026-01-24 13:40:44,Kerala,Wayanad,Kuppadi,27.5,42.0,Zone 4,Zone 4
+2026-01-24 14:33:59,Kerala,Wayanad,Kuppadi,27.7,40.0,Zone 4,Zone 4
+2026-01-24 14:38:51,Kerala,Wayanad,Kuppadi,27.7,40.0,Zone 4,Zone 4
+2026-01-24 17:34:48,Kerala,Wayanad,Kuppadi,26.3,53.0,Zone 4,Zone 4
+2026-01-24 17:42:45,Kerala,Wayanad,Kuppadi,26.3,53.0,Zone 4,Zone 4
+2026-01-24 18:43:00,Kerala,Wayanad,Kuppadi,25.0,,,
+2026-01-24 18:46:54,Kerala,Wayanad,Kuppadi,25.0,,,
+2026-01-24 19:38:06,Kerala,Wayanad,Kuppadi,23.5,68.0,Zone 3,Zone 4
+2026-01-24 20:34:23,Kerala,Wayanad,Kuppadi,23.0,69.0,Zone 3,Zone 4
+2026-01-24 20:37:58,Kerala,Wayanad,Kuppadi,23.0,69.0,Zone 3,Zone 4
+2026-01-24 21:34:17,Kerala,Wayanad,Kuppadi,22.0,76.0,Zone 3,Zone 4
+2026-01-24 21:44:13,Kerala,Wayanad,Kuppadi,22.0,,,
+2026-01-24 23:34:48,Kerala,Wayanad,Kuppadi,19.7,89.0,Zone 3,Zone 4
+2026-01-24 23:41:35,Kerala,Wayanad,Kuppadi,19.7,89.0,Zone 3,Zone 4
+2026-01-25 00:33:57,Kerala,Wayanad,Kuppadi,,89.0,,
+2026-01-25 00:37:40,Kerala,Wayanad,Kuppadi,,89.0,,
+2026-01-25 01:34:44,Kerala,Wayanad,Kuppadi,19.7,92.0,Zone 3,Zone 4
+2026-01-25 01:38:53,Kerala,Wayanad,Kuppadi,19.7,92.0,Zone 3,Zone 4
+2026-01-25 02:34:22,Kerala,Wayanad,Kuppadi,19.3,95.0,Zone 3,Zone 4
+2026-01-25 02:38:10,Kerala,Wayanad,Kuppadi,19.1,97.0,Zone 3,Zone 4
+2026-01-25 03:34:23,Kerala,Wayanad,Kuppadi,18.9,98.0,Zone 3,Zone 4
+2026-01-25 03:38:41,Kerala,Wayanad,Kuppadi,18.9,98.0,Zone 3,Zone 4
+2026-01-25 04:34:20,Kerala,Wayanad,Kuppadi,18.3,100.0,Zone 3,Zone 4
+2026-01-25 04:38:30,Kerala,Wayanad,Kuppadi,18.3,100.0,Zone 3,Zone 4
+2026-01-25 07:02:57,Kerala,Wayanad,Kuppadi,16.1,100.0,Zone 3,Zone 4
+2026-01-25 07:08:10,Kerala,Wayanad,Kuppadi,16.1,100.0,Zone 3,Zone 4
+2026-01-25 08:18:22,Kerala,Wayanad,Kuppadi,17.9,100.0,Zone 3,Zone 4
+2026-01-25 08:26:30,Kerala,Wayanad,Kuppadi,17.9,100.0,Zone 3,Zone 4
+2026-01-25 09:55:20,Kerala,Wayanad,Kuppadi,21.2,89.0,Zone 3,Zone 4
+2026-01-25 10:00:12,Kerala,Wayanad,Kuppadi,21.2,89.0,Zone 3,Zone 4
+2026-01-25 10:41:03,Kerala,Wayanad,Kuppadi,,89.0,,
+2026-01-25 11:34:42,Kerala,Wayanad,Kuppadi,23.3,79.0,Zone 3,Zone 5
+2026-01-25 11:42:25,Kerala,Wayanad,Kuppadi,23.3,,,
+2026-01-25 12:35:31,Kerala,Wayanad,Kuppadi,27.2,59.0,Zone 4,Zone 5
+2026-01-25 12:40:18,Kerala,Wayanad,Kuppadi,27.2,59.0,Zone 4,Zone 5
+2026-01-25 13:34:25,Kerala,Wayanad,Kuppadi,,59.0,,
+2026-01-25 13:41:00,Kerala,Wayanad,Kuppadi,,59.0,,
+2026-01-25 14:34:18,Kerala,Wayanad,Kuppadi,28.1,51.0,Zone 4,Zone 5
+2026-01-25 14:39:23,Kerala,Wayanad,Kuppadi,28.0,53.0,Zone 4,Zone 5
+2026-01-25 15:34:17,Kerala,Wayanad,Kuppadi,27.6,52.0,Zone 4,Zone 4
+2026-01-25 15:38:51,Kerala,Wayanad,Kuppadi,27.6,52.0,Zone 4,Zone 4
+2026-01-25 19:34:22,Kerala,Wayanad,Kuppadi,22.8,77.0,Zone 3,Zone 4
+2026-01-25 19:38:18,Kerala,Wayanad,Kuppadi,22.8,77.0,Zone 3,Zone 4
+2026-01-25 21:34:23,Kerala,Wayanad,Kuppadi,19.3,98.0,Zone 3,Zone 4
+2026-01-25 21:39:38,Kerala,Wayanad,Kuppadi,19.3,98.0,Zone 3,Zone 4
+2026-01-25 22:34:10,Kerala,Wayanad,Kuppadi,19.8,97.0,Zone 3,Zone 4
+2026-01-25 22:38:00,Kerala,Wayanad,Kuppadi,19.9,97.0,Zone 3,Zone 4
+2026-01-25 23:34:30,Kerala,Wayanad,Kuppadi,19.3,100.0,Zone 3,Zone 4
+2026-01-25 23:41:43,Kerala,Wayanad,Kuppadi,19.3,,,
+2026-01-26 00:37:40,Kerala,Wayanad,Kuppadi,18.4,100.0,Zone 3,Zone 4
+2026-01-26 01:34:37,Kerala,Wayanad,Kuppadi,17.6,100.0,Zone 3,Zone 4
+2026-01-26 01:39:52,Kerala,Wayanad,Kuppadi,17.6,100.0,Zone 3,Zone 4
+2026-01-26 02:34:16,Kerala,Wayanad,Kuppadi,17.0,100.0,Zone 3,Zone 4
+2026-01-26 02:38:16,Kerala,Wayanad,Kuppadi,16.8,100.0,Zone 3,Zone 4
+2026-01-26 03:34:12,Kerala,Wayanad,Kuppadi,,100.0,,
+2026-01-26 03:38:49,Kerala,Wayanad,Kuppadi,,100.0,,
+2026-01-26 04:38:25,Kerala,Wayanad,Kuppadi,18.0,100.0,Zone 3,Zone 4
+2026-01-26 10:43:15,Kerala,Wayanad,Kuppadi,21.8,,,
+2026-01-26 10:47:49,Kerala,Wayanad,Kuppadi,21.8,,,
+2026-01-26 11:36:08,Kerala,Wayanad,Kuppadi,25.0,74.0,Zone 4,Zone 5
+2026-01-26 11:45:19,Kerala,Wayanad,Kuppadi,25.0,74.0,Zone 4,Zone 5
+2026-01-26 12:39:21,Kerala,Wayanad,Kuppadi,,74.0,,
+2026-01-26 13:34:37,Kerala,Wayanad,Kuppadi,27.2,56.0,Zone 4,Zone 5
+2026-01-26 13:43:10,Kerala,Wayanad,Kuppadi,27.2,,,
+2026-01-26 16:35:12,Kerala,Wayanad,Kuppadi,26.0,57.0,Zone 4,Zone 4
+2026-01-26 16:39:48,Kerala,Wayanad,Kuppadi,26.0,57.0,Zone 4,Zone 4
+2026-01-26 17:35:21,Kerala,Wayanad,Kuppadi,,58.0,,
+2026-01-26 18:53:36,Kerala,Wayanad,Kuppadi,22.7,76.0,Zone 3,Zone 4
+2026-01-26 19:38:06,Kerala,Wayanad,Kuppadi,22.7,76.0,Zone 3,Zone 4
+2026-01-26 19:43:57,Kerala,Wayanad,Kuppadi,22.7,,,
+2026-01-26 20:37:05,Kerala,Wayanad,Kuppadi,22.1,81.0,Zone 3,Zone 4
+2026-01-26 20:42:30,Kerala,Wayanad,Kuppadi,22.1,,,
+2026-01-26 21:36:21,Kerala,Wayanad,Kuppadi,20.4,94.0,Zone 3,Zone 4
+2026-01-26 21:43:15,Kerala,Wayanad,Kuppadi,20.4,,,
+2026-01-27 00:34:20,Kerala,Wayanad,Kuppadi,18.3,100.0,Zone 3,Zone 4
+2026-01-27 00:36:14,Kerala,Wayanad,Kuppadi,18.3,100.0,Zone 3,Zone 4
+2026-01-27 02:24:36,Kerala,Wayanad,Kuppadi,17.5,100.0,Zone 3,Zone 4
+2026-01-27 02:25:20,Kerala,Wayanad,Kuppadi,17.5,100.0,Zone 3,Zone 4
+2026-01-27 03:17:48,Kerala,Wayanad,Kuppadi,17.4,100.0,Zone 3,Zone 4
+2026-01-27 03:19:54,Kerala,Wayanad,Kuppadi,17.5,100.0,Zone 3,Zone 4
+2026-01-27 05:13:01,Kerala,Wayanad,Kuppadi,18.7,100.0,Zone 3,Zone 4
+2026-01-27 05:17:17,Kerala,Wayanad,Kuppadi,18.7,100.0,Zone 3,Zone 4
+2026-01-27 11:23:41,Kerala,Wayanad,Kuppadi,25.8,62.0,Zone 4,Zone 5
+2026-01-27 11:25:03,Kerala,Wayanad,Kuppadi,25.8,62.0,Zone 4,Zone 5
+2026-01-27 12:35:37,Kerala,Wayanad,Kuppadi,,55.0,,
+2026-01-27 14:33:16,Kerala,Wayanad,Kuppadi,27.9,43.0,Zone 4,Zone 4
+2026-01-27 14:35:07,Kerala,Wayanad,Kuppadi,27.9,43.0,Zone 4,Zone 4
+2026-01-27 16:29:35,Kerala,Wayanad,Kuppadi,30.8,40.0,Zone 4,Zone 5
+2026-01-27 16:31:08,Kerala,Wayanad,Kuppadi,30.8,40.0,Zone 4,Zone 5
+2026-01-27 20:34:38,Kerala,Wayanad,Kuppadi,21.9,96.0,Zone 3,Zone 5
+2026-01-27 22:32:58,Kerala,Wayanad,Kuppadi,20.7,100.0,Zone 3,Zone 5
+2026-01-27 22:34:12,Kerala,Wayanad,Kuppadi,20.7,100.0,Zone 3,Zone 5
+2026-01-28 00:47:52,Kerala,Wayanad,Kuppadi,19.4,100.0,Zone 3,Zone 4
+2026-01-28 00:49:10,Kerala,Wayanad,Kuppadi,19.4,100.0,Zone 3,Zone 4
+2026-01-28 09:36:33,Kerala,Wayanad,Kuppadi,24.0,80.0,Zone 3,Zone 5
+2026-01-28 09:43:01,Kerala,Wayanad,Kuppadi,24.0,80.0,Zone 3,Zone 5
+2026-01-28 11:25:13,Kerala,Wayanad,Kuppadi,25.7,68.0,Zone 4,Zone 5
+2026-01-28 11:26:16,Kerala,Wayanad,Kuppadi,25.7,68.0,Zone 4,Zone 5
+2026-01-28 12:35:12,Kerala,Wayanad,Kuppadi,27.2,49.0,Zone 4,Zone 4
+2026-01-28 17:14:33,Kerala,Wayanad,Kuppadi,28.4,32.0,Zone 4,Zone 4
+2026-01-28 17:17:59,Kerala,Wayanad,Kuppadi,28.4,32.0,Zone 4,Zone 4
+2026-01-28 23:20:32,Kerala,Wayanad,Kuppadi,18.0,100.0,Zone 3,Zone 4
+2026-01-28 23:30:59,Kerala,Wayanad,Kuppadi,18.0,100.0,Zone 3,Zone 4
+2026-01-29 02:32:46,Kerala,Wayanad,Kuppadi,15.8,100.0,Zone 3,Zone 4
+2026-01-29 02:33:56,Kerala,Wayanad,Kuppadi,15.8,100.0,Zone 3,Zone 4
+2026-01-29 05:21:59,Kerala,Wayanad,Kuppadi,15.8,100.0,Zone 3,Zone 4
+2026-01-29 05:23:54,Kerala,Wayanad,Kuppadi,15.8,100.0,Zone 3,Zone 4
+2026-01-29 10:24:41,Kerala,Wayanad,Kuppadi,24.9,58.0,Zone 3,Zone 4
+2026-01-29 10:26:07,Kerala,Wayanad,Kuppadi,24.9,58.0,Zone 3,Zone 4
+2026-01-29 15:33:23,Kerala,Wayanad,Kuppadi,29.1,23.0,Zone 4,Zone 4
+2026-01-29 15:35:50,Kerala,Wayanad,Kuppadi,29.1,23.0,Zone 4,Zone 4
+2026-01-29 17:27:37,Kerala,Wayanad,Kuppadi,27.1,32.0,Zone 4,Zone 4
+2026-01-29 17:28:41,Kerala,Wayanad,Kuppadi,27.1,32.0,Zone 4,Zone 4
+2026-01-29 22:35:37,Kerala,Wayanad,Kuppadi,17.5,94.0,Zone 3,Zone 4
+2026-01-29 22:37:59,Kerala,Wayanad,Kuppadi,17.5,94.0,Zone 3,Zone 4
+2026-01-30 01:11:53,Kerala,Wayanad,Kuppadi,17.2,100.0,Zone 3,Zone 4
+2026-01-30 01:15:20,Kerala,Wayanad,Kuppadi,17.2,100.0,Zone 3,Zone 4
+2026-01-30 02:27:47,Kerala,Wayanad,Kuppadi,17.4,100.0,Zone 3,Zone 4
+2026-01-30 02:28:43,Kerala,Wayanad,Kuppadi,17.4,100.0,Zone 3,Zone 4
+2026-01-30 03:25:31,Kerala,Wayanad,Kuppadi,16.7,100.0,Zone 3,Zone 4
+2026-01-30 03:27:15,Kerala,Wayanad,Kuppadi,16.7,100.0,Zone 3,Zone 4
+2026-01-30 04:28:53,Kerala,Wayanad,Kuppadi,16.1,100.0,Zone 3,Zone 4
+2026-01-30 04:30:44,Kerala,Wayanad,Kuppadi,16.1,100.0,Zone 3,Zone 4
+2026-01-30 15:28:11,Kerala,Wayanad,Kuppadi,29.3,31.0,Zone 4,Zone 4
+2026-01-30 15:30:23,Kerala,Wayanad,Kuppadi,29.3,31.0,Zone 4,Zone 4
+2026-01-30 16:48:32,Kerala,Wayanad,Kuppadi,27.9,35.0,Zone 4,Zone 4
+2026-01-30 17:13:51,Kerala,Wayanad,Kuppadi,27.7,38.0,Zone 4,Zone 4
+2026-01-31 13:20:27,Kerala,Wayanad,Kuppadi,29.5,28.0,Zone 4,Zone 4
+2026-01-31 13:22:44,Kerala,Wayanad,Kuppadi,29.5,28.0,Zone 4,Zone 4
+2026-01-31 14:30:03,Kerala,Wayanad,Kuppadi,29.2,27.0,Zone 4,Zone 4
+2026-01-31 14:31:12,Kerala,Wayanad,Kuppadi,29.2,27.0,Zone 4,Zone 4
+2026-01-31 16:24:41,Kerala,Wayanad,Kuppadi,29.1,19.0,Zone 4,Zone 4
+2026-01-31 16:26:00,Kerala,Wayanad,Kuppadi,29.1,19.0,Zone 4,Zone 4
+2026-01-31 19:23:59,Kerala,Wayanad,Kuppadi,21.5,34.0,Zone 3,Zone 4
+2026-01-31 19:25:02,Kerala,Wayanad,Kuppadi,21.5,34.0,Zone 3,Zone 4
+2026-01-31 20:23:35,Kerala,Wayanad,Kuppadi,18.5,92.0,Zone 3,Zone 4
+2026-01-31 20:25:44,Kerala,Wayanad,Kuppadi,18.5,92.0,Zone 3,Zone 4
+2026-01-31 22:28:38,Kerala,Wayanad,Kuppadi,17.4,96.0,Zone 3,Zone 4
+2026-01-31 22:30:10,Kerala,Wayanad,Kuppadi,17.4,96.0,Zone 3,Zone 4
+2026-01-31 23:21:26,Kerala,Wayanad,Kuppadi,16.0,100.0,Zone 3,Zone 4
+2026-01-31 23:23:34,Kerala,Wayanad,Kuppadi,16.0,100.0,Zone 3,Zone 4
+2026-02-01 00:30:37,Kerala,Wayanad,Kuppadi,16.0,100.0,Zone 3,Zone 4
+2026-02-01 00:32:15,Kerala,Wayanad,Kuppadi,,100.0,,
+2026-02-01 01:08:57,Kerala,Wayanad,Kuppadi,15.0,100.0,Zone 3,Zone 4
+2026-02-01 02:21:25,Kerala,Wayanad,Kuppadi,14.3,100.0,Zone 3,Zone 4
+2026-02-01 02:23:30,Kerala,Wayanad,Kuppadi,14.3,100.0,Zone 3,Zone 4
+2026-02-01 03:11:55,Kerala,Wayanad,Kuppadi,14.3,,,
+2026-02-01 03:15:15,Kerala,Wayanad,Kuppadi,14.3,,,
+2026-02-01 14:32:38,Kerala,Wayanad,Kuppadi,29.1,34.0,Zone 4,Zone 4
+2026-02-01 14:33:46,Kerala,Wayanad,Kuppadi,29.1,34.0,Zone 4,Zone 4
+2026-02-01 19:25:47,Kerala,Wayanad,Kuppadi,24.0,61.0,Zone 3,Zone 4
+2026-02-01 19:26:40,Kerala,Wayanad,Kuppadi,24.0,61.0,Zone 3,Zone 4
+2026-02-01 20:26:20,Kerala,Wayanad,Kuppadi,22.2,79.0,Zone 3,Zone 4
+2026-02-01 20:27:26,Kerala,Wayanad,Kuppadi,22.2,79.0,Zone 3,Zone 4
+2026-02-01 23:23:49,Kerala,Wayanad,Kuppadi,20.3,87.0,Zone 3,Zone 4
+2026-02-01 23:25:27,Kerala,Wayanad,Kuppadi,20.3,87.0,Zone 3,Zone 4
+2026-02-02 00:35:16,Kerala,Wayanad,Kuppadi,18.3,100.0,Zone 3,Zone 4
+2026-02-02 00:36:17,Kerala,Wayanad,Kuppadi,18.3,100.0,Zone 3,Zone 4
+2026-02-02 02:24:37,Kerala,Wayanad,Kuppadi,17.5,100.0,Zone 3,Zone 4
+2026-02-02 02:25:30,Kerala,Wayanad,Kuppadi,17.5,100.0,Zone 3,Zone 4
+2026-02-02 03:15:45,Kerala,Wayanad,Kuppadi,17.3,100.0,Zone 3,Zone 4
+2026-02-02 03:18:53,Kerala,Wayanad,Kuppadi,17.0,100.0,Zone 3,Zone 4
+2026-02-02 04:25:57,Kerala,Wayanad,Kuppadi,16.8,100.0,Zone 3,Zone 4
+2026-02-02 04:27:08,Kerala,Wayanad,Kuppadi,16.8,100.0,Zone 3,Zone 4
+2026-02-02 05:21:26,Kerala,Wayanad,Kuppadi,16.8,100.0,Zone 3,Zone 4
+2026-02-02 05:23:36,Kerala,Wayanad,Kuppadi,16.8,100.0,Zone 3,Zone 4
+2026-02-02 10:47:21,Kerala,Wayanad,Kuppadi,23.5,,,
+2026-02-02 10:49:11,Kerala,Wayanad,Kuppadi,23.5,,,
+2026-02-02 16:54:01,Kerala,Wayanad,Kuppadi,28.0,55.0,Zone 4,Zone 5
+2026-02-02 16:55:31,Kerala,Wayanad,Kuppadi,28.0,55.0,Zone 4,Zone 5
+2026-02-03 04:45:08,Kerala,Wayanad,Kuppadi,19.0,100.0,Zone 3,Zone 4
+2026-02-03 05:26:36,Kerala,Wayanad,Kuppadi,19.0,100.0,Zone 3,Zone 4
+2026-02-03 05:28:53,Kerala,Wayanad,Kuppadi,19.0,100.0,Zone 3,Zone 4
+2026-02-03 10:38:03,Kerala,Wayanad,Kuppadi,26.6,61.0,Zone 4,Zone 5
+2026-02-03 10:39:24,Kerala,Wayanad,Kuppadi,26.6,61.0,Zone 4,Zone 5
+2026-02-03 13:28:20,Kerala,Wayanad,Kuppadi,27.2,51.0,Zone 4,Zone 4
+2026-02-03 13:29:24,Kerala,Wayanad,Kuppadi,27.2,51.0,Zone 4,Zone 4
+2026-02-03 15:36:35,Kerala,Wayanad,Kuppadi,29.3,39.0,Zone 4,Zone 4
+2026-02-03 15:39:02,Kerala,Wayanad,Kuppadi,29.3,39.0,Zone 4,Zone 4
+2026-02-04 00:07:40,Kerala,Wayanad,Kuppadi,18.4,100.0,Zone 3,Zone 4
+2026-02-04 00:08:59,Kerala,Wayanad,Kuppadi,18.4,100.0,Zone 3,Zone 4
+2026-02-04 01:35:58,Kerala,Wayanad,Kuppadi,17.4,100.0,Zone 3,Zone 4
+2026-02-04 01:36:40,Kerala,Wayanad,Kuppadi,17.4,100.0,Zone 3,Zone 4
+2026-02-04 03:33:43,Kerala,Wayanad,Kuppadi,16.2,100.0,Zone 3,Zone 4
+2026-02-04 03:34:29,Kerala,Wayanad,Kuppadi,16.2,100.0,Zone 3,Zone 4
+2026-02-04 05:24:56,Kerala,Wayanad,Kuppadi,15.2,100.0,Zone 3,Zone 4
+2026-02-04 05:26:33,Kerala,Wayanad,Kuppadi,15.2,100.0,Zone 3,Zone 4
+2026-02-04 10:30:22,Kerala,Wayanad,Kuppadi,22.0,66.0,Zone 3,Zone 4
+2026-02-04 10:32:16,Kerala,Wayanad,Kuppadi,22.0,66.0,Zone 3,Zone 4
+2026-02-04 15:40:33,Kerala,Wayanad,Kuppadi,,12.0,,
+2026-02-04 17:29:35,Kerala,Wayanad,Kuppadi,29.0,19.0,Zone 4,Zone 4
+2026-02-04 17:30:33,Kerala,Wayanad,Kuppadi,29.0,19.0,Zone 4,Zone 4
+2026-02-04 20:02:08,Kerala,Wayanad,Kuppadi,21.3,,,
+2026-02-04 20:04:18,Kerala,Wayanad,Kuppadi,21.3,,,
+2026-02-04 23:05:10,Kerala,Wayanad,Kuppadi,14.6,82.0,Zone 2,Zone 4
+2026-02-05 01:24:13,Kerala,Wayanad,Kuppadi,13.8,92.0,Zone 2,Zone 4
+2026-02-05 01:26:01,Kerala,Wayanad,Kuppadi,13.8,92.0,Zone 2,Zone 4
+2026-02-05 02:35:46,Kerala,Wayanad,Kuppadi,,98.0,,
+2026-02-05 03:19:27,Kerala,Wayanad,Kuppadi,15.5,93.0,Zone 3,Zone 4
+2026-02-05 05:25:12,Kerala,Wayanad,Kuppadi,13.3,100.0,Zone 2,Zone 4
+2026-02-05 05:26:46,Kerala,Wayanad,Kuppadi,13.3,100.0,Zone 2,Zone 4
+2026-02-05 10:39:23,Kerala,Wayanad,Kuppadi,24.8,44.0,Zone 3,Zone 4
+2026-02-05 10:41:01,Kerala,Wayanad,Kuppadi,24.8,44.0,Zone 3,Zone 4
+2026-02-05 16:40:55,Kerala,Wayanad,Kuppadi,30.0,31.0,Zone 4,Zone 4
+2026-02-05 16:41:58,Kerala,Wayanad,Kuppadi,30.0,,,
+2026-02-05 20:04:28,Kerala,Wayanad,Kuppadi,21.5,79.0,Zone 3,Zone 4
+2026-02-05 20:05:52,Kerala,Wayanad,Kuppadi,20.8,84.0,Zone 3,Zone 4
+2026-02-05 23:06:01,Kerala,Wayanad,Kuppadi,18.2,100.0,Zone 3,Zone 4
+2026-02-05 23:08:07,Kerala,Wayanad,Kuppadi,18.2,100.0,Zone 3,Zone 4
+2026-02-06 02:34:54,Kerala,Wayanad,Kuppadi,16.3,100.0,Zone 3,Zone 4
+2026-02-06 02:36:23,Kerala,Wayanad,Kuppadi,16.3,100.0,Zone 3,Zone 4
+2026-02-06 04:29:55,Kerala,Wayanad,Kuppadi,16.0,100.0,Zone 3,Zone 4
+2026-02-06 04:31:41,Kerala,Wayanad,Kuppadi,16.0,100.0,Zone 3,Zone 4
+2026-02-06 05:22:34,Kerala,Wayanad,Kuppadi,16.9,100.0,Zone 3,Zone 4
+2026-02-06 16:39:47,Kerala,Wayanad,Kuppadi,,16.0,,
+2026-02-07 01:22:07,Kerala,Wayanad,Kuppadi,16.0,91.0,Zone 3,Zone 4
+2026-02-07 04:25:33,Kerala,Wayanad,Kuppadi,14.5,100.0,Zone 3,Zone 4
+2026-02-07 07:07:53,Kerala,Wayanad,Kuppadi,13.8,100.0,Zone 2,Zone 4
+2026-02-07 10:25:26,Kerala,Wayanad,Kuppadi,23.6,43.0,Zone 3,Zone 4
+2026-02-07 14:31:31,Kerala,Wayanad,Kuppadi,29.7,14.0,Zone 4,Zone 4
+2026-02-07 14:32:43,Kerala,Wayanad,Kuppadi,29.7,14.0,Zone 4,Zone 4
+2026-02-07 17:13:15,Kerala,Wayanad,Kuppadi,29.0,14.0,Zone 4,Zone 4
+2026-02-07 17:16:39,Kerala,Wayanad,Kuppadi,29.0,14.0,Zone 4,Zone 4
+2026-02-07 19:25:20,Kerala,Wayanad,Kuppadi,23.4,22.0,Zone 3,Zone 4
+2026-02-07 19:26:54,Kerala,Wayanad,Kuppadi,23.4,22.0,Zone 3,Zone 4
+2026-02-07 20:26:20,Kerala,Wayanad,Kuppadi,19.9,33.0,Zone 3,Zone 4
+2026-02-07 20:27:55,Kerala,Wayanad,Kuppadi,19.9,33.0,Zone 3,Zone 4
+2026-02-08 00:35:09,Kerala,Wayanad,Kuppadi,15.8,85.0,Zone 3,Zone 4
+2026-02-08 00:36:58,Kerala,Wayanad,Kuppadi,15.8,85.0,Zone 3,Zone 4
+2026-02-08 01:17:08,Kerala,Wayanad,Kuppadi,15.8,85.0,Zone 3,Zone 4
+2026-02-08 02:54:58,Kerala,Wayanad,Kuppadi,14.0,96.0,Zone 2,Zone 4
+2026-02-08 03:24:55,Kerala,Wayanad,Kuppadi,14.0,96.0,Zone 2,Zone 4
+2026-02-08 04:56:48,Kerala,Wayanad,Kuppadi,14.5,96.0,Zone 3,Zone 4
+2026-02-08 05:11:28,Kerala,Wayanad,Kuppadi,13.0,100.0,Zone 2,Zone 4
+2026-02-08 07:41:47,Kerala,Wayanad,Kuppadi,13.7,100.0,Zone 2,Zone 4
+2026-02-08 09:00:13,Kerala,Wayanad,Kuppadi,19.7,73.0,Zone 3,Zone 4
+2026-02-08 10:31:09,Kerala,Wayanad,Kuppadi,24.5,46.0,Zone 3,Zone 4
+2026-02-08 11:34:55,Kerala,Wayanad,Kuppadi,25.5,40.0,Zone 3,Zone 4
+2026-02-08 12:14:56,Kerala,Wayanad,Kuppadi,27.1,33.0,Zone 4,Zone 4
+2026-02-08 12:35:50,Kerala,Wayanad,Kuppadi,27.1,33.0,Zone 4,Zone 4
+2026-02-08 13:59:24,Kerala,Wayanad,Kuppadi,30.3,26.0,Zone 4,Zone 4
+2026-02-08 14:15:59,Kerala,Wayanad,Kuppadi,30.3,26.0,Zone 4,Zone 4
+2026-02-08 14:57:51,Kerala,Wayanad,Kuppadi,30.5,25.0,Zone 4,Zone 4
+2026-02-08 15:10:27,Kerala,Wayanad,Kuppadi,29.9,23.0,Zone 4,Zone 4
+2026-02-08 15:53:25,Kerala,Wayanad,Kuppadi,29.9,,,
+2026-02-08 18:11:47,Kerala,Wayanad,Kuppadi,27.0,28.0,Zone 4,Zone 4
+2026-02-08 18:40:32,Kerala,Wayanad,Kuppadi,27.0,28.0,Zone 4,Zone 4
+2026-02-08 20:52:49,Kerala,Wayanad,Kuppadi,19.1,93.0,Zone 3,Zone 4
+2026-02-08 21:06:41,Kerala,Wayanad,Kuppadi,19.1,93.0,Zone 3,Zone 4
+2026-02-08 21:56:27,Kerala,Wayanad,Kuppadi,18.3,100.0,Zone 3,Zone 4
+2026-02-08 22:13:07,Kerala,Wayanad,Kuppadi,18.3,100.0,Zone 3,Zone 4
+2026-02-09 03:48:29,Kerala,Wayanad,Kuppadi,15.8,,,
+2026-02-09 03:53:38,Kerala,Wayanad,Kuppadi,15.8,,,
+2026-02-09 04:09:49,Kerala,Wayanad,Kuppadi,15.8,,,
+2026-02-09 04:58:03,Kerala,Wayanad,Kuppadi,14.6,100.0,Zone 3,Zone 4
+2026-02-09 05:11:08,Kerala,Wayanad,Kuppadi,14.6,100.0,Zone 3,Zone 4
+2026-02-09 08:45:09,Kerala,Wayanad,Kuppadi,17.2,,,
+2026-02-09 09:55:27,Kerala,Wayanad,Kuppadi,21.6,80.0,Zone 3,Zone 4
+2026-02-09 11:36:03,Kerala,Wayanad,Kuppadi,27.1,40.0,Zone 4,Zone 4
+2026-02-09 12:15:34,Kerala,Wayanad,Kuppadi,28.0,40.0,Zone 4,Zone 4
+2026-02-09 14:15:45,Kerala,Wayanad,Kuppadi,30.5,33.0,Zone 4,Zone 4
+2026-02-09 14:36:14,Kerala,Wayanad,Kuppadi,,33.0,,
+2026-02-09 17:23:27,Kerala,Wayanad,Kuppadi,29.2,31.0,Zone 4,Zone 4
+2026-02-09 18:31:49,Kerala,Wayanad,Kuppadi,23.7,76.0,Zone 3,Zone 5
+2026-02-09 19:12:02,Kerala,Wayanad,Kuppadi,23.7,,,
+2026-02-09 20:18:58,Kerala,Wayanad,Kuppadi,20.4,99.0,Zone 3,Zone 5
+2026-02-09 20:34:17,Kerala,Wayanad,Kuppadi,20.4,99.0,Zone 3,Zone 5
+2026-02-09 21:23:05,Kerala,Wayanad,Kuppadi,19.0,100.0,Zone 3,Zone 4
+2026-02-09 21:38:09,Kerala,Wayanad,Kuppadi,19.0,100.0,Zone 3,Zone 4
+2026-02-09 23:00:31,Kerala,Wayanad,Kuppadi,18.4,100.0,Zone 3,Zone 4
+2026-02-09 23:20:15,Kerala,Wayanad,Kuppadi,18.6,100.0,Zone 3,Zone 4
+2026-02-10 00:00:46,Kerala,Wayanad,Kuppadi,18.4,100.0,Zone 3,Zone 4
+2026-02-10 04:03:28,Kerala,Wayanad,Kuppadi,18.4,,,
+2026-02-10 10:50:10,Kerala,Wayanad,Kuppadi,26.5,63.0,Zone 4,Zone 5
+2026-02-10 12:30:31,Kerala,Wayanad,Kuppadi,28.8,32.0,Zone 4,Zone 4
+2026-02-10 14:39:29,Kerala,Wayanad,Kuppadi,29.3,26.0,Zone 4,Zone 4
+2026-02-10 15:28:31,Kerala,Wayanad,Kuppadi,29.7,21.0,Zone 4,Zone 4
+2026-02-10 16:03:12,Kerala,Wayanad,Kuppadi,29.7,,,
+2026-02-10 16:26:54,Kerala,Wayanad,Kuppadi,29.9,19.0,Zone 4,Zone 4
+2026-02-10 19:33:48,Kerala,Wayanad,Kuppadi,23.4,32.0,Zone 3,Zone 4
+2026-02-10 20:25:54,Kerala,Wayanad,Kuppadi,20.9,43.0,Zone 3,Zone 4
+2026-02-10 20:46:09,Kerala,Wayanad,Kuppadi,19.2,79.0,Zone 3,Zone 4
+2026-02-10 21:34:37,Kerala,Wayanad,Kuppadi,18.7,96.0,Zone 3,Zone 4
+2026-02-10 22:11:47,Kerala,Wayanad,Kuppadi,18.0,92.0,Zone 3,Zone 4
+2026-02-10 23:29:09,Kerala,Wayanad,Kuppadi,17.8,94.0,Zone 3,Zone 4
+2026-02-10 23:38:56,Kerala,Wayanad,Kuppadi,17.8,94.0,Zone 3,Zone 4
+2026-02-11 02:28:00,Kerala,Wayanad,Kuppadi,15.5,100.0,Zone 3,Zone 4
+2026-02-11 03:09:43,Kerala,Wayanad,Kuppadi,15.5,,,
+2026-02-11 03:25:07,Kerala,Wayanad,Kuppadi,15.0,100.0,Zone 3,Zone 4
+2026-02-11 04:07:01,Kerala,Wayanad,Kuppadi,15.0,,,
+2026-02-11 05:05:32,Kerala,Wayanad,Kuppadi,14.4,,,
+2026-02-11 14:14:10,Kerala,Wayanad,Kuppadi,29.2,19.0,Zone 4,Zone 4
+2026-02-11 14:32:25,Kerala,Wayanad,Kuppadi,29.2,19.0,Zone 4,Zone 4
+2026-02-11 15:20:48,Kerala,Wayanad,Kuppadi,29.5,17.0,Zone 4,Zone 4
+2026-02-11 15:34:40,Kerala,Wayanad,Kuppadi,29.5,17.0,Zone 4,Zone 4
+2026-02-11 16:15:58,Kerala,Wayanad,Kuppadi,29.5,,,
+2026-02-11 16:35:25,Kerala,Wayanad,Kuppadi,29.1,15.0,Zone 4,Zone 4
+2026-02-11 17:12:34,Kerala,Wayanad,Kuppadi,28.1,17.0,Zone 4,Zone 4
+2026-02-11 17:25:30,Kerala,Wayanad,Kuppadi,27.4,16.0,Zone 4,Zone 4
+2026-02-11 20:36:06,Kerala,Wayanad,Kuppadi,19.0,45.0,Zone 3,Zone 4
+2026-02-11 21:28:36,Kerala,Wayanad,Kuppadi,19.8,51.0,Zone 3,Zone 4
+2026-02-11 22:37:57,Kerala,Wayanad,Kuppadi,18.8,52.0,Zone 3,Zone 4
+2026-02-11 23:35:15,Kerala,Wayanad,Kuppadi,17.9,62.0,Zone 3,Zone 4
+2026-02-12 00:29:00,Kerala,Wayanad,Kuppadi,17.0,73.0,Zone 3,Zone 4
+2026-02-12 00:48:45,Kerala,Wayanad,Kuppadi,15.6,89.0,Zone 3,Zone 4
+2026-02-12 01:26:46,Kerala,Wayanad,Kuppadi,14.8,89.0,Zone 3,Zone 4
+2026-02-12 01:34:48,Kerala,Wayanad,Kuppadi,14.8,89.0,Zone 3,Zone 4
+2026-02-12 03:01:14,Kerala,Wayanad,Kuppadi,14.8,94.0,Zone 3,Zone 4
+2026-02-12 03:12:26,Kerala,Wayanad,Kuppadi,14.8,94.0,Zone 3,Zone 4
+2026-02-12 03:56:44,Kerala,Wayanad,Kuppadi,14.4,98.0,Zone 3,Zone 4
+2026-02-12 04:11:33,Kerala,Wayanad,Kuppadi,14.7,96.0,Zone 3,Zone 4
+2026-02-12 04:59:03,Kerala,Wayanad,Kuppadi,14.3,98.0,Zone 3,Zone 4
+2026-02-12 05:12:26,Kerala,Wayanad,Kuppadi,14.3,98.0,Zone 3,Zone 4
+2026-02-12 08:46:33,Kerala,Wayanad,Kuppadi,17.7,,,
+2026-02-12 09:53:15,Kerala,Wayanad,Kuppadi,19.5,,,
+2026-02-12 13:19:55,Kerala,Wayanad,Kuppadi,28.2,28.0,Zone 4,Zone 4
+2026-02-12 13:28:12,Kerala,Wayanad,Kuppadi,28.2,28.0,Zone 4,Zone 4
+2026-02-12 14:11:42,Kerala,Wayanad,Kuppadi,28.2,,,
+2026-02-12 15:15:00,Kerala,Wayanad,Kuppadi,30.8,20.0,Zone 4,Zone 4
+2026-02-12 15:31:54,Kerala,Wayanad,Kuppadi,28.8,24.0,Zone 4,Zone 4
+2026-02-12 16:12:04,Kerala,Wayanad,Kuppadi,29.9,21.0,Zone 4,Zone 4
+2026-02-12 16:29:28,Kerala,Wayanad,Kuppadi,29.9,21.0,Zone 4,Zone 4
+2026-02-12 17:07:31,Kerala,Wayanad,Kuppadi,28.3,24.0,Zone 4,Zone 4
+2026-02-12 17:20:13,Kerala,Wayanad,Kuppadi,28.3,24.0,Zone 4,Zone 4
+2026-02-12 18:30:40,Kerala,Wayanad,Kuppadi,24.4,43.0,Zone 3,Zone 4
+2026-02-12 19:11:01,Kerala,Wayanad,Kuppadi,24.4,,,
+2026-02-12 22:25:01,Kerala,Wayanad,Kuppadi,17.9,90.0,Zone 3,Zone 4
+2026-02-12 22:43:11,Kerala,Wayanad,Kuppadi,16.7,94.0,Zone 3,Zone 4
+2026-02-12 23:25:45,Kerala,Wayanad,Kuppadi,16.5,98.0,Zone 3,Zone 4
+2026-02-13 01:06:21,Kerala,Wayanad,Kuppadi,15.3,100.0,Zone 3,Zone 4
+2026-02-13 01:23:58,Kerala,Wayanad,Kuppadi,15.0,100.0,Zone 3,Zone 4
+2026-02-13 02:01:59,Kerala,Wayanad,Kuppadi,15.0,,,
+2026-02-13 03:59:25,Kerala,Wayanad,Kuppadi,13.8,,,
+2026-02-13 05:09:49,Kerala,Wayanad,Kuppadi,13.1,100.0,Zone 2,Zone 4
+2026-02-13 07:27:30,Kerala,Wayanad,Kuppadi,12.8,100.0,Zone 2,Zone 4
+2026-02-13 14:08:49,Kerala,Wayanad,Kuppadi,32.0,19.0,Zone 4,Zone 4
+2026-02-13 14:26:50,Kerala,Wayanad,Kuppadi,32.0,19.0,Zone 4,Zone 4
+2026-02-13 18:52:10,Kerala,Wayanad,Kuppadi,24.3,74.0,Zone 3,Zone 5
+2026-02-13 19:31:04,Kerala,Wayanad,Kuppadi,24.3,74.0,Zone 3,Zone 5
+2026-02-13 20:54:02,Kerala,Wayanad,Kuppadi,20.1,96.0,Zone 3,Zone 4
+2026-02-13 21:09:16,Kerala,Wayanad,Kuppadi,20.1,96.0,Zone 3,Zone 4
+2026-02-13 21:40:56,Kerala,Wayanad,Kuppadi,19.4,100.0,Zone 3,Zone 4
+2026-02-13 22:11:36,Kerala,Wayanad,Kuppadi,19.0,100.0,Zone 3,Zone 4
+2026-02-13 22:56:58,Kerala,Wayanad,Kuppadi,18.4,100.0,Zone 3,Zone 4
+2026-02-13 23:08:25,Kerala,Wayanad,Kuppadi,18.4,100.0,Zone 3,Zone 4
+2026-02-13 23:37:06,Kerala,Wayanad,Kuppadi,18.4,100.0,Zone 3,Zone 4
+2026-02-14 00:13:09,Kerala,Wayanad,Kuppadi,17.9,100.0,Zone 3,Zone 4
+2026-02-14 00:57:34,Kerala,Wayanad,Kuppadi,17.9,,,
+2026-02-14 01:10:59,Kerala,Wayanad,Kuppadi,17.4,100.0,Zone 3,Zone 4
+2026-02-14 01:33:14,Kerala,Wayanad,Kuppadi,17.4,100.0,Zone 3,Zone 4
+2026-02-14 03:02:00,Kerala,Wayanad,Kuppadi,16.8,100.0,Zone 3,Zone 4
+2026-02-14 03:18:22,Kerala,Wayanad,Kuppadi,16.8,100.0,Zone 3,Zone 4
+2026-02-14 05:10:05,Kerala,Wayanad,Kuppadi,15.9,100.0,Zone 3,Zone 4
+2026-02-14 09:38:18,Kerala,Wayanad,Kuppadi,22.9,81.0,Zone 3,Zone 5
+2026-02-14 10:19:23,Kerala,Wayanad,Kuppadi,22.9,81.0,Zone 3,Zone 5
+2026-02-14 11:11:39,Kerala,Wayanad,Kuppadi,26.8,62.0,Zone 4,Zone 5
+2026-02-14 11:25:01,Kerala,Wayanad,Kuppadi,25.9,64.0,Zone 4,Zone 5
+2026-02-14 13:11:11,Kerala,Wayanad,Kuppadi,29.3,37.0,Zone 4,Zone 4
+2026-02-14 13:58:03,Kerala,Wayanad,Kuppadi,30.6,,,
+2026-02-14 15:11:39,Kerala,Wayanad,Kuppadi,31.8,27.0,Zone 4,Zone 4
+2026-02-14 15:53:46,Kerala,Wayanad,Kuppadi,29.4,,,
+2026-02-14 16:09:12,Kerala,Wayanad,Kuppadi,29.4,,,
+2026-02-14 19:12:13,Kerala,Wayanad,Kuppadi,22.5,83.0,Zone 3,Zone 5
+2026-02-14 19:32:22,Kerala,Wayanad,Kuppadi,22.5,83.0,Zone 3,Zone 5
+2026-02-14 19:53:51,Kerala,Wayanad,Kuppadi,21.4,91.0,Zone 3,Zone 5
+2026-02-14 20:08:45,Kerala,Wayanad,Kuppadi,21.4,91.0,Zone 3,Zone 5
+2026-02-14 20:52:23,Kerala,Wayanad,Kuppadi,20.2,96.0,Zone 3,Zone 4
+2026-02-14 21:05:51,Kerala,Wayanad,Kuppadi,20.2,96.0,Zone 3,Zone 4
+2026-02-14 21:24:27,Kerala,Wayanad,Kuppadi,20.2,96.0,Zone 3,Zone 4
+2026-02-14 21:54:55,Kerala,Wayanad,Kuppadi,19.1,100.0,Zone 3,Zone 4
+2026-02-14 22:13:14,Kerala,Wayanad,Kuppadi,19.1,100.0,Zone 3,Zone 4
+2026-02-14 22:53:23,Kerala,Wayanad,Kuppadi,18.0,100.0,Zone 3,Zone 4
+2026-02-14 23:05:21,Kerala,Wayanad,Kuppadi,18.0,100.0,Zone 3,Zone 4
+2026-02-14 23:24:46,Kerala,Wayanad,Kuppadi,18.0,100.0,Zone 3,Zone 4
+2026-02-15 00:00:07,Kerala,Wayanad,Kuppadi,17.7,100.0,Zone 3,Zone 4
+2026-02-15 00:20:29,Kerala,Wayanad,Kuppadi,17.6,100.0,Zone 3,Zone 4
+2026-02-15 00:51:48,Kerala,Wayanad,Kuppadi,17.6,,,
+2026-02-15 01:03:48,Kerala,Wayanad,Kuppadi,17.6,,,
+2026-02-15 02:51:15,Kerala,Wayanad,Kuppadi,16.5,100.0,Zone 3,Zone 4
+2026-02-15 03:04:44,Kerala,Wayanad,Kuppadi,16.5,100.0,Zone 3,Zone 4
+2026-02-15 03:23:39,Kerala,Wayanad,Kuppadi,16.5,100.0,Zone 3,Zone 4
+2026-02-15 04:50:58,Kerala,Wayanad,Kuppadi,15.9,100.0,Zone 3,Zone 4
+2026-02-15 05:04:43,Kerala,Wayanad,Kuppadi,15.9,100.0,Zone 3,Zone 4
+2026-02-15 05:24:07,Kerala,Wayanad,Kuppadi,15.9,100.0,Zone 3,Zone 4
+2026-02-15 08:47:53,Kerala,Wayanad,Kuppadi,17.8,,,
+2026-02-15 09:53:09,Kerala,Wayanad,Kuppadi,24.0,67.0,Zone 3,Zone 4
+2026-02-15 10:40:38,Kerala,Wayanad,Kuppadi,,67.0,,
+2026-02-15 11:59:25,Kerala,Wayanad,Kuppadi,28.9,37.0,Zone 4,Zone 4
+2026-02-15 12:17:18,Kerala,Wayanad,Kuppadi,28.9,37.0,Zone 4,Zone 4
+2026-02-15 13:59:33,Kerala,Wayanad,Kuppadi,30.7,27.0,Zone 4,Zone 4
+2026-02-15 14:17:30,Kerala,Wayanad,Kuppadi,30.7,27.0,Zone 4,Zone 4
+2026-02-15 16:09:23,Kerala,Wayanad,Kuppadi,29.1,30.0,Zone 4,Zone 4
+2026-02-15 16:50:17,Kerala,Wayanad,Kuppadi,29.1,,,
+2026-02-15 18:12:24,Kerala,Wayanad,Kuppadi,27.2,57.0,Zone 4,Zone 5
+2026-02-15 18:41:31,Kerala,Wayanad,Kuppadi,27.2,,,
+2026-02-15 20:10:45,Kerala,Wayanad,Kuppadi,21.1,97.0,Zone 3,Zone 5
+2026-02-15 20:52:01,Kerala,Wayanad,Kuppadi,20.6,100.0,Zone 3,Zone 5
+2026-02-15 21:05:29,Kerala,Wayanad,Kuppadi,20.6,100.0,Zone 3,Zone 5
+2026-02-15 21:24:35,Kerala,Wayanad,Kuppadi,19.9,100.0,Zone 3,Zone 5
+2026-02-15 21:55:51,Kerala,Wayanad,Kuppadi,19.9,,,
+2026-02-15 22:13:12,Kerala,Wayanad,Kuppadi,19.9,,,
+2026-02-15 22:53:34,Kerala,Wayanad,Kuppadi,19.0,100.0,Zone 3,Zone 4
+2026-02-15 23:05:43,Kerala,Wayanad,Kuppadi,19.0,100.0,Zone 3,Zone 4
+2026-02-15 23:26:21,Kerala,Wayanad,Kuppadi,19.0,100.0,Zone 3,Zone 4
+2026-02-16 00:52:49,Kerala,Wayanad,Kuppadi,17.9,100.0,Zone 3,Zone 4
+2026-02-16 01:05:24,Kerala,Wayanad,Kuppadi,17.9,100.0,Zone 3,Zone 4
+2026-02-16 01:22:18,Kerala,Wayanad,Kuppadi,17.6,100.0,Zone 3,Zone 4
+2026-02-16 01:52:27,Kerala,Wayanad,Kuppadi,17.6,,,
+2026-02-16 02:09:06,Kerala,Wayanad,Kuppadi,17.6,,,
+2026-02-16 02:51:35,Kerala,Wayanad,Kuppadi,17.2,,,
+2026-02-16 03:24:20,Kerala,Wayanad,Kuppadi,16.8,100.0,Zone 3,Zone 4
+2026-02-16 03:50:44,Kerala,Wayanad,Kuppadi,16.7,100.0,Zone 3,Zone 4
+2026-02-16 04:06:53,Kerala,Wayanad,Kuppadi,16.7,100.0,Zone 3,Zone 4
+2026-02-16 04:52:59,Kerala,Wayanad,Kuppadi,16.2,100.0,Zone 3,Zone 4
+2026-02-16 05:07:04,Kerala,Wayanad,Kuppadi,15.9,100.0,Zone 3,Zone 4
+2026-02-16 07:23:05,Kerala,Wayanad,Kuppadi,16.6,100.0,Zone 3,Zone 4
+2026-02-16 10:38:42,Kerala,Wayanad,Kuppadi,25.8,49.0,Zone 4,Zone 4
+2026-02-16 11:34:39,Kerala,Wayanad,Kuppadi,27.8,40.0,Zone 4,Zone 4
+2026-02-16 12:13:47,Kerala,Wayanad,Kuppadi,28.7,32.0,Zone 4,Zone 4
+2026-02-16 13:22:10,Kerala,Wayanad,Kuppadi,29.9,28.0,Zone 4,Zone 4
+2026-02-16 13:29:31,Kerala,Wayanad,Kuppadi,29.9,28.0,Zone 4,Zone 4
+2026-02-16 14:13:04,Kerala,Wayanad,Kuppadi,29.5,26.0,Zone 4,Zone 4
+2026-02-16 14:31:56,Kerala,Wayanad,Kuppadi,29.5,26.0,Zone 4,Zone 4
+2026-02-16 15:20:58,Kerala,Wayanad,Kuppadi,29.6,24.0,Zone 4,Zone 4
+2026-02-16 15:35:45,Kerala,Wayanad,Kuppadi,,24.0,,
+2026-02-16 17:08:22,Kerala,Wayanad,Kuppadi,29.0,26.0,Zone 4,Zone 4
+2026-02-16 17:21:34,Kerala,Wayanad,Kuppadi,29.0,26.0,Zone 4,Zone 4
+2026-02-16 18:26:18,Kerala,Wayanad,Kuppadi,27.7,24.0,Zone 4,Zone 4
+2026-02-16 18:54:27,Kerala,Wayanad,Kuppadi,26.0,,,
+2026-02-16 21:08:17,Kerala,Wayanad,Kuppadi,19.9,91.0,Zone 3,Zone 4
+2026-02-16 21:39:29,Kerala,Wayanad,Kuppadi,19.9,91.0,Zone 3,Zone 4
+2026-02-16 22:09:05,Kerala,Wayanad,Kuppadi,19.9,100.0,Zone 3,Zone 5
+2026-02-16 22:52:42,Kerala,Wayanad,Kuppadi,19.1,100.0,Zone 3,Zone 4
+2026-02-16 23:06:05,Kerala,Wayanad,Kuppadi,19.1,100.0,Zone 3,Zone 4
+2026-02-16 23:35:30,Kerala,Wayanad,Kuppadi,19.1,100.0,Zone 3,Zone 4
+2026-02-17 00:31:22,Kerala,Wayanad,Kuppadi,18.3,100.0,Zone 3,Zone 4
+2026-02-17 01:01:02,Kerala,Wayanad,Kuppadi,18.3,,,
+2026-02-17 01:09:45,Kerala,Wayanad,Kuppadi,17.8,100.0,Zone 3,Zone 4
+2026-02-17 01:57:13,Kerala,Wayanad,Kuppadi,17.6,100.0,Zone 3,Zone 4
+2026-02-17 02:12:27,Kerala,Wayanad,Kuppadi,17.6,100.0,Zone 3,Zone 4
+2026-02-17 02:56:19,Kerala,Wayanad,Kuppadi,18.1,100.0,Zone 3,Zone 4
+2026-02-17 03:09:05,Kerala,Wayanad,Kuppadi,18.1,100.0,Zone 3,Zone 4
+2026-02-17 04:10:59,Kerala,Wayanad,Kuppadi,17.6,100.0,Zone 3,Zone 4
+2026-02-17 04:56:30,Kerala,Wayanad,Kuppadi,17.6,,,
+2026-02-17 05:09:39,Kerala,Wayanad,Kuppadi,16.9,100.0,Zone 3,Zone 4
+2026-02-17 08:23:20,Kerala,Wayanad,Kuppadi,19.2,92.0,Zone 3,Zone 4
+2026-02-17 10:31:34,Kerala,Wayanad,Kuppadi,23.9,67.0,Zone 3,Zone 4
+2026-02-17 11:26:17,Kerala,Wayanad,Kuppadi,27.2,52.0,Zone 4,Zone 4
+2026-02-17 11:34:32,Kerala,Wayanad,Kuppadi,27.2,52.0,Zone 4,Zone 4
+2026-02-17 12:26:31,Kerala,Wayanad,Kuppadi,29.1,44.0,Zone 4,Zone 4
+2026-02-17 12:44:04,Kerala,Wayanad,Kuppadi,29.1,,,
+2026-02-17 13:20:40,Kerala,Wayanad,Kuppadi,29.8,36.0,Zone 4,Zone 4
+2026-02-17 13:37:36,Kerala,Wayanad,Kuppadi,29.8,36.0,Zone 4,Zone 4
+2026-02-17 14:11:01,Kerala,Wayanad,Kuppadi,29.8,,,
+2026-02-17 14:59:24,Kerala,Wayanad,Kuppadi,29.7,37.0,Zone 4,Zone 4
+2026-02-17 15:14:20,Kerala,Wayanad,Kuppadi,29.7,37.0,Zone 4,Zone 4
+2026-02-17 15:58:33,Kerala,Wayanad,Kuppadi,29.0,,,
+2026-02-17 16:12:12,Kerala,Wayanad,Kuppadi,29.0,,,
+2026-02-17 18:26:57,Kerala,Wayanad,Kuppadi,24.9,74.0,Zone 4,Zone 5
+2026-02-17 19:36:45,Kerala,Wayanad,Kuppadi,20.5,95.0,Zone 3,Zone 4
+2026-02-17 20:28:42,Kerala,Wayanad,Kuppadi,20.5,95.0,Zone 3,Zone 4
+2026-02-17 21:20:08,Kerala,Wayanad,Kuppadi,19.7,100.0,Zone 3,Zone 4
+2026-02-17 21:32:44,Kerala,Wayanad,Kuppadi,19.7,100.0,Zone 3,Zone 4
+2026-02-17 22:41:25,Kerala,Wayanad,Kuppadi,18.9,100.0,Zone 3,Zone 4
+2026-02-17 23:24:23,Kerala,Wayanad,Kuppadi,18.9,100.0,Zone 3,Zone 4
+2026-02-18 01:01:23,Kerala,Wayanad,Kuppadi,18.7,100.0,Zone 3,Zone 4
+2026-02-18 01:15:03,Kerala,Wayanad,Kuppadi,18.0,100.0,Zone 3,Zone 4
+2026-02-18 01:33:01,Kerala,Wayanad,Kuppadi,18.0,100.0,Zone 3,Zone 4
+2026-02-18 04:56:05,Kerala,Wayanad,Kuppadi,18.0,93.0,Zone 3,Zone 4
+2026-02-18 05:09:44,Kerala,Wayanad,Kuppadi,18.0,93.0,Zone 3,Zone 4
+2026-02-18 07:24:54,Kerala,Wayanad,Kuppadi,16.6,100.0,Zone 3,Zone 4
+2026-02-18 08:25:53,Kerala,Wayanad,Kuppadi,17.1,100.0,Zone 3,Zone 4
+2026-02-18 11:28:47,Kerala,Wayanad,Kuppadi,26.9,55.0,Zone 4,Zone 4
+2026-02-18 11:40:47,Kerala,Wayanad,Kuppadi,26.9,55.0,Zone 4,Zone 4
+2026-02-18 13:05:48,Kerala,Wayanad,Kuppadi,29.1,41.0,Zone 4,Zone 4
+2026-02-18 13:38:48,Kerala,Wayanad,Kuppadi,29.1,41.0,Zone 4,Zone 4
+2026-02-18 14:11:05,Kerala,Wayanad,Kuppadi,31.4,37.0,Zone 4,Zone 4
+2026-02-18 14:57:55,Kerala,Wayanad,Kuppadi,31.4,,,
+2026-02-18 16:54:56,Kerala,Wayanad,Kuppadi,26.4,55.0,Zone 4,Zone 4
+2026-02-18 17:06:40,Kerala,Wayanad,Kuppadi,26.4,55.0,Zone 4,Zone 4
+2026-02-18 17:33:28,Kerala,Wayanad,Kuppadi,,55.0,,
+2026-02-18 18:27:29,Kerala,Wayanad,Kuppadi,18.9,100.0,Zone 3,Zone 4
+2026-02-18 19:08:44,Kerala,Wayanad,Kuppadi,18.6,100.0,Zone 3,Zone 4
+2026-02-18 19:37:52,Kerala,Wayanad,Kuppadi,,100.0,,
+2026-02-18 20:27:20,Kerala,Wayanad,Kuppadi,18.3,100.0,Zone 3,Zone 4
+2026-02-18 22:29:58,Kerala,Wayanad,Kuppadi,18.8,100.0,Zone 3,Zone 4
+2026-02-18 22:45:58,Kerala,Wayanad,Kuppadi,18.5,100.0,Zone 3,Zone 4
+2026-02-18 23:25:29,Kerala,Wayanad,Kuppadi,18.6,100.0,Zone 3,Zone 4
+2026-02-18 23:39:38,Kerala,Wayanad,Kuppadi,18.6,100.0,Zone 3,Zone 4
+2026-02-19 01:02:01,Kerala,Wayanad,Kuppadi,18.3,100.0,Zone 3,Zone 4
+2026-02-19 01:15:21,Kerala,Wayanad,Kuppadi,18.3,100.0,Zone 3,Zone 4
+2026-02-19 01:36:35,Kerala,Wayanad,Kuppadi,,100.0,,
+2026-02-19 03:02:27,Kerala,Wayanad,Kuppadi,18.2,100.0,Zone 3,Zone 4
+2026-02-19 03:30:59,Kerala,Wayanad,Kuppadi,18.2,100.0,Zone 3,Zone 4
+2026-02-19 04:15:33,Kerala,Wayanad,Kuppadi,18.0,100.0,Zone 3,Zone 4
+2026-02-19 04:56:49,Kerala,Wayanad,Kuppadi,18.0,,,
+2026-02-19 08:24:58,Kerala,Wayanad,Kuppadi,17.0,100.0,Zone 3,Zone 4
+2026-02-19 09:48:48,Kerala,Wayanad,Kuppadi,19.8,,,
+2026-02-19 10:32:17,Kerala,Wayanad,Kuppadi,24.0,87.0,Zone 4,Zone 5
+2026-02-19 11:27:17,Kerala,Wayanad,Kuppadi,26.7,65.0,Zone 4,Zone 5
+2026-02-19 11:39:20,Kerala,Wayanad,Kuppadi,26.7,65.0,Zone 4,Zone 5
+2026-02-19 12:31:02,Kerala,Wayanad,Kuppadi,28.8,37.0,Zone 4,Zone 4
+2026-02-19 13:04:44,Kerala,Wayanad,Kuppadi,28.8,,,
+2026-02-19 13:37:30,Kerala,Wayanad,Kuppadi,31.4,24.0,Zone 4,Zone 4
+2026-02-19 14:09:45,Kerala,Wayanad,Kuppadi,31.4,24.0,Zone 4,Zone 4
+2026-02-19 14:56:32,Kerala,Wayanad,Kuppadi,29.9,28.0,Zone 4,Zone 4
+2026-02-19 15:12:07,Kerala,Wayanad,Kuppadi,29.9,28.0,Zone 4,Zone 4
+2026-02-19 15:55:42,Kerala,Wayanad,Kuppadi,29.1,32.0,Zone 4,Zone 4
+2026-02-19 16:09:53,Kerala,Wayanad,Kuppadi,29.1,32.0,Zone 4,Zone 4
+2026-02-19 16:54:52,Kerala,Wayanad,Kuppadi,28.1,,,
+2026-02-19 17:06:40,Kerala,Wayanad,Kuppadi,28.1,53.0,Zone 4,Zone 5
+2026-02-19 17:33:35,Kerala,Wayanad,Kuppadi,26.8,64.0,Zone 4,Zone 5
+2026-02-19 19:10:35,Kerala,Wayanad,Kuppadi,23.9,74.0,Zone 3,Zone 5
+2026-02-19 19:40:28,Kerala,Wayanad,Kuppadi,23.9,74.0,Zone 3,Zone 5
+2026-02-19 21:14:46,Kerala,Wayanad,Kuppadi,20.6,95.0,Zone 3,Zone 4
+2026-02-19 21:29:30,Kerala,Wayanad,Kuppadi,20.6,95.0,Zone 3,Zone 4
+2026-02-19 22:36:16,Kerala,Wayanad,Kuppadi,19.2,93.0,Zone 3,Zone 4
+2026-02-19 23:18:11,Kerala,Wayanad,Kuppadi,18.9,98.0,Zone 3,Zone 4
+2026-02-20 00:56:23,Kerala,Wayanad,Kuppadi,17.7,100.0,Zone 3,Zone 4
+2026-02-20 01:07:48,Kerala,Wayanad,Kuppadi,17.3,100.0,Zone 3,Zone 4
+2026-02-20 01:31:40,Kerala,Wayanad,Kuppadi,17.3,100.0,Zone 3,Zone 4
+2026-02-20 01:59:11,Kerala,Wayanad,Kuppadi,17.3,,,
+2026-02-20 02:59:28,Kerala,Wayanad,Kuppadi,16.7,,,
+2026-02-20 03:13:31,Kerala,Wayanad,Kuppadi,16.7,,,
+2026-02-20 03:58:37,Kerala,Wayanad,Kuppadi,16.9,,,
+2026-02-20 04:13:54,Kerala,Wayanad,Kuppadi,16.9,,,
+2026-02-20 04:57:05,Kerala,Wayanad,Kuppadi,15.6,100.0,Zone 3,Zone 4
+2026-02-20 05:10:34,Kerala,Wayanad,Kuppadi,15.5,100.0,Zone 3,Zone 4
+2026-02-20 07:19:55,Kerala,Wayanad,Kuppadi,15.5,100.0,Zone 3,Zone 4
+2026-02-20 09:43:02,Kerala,Wayanad,Kuppadi,24.1,,,
+2026-02-20 11:21:59,Kerala,Wayanad,Kuppadi,28.5,41.0,Zone 4,Zone 4
+2026-02-20 11:33:01,Kerala,Wayanad,Kuppadi,28.5,41.0,Zone 4,Zone 4
+2026-02-20 12:22:38,Kerala,Wayanad,Kuppadi,28.7,43.0,Zone 4,Zone 4
+2026-02-20 12:40:44,Kerala,Wayanad,Kuppadi,,43.0,,
+2026-02-20 13:35:41,Kerala,Wayanad,Kuppadi,30.6,28.0,Zone 4,Zone 4
+2026-02-20 14:07:20,Kerala,Wayanad,Kuppadi,30.7,30.0,Zone 4,Zone 4
+2026-02-20 14:27:28,Kerala,Wayanad,Kuppadi,30.7,30.0,Zone 4,Zone 4
+2026-02-20 15:07:42,Kerala,Wayanad,Kuppadi,31.1,28.0,Zone 4,Zone 4
+2026-02-20 15:24:16,Kerala,Wayanad,Kuppadi,31.1,28.0,Zone 4,Zone 4
+2026-02-20 16:22:02,Kerala,Wayanad,Kuppadi,31.7,28.0,Zone 4,Zone 4
+2026-02-20 18:22:21,Kerala,Wayanad,Kuppadi,25.9,77.0,Zone 4,Zone 5
+2026-02-20 18:50:20,Kerala,Wayanad,Kuppadi,25.9,,,
+2026-02-20 19:54:18,Kerala,Wayanad,Kuppadi,24.5,89.0,Zone 4,Zone 5
+2026-02-20 20:15:07,Kerala,Wayanad,Kuppadi,24.5,89.0,Zone 4,Zone 5
+2026-02-20 22:26:56,Kerala,Wayanad,Kuppadi,22.1,81.0,Zone 3,Zone 4
+2026-02-20 23:05:19,Kerala,Wayanad,Kuppadi,22.1,,,
+2026-02-21 00:11:42,Kerala,Wayanad,Kuppadi,19.6,96.0,Zone 3,Zone 4
+2026-02-21 00:32:00,Kerala,Wayanad,Kuppadi,19.6,96.0,Zone 3,Zone 4
+2026-02-21 02:14:48,Kerala,Wayanad,Kuppadi,20.8,90.0,Zone 3,Zone 4
+2026-02-21 02:51:34,Kerala,Wayanad,Kuppadi,20.8,,,
+2026-02-21 04:56:05,Kerala,Wayanad,Kuppadi,18.8,100.0,Zone 3,Zone 4
+2026-02-21 05:08:12,Kerala,Wayanad,Kuppadi,18.8,100.0,Zone 3,Zone 4
+2026-02-21 07:15:02,Kerala,Wayanad,Kuppadi,18.5,100.0,Zone 3,Zone 4
+2026-02-21 11:09:40,Kerala,Wayanad,Kuppadi,28.2,46.0,Zone 4,Zone 4
+2026-02-21 11:22:14,Kerala,Wayanad,Kuppadi,28.8,44.0,Zone 4,Zone 4
+2026-02-21 12:07:44,Kerala,Wayanad,Kuppadi,29.5,41.0,Zone 4,Zone 4
+2026-02-21 12:27:08,Kerala,Wayanad,Kuppadi,29.5,41.0,Zone 4,Zone 4
+2026-02-21 13:00:39,Kerala,Wayanad,Kuppadi,29.8,,,
+2026-02-21 13:10:21,Kerala,Wayanad,Kuppadi,29.1,41.0,Zone 4,Zone 4
+2026-02-21 13:56:37,Kerala,Wayanad,Kuppadi,29.1,,,
+2026-02-21 14:13:34,Kerala,Wayanad,Kuppadi,28.7,43.0,Zone 4,Zone 4
+2026-02-21 14:57:08,Kerala,Wayanad,Kuppadi,28.7,,,
+2026-02-21 17:20:04,Kerala,Wayanad,Kuppadi,29.1,55.0,Zone 4,Zone 5
+2026-02-21 18:09:40,Kerala,Wayanad,Kuppadi,26.7,73.0,Zone 4,Zone 5
+2026-02-21 18:38:32,Kerala,Wayanad,Kuppadi,24.1,89.0,Zone 4,Zone 5
+2026-02-21 19:10:29,Kerala,Wayanad,Kuppadi,23.0,97.0,Zone 3,Zone 5
+2026-02-21 19:31:31,Kerala,Wayanad,Kuppadi,23.0,97.0,Zone 3,Zone 5
+2026-02-21 19:53:28,Kerala,Wayanad,Kuppadi,23.0,,,
+2026-02-21 22:52:23,Kerala,Wayanad,Kuppadi,20.5,100.0,Zone 3,Zone 5
+2026-02-21 23:05:50,Kerala,Wayanad,Kuppadi,20.5,100.0,Zone 3,Zone 5
+2026-02-21 23:25:30,Kerala,Wayanad,Kuppadi,20.5,100.0,Zone 3,Zone 5
+2026-02-22 00:51:46,Kerala,Wayanad,Kuppadi,20.6,100.0,Zone 3,Zone 5
+2026-02-22 01:03:45,Kerala,Wayanad,Kuppadi,20.6,100.0,Zone 3,Zone 5
+2026-02-22 01:22:00,Kerala,Wayanad,Kuppadi,20.6,100.0,Zone 3,Zone 5
+2026-02-22 04:26:40,Kerala,Wayanad,Kuppadi,20.5,100.0,Zone 3,Zone 5
+2026-02-22 04:50:58,Kerala,Wayanad,Kuppadi,20.5,,,
+2026-02-22 05:04:44,Kerala,Wayanad,Kuppadi,20.5,100.0,Zone 3,Zone 5
+2026-02-22 05:23:35,Kerala,Wayanad,Kuppadi,19.7,100.0,Zone 3,Zone 4
+2026-02-22 07:22:41,Kerala,Wayanad,Kuppadi,19.6,100.0,Zone 3,Zone 4
+2026-02-22 08:26:48,Kerala,Wayanad,Kuppadi,20.2,100.0,Zone 3,Zone 5
+2026-02-22 09:44:50,Kerala,Wayanad,Kuppadi,23.5,,,
+2026-02-22 12:31:30,Kerala,Wayanad,Kuppadi,29.5,54.0,Zone 4,Zone 5
+2026-02-22 13:04:03,Kerala,Wayanad,Kuppadi,27.2,65.0,Zone 4,Zone 5
+2026-02-22 13:12:24,Kerala,Wayanad,Kuppadi,27.2,65.0,Zone 4,Zone 5
+2026-02-22 19:11:45,Kerala,Wayanad,Kuppadi,24.3,93.0,Zone 4,Zone 5
+2026-02-22 19:31:44,Kerala,Wayanad,Kuppadi,24.3,93.0,Zone 4,Zone 5
+2026-02-22 19:53:18,Kerala,Wayanad,Kuppadi,24.0,,,
+2026-02-22 20:07:28,Kerala,Wayanad,Kuppadi,24.0,,,
+2026-02-22 21:56:09,Kerala,Wayanad,Kuppadi,22.2,,,
+2026-02-22 22:12:57,Kerala,Wayanad,Kuppadi,22.2,,,
+2026-02-22 23:25:52,Kerala,Wayanad,Kuppadi,21.8,100.0,Zone 3,Zone 5
+2026-02-23 00:00:52,Kerala,Wayanad,Kuppadi,21.8,,,
+2026-02-23 00:21:11,Kerala,Wayanad,Kuppadi,21.8,100.0,Zone 3,Zone 5
+2026-02-23 03:23:41,Kerala,Wayanad,Kuppadi,21.2,100.0,Zone 3,Zone 5
+2026-02-23 03:50:31,Kerala,Wayanad,Kuppadi,21.2,,,
+2026-02-23 04:07:26,Kerala,Wayanad,Kuppadi,21.2,100.0,Zone 3,Zone 5
+2026-02-23 14:14:55,Kerala,Wayanad,Kuppadi,31.5,41.0,Zone 4,Zone 5
+2026-02-23 14:32:41,Kerala,Wayanad,Kuppadi,31.5,41.0,Zone 4,Zone 5
+2026-02-23 15:37:21,Kerala,Wayanad,Kuppadi,27.3,69.0,Zone 4,Zone 5
+2026-02-23 16:16:54,Kerala,Wayanad,Kuppadi,27.3,69.0,Zone 4,Zone 5
+2026-02-23 19:09:44,Kerala,Wayanad,Kuppadi,22.7,100.0,Zone 3,Zone 5
+2026-02-23 19:38:32,Kerala,Wayanad,Kuppadi,,100.0,,
+2026-02-23 21:12:27,Kerala,Wayanad,Kuppadi,20.7,100.0,Zone 3,Zone 5
+2026-02-23 21:27:38,Kerala,Wayanad,Kuppadi,20.7,100.0,Zone 3,Zone 5
+2026-02-23 22:23:51,Kerala,Wayanad,Kuppadi,20.3,100.0,Zone 3,Zone 5
+2026-02-23 22:42:18,Kerala,Wayanad,Kuppadi,20.3,,,
+2026-02-24 00:07:56,Kerala,Wayanad,Kuppadi,19.9,100.0,Zone 3,Zone 5
+2026-02-24 00:42:35,Kerala,Wayanad,Kuppadi,19.9,,,
+2026-02-24 04:08:13,Kerala,Wayanad,Kuppadi,19.9,,,
+2026-02-24 05:11:56,Kerala,Wayanad,Kuppadi,20.0,100.0,Zone 3,Zone 5
+2026-02-24 08:23:55,Kerala,Wayanad,Kuppadi,19.9,100.0,Zone 3,Zone 5
+2026-02-24 12:29:57,Kerala,Wayanad,Kuppadi,31.4,39.0,Zone 4,Zone 5
+2026-02-24 13:05:01,Kerala,Wayanad,Kuppadi,31.4,,,
+2026-02-24 15:59:43,Kerala,Wayanad,Kuppadi,29.1,54.0,Zone 4,Zone 5
+2026-02-24 16:14:55,Kerala,Wayanad,Kuppadi,29.1,54.0,Zone 4,Zone 5
+2026-02-24 18:28:38,Kerala,Wayanad,Kuppadi,19.0,100.0,Zone 3,Zone 4
+2026-02-24 19:12:22,Kerala,Wayanad,Kuppadi,18.7,100.0,Zone 3,Zone 4
+2026-02-24 19:43:15,Kerala,Wayanad,Kuppadi,18.7,,,
+2026-02-24 21:24:50,Kerala,Wayanad,Kuppadi,18.5,100.0,Zone 3,Zone 4
+2026-02-24 21:40:48,Kerala,Wayanad,Kuppadi,,100.0,,
+2026-02-24 22:32:56,Kerala,Wayanad,Kuppadi,19.1,100.0,Zone 3,Zone 4
+2026-02-24 23:07:41,Kerala,Wayanad,Kuppadi,19.5,100.0,Zone 3,Zone 4
+2026-02-25 00:27:36,Kerala,Wayanad,Kuppadi,19.1,100.0,Zone 3,Zone 4
+2026-02-25 02:01:38,Kerala,Wayanad,Kuppadi,19.9,100.0,Zone 3,Zone 5
+2026-02-25 02:20:00,Kerala,Wayanad,Kuppadi,19.9,100.0,Zone 3,Zone 5
+2026-02-25 03:17:44,Kerala,Wayanad,Kuppadi,19.8,100.0,Zone 3,Zone 5
+2026-02-25 04:00:07,Kerala,Wayanad,Kuppadi,20.1,100.0,Zone 3,Zone 5
+2026-02-25 04:15:46,Kerala,Wayanad,Kuppadi,20.1,100.0,Zone 3,Zone 5
+2026-02-25 08:25:06,Kerala,Wayanad,Kuppadi,20.7,100.0,Zone 3,Zone 5
+2026-02-25 09:49:03,Kerala,Wayanad,Kuppadi,21.6,,,
+2026-02-25 11:29:19,Kerala,Wayanad,Kuppadi,27.2,62.0,Zone 4,Zone 5
+2026-02-25 11:41:43,Kerala,Wayanad,Kuppadi,27.5,62.0,Zone 4,Zone 5
+2026-02-25 12:38:57,Kerala,Wayanad,Kuppadi,28.1,55.0,Zone 4,Zone 5
+2026-02-25 13:06:40,Kerala,Wayanad,Kuppadi,28.1,,,
+2026-02-25 14:13:58,Kerala,Wayanad,Kuppadi,30.1,40.0,Zone 4,Zone 4
+2026-02-25 14:32:19,Kerala,Wayanad,Kuppadi,,40.0,,
+2026-02-25 16:36:47,Kerala,Wayanad,Kuppadi,22.2,91.0,Zone 3,Zone 5
+2026-02-25 17:08:55,Kerala,Wayanad,Kuppadi,22.2,,,
+2026-02-25 18:27:47,Kerala,Wayanad,Kuppadi,21.3,93.0,Zone 3,Zone 5
+2026-02-25 19:09:17,Kerala,Wayanad,Kuppadi,21.3,,,
+2026-02-25 20:32:44,Kerala,Wayanad,Kuppadi,18.7,100.0,Zone 3,Zone 4
+2026-02-26 07:19:19,Kerala,Wayanad,Kuppadi,17.8,100.0,Zone 3,Zone 4
+2026-02-26 08:20:30,Kerala,Wayanad,Kuppadi,20.1,100.0,Zone 3,Zone 5
+2026-02-26 09:44:44,Kerala,Wayanad,Kuppadi,25.2,83.0,Zone 4,Zone 5
+2026-02-26 10:29:38,Kerala,Wayanad,Kuppadi,25.2,83.0,Zone 4,Zone 5
+2026-02-26 13:05:07,Kerala,Wayanad,Kuppadi,28.4,47.0,Zone 4,Zone 4
+2026-02-26 13:21:50,Kerala,Wayanad,Kuppadi,28.4,47.0,Zone 4,Zone 4
+2026-02-26 13:39:02,Kerala,Wayanad,Kuppadi,28.4,47.0,Zone 4,Zone 4
+2026-02-26 14:59:31,Kerala,Wayanad,Kuppadi,28.3,49.0,Zone 4,Zone 5
+2026-02-26 15:15:25,Kerala,Wayanad,Kuppadi,28.3,49.0,Zone 4,Zone 5
+2026-02-26 15:57:39,Kerala,Wayanad,Kuppadi,26.2,,,
+2026-02-26 16:56:07,Kerala,Wayanad,Kuppadi,24.1,71.0,Zone 3,Zone 4
+2026-02-26 17:08:34,Kerala,Wayanad,Kuppadi,24.1,71.0,Zone 3,Zone 4
+2026-02-26 17:35:18,Kerala,Wayanad,Kuppadi,,71.0,,
+2026-02-26 19:11:58,Kerala,Wayanad,Kuppadi,21.2,95.0,Zone 3,Zone 5
+2026-02-26 19:42:06,Kerala,Wayanad,Kuppadi,19.9,100.0,Zone 3,Zone 5
+2026-02-26 20:28:14,Kerala,Wayanad,Kuppadi,19.9,100.0,Zone 3,Zone 5
+2026-02-26 22:25:11,Kerala,Wayanad,Kuppadi,19.2,100.0,Zone 3,Zone 4
+2026-02-27 00:58:14,Kerala,Wayanad,Kuppadi,18.9,100.0,Zone 3,Zone 4
+2026-02-27 01:12:08,Kerala,Wayanad,Kuppadi,18.9,100.0,Zone 3,Zone 4
+2026-02-27 01:35:35,Kerala,Wayanad,Kuppadi,18.9,100.0,Zone 3,Zone 4
+2026-02-27 04:00:31,Kerala,Wayanad,Kuppadi,18.0,100.0,Zone 3,Zone 4
+2026-02-27 04:15:54,Kerala,Wayanad,Kuppadi,18.0,100.0,Zone 3,Zone 4
+2026-02-27 05:10:32,Kerala,Wayanad,Kuppadi,18.0,100.0,Zone 3,Zone 4
+2026-02-27 11:20:01,Kerala,Wayanad,Kuppadi,27.4,52.0,Zone 4,Zone 4
+2026-02-27 11:31:20,Kerala,Wayanad,Kuppadi,27.4,52.0,Zone 4,Zone 4
+2026-02-27 15:26:03,Kerala,Wayanad,Kuppadi,28.5,47.0,Zone 4,Zone 4
+2026-02-27 16:04:32,Kerala,Wayanad,Kuppadi,28.5,,,
+2026-02-27 20:41:06,Kerala,Wayanad,Kuppadi,21.8,100.0,Zone 3,Zone 5
+2026-02-27 21:05:35,Kerala,Wayanad,Kuppadi,21.8,100.0,Zone 3,Zone 5
+2026-02-27 21:34:42,Kerala,Wayanad,Kuppadi,,100.0,,
+2026-02-28 03:50:17,Kerala,Wayanad,Kuppadi,20.6,100.0,Zone 3,Zone 5
+2026-02-28 04:05:44,Kerala,Wayanad,Kuppadi,20.6,100.0,Zone 3,Zone 5
+2026-02-28 04:26:30,Kerala,Wayanad,Kuppadi,20.7,100.0,Zone 3,Zone 5
+2026-02-28 05:05:12,Kerala,Wayanad,Kuppadi,20.5,100.0,Zone 3,Zone 5
+2026-02-28 05:24:23,Kerala,Wayanad,Kuppadi,20.5,100.0,Zone 3,Zone 5
+2026-02-28 10:40:22,Kerala,Wayanad,Kuppadi,26.2,61.0,Zone 4,Zone 5
+2026-02-28 11:01:50,Kerala,Wayanad,Kuppadi,25.8,61.0,Zone 4,Zone 5
+2026-02-28 11:28:49,Kerala,Wayanad,Kuppadi,25.8,61.0,Zone 4,Zone 5
+2026-02-28 12:54:15,Kerala,Wayanad,Kuppadi,28.5,47.0,Zone 4,Zone 4
+2026-02-28 13:05:58,Kerala,Wayanad,Kuppadi,29.1,47.0,Zone 4,Zone 5
+2026-02-28 13:22:01,Kerala,Wayanad,Kuppadi,29.1,47.0,Zone 4,Zone 5
+2026-02-28 13:55:20,Kerala,Wayanad,Kuppadi,29.1,,,
+2026-02-28 15:50:33,Kerala,Wayanad,Kuppadi,27.1,,,
+2026-02-28 16:05:50,Kerala,Wayanad,Kuppadi,27.1,,,
+2026-02-28 17:16:20,Kerala,Wayanad,Kuppadi,26.1,69.0,Zone 4,Zone 5
+2026-03-01 00:18:01,Kerala,Wayanad,Kuppadi,19.4,100.0,Zone 3,Zone 4
+2026-03-01 00:49:17,Kerala,Wayanad,Kuppadi,19.4,,,
+2026-03-01 00:59:39,Kerala,Wayanad,Kuppadi,19.4,,,
+2026-03-01 01:52:30,Kerala,Wayanad,Kuppadi,19.1,,,
+2026-03-01 02:06:30,Kerala,Wayanad,Kuppadi,19.1,,,
+2026-03-01 02:48:14,Kerala,Wayanad,Kuppadi,18.8,100.0,Zone 3,Zone 4
+2026-03-01 03:01:49,Kerala,Wayanad,Kuppadi,19.2,100.0,Zone 3,Zone 4
+2026-03-01 03:18:19,Kerala,Wayanad,Kuppadi,19.2,100.0,Zone 3,Zone 4
+2026-03-01 03:49:47,Kerala,Wayanad,Kuppadi,18.9,,,
+2026-03-01 04:04:06,Kerala,Wayanad,Kuppadi,18.9,,,
+2026-03-01 07:29:49,Kerala,Wayanad,Kuppadi,18.3,100.0,Zone 3,Zone 4
+2026-03-01 08:50:47,Kerala,Wayanad,Kuppadi,22.3,100.0,Zone 3,Zone 5
+2026-03-01 09:57:12,Kerala,Wayanad,Kuppadi,24.5,77.0,Zone 4,Zone 5
+2026-03-01 10:39:32,Kerala,Wayanad,Kuppadi,25.6,63.0,Zone 4,Zone 4
+2026-03-01 11:19:45,Kerala,Wayanad,Kuppadi,27.1,59.0,Zone 4,Zone 5
+2026-03-01 11:39:49,Kerala,Wayanad,Kuppadi,27.1,59.0,Zone 4,Zone 5
+2026-03-01 12:11:55,Kerala,Wayanad,Kuppadi,29.5,34.0,Zone 4,Zone 4
+2026-03-01 12:42:15,Kerala,Wayanad,Kuppadi,29.5,,,
+2026-03-01 13:57:59,Kerala,Wayanad,Kuppadi,30.3,,,
+2026-03-01 14:13:31,Kerala,Wayanad,Kuppadi,30.3,,,
+2026-03-01 14:57:15,Kerala,Wayanad,Kuppadi,30.9,32.0,Zone 4,Zone 4
+2026-03-01 15:10:01,Kerala,Wayanad,Kuppadi,28.8,42.0,Zone 4,Zone 4
+2026-03-01 15:52:17,Kerala,Wayanad,Kuppadi,28.6,,,
+2026-03-01 16:07:08,Kerala,Wayanad,Kuppadi,28.6,,,
+2026-03-01 17:00:10,Kerala,Wayanad,Kuppadi,29.7,51.0,Zone 4,Zone 5
+2026-03-01 17:17:31,Kerala,Wayanad,Kuppadi,29.7,51.0,Zone 4,Zone 5
+2026-03-01 18:11:07,Kerala,Wayanad,Kuppadi,25.9,67.0,Zone 4,Zone 5
+2026-03-01 18:38:13,Kerala,Wayanad,Kuppadi,25.9,67.0,Zone 4,Zone 5
+2026-03-01 23:21:49,Kerala,Wayanad,Kuppadi,19.1,100.0,Zone 3,Zone 4
+2026-03-01 23:59:07,Kerala,Wayanad,Kuppadi,19.1,,,
+2026-03-02 00:51:12,Kerala,Wayanad,Kuppadi,18.7,100.0,Zone 3,Zone 4
+2026-03-02 01:01:33,Kerala,Wayanad,Kuppadi,18.7,100.0,Zone 3,Zone 4
+2026-03-02 01:18:18,Kerala,Wayanad,Kuppadi,18.5,100.0,Zone 3,Zone 4
+2026-03-02 01:53:10,Kerala,Wayanad,Kuppadi,18.5,,,
+2026-03-02 03:20:28,Kerala,Wayanad,Kuppadi,18.4,100.0,Zone 3,Zone 4
+2026-03-02 03:51:25,Kerala,Wayanad,Kuppadi,18.2,100.0,Zone 3,Zone 4
+2026-03-02 04:05:58,Kerala,Wayanad,Kuppadi,18.2,100.0,Zone 3,Zone 4
+2026-03-02 04:25:29,Kerala,Wayanad,Kuppadi,18.2,100.0,Zone 3,Zone 4
+2026-03-02 05:23:45,Kerala,Wayanad,Kuppadi,17.3,100.0,Zone 3,Zone 4
+2026-03-02 07:21:19,Kerala,Wayanad,Kuppadi,16.8,100.0,Zone 3,Zone 4
+2026-03-02 08:21:14,Kerala,Wayanad,Kuppadi,19.9,100.0,Zone 3,Zone 5
+2026-03-02 11:21:20,Kerala,Wayanad,Kuppadi,28.1,52.0,Zone 4,Zone 5
+2026-03-02 11:31:40,Kerala,Wayanad,Kuppadi,,52.0,,
+2026-03-02 12:42:08,Kerala,Wayanad,Kuppadi,30.8,42.0,Zone 4,Zone 5
+2026-03-02 13:17:54,Kerala,Wayanad,Kuppadi,31.0,33.0,Zone 4,Zone 4
+2026-03-02 13:34:40,Kerala,Wayanad,Kuppadi,31.0,33.0,Zone 4,Zone 4
+2026-03-02 14:11:10,Kerala,Wayanad,Kuppadi,31.4,27.0,Zone 4,Zone 4
+2026-03-02 14:30:37,Kerala,Wayanad,Kuppadi,31.4,27.0,Zone 4,Zone 4
+2026-03-02 16:11:16,Kerala,Wayanad,Kuppadi,29.8,49.0,Zone 4,Zone 5
+2026-03-02 16:27:49,Kerala,Wayanad,Kuppadi,29.2,51.0,Zone 4,Zone 5
+2026-03-02 17:00:37,Kerala,Wayanad,Kuppadi,29.2,,,
+2026-03-02 17:08:13,Kerala,Wayanad,Kuppadi,29.2,,,
+2026-03-02 18:51:32,Kerala,Wayanad,Kuppadi,24.2,85.0,Zone 4,Zone 5
+2026-03-02 19:29:20,Kerala,Wayanad,Kuppadi,24.2,85.0,Zone 4,Zone 5
+2026-03-02 21:09:50,Kerala,Wayanad,Kuppadi,20.5,100.0,Zone 3,Zone 5
+2026-03-02 21:36:35,Kerala,Wayanad,Kuppadi,20.5,100.0,Zone 3,Zone 5
+2026-03-02 22:56:51,Kerala,Wayanad,Kuppadi,19.5,,,
+2026-03-02 23:12:35,Kerala,Wayanad,Kuppadi,19.5,,,
+2026-03-03 00:54:00,Kerala,Wayanad,Kuppadi,18.6,,,
+2026-03-03 03:00:01,Kerala,Wayanad,Kuppadi,17.8,100.0,Zone 3,Zone 4
+2026-03-03 03:16:10,Kerala,Wayanad,Kuppadi,17.8,100.0,Zone 3,Zone 4
+2026-03-03 03:54:49,Kerala,Wayanad,Kuppadi,17.5,100.0,Zone 3,Zone 4
+2026-03-03 04:09:07,Kerala,Wayanad,Kuppadi,17.5,100.0,Zone 3,Zone 4
+2026-03-03 04:52:57,Kerala,Wayanad,Kuppadi,17.0,,,
+2026-03-03 05:07:51,Kerala,Wayanad,Kuppadi,17.0,,,
+2026-03-03 11:29:14,Kerala,Wayanad,Kuppadi,28.6,43.0,Zone 4,Zone 4
+2026-03-03 12:16:04,Kerala,Wayanad,Kuppadi,28.9,30.0,Zone 4,Zone 4
+2026-03-03 12:36:25,Kerala,Wayanad,Kuppadi,30.5,24.0,Zone 4,Zone 4
+2026-03-03 13:11:15,Kerala,Wayanad,Kuppadi,30.5,,,
+2026-03-03 13:34:21,Kerala,Wayanad,Kuppadi,30.9,24.0,Zone 4,Zone 4
+2026-03-03 14:07:29,Kerala,Wayanad,Kuppadi,31.3,23.0,Zone 4,Zone 4
+2026-03-03 14:27:58,Kerala,Wayanad,Kuppadi,31.3,23.0,Zone 4,Zone 4
+2026-03-03 17:00:24,Kerala,Wayanad,Kuppadi,31.7,,,
+2026-03-03 19:28:39,Kerala,Wayanad,Kuppadi,22.2,89.0,Zone 3,Zone 5
+2026-03-03 19:55:47,Kerala,Wayanad,Kuppadi,22.2,,,
+2026-03-03 20:16:29,Kerala,Wayanad,Kuppadi,21.2,96.0,Zone 3,Zone 5
+2026-03-03 21:41:13,Kerala,Wayanad,Kuppadi,19.9,100.0,Zone 3,Zone 5
+2026-03-03 22:15:29,Kerala,Wayanad,Kuppadi,19.9,,,
+2026-03-03 23:39:59,Kerala,Wayanad,Kuppadi,,100.0,,
+2026-03-04 00:13:10,Kerala,Wayanad,Kuppadi,18.6,100.0,Zone 3,Zone 4
+2026-03-04 01:59:46,Kerala,Wayanad,Kuppadi,18.0,100.0,Zone 3,Zone 4
+2026-03-04 02:12:32,Kerala,Wayanad,Kuppadi,18.0,100.0,Zone 3,Zone 4
+2026-03-04 03:01:28,Kerala,Wayanad,Kuppadi,18.3,100.0,Zone 3,Zone 4
+2026-03-04 03:14:14,Kerala,Wayanad,Kuppadi,18.3,100.0,Zone 3,Zone 4
+2026-03-04 07:17:46,Kerala,Wayanad,Kuppadi,16.4,100.0,Zone 3,Zone 4
+2026-03-04 08:17:07,Kerala,Wayanad,Kuppadi,17.2,100.0,Zone 3,Zone 4
+2026-03-04 09:37:21,Kerala,Wayanad,Kuppadi,23.7,74.0,Zone 3,Zone 4
+2026-03-04 10:19:23,Kerala,Wayanad,Kuppadi,26.6,46.0,Zone 4,Zone 4
+2026-03-04 11:11:24,Kerala,Wayanad,Kuppadi,28.5,31.0,Zone 4,Zone 4
+2026-03-04 11:25:38,Kerala,Wayanad,Kuppadi,28.5,31.0,Zone 4,Zone 4
+2026-03-04 13:06:42,Kerala,Wayanad,Kuppadi,31.3,21.0,Zone 4,Zone 4
+2026-03-04 13:18:27,Kerala,Wayanad,Kuppadi,31.3,21.0,Zone 4,Zone 4
+2026-03-04 14:05:56,Kerala,Wayanad,Kuppadi,31.6,20.0,Zone 4,Zone 4
+2026-03-04 14:24:07,Kerala,Wayanad,Kuppadi,31.6,20.0,Zone 4,Zone 4
+2026-03-04 15:07:32,Kerala,Wayanad,Kuppadi,32.1,18.0,Zone 4,Zone 4
+2026-03-04 15:24:54,Kerala,Wayanad,Kuppadi,32.1,18.0,Zone 4,Zone 4
+2026-03-04 16:03:52,Kerala,Wayanad,Kuppadi,30.4,33.0,Zone 4,Zone 4
+2026-03-04 16:21:39,Kerala,Wayanad,Kuppadi,30.4,33.0,Zone 4,Zone 4
+2026-03-04 18:19:36,Kerala,Wayanad,Kuppadi,25.0,75.0,Zone 4,Zone 5
+2026-03-04 18:48:47,Kerala,Wayanad,Kuppadi,24.4,79.0,Zone 4,Zone 5
+2026-03-04 19:26:27,Kerala,Wayanad,Kuppadi,24.4,79.0,Zone 4,Zone 5
+2026-03-04 19:42:05,Kerala,Wayanad,Kuppadi,22.5,,,
+2026-03-04 20:07:27,Kerala,Wayanad,Kuppadi,21.5,97.0,Zone 3,Zone 5
+2026-03-04 20:38:51,Kerala,Wayanad,Kuppadi,21.5,97.0,Zone 3,Zone 5
+2026-03-04 22:10:19,Kerala,Wayanad,Kuppadi,19.5,100.0,Zone 3,Zone 4
+2026-03-04 22:43:08,Kerala,Wayanad,Kuppadi,19.1,100.0,Zone 3,Zone 4
+2026-03-04 23:06:50,Kerala,Wayanad,Kuppadi,19.1,100.0,Zone 3,Zone 4
+2026-03-04 23:37:04,Kerala,Wayanad,Kuppadi,19.5,100.0,Zone 3,Zone 4
+2026-03-05 00:13:56,Kerala,Wayanad,Kuppadi,19.3,100.0,Zone 3,Zone 4
+2026-03-05 01:32:22,Kerala,Wayanad,Kuppadi,18.9,100.0,Zone 3,Zone 4
+2026-03-05 01:59:34,Kerala,Wayanad,Kuppadi,18.9,,,
+2026-03-05 02:13:58,Kerala,Wayanad,Kuppadi,18.3,100.0,Zone 3,Zone 4
+2026-03-05 03:58:30,Kerala,Wayanad,Kuppadi,18.3,,,
+2026-03-05 07:20:27,Kerala,Wayanad,Kuppadi,16.5,100.0,Zone 3,Zone 4
+2026-03-05 08:19:47,Kerala,Wayanad,Kuppadi,20.3,100.0,Zone 3,Zone 5
+2026-03-05 09:40:27,Kerala,Wayanad,Kuppadi,24.5,81.0,Zone 4,Zone 5
+2026-03-05 10:23:50,Kerala,Wayanad,Kuppadi,27.3,50.0,Zone 4,Zone 4
+2026-03-05 11:15:33,Kerala,Wayanad,Kuppadi,27.3,,,
+2026-03-05 12:36:20,Kerala,Wayanad,Kuppadi,30.8,27.0,Zone 4,Zone 4
+2026-03-05 13:10:36,Kerala,Wayanad,Kuppadi,30.8,,,
+2026-03-05 15:09:52,Kerala,Wayanad,Kuppadi,31.8,,,
+2026-03-05 15:28:32,Kerala,Wayanad,Kuppadi,31.9,25.0,Zone 4,Zone 4
+2026-03-05 16:06:11,Kerala,Wayanad,Kuppadi,30.8,24.0,Zone 4,Zone 4
+2026-03-05 16:25:44,Kerala,Wayanad,Kuppadi,30.8,24.0,Zone 4,Zone 4
+2026-03-05 18:24:03,Kerala,Wayanad,Kuppadi,26.4,54.0,Zone 4,Zone 4
+2026-03-05 18:52:11,Kerala,Wayanad,Kuppadi,26.4,,,
+2026-03-05 19:30:46,Kerala,Wayanad,Kuppadi,23.8,91.0,Zone 3,Zone 5
+2026-03-05 19:57:26,Kerala,Wayanad,Kuppadi,23.8,,,
+2026-03-05 20:25:49,Kerala,Wayanad,Kuppadi,22.0,100.0,Zone 3,Zone 5
+2026-03-05 21:01:10,Kerala,Wayanad,Kuppadi,22.0,,,
+2026-03-06 00:59:40,Kerala,Wayanad,Kuppadi,19.8,,,
+2026-03-06 01:37:04,Kerala,Wayanad,Kuppadi,20.7,100.0,Zone 3,Zone 5
+2026-03-06 02:35:15,Kerala,Wayanad,Kuppadi,21.1,100.0,Zone 3,Zone 5
+2026-03-06 03:02:49,Kerala,Wayanad,Kuppadi,21.2,100.0,Zone 3,Zone 5
+2026-03-06 03:20:31,Kerala,Wayanad,Kuppadi,21.2,100.0,Zone 3,Zone 5
+2026-03-06 03:58:41,Kerala,Wayanad,Kuppadi,21.2,,,
+2026-03-06 04:43:14,Kerala,Wayanad,Kuppadi,21.1,,,
+2026-03-06 05:19:08,Kerala,Wayanad,Kuppadi,19.7,100.0,Zone 3,Zone 4
+2026-03-06 07:21:27,Kerala,Wayanad,Kuppadi,19.2,100.0,Zone 3,Zone 4
+2026-03-06 09:38:15,Kerala,Wayanad,Kuppadi,23.0,99.0,Zone 3,Zone 5
+2026-03-06 10:20:11,Kerala,Wayanad,Kuppadi,26.3,67.0,Zone 4,Zone 5
+2026-03-06 11:13:14,Kerala,Wayanad,Kuppadi,27.2,69.0,Zone 4,Zone 5
+2026-03-06 11:26:02,Kerala,Wayanad,Kuppadi,27.2,69.0,Zone 4,Zone 5
+2026-03-06 12:13:05,Kerala,Wayanad,Kuppadi,28.7,55.0,Zone 4,Zone 5
+2026-03-06 12:34:29,Kerala,Wayanad,Kuppadi,,55.0,,
+2026-03-06 15:05:43,Kerala,Wayanad,Kuppadi,29.9,47.0,Zone 4,Zone 5
+2026-03-06 15:23:50,Kerala,Wayanad,Kuppadi,29.9,47.0,Zone 4,Zone 5
+2026-03-06 16:20:48,Kerala,Wayanad,Kuppadi,29.8,54.0,Zone 4,Zone 5
+2026-03-06 17:09:11,Kerala,Wayanad,Kuppadi,28.4,62.0,Zone 4,Zone 5
+2026-03-06 19:23:34,Kerala,Wayanad,Kuppadi,23.8,92.0,Zone 4,Zone 5
+2026-03-06 19:39:21,Kerala,Wayanad,Kuppadi,23.8,92.0,Zone 4,Zone 5
+2026-03-06 20:38:12,Kerala,Wayanad,Kuppadi,21.8,100.0,Zone 3,Zone 5
+2026-03-06 21:05:20,Kerala,Wayanad,Kuppadi,21.8,100.0,Zone 3,Zone 5
+2026-03-06 21:35:05,Kerala,Wayanad,Kuppadi,,100.0,,
+2026-03-07 02:57:08,Kerala,Wayanad,Kuppadi,21.2,,,
+2026-03-07 03:09:19,Kerala,Wayanad,Kuppadi,21.2,,,
+2026-03-07 03:55:19,Kerala,Wayanad,Kuppadi,20.6,,,
+2026-03-07 04:10:53,Kerala,Wayanad,Kuppadi,19.8,100.0,Zone 3,Zone 5
+2026-03-07 04:55:43,Kerala,Wayanad,Kuppadi,19.5,100.0,Zone 3,Zone 4
+2026-03-07 05:07:44,Kerala,Wayanad,Kuppadi,19.5,100.0,Zone 3,Zone 4
+2026-03-07 07:13:52,Kerala,Wayanad,Kuppadi,19.0,100.0,Zone 3,Zone 4
+2026-03-07 09:28:36,Kerala,Wayanad,Kuppadi,25.5,81.0,Zone 4,Zone 5
+2026-03-07 10:08:40,Kerala,Wayanad,Kuppadi,25.5,,,
+2026-03-07 11:17:12,Kerala,Wayanad,Kuppadi,28.9,56.0,Zone 4,Zone 5
+2026-03-07 12:06:27,Kerala,Wayanad,Kuppadi,30.9,42.0,Zone 4,Zone 5
+2026-03-07 12:26:26,Kerala,Wayanad,Kuppadi,30.9,42.0,Zone 4,Zone 5
+2026-03-07 12:56:58,Kerala,Wayanad,Kuppadi,30.7,36.0,Zone 4,Zone 4
+2026-03-07 13:08:10,Kerala,Wayanad,Kuppadi,30.7,36.0,Zone 4,Zone 4
+2026-03-07 19:51:51,Kerala,Wayanad,Kuppadi,22.8,,,
+2026-03-07 20:05:28,Kerala,Wayanad,Kuppadi,22.8,,,
+2026-03-07 21:53:48,Kerala,Wayanad,Kuppadi,22.0,100.0,Zone 3,Zone 5
+2026-03-07 22:10:16,Kerala,Wayanad,Kuppadi,22.0,100.0,Zone 3,Zone 5
+2026-03-07 22:49:14,Kerala,Wayanad,Kuppadi,22.6,100.0,Zone 3,Zone 5
+2026-03-07 23:02:20,Kerala,Wayanad,Kuppadi,22.6,100.0,Zone 3,Zone 5
+2026-03-07 23:21:14,Kerala,Wayanad,Kuppadi,22.2,100.0,Zone 3,Zone 5
+2026-03-07 23:59:24,Kerala,Wayanad,Kuppadi,21.9,100.0,Zone 3,Zone 5
+2026-03-08 00:19:33,Kerala,Wayanad,Kuppadi,21.8,100.0,Zone 3,Zone 5
+2026-03-08 00:50:05,Kerala,Wayanad,Kuppadi,21.8,,,
+2026-03-08 01:00:53,Kerala,Wayanad,Kuppadi,21.8,,,
+2026-03-08 03:50:24,Kerala,Wayanad,Kuppadi,20.9,100.0,Zone 3,Zone 5
+2026-03-08 04:04:59,Kerala,Wayanad,Kuppadi,20.9,100.0,Zone 3,Zone 5
+2026-03-08 04:24:52,Kerala,Wayanad,Kuppadi,20.9,100.0,Zone 3,Zone 5
+2026-03-08 05:21:16,Kerala,Wayanad,Kuppadi,19.8,100.0,Zone 3,Zone 5
+2026-03-08 08:23:50,Kerala,Wayanad,Kuppadi,20.1,100.0,Zone 3,Zone 5
+2026-03-08 12:09:11,Kerala,Wayanad,Kuppadi,31.7,30.0,Zone 4,Zone 4
+2026-03-08 12:27:59,Kerala,Wayanad,Kuppadi,31.7,30.0,Zone 4,Zone 4
+2026-03-08 12:59:56,Kerala,Wayanad,Kuppadi,31.7,,,
+2026-03-08 13:09:44,Kerala,Wayanad,Kuppadi,30.9,25.0,Zone 4,Zone 4
+2026-03-08 13:58:17,Kerala,Wayanad,Kuppadi,30.9,,,
+2026-03-09 11:26:07,Kerala,Wayanad,Kuppadi,28.6,61.0,Zone 4,Zone 5
+2026-03-09 11:36:43,Kerala,Wayanad,Kuppadi,28.6,61.0,Zone 4,Zone 5
+2026-03-09 13:06:33,Kerala,Wayanad,Kuppadi,28.6,44.0,Zone 4,Zone 4
+2026-03-09 13:22:04,Kerala,Wayanad,Kuppadi,28.6,44.0,Zone 4,Zone 4
+2026-03-09 13:36:38,Kerala,Wayanad,Kuppadi,30.4,27.0,Zone 4,Zone 4
+2026-03-09 14:10:55,Kerala,Wayanad,Kuppadi,30.4,27.0,Zone 4,Zone 4
+2026-03-09 14:59:37,Kerala,Wayanad,Kuppadi,30.7,25.0,Zone 4,Zone 4
+2026-03-09 15:16:20,Kerala,Wayanad,Kuppadi,30.7,25.0,Zone 4,Zone 4
+2026-03-09 17:29:53,Kerala,Wayanad,Kuppadi,29.0,53.0,Zone 4,Zone 5
+2026-03-09 21:06:26,Kerala,Wayanad,Kuppadi,23.3,,,
+2026-03-10 02:17:29,Kerala,Wayanad,Kuppadi,20.5,100.0,Zone 3,Zone 5
+2026-03-10 03:00:38,Kerala,Wayanad,Kuppadi,19.2,100.0,Zone 3,Zone 4
+2026-03-10 03:13:24,Kerala,Wayanad,Kuppadi,19.2,100.0,Zone 3,Zone 4
+2026-03-10 04:55:44,Kerala,Wayanad,Kuppadi,18.3,,,
+2026-03-10 05:08:16,Kerala,Wayanad,Kuppadi,18.3,,,
+2026-03-10 09:37:41,Kerala,Wayanad,Kuppadi,25.2,52.0,Zone 4,Zone 4
+2026-03-10 10:21:11,Kerala,Wayanad,Kuppadi,25.2,52.0,Zone 4,Zone 4
+2026-03-10 11:13:52,Kerala,Wayanad,Kuppadi,27.4,,,
+2026-03-10 12:14:02,Kerala,Wayanad,Kuppadi,29.2,20.0,Zone 4,Zone 4
+2026-03-10 12:34:39,Kerala,Wayanad,Kuppadi,29.9,18.0,Zone 4,Zone 4
+2026-03-10 13:09:42,Kerala,Wayanad,Kuppadi,29.9,,,
+2026-03-10 16:07:05,Kerala,Wayanad,Kuppadi,30.5,15.0,Zone 4,Zone 4
+2026-03-10 16:25:23,Kerala,Wayanad,Kuppadi,30.5,15.0,Zone 4,Zone 4
+2026-03-10 17:01:06,Kerala,Wayanad,Kuppadi,30.4,16.0,Zone 4,Zone 4
+2026-03-10 17:12:18,Kerala,Wayanad,Kuppadi,30.4,16.0,Zone 4,Zone 4
+2026-03-10 18:24:42,Kerala,Wayanad,Kuppadi,26.2,28.0,Zone 4,Zone 4
+2026-03-10 18:53:30,Kerala,Wayanad,Kuppadi,26.2,,,
+2026-03-10 19:58:03,Kerala,Wayanad,Kuppadi,23.1,,,
+2026-03-10 22:34:50,Kerala,Wayanad,Kuppadi,19.4,100.0,Zone 3,Zone 4
+2026-03-10 23:14:11,Kerala,Wayanad,Kuppadi,18.9,100.0,Zone 3,Zone 4
+2026-03-10 23:28:48,Kerala,Wayanad,Kuppadi,18.9,100.0,Zone 3,Zone 4
+2026-03-11 01:06:53,Kerala,Wayanad,Kuppadi,17.4,98.0,Zone 3,Zone 4
+2026-03-11 01:19:22,Kerala,Wayanad,Kuppadi,17.4,98.0,Zone 3,Zone 4
+2026-03-11 02:00:41,Kerala,Wayanad,Kuppadi,17.4,,,
+2026-03-11 02:57:20,Kerala,Wayanad,Kuppadi,17.7,100.0,Zone 3,Zone 4
+2026-03-11 03:08:53,Kerala,Wayanad,Kuppadi,17.7,100.0,Zone 3,Zone 4
+2026-03-11 03:56:05,Kerala,Wayanad,Kuppadi,17.5,100.0,Zone 3,Zone 4
+2026-03-11 04:10:37,Kerala,Wayanad,Kuppadi,17.5,100.0,Zone 3,Zone 4
+2026-03-11 04:55:16,Kerala,Wayanad,Kuppadi,17.3,100.0,Zone 3,Zone 4
+2026-03-11 05:08:09,Kerala,Wayanad,Kuppadi,17.3,100.0,Zone 3,Zone 4
+2026-03-11 07:15:53,Kerala,Wayanad,Kuppadi,16.7,100.0,Zone 3,Zone 4
+2026-03-11 08:16:34,Kerala,Wayanad,Kuppadi,17.7,100.0,Zone 3,Zone 4
+2026-03-11 09:38:10,Kerala,Wayanad,Kuppadi,24.7,68.0,Zone 4,Zone 4
+2026-03-11 10:22:26,Kerala,Wayanad,Kuppadi,26.2,54.0,Zone 4,Zone 4
+2026-03-11 11:16:43,Kerala,Wayanad,Kuppadi,28.9,33.0,Zone 4,Zone 4
+2026-03-11 11:29:24,Kerala,Wayanad,Kuppadi,28.7,31.0,Zone 4,Zone 4
+2026-03-11 12:18:10,Kerala,Wayanad,Kuppadi,30.5,25.0,Zone 4,Zone 4
+2026-03-11 13:12:26,Kerala,Wayanad,Kuppadi,31.8,21.0,Zone 4,Zone 4
+2026-03-11 13:34:31,Kerala,Wayanad,Kuppadi,31.8,21.0,Zone 4,Zone 4
+2026-03-11 14:07:23,Kerala,Wayanad,Kuppadi,31.8,19.0,Zone 4,Zone 4
+2026-03-11 14:28:45,Kerala,Wayanad,Kuppadi,31.8,19.0,Zone 4,Zone 4
+2026-03-11 15:09:49,Kerala,Wayanad,Kuppadi,32.2,21.0,Zone 4,Zone 4
+2026-03-11 15:26:59,Kerala,Wayanad,Kuppadi,32.2,21.0,Zone 4,Zone 4
+2026-03-11 16:25:55,Kerala,Wayanad,Kuppadi,29.1,42.0,Zone 4,Zone 4
+2026-03-11 17:01:22,Kerala,Wayanad,Kuppadi,28.3,44.0,Zone 4,Zone 4
+2026-03-11 17:12:30,Kerala,Wayanad,Kuppadi,28.3,44.0,Zone 4,Zone 4
+2026-03-11 18:24:41,Kerala,Wayanad,Kuppadi,25.7,75.0,Zone 4,Zone 5
+2026-03-11 18:53:44,Kerala,Wayanad,Kuppadi,25.7,,,
+2026-03-11 19:35:41,Kerala,Wayanad,Kuppadi,23.5,91.0,Zone 3,Zone 5
+2026-03-11 20:00:30,Kerala,Wayanad,Kuppadi,23.5,,,
+2026-03-11 22:01:03,Kerala,Wayanad,Kuppadi,21.0,100.0,Zone 3,Zone 5
+2026-03-11 22:18:01,Kerala,Wayanad,Kuppadi,21.0,100.0,Zone 3,Zone 5
+2026-03-12 00:00:45,Kerala,Wayanad,Kuppadi,20.2,,,
+2026-03-12 00:21:06,Kerala,Wayanad,Kuppadi,20.5,100.0,Zone 3,Zone 5
+2026-03-12 00:58:11,Kerala,Wayanad,Kuppadi,21.0,100.0,Zone 3,Zone 5
+2026-03-12 01:10:44,Kerala,Wayanad,Kuppadi,21.1,100.0,Zone 3,Zone 5
+2026-03-12 01:32:22,Kerala,Wayanad,Kuppadi,21.1,100.0,Zone 3,Zone 5
+2026-03-12 03:00:35,Kerala,Wayanad,Kuppadi,20.9,,,
+2026-03-12 03:13:41,Kerala,Wayanad,Kuppadi,20.9,,,
+2026-03-12 03:54:52,Kerala,Wayanad,Kuppadi,20.5,100.0,Zone 3,Zone 5
+2026-03-12 04:07:41,Kerala,Wayanad,Kuppadi,20.5,100.0,Zone 3,Zone 5
+2026-03-12 04:53:12,Kerala,Wayanad,Kuppadi,20.3,100.0,Zone 3,Zone 5
+2026-03-12 05:07:29,Kerala,Wayanad,Kuppadi,20.3,100.0,Zone 3,Zone 5
+2026-03-12 08:21:50,Kerala,Wayanad,Kuppadi,20.8,100.0,Zone 3,Zone 5
+2026-03-12 09:42:27,Kerala,Wayanad,Kuppadi,26.0,,,
+2026-03-12 11:31:11,Kerala,Wayanad,Kuppadi,28.0,45.0,Zone 4,Zone 4
+2026-03-12 12:39:55,Kerala,Wayanad,Kuppadi,31.6,21.0,Zone 4,Zone 4
+2026-03-12 13:14:38,Kerala,Wayanad,Kuppadi,32.1,19.0,Zone 4,Zone 4
+2026-03-12 13:34:50,Kerala,Wayanad,Kuppadi,32.1,19.0,Zone 4,Zone 4
+2026-03-12 15:10:26,Kerala,Wayanad,Kuppadi,32.5,20.0,Zone 4,Zone 4
+2026-03-12 15:27:56,Kerala,Wayanad,Kuppadi,32.5,20.0,Zone 4,Zone 4
+2026-03-12 16:24:56,Kerala,Wayanad,Kuppadi,31.4,22.0,Zone 4,Zone 4
+2026-03-12 17:00:26,Kerala,Wayanad,Kuppadi,31.4,,,
+2026-03-12 20:00:57,Kerala,Wayanad,Kuppadi,23.3,90.0,Zone 3,Zone 5
+2026-03-12 21:05:03,Kerala,Wayanad,Kuppadi,22.0,99.0,Zone 3,Zone 5
+2026-03-12 21:26:50,Kerala,Wayanad,Kuppadi,21.8,100.0,Zone 3,Zone 5
+2026-03-12 22:10:17,Kerala,Wayanad,Kuppadi,21.8,,,
+2026-03-13 01:11:42,Kerala,Wayanad,Kuppadi,19.3,100.0,Zone 3,Zone 4
+2026-03-13 01:33:07,Kerala,Wayanad,Kuppadi,19.5,100.0,Zone 3,Zone 4
+2026-03-13 02:01:52,Kerala,Wayanad,Kuppadi,19.5,,,
+2026-03-13 02:20:06,Kerala,Wayanad,Kuppadi,19.6,100.0,Zone 3,Zone 4
+2026-03-13 03:00:44,Kerala,Wayanad,Kuppadi,19.1,100.0,Zone 3,Zone 4
+2026-03-13 03:14:29,Kerala,Wayanad,Kuppadi,19.1,100.0,Zone 3,Zone 4
+2026-03-13 09:40:42,Kerala,Wayanad,Kuppadi,23.1,100.0,Zone 3,Zone 5
+2026-03-13 10:24:01,Kerala,Wayanad,Kuppadi,28.4,46.0,Zone 4,Zone 4
+2026-03-13 11:16:51,Kerala,Wayanad,Kuppadi,28.4,33.0,Zone 4,Zone 4
+2026-03-13 11:29:46,Kerala,Wayanad,Kuppadi,30.8,22.0,Zone 4,Zone 4
+2026-03-13 15:07:08,Kerala,Wayanad,Kuppadi,31.8,29.0,Zone 4,Zone 4
+2026-03-13 15:23:48,Kerala,Wayanad,Kuppadi,31.8,29.0,Zone 4,Zone 4
+2026-03-13 16:04:16,Kerala,Wayanad,Kuppadi,31.4,34.0,Zone 4,Zone 4
+2026-03-13 16:22:21,Kerala,Wayanad,Kuppadi,31.0,36.0,Zone 4,Zone 4
+2026-03-13 16:59:49,Kerala,Wayanad,Kuppadi,31.0,,,
+2026-03-13 18:22:56,Kerala,Wayanad,Kuppadi,26.0,76.0,Zone 4,Zone 5
+2026-03-13 18:51:44,Kerala,Wayanad,Kuppadi,25.1,83.0,Zone 4,Zone 5
+2026-03-13 19:29:40,Kerala,Wayanad,Kuppadi,25.1,83.0,Zone 4,Zone 5
+2026-03-14 00:07:48,Kerala,Wayanad,Kuppadi,22.1,100.0,Zone 3,Zone 5
+2026-03-14 00:29:57,Kerala,Wayanad,Kuppadi,22.1,100.0,Zone 3,Zone 5
+2026-03-14 01:00:00,Kerala,Wayanad,Kuppadi,22.1,,,
+2026-03-14 10:21:13,Kerala,Wayanad,Kuppadi,26.4,75.0,Zone 4,Zone 5
+2026-03-14 11:13:36,Kerala,Wayanad,Kuppadi,29.2,39.0,Zone 4,Zone 4
+2026-03-14 11:26:47,Kerala,Wayanad,Kuppadi,29.2,39.0,Zone 4,Zone 4
+2026-03-14 14:02:04,Kerala,Wayanad,Kuppadi,32.5,,,
+2026-03-14 15:00:35,Kerala,Wayanad,Kuppadi,32.6,,,
+2026-03-14 15:55:53,Kerala,Wayanad,Kuppadi,31.1,,,
+2026-03-14 16:11:09,Kerala,Wayanad,Kuppadi,31.1,,,
+2026-03-14 16:51:56,Kerala,Wayanad,Kuppadi,29.4,43.0,Zone 4,Zone 4
+2026-03-14 17:05:00,Kerala,Wayanad,Kuppadi,29.4,43.0,Zone 4,Zone 4
+2026-03-14 17:23:53,Kerala,Wayanad,Kuppadi,29.4,43.0,Zone 4,Zone 4
+2026-03-14 18:13:32,Kerala,Wayanad,Kuppadi,26.6,72.0,Zone 4,Zone 5
+2026-03-14 18:43:16,Kerala,Wayanad,Kuppadi,25.0,86.0,Zone 4,Zone 5
+2026-03-14 19:13:54,Kerala,Wayanad,Kuppadi,25.0,86.0,Zone 4,Zone 5
+2026-03-14 19:33:47,Kerala,Wayanad,Kuppadi,,86.0,,
+2026-03-14 20:55:03,Kerala,Wayanad,Kuppadi,22.2,100.0,Zone 3,Zone 5
+2026-03-14 21:08:28,Kerala,Wayanad,Kuppadi,22.2,100.0,Zone 3,Zone 5
+2026-03-15 01:24:45,Kerala,Wayanad,Kuppadi,20.2,100.0,Zone 3,Zone 5
+2026-03-15 01:55:08,Kerala,Wayanad,Kuppadi,20.2,,,
+2026-03-15 02:10:57,Kerala,Wayanad,Kuppadi,20.2,,,
+2026-03-15 03:06:27,Kerala,Wayanad,Kuppadi,19.8,100.0,Zone 3,Zone 5
+2026-03-15 03:26:18,Kerala,Wayanad,Kuppadi,19.8,100.0,Zone 3,Zone 5
+2026-03-15 03:52:53,Kerala,Wayanad,Kuppadi,19.8,,,
+2026-03-15 07:33:15,Kerala,Wayanad,Kuppadi,20.1,100.0,Zone 3,Zone 5
+2026-03-15 10:33:48,Kerala,Wayanad,Kuppadi,26.4,72.0,Zone 4,Zone 5
+2026-03-15 12:06:36,Kerala,Wayanad,Kuppadi,28.9,40.0,Zone 4,Zone 4
+2026-03-15 12:23:18,Kerala,Wayanad,Kuppadi,28.9,40.0,Zone 4,Zone 4
+2026-03-15 13:01:48,Kerala,Wayanad,Kuppadi,30.9,34.0,Zone 4,Zone 4
+2026-03-15 13:13:37,Kerala,Wayanad,Kuppadi,30.9,34.0,Zone 4,Zone 4
+2026-03-15 13:32:39,Kerala,Wayanad,Kuppadi,30.9,34.0,Zone 4,Zone 4
+2026-03-15 14:22:49,Kerala,Wayanad,Kuppadi,31.7,36.0,Zone 4,Zone 4
+2026-03-15 15:01:49,Kerala,Wayanad,Kuppadi,28.3,51.0,Zone 4,Zone 5
+2026-03-15 15:16:57,Kerala,Wayanad,Kuppadi,28.3,51.0,Zone 4,Zone 5
+2026-03-15 16:54:26,Kerala,Wayanad,Kuppadi,22.1,97.0,Zone 3,Zone 5
+2026-03-15 17:06:15,Kerala,Wayanad,Kuppadi,21.0,100.0,Zone 3,Zone 5
+2026-03-15 17:24:49,Kerala,Wayanad,Kuppadi,21.0,100.0,Zone 3,Zone 5
+2026-03-15 21:09:49,Kerala,Wayanad,Kuppadi,19.3,100.0,Zone 3,Zone 4
+2026-03-15 22:55:39,Kerala,Wayanad,Kuppadi,19.8,100.0,Zone 3,Zone 5
+2026-03-15 23:09:47,Kerala,Wayanad,Kuppadi,19.7,100.0,Zone 3,Zone 4
+2026-03-16 00:26:11,Kerala,Wayanad,Kuppadi,19.2,100.0,Zone 3,Zone 4
+2026-03-16 00:56:46,Kerala,Wayanad,Kuppadi,19.2,,,
+2026-03-16 01:07:45,Kerala,Wayanad,Kuppadi,19.2,,,
+2026-03-16 02:55:33,Kerala,Wayanad,Kuppadi,19.9,,,
+2026-03-16 03:09:01,Kerala,Wayanad,Kuppadi,19.9,,,
+2026-03-16 10:43:54,Kerala,Wayanad,Kuppadi,27.0,,,
+2026-03-17 04:59:42,Kerala,Wayanad,Kuppadi,16.6,100.0,Zone 3,Zone 4
+2026-03-17 05:11:01,Kerala,Wayanad,Kuppadi,16.6,100.0,Zone 3,Zone 4
+2026-03-17 07:22:09,Kerala,Wayanad,Kuppadi,15.8,100.0,Zone 3,Zone 4
+2026-03-17 09:47:07,Kerala,Wayanad,Kuppadi,24.7,80.0,Zone 4,Zone 5
+2026-03-17 10:32:10,Kerala,Wayanad,Kuppadi,,80.0,,
+2026-03-17 11:28:07,Kerala,Wayanad,Kuppadi,28.3,66.0,Zone 4,Zone 5
+2026-03-17 11:38:28,Kerala,Wayanad,Kuppadi,28.3,66.0,Zone 4,Zone 5
+2026-03-17 14:20:44,Kerala,Wayanad,Kuppadi,28.6,62.0,Zone 4,Zone 5
+2026-03-17 14:34:19,Kerala,Wayanad,Kuppadi,28.6,62.0,Zone 4,Zone 5
+2026-03-17 15:24:49,Kerala,Wayanad,Kuppadi,29.6,55.0,Zone 4,Zone 5
+2026-03-17 15:37:08,Kerala,Wayanad,Kuppadi,29.6,55.0,Zone 4,Zone 5
+2026-03-17 16:36:44,Kerala,Wayanad,Kuppadi,27.2,66.0,Zone 4,Zone 5
+2026-03-17 17:12:41,Kerala,Wayanad,Kuppadi,27.2,,,
+2026-03-17 17:24:06,Kerala,Wayanad,Kuppadi,26.4,73.0,Zone 4,Zone 5
+2026-03-17 18:34:56,Kerala,Wayanad,Kuppadi,24.6,80.0,Zone 4,Zone 5
+2026-03-17 19:16:45,Kerala,Wayanad,Kuppadi,24.2,80.0,Zone 4,Zone 5
+2026-03-17 21:34:32,Kerala,Wayanad,Kuppadi,18.6,100.0,Zone 3,Zone 4
+2026-03-17 22:14:16,Kerala,Wayanad,Kuppadi,18.6,,,
+2026-03-18 00:30:45,Kerala,Wayanad,Kuppadi,20.2,100.0,Zone 3,Zone 5
+2026-03-18 01:36:06,Kerala,Wayanad,Kuppadi,19.4,100.0,Zone 3,Zone 4
+2026-03-18 02:25:28,Kerala,Wayanad,Kuppadi,19.1,100.0,Zone 3,Zone 4
+2026-03-18 03:06:13,Kerala,Wayanad,Kuppadi,18.9,100.0,Zone 3,Zone 4
+2026-03-18 03:21:09,Kerala,Wayanad,Kuppadi,18.9,100.0,Zone 3,Zone 4
+2026-03-18 07:26:30,Kerala,Wayanad,Kuppadi,18.5,100.0,Zone 3,Zone 4
+2026-03-18 08:45:57,Kerala,Wayanad,Kuppadi,21.1,,,
+2026-03-18 10:46:12,Kerala,Wayanad,Kuppadi,25.6,74.0,Zone 4,Zone 5
+2026-03-18 11:32:31,Kerala,Wayanad,Kuppadi,28.5,52.0,Zone 4,Zone 5
+2026-03-18 14:14:24,Kerala,Wayanad,Kuppadi,29.5,54.0,Zone 4,Zone 5
+2026-03-18 14:33:33,Kerala,Wayanad,Kuppadi,29.5,54.0,Zone 4,Zone 5
+2026-03-18 15:23:09,Kerala,Wayanad,Kuppadi,30.3,47.0,Zone 4,Zone 5
+2026-03-18 15:37:34,Kerala,Wayanad,Kuppadi,,47.0,,
+2026-03-18 17:38:52,Kerala,Wayanad,Kuppadi,26.4,67.0,Zone 4,Zone 5
+2026-03-18 19:33:40,Kerala,Wayanad,Kuppadi,18.2,100.0,Zone 3,Zone 4
+2026-03-18 20:31:01,Kerala,Wayanad,Kuppadi,17.9,100.0,Zone 3,Zone 4
+2026-03-18 20:50:45,Kerala,Wayanad,Kuppadi,17.9,,,
+2026-03-18 23:30:26,Kerala,Wayanad,Kuppadi,18.5,100.0,Zone 3,Zone 4
+2026-03-18 23:37:20,Kerala,Wayanad,Kuppadi,18.5,100.0,Zone 3,Zone 4
+2026-03-19 01:32:51,Kerala,Wayanad,Kuppadi,18.7,100.0,Zone 3,Zone 4
+2026-03-19 02:03:47,Kerala,Wayanad,Kuppadi,18.6,100.0,Zone 3,Zone 4
+2026-03-19 02:23:20,Kerala,Wayanad,Kuppadi,18.6,100.0,Zone 3,Zone 4
+2026-03-19 04:59:06,Kerala,Wayanad,Kuppadi,17.6,100.0,Zone 3,Zone 4
+2026-03-19 05:10:06,Kerala,Wayanad,Kuppadi,17.6,100.0,Zone 3,Zone 4
+2026-03-19 08:47:47,Kerala,Wayanad,Kuppadi,19.5,,,
+2026-03-19 09:54:30,Kerala,Wayanad,Kuppadi,24.9,67.0,Zone 4,Zone 5
+2026-03-19 11:27:15,Kerala,Wayanad,Kuppadi,27.7,51.0,Zone 4,Zone 4
+2026-03-19 12:08:05,Kerala,Wayanad,Kuppadi,29.1,45.0,Zone 4,Zone 4
+2026-03-19 12:26:13,Kerala,Wayanad,Kuppadi,29.1,45.0,Zone 4,Zone 4
+2026-03-19 14:28:26,Kerala,Wayanad,Kuppadi,31.2,28.0,Zone 4,Zone 4
+2026-03-19 15:11:34,Kerala,Wayanad,Kuppadi,31.2,,,
+2026-03-19 15:29:07,Kerala,Wayanad,Kuppadi,32.6,24.0,Zone 4,Zone 4
+2026-03-19 16:08:17,Kerala,Wayanad,Kuppadi,31.0,33.0,Zone 4,Zone 4
+2026-03-19 16:27:00,Kerala,Wayanad,Kuppadi,31.0,33.0,Zone 4,Zone 4
+2026-03-19 17:16:14,Kerala,Wayanad,Kuppadi,27.6,50.0,Zone 4,Zone 4
+2026-03-19 21:23:18,Kerala,Wayanad,Kuppadi,20.5,100.0,Zone 3,Zone 5
+2026-03-19 21:34:11,Kerala,Wayanad,Kuppadi,20.5,100.0,Zone 3,Zone 5
+2026-03-20 00:25:17,Kerala,Wayanad,Kuppadi,19.6,100.0,Zone 3,Zone 4
+2026-03-20 01:01:11,Kerala,Wayanad,Kuppadi,19.6,,,
+2026-03-20 01:15:04,Kerala,Wayanad,Kuppadi,19.6,,,
+2026-03-20 03:03:12,Kerala,Wayanad,Kuppadi,18.5,,,
+2026-03-20 03:17:40,Kerala,Wayanad,Kuppadi,18.2,100.0,Zone 3,Zone 4
+2026-03-20 03:55:52,Kerala,Wayanad,Kuppadi,18.5,100.0,Zone 3,Zone 4
+2026-03-20 04:11:32,Kerala,Wayanad,Kuppadi,18.5,100.0,Zone 3,Zone 4
+2026-03-20 07:21:50,Kerala,Wayanad,Kuppadi,16.7,100.0,Zone 3,Zone 4
+2026-03-20 08:21:12,Kerala,Wayanad,Kuppadi,21.4,100.0,Zone 3,Zone 5
+2026-03-20 09:42:47,Kerala,Wayanad,Kuppadi,25.0,,,
+2026-03-20 11:20:30,Kerala,Wayanad,Kuppadi,27.1,42.0,Zone 4,Zone 4
+2026-03-20 11:32:32,Kerala,Wayanad,Kuppadi,,42.0,,
+2026-03-20 12:39:57,Kerala,Wayanad,Kuppadi,32.1,25.0,Zone 4,Zone 4
+2026-03-20 13:14:24,Kerala,Wayanad,Kuppadi,31.3,24.0,Zone 4,Zone 4
+2026-03-20 13:35:03,Kerala,Wayanad,Kuppadi,31.3,24.0,Zone 4,Zone 4
+2026-03-20 14:07:43,Kerala,Wayanad,Kuppadi,32.2,22.0,Zone 4,Zone 4
+2026-03-20 14:28:08,Kerala,Wayanad,Kuppadi,32.2,22.0,Zone 4,Zone 4
+2026-03-20 15:26:33,Kerala,Wayanad,Kuppadi,33.1,23.0,Zone 4,Zone 4
+2026-03-20 16:06:16,Kerala,Wayanad,Kuppadi,33.1,,,
+2026-03-20 17:00:22,Kerala,Wayanad,Kuppadi,30.9,24.0,Zone 4,Zone 4
+2026-03-20 17:12:03,Kerala,Wayanad,Kuppadi,30.9,24.0,Zone 4,Zone 4
+2026-03-20 18:24:10,Kerala,Wayanad,Kuppadi,26.3,48.0,Zone 4,Zone 4
+2026-03-20 18:51:43,Kerala,Wayanad,Kuppadi,24.7,60.0,Zone 3,Zone 4
+2026-03-20 19:31:23,Kerala,Wayanad,Kuppadi,24.7,60.0,Zone 3,Zone 4
+2026-03-20 19:57:50,Kerala,Wayanad,Kuppadi,21.7,72.0,Zone 3,Zone 4
+2026-03-20 20:22:50,Kerala,Wayanad,Kuppadi,21.7,72.0,Zone 3,Zone 4
+2026-03-20 21:09:22,Kerala,Wayanad,Kuppadi,20.0,83.0,Zone 3,Zone 4
+2026-03-20 21:40:48,Kerala,Wayanad,Kuppadi,,83.0,,
+2026-03-21 01:06:49,Kerala,Wayanad,Kuppadi,18.2,100.0,Zone 3,Zone 4
+2026-03-21 01:18:42,Kerala,Wayanad,Kuppadi,18.2,100.0,Zone 3,Zone 4
+2026-03-21 04:56:52,Kerala,Wayanad,Kuppadi,16.6,100.0,Zone 3,Zone 4
+2026-03-21 05:10:06,Kerala,Wayanad,Kuppadi,16.5,100.0,Zone 3,Zone 4
+2026-03-21 13:10:49,Kerala,Wayanad,Kuppadi,31.6,31.0,Zone 4,Zone 4
+2026-03-21 13:59:56,Kerala,Wayanad,Kuppadi,32.5,28.0,Zone 4,Zone 4
+2026-03-21 14:18:19,Kerala,Wayanad,Kuppadi,32.5,28.0,Zone 4,Zone 4
+2026-03-21 15:54:06,Kerala,Wayanad,Kuppadi,30.3,,,
+2026-03-21 16:10:33,Kerala,Wayanad,Kuppadi,30.3,,,
+2026-03-21 17:22:09,Kerala,Wayanad,Kuppadi,30.0,44.0,Zone 4,Zone 5
+2026-03-21 18:12:03,Kerala,Wayanad,Kuppadi,25.9,66.0,Zone 4,Zone 5
+2026-03-21 18:40:21,Kerala,Wayanad,Kuppadi,24.8,70.0,Zone 4,Zone 5
+2026-03-21 19:11:21,Kerala,Wayanad,Kuppadi,24.8,70.0,Zone 4,Zone 5
+2026-03-21 19:31:40,Kerala,Wayanad,Kuppadi,23.6,75.0,Zone 3,Zone 5
+2026-03-21 19:55:13,Kerala,Wayanad,Kuppadi,22.1,84.0,Zone 3,Zone 4
+2026-03-21 20:08:25,Kerala,Wayanad,Kuppadi,21.6,89.0,Zone 3,Zone 5
+2026-03-21 20:53:27,Kerala,Wayanad,Kuppadi,20.6,94.0,Zone 3,Zone 4
+2026-03-21 21:06:42,Kerala,Wayanad,Kuppadi,20.6,94.0,Zone 3,Zone 4
+2026-03-21 21:25:13,Kerala,Wayanad,Kuppadi,20.6,94.0,Zone 3,Zone 4
+2026-03-21 22:53:53,Kerala,Wayanad,Kuppadi,19.6,,,
+2026-03-21 23:06:34,Kerala,Wayanad,Kuppadi,19.6,,,
+2026-03-22 00:22:05,Kerala,Wayanad,Kuppadi,18.6,100.0,Zone 3,Zone 4
+2026-03-22 00:52:43,Kerala,Wayanad,Kuppadi,18.6,,,
+2026-03-22 01:05:08,Kerala,Wayanad,Kuppadi,18.6,,,
+2026-03-22 01:22:05,Kerala,Wayanad,Kuppadi,18.5,100.0,Zone 3,Zone 4
+2026-03-22 03:24:10,Kerala,Wayanad,Kuppadi,18.1,82.0,Zone 3,Zone 4
+2026-03-22 03:51:37,Kerala,Wayanad,Kuppadi,18.4,92.0,Zone 3,Zone 4
+2026-03-22 04:07:45,Kerala,Wayanad,Kuppadi,18.4,92.0,Zone 3,Zone 4
+2026-03-22 04:52:41,Kerala,Wayanad,Kuppadi,18.2,100.0,Zone 3,Zone 4
+2026-03-22 05:06:07,Kerala,Wayanad,Kuppadi,18.2,100.0,Zone 3,Zone 4
+2026-03-22 05:25:51,Kerala,Wayanad,Kuppadi,18.2,100.0,Zone 3,Zone 4
+2026-03-22 07:27:07,Kerala,Wayanad,Kuppadi,18.2,100.0,Zone 3,Zone 4
+2026-03-22 11:22:34,Kerala,Wayanad,Kuppadi,30.3,35.0,Zone 4,Zone 4
+2026-03-22 12:00:03,Kerala,Wayanad,Kuppadi,30.3,,,
+2026-03-22 14:01:54,Kerala,Wayanad,Kuppadi,31.1,35.0,Zone 4,Zone 4
+2026-03-22 14:20:13,Kerala,Wayanad,Kuppadi,31.1,35.0,Zone 4,Zone 4
+2026-03-22 15:00:04,Kerala,Wayanad,Kuppadi,30.4,39.0,Zone 4,Zone 4
+2026-03-22 15:14:16,Kerala,Wayanad,Kuppadi,30.4,39.0,Zone 4,Zone 4
+2026-03-22 15:55:21,Kerala,Wayanad,Kuppadi,29.9,47.0,Zone 4,Zone 5
+2026-03-22 16:10:42,Kerala,Wayanad,Kuppadi,29.9,47.0,Zone 4,Zone 5
+2026-03-22 17:23:02,Kerala,Wayanad,Kuppadi,26.8,62.0,Zone 4,Zone 5
+2026-03-22 18:14:10,Kerala,Wayanad,Kuppadi,25.9,70.0,Zone 4,Zone 5
+2026-03-22 20:10:48,Kerala,Wayanad,Kuppadi,22.7,79.0,Zone 3,Zone 4
+2026-03-22 20:53:52,Kerala,Wayanad,Kuppadi,22.2,86.0,Zone 3,Zone 5
+2026-03-22 21:06:49,Kerala,Wayanad,Kuppadi,22.2,86.0,Zone 3,Zone 5
+2026-03-22 21:25:58,Kerala,Wayanad,Kuppadi,22.2,86.0,Zone 3,Zone 5
+2026-03-22 21:57:35,Kerala,Wayanad,Kuppadi,22.0,93.0,Zone 3,Zone 5
+2026-03-22 22:13:16,Kerala,Wayanad,Kuppadi,22.0,93.0,Zone 3,Zone 5
+2026-03-22 22:53:16,Kerala,Wayanad,Kuppadi,21.1,99.0,Zone 3,Zone 5
+2026-03-22 23:06:14,Kerala,Wayanad,Kuppadi,21.1,99.0,Zone 3,Zone 5
+2026-03-22 23:26:48,Kerala,Wayanad,Kuppadi,21.1,99.0,Zone 3,Zone 5
+2026-03-23 00:03:13,Kerala,Wayanad,Kuppadi,20.7,100.0,Zone 3,Zone 5
+2026-03-23 00:23:08,Kerala,Wayanad,Kuppadi,20.7,100.0,Zone 3,Zone 5
+2026-03-23 00:53:54,Kerala,Wayanad,Kuppadi,20.8,100.0,Zone 3,Zone 5
+2026-03-23 01:06:19,Kerala,Wayanad,Kuppadi,20.8,100.0,Zone 3,Zone 5
+2026-03-23 01:23:08,Kerala,Wayanad,Kuppadi,20.8,100.0,Zone 3,Zone 5
+2026-03-23 01:53:53,Kerala,Wayanad,Kuppadi,20.8,100.0,Zone 3,Zone 5
+2026-03-23 02:10:50,Kerala,Wayanad,Kuppadi,20.8,100.0,Zone 3,Zone 5
+2026-03-23 02:54:14,Kerala,Wayanad,Kuppadi,20.7,100.0,Zone 3,Zone 5
+2026-03-23 03:06:37,Kerala,Wayanad,Kuppadi,20.7,100.0,Zone 3,Zone 5
+2026-03-23 03:26:42,Kerala,Wayanad,Kuppadi,20.7,100.0,Zone 3,Zone 5
+2026-03-23 04:55:30,Kerala,Wayanad,Kuppadi,20.8,100.0,Zone 3,Zone 5
+2026-03-23 05:09:16,Kerala,Wayanad,Kuppadi,20.7,100.0,Zone 3,Zone 5
+2026-03-23 07:28:26,Kerala,Wayanad,Kuppadi,19.9,100.0,Zone 3,Zone 5
+2026-03-23 10:00:22,Kerala,Wayanad,Kuppadi,26.5,,,
+2026-03-23 11:39:59,Kerala,Wayanad,Kuppadi,30.0,49.0,Zone 4,Zone 5
+2026-03-23 12:21:08,Kerala,Wayanad,Kuppadi,29.8,47.0,Zone 4,Zone 5
+2026-03-23 13:31:57,Kerala,Wayanad,Kuppadi,,46.0,,
+2026-03-23 13:37:53,Kerala,Wayanad,Kuppadi,,46.0,,
+2026-03-23 15:11:56,Kerala,Wayanad,Kuppadi,29.3,46.0,Zone 4,Zone 5
+2026-03-23 16:35:46,Kerala,Wayanad,Kuppadi,,75.0,,
+2026-03-23 17:13:20,Kerala,Wayanad,Kuppadi,27.2,75.0,Zone 4,Zone 5
+2026-03-23 17:23:54,Kerala,Wayanad,Kuppadi,27.2,75.0,Zone 4,Zone 5
+2026-03-23 18:30:57,Kerala,Wayanad,Kuppadi,27.2,70.0,Zone 4,Zone 5
+2026-03-23 20:39:22,Kerala,Wayanad,Kuppadi,22.1,97.0,Zone 3,
+2026-03-23 22:02:57,Kerala,Wayanad,Kuppadi,20.9,100.0,Zone 3,Zone 5
+2026-03-23 22:29:22,Kerala,Wayanad,Kuppadi,20.9,100.0,Zone 3,Zone 5
+2026-03-23 23:23:53,Kerala,Wayanad,Kuppadi,20.2,100.0,Zone 3,Zone 5
+2026-03-24 02:06:18,Kerala,Wayanad,Kuppadi,19.1,100.0,Zone 3,Zone 4
+2026-03-24 02:23:58,Kerala,Wayanad,Kuppadi,19.3,100.0,Zone 3,Zone 4
+2026-03-24 03:04:33,Kerala,Wayanad,Kuppadi,19.3,,,
+2026-03-24 04:16:27,Kerala,Wayanad,Kuppadi,19.4,100.0,Zone 3,Zone 4
+2026-03-24 05:00:43,Kerala,Wayanad,Kuppadi,19.4,,,
+2026-03-24 07:20:02,Kerala,Wayanad,Kuppadi,18.6,100.0,Zone 3,Zone 4
+2026-03-24 08:22:53,Kerala,Wayanad,Kuppadi,20.4,100.0,Zone 3,Zone 5
+2026-03-24 11:28:53,Kerala,Wayanad,Kuppadi,29.4,46.0,Zone 4,Zone 5
+2026-03-24 11:40:31,Kerala,Wayanad,Kuppadi,29.4,46.0,Zone 4,Zone 5
+2026-03-24 15:25:00,Kerala,Wayanad,Kuppadi,33.3,28.0,Zone 4,Zone 4
+2026-03-24 15:37:00,Kerala,Wayanad,Kuppadi,,28.0,,
+2026-03-24 16:38:02,Kerala,Wayanad,Kuppadi,30.7,46.0,Zone 4,Zone 5
+2026-03-24 17:14:14,Kerala,Wayanad,Kuppadi,30.7,46.0,Zone 4,Zone 5
+2026-03-24 17:38:18,Kerala,Wayanad,Kuppadi,,46.0,,
+2026-03-24 18:35:31,Kerala,Wayanad,Kuppadi,27.5,61.0,Zone 4,Zone 5
+2026-03-24 20:26:05,Kerala,Wayanad,Kuppadi,17.7,100.0,Zone 3,Zone 4
+2026-03-24 20:43:41,Kerala,Wayanad,Kuppadi,17.7,,,
+2026-03-24 21:35:18,Kerala,Wayanad,Kuppadi,18.2,100.0,Zone 3,Zone 4
+2026-03-24 22:11:23,Kerala,Wayanad,Kuppadi,18.2,100.0,Zone 3,Zone 4
+2026-03-24 23:25:21,Kerala,Wayanad,Kuppadi,18.5,100.0,Zone 3,Zone 4
+2026-03-24 23:34:01,Kerala,Wayanad,Kuppadi,18.5,100.0,Zone 3,Zone 4
+2026-03-25 02:09:17,Kerala,Wayanad,Kuppadi,19.8,100.0,Zone 3,Zone 5
+2026-03-25 02:27:02,Kerala,Wayanad,Kuppadi,19.8,100.0,Zone 3,Zone 5
+2026-03-25 03:06:20,Kerala,Wayanad,Kuppadi,20.1,100.0,Zone 3,Zone 5
+2026-03-25 03:20:13,Kerala,Wayanad,Kuppadi,20.1,100.0,Zone 3,Zone 5
+2026-03-25 03:58:09,Kerala,Wayanad,Kuppadi,19.8,100.0,Zone 3,Zone 5
+2026-03-25 04:14:13,Kerala,Wayanad,Kuppadi,19.8,100.0,Zone 3,Zone 5
+2026-03-25 07:25:35,Kerala,Wayanad,Kuppadi,19.2,100.0,Zone 3,Zone 4
+2026-03-25 12:39:12,Kerala,Wayanad,Kuppadi,31.1,38.0,Zone 4,Zone 4
+2026-03-25 13:08:43,Kerala,Wayanad,Kuppadi,31.1,38.0,Zone 4,Zone 4
+2026-03-25 14:34:44,Kerala,Wayanad,Kuppadi,32.2,33.0,Zone 4,Zone 4
+2026-03-25 15:23:08,Kerala,Wayanad,Kuppadi,31.0,39.0,Zone 4,Zone 5
+2026-03-25 15:35:56,Kerala,Wayanad,Kuppadi,,39.0,,
+2026-03-25 18:32:49,Kerala,Wayanad,Kuppadi,26.7,73.0,Zone 4,Zone 5
+2026-03-25 19:15:28,Kerala,Wayanad,Kuppadi,26.7,,,
+2026-03-25 20:27:15,Kerala,Wayanad,Kuppadi,23.3,100.0,Zone 3,Zone 5
+2026-03-25 20:45:29,Kerala,Wayanad,Kuppadi,23.3,,,
+2026-03-25 21:39:19,Kerala,Wayanad,Kuppadi,22.8,100.0,Zone 3,Zone 5
+2026-03-25 22:15:41,Kerala,Wayanad,Kuppadi,22.2,100.0,Zone 3,Zone 5
+2026-03-25 23:27:20,Kerala,Wayanad,Kuppadi,21.7,100.0,Zone 3,Zone 5
+2026-03-25 23:36:07,Kerala,Wayanad,Kuppadi,,100.0,,
+2026-03-26 02:06:37,Kerala,Wayanad,Kuppadi,22.0,100.0,Zone 3,Zone 5
+2026-03-26 02:25:03,Kerala,Wayanad,Kuppadi,22.0,100.0,Zone 3,Zone 5
+2026-03-26 03:07:05,Kerala,Wayanad,Kuppadi,22.0,100.0,Zone 3,Zone 5
+2026-03-26 03:22:03,Kerala,Wayanad,Kuppadi,22.0,100.0,Zone 3,Zone 5
+2026-03-26 04:03:48,Kerala,Wayanad,Kuppadi,21.6,100.0,Zone 3,Zone 5
+2026-03-26 04:21:50,Kerala,Wayanad,Kuppadi,21.6,100.0,Zone 3,Zone 5
+2026-03-26 05:02:45,Kerala,Wayanad,Kuppadi,21.2,100.0,Zone 3,Zone 5
+2026-03-26 05:17:22,Kerala,Wayanad,Kuppadi,21.2,100.0,Zone 3,Zone 5
+2026-03-26 12:34:24,Kerala,Wayanad,Kuppadi,32.2,24.0,Zone 4,Zone 4
+2026-03-26 13:38:47,Kerala,Wayanad,Kuppadi,33.9,19.0,Zone 4,Zone 4
+2026-03-26 14:21:38,Kerala,Wayanad,Kuppadi,33.2,17.0,Zone 4,Zone 4
+2026-03-26 15:29:29,Kerala,Wayanad,Kuppadi,33.0,18.0,Zone 4,Zone 4
+2026-03-26 16:26:38,Kerala,Wayanad,Kuppadi,32.6,36.0,Zone 4,Zone 5
+2026-03-26 16:38:20,Kerala,Wayanad,Kuppadi,32.6,36.0,Zone 4,Zone 5
+2026-03-26 19:38:55,Kerala,Wayanad,Kuppadi,24.8,90.0,Zone 4,Zone 5
+2026-03-26 22:46:55,Kerala,Wayanad,Kuppadi,23.0,,,
+2026-03-27 01:28:23,Kerala,Wayanad,Kuppadi,21.4,100.0,Zone 3,Zone 5
+2026-03-27 02:06:57,Kerala,Wayanad,Kuppadi,20.8,100.0,Zone 3,Zone 5
+2026-03-27 02:18:51,Kerala,Wayanad,Kuppadi,20.8,100.0,Zone 3,Zone 5
+2026-03-27 02:59:52,Kerala,Wayanad,Kuppadi,20.7,100.0,Zone 3,Zone 5
+2026-03-27 03:11:54,Kerala,Wayanad,Kuppadi,20.7,100.0,Zone 3,Zone 5
+2026-03-27 08:56:34,Kerala,Wayanad,Kuppadi,26.1,81.0,Zone 4,Zone 5
+2026-03-27 10:57:12,Kerala,Wayanad,Kuppadi,29.9,33.0,Zone 4,Zone 4
+2026-03-27 13:34:55,Kerala,Wayanad,Kuppadi,32.9,18.0,Zone 4,Zone 4
+2026-03-27 15:23:33,Kerala,Wayanad,Kuppadi,34.2,24.0,Zone 4,Zone 4
+2026-03-27 15:35:53,Kerala,Wayanad,Kuppadi,,24.0,,
+2026-03-27 16:14:51,Kerala,Wayanad,Kuppadi,31.7,43.0,Zone 4,Zone 5
+2026-03-27 16:34:07,Kerala,Wayanad,Kuppadi,31.7,43.0,Zone 4,Zone 5
+2026-03-27 18:29:51,Kerala,Wayanad,Kuppadi,26.8,78.0,Zone 4,Zone 5
+2026-03-27 18:58:21,Kerala,Wayanad,Kuppadi,26.8,,,
+2026-03-27 20:59:41,Kerala,Wayanad,Kuppadi,23.3,100.0,Zone 3,Zone 5
+2026-03-27 21:21:31,Kerala,Wayanad,Kuppadi,23.3,100.0,Zone 3,Zone 5
+2026-03-27 22:22:46,Kerala,Wayanad,Kuppadi,23.6,100.0,Zone 4,Zone 5
+2026-03-27 23:01:24,Kerala,Wayanad,Kuppadi,23.6,,,
+2026-03-28 00:02:52,Kerala,Wayanad,Kuppadi,23.2,100.0,Zone 3,Zone 5
+2026-03-28 00:23:02,Kerala,Wayanad,Kuppadi,23.2,100.0,Zone 3,Zone 5
+2026-03-28 01:33:50,Kerala,Wayanad,Kuppadi,22.4,100.0,Zone 3,Zone 5
+2026-03-28 02:06:24,Kerala,Wayanad,Kuppadi,22.4,,,
+2026-03-28 09:49:29,Kerala,Wayanad,Kuppadi,26.4,,,
+2026-03-28 10:33:30,Kerala,Wayanad,Kuppadi,,76.0,,
+2026-03-28 11:25:46,Kerala,Wayanad,Kuppadi,28.1,60.0,Zone 4,Zone 5
+2026-03-28 11:37:13,Kerala,Wayanad,Kuppadi,31.8,46.0,Zone 4,Zone 5
+2026-03-28 12:26:15,Kerala,Wayanad,Kuppadi,31.0,39.0,Zone 4,Zone 5
+2026-03-28 13:01:35,Kerala,Wayanad,Kuppadi,31.0,,,
+2026-03-28 13:14:15,Kerala,Wayanad,Kuppadi,31.0,,,
+2026-03-28 15:20:27,Kerala,Wayanad,Kuppadi,28.3,63.0,Zone 4,Zone 5
+2026-03-28 16:00:00,Kerala,Wayanad,Kuppadi,27.0,74.0,Zone 4,Zone 5
+2026-03-28 16:14:29,Kerala,Wayanad,Kuppadi,27.0,74.0,Zone 4,Zone 5
+2026-03-28 16:56:47,Kerala,Wayanad,Kuppadi,23.1,81.0,Zone 3,Zone 5
+2026-03-28 17:08:35,Kerala,Wayanad,Kuppadi,23.1,81.0,Zone 3,Zone 5
+2026-03-28 18:18:32,Kerala,Wayanad,Kuppadi,22.1,86.0,Zone 3,Zone 5
+2026-03-28 18:46:59,Kerala,Wayanad,Kuppadi,22.1,,,
+2026-03-28 19:20:03,Kerala,Wayanad,Kuppadi,22.4,97.0,Zone 3,Zone 5
+2026-03-28 19:37:25,Kerala,Wayanad,Kuppadi,22.4,97.0,Zone 3,Zone 5
+2026-03-28 20:00:33,Kerala,Wayanad,Kuppadi,22.4,,,
+2026-03-28 22:00:44,Kerala,Wayanad,Kuppadi,21.6,,,
+2026-03-28 22:18:19,Kerala,Wayanad,Kuppadi,20.8,100.0,Zone 3,Zone 5
+2026-03-28 22:57:15,Kerala,Wayanad,Kuppadi,20.8,,,
+2026-03-28 23:11:05,Kerala,Wayanad,Kuppadi,21.7,94.0,Zone 3,Zone 5
+2026-03-29 01:57:21,Kerala,Wayanad,Kuppadi,19.5,,,
+2026-03-29 02:15:09,Kerala,Wayanad,Kuppadi,19.5,,,
+2026-03-29 02:58:39,Kerala,Wayanad,Kuppadi,19.2,100.0,Zone 3,Zone 4
+2026-03-29 03:10:40,Kerala,Wayanad,Kuppadi,19.3,100.0,Zone 3,Zone 4
+2026-03-29 04:12:07,Kerala,Wayanad,Kuppadi,19.3,100.0,Zone 3,Zone 4
+2026-03-29 05:12:29,Kerala,Wayanad,Kuppadi,19.2,100.0,Zone 3,Zone 4
+2026-03-29 07:35:54,Kerala,Wayanad,Kuppadi,19.6,100.0,Zone 3,Zone 4
+2026-03-29 09:01:27,Kerala,Wayanad,Kuppadi,22.0,92.0,Zone 3,Zone 5
+2026-03-29 10:40:10,Kerala,Wayanad,Kuppadi,,73.0,,
+2026-03-29 12:30:45,Kerala,Wayanad,Kuppadi,28.4,46.0,Zone 4,Zone 4
+2026-03-29 13:25:50,Kerala,Wayanad,Kuppadi,29.9,41.0,Zone 4,Zone 4
+2026-03-29 13:28:17,Kerala,Wayanad,Kuppadi,29.9,41.0,Zone 4,Zone 4
+2026-03-29 14:25:15,Kerala,Wayanad,Kuppadi,31.5,36.0,Zone 4,Zone 4
+2026-03-29 15:05:04,Kerala,Wayanad,Kuppadi,31.5,,,
+2026-03-29 16:19:24,Kerala,Wayanad,Kuppadi,31.7,35.0,Zone 4,Zone 4
+2026-03-29 16:57:12,Kerala,Wayanad,Kuppadi,30.8,38.0,Zone 4,Zone 4
+2026-03-29 17:09:33,Kerala,Wayanad,Kuppadi,30.8,38.0,Zone 4,Zone 4
+2026-03-29 18:47:49,Kerala,Wayanad,Kuppadi,25.4,,,
+2026-03-29 21:14:53,Kerala,Wayanad,Kuppadi,23.8,70.0,Zone 3,Zone 4
+2026-03-29 22:02:38,Kerala,Wayanad,Kuppadi,21.0,100.0,Zone 3,Zone 5
+2026-03-29 22:19:24,Kerala,Wayanad,Kuppadi,21.0,100.0,Zone 3,Zone 5
+2026-03-30 00:09:10,Kerala,Wayanad,Kuppadi,20.9,100.0,Zone 3,Zone 5
+2026-03-30 00:29:59,Kerala,Wayanad,Kuppadi,20.9,100.0,Zone 3,Zone 5
+2026-03-30 01:01:31,Kerala,Wayanad,Kuppadi,20.9,,,
+2026-03-30 01:59:16,Kerala,Wayanad,Kuppadi,21.4,,,
+2026-03-30 04:15:03,Kerala,Wayanad,Kuppadi,20.3,,,
+2026-03-30 05:14:42,Kerala,Wayanad,Kuppadi,20.1,100.0,Zone 3,Zone 5
+2026-03-30 07:38:20,Kerala,Wayanad,Kuppadi,20.2,100.0,Zone 3,Zone 5
+2026-03-30 09:04:17,Kerala,Wayanad,Kuppadi,23.1,95.0,Zone 3,Zone 5
+2026-03-30 10:52:43,Kerala,Wayanad,Kuppadi,27.2,70.0,Zone 4,Zone 5
+2026-03-30 11:11:07,Kerala,Wayanad,Kuppadi,27.2,70.0,Zone 4,Zone 5
+2026-03-30 12:54:16,Kerala,Wayanad,Kuppadi,28.2,,,
+2026-03-30 13:28:56,Kerala,Wayanad,Kuppadi,28.0,69.0,Zone 4,Zone 5
+2026-03-30 18:45:25,Kerala,Wayanad,Kuppadi,25.7,,,
+2026-03-30 19:30:10,Kerala,Wayanad,Kuppadi,24.8,81.0,Zone 4,Zone 5
+2026-03-31 02:13:18,Kerala,Wayanad,Kuppadi,19.5,100.0,Zone 3,Zone 4
+2026-03-31 02:29:13,Kerala,Wayanad,Kuppadi,19.5,100.0,Zone 3,Zone 4
+2026-03-31 07:34:24,Kerala,Wayanad,Kuppadi,18.5,100.0,Zone 3,Zone 4
+2026-03-31 08:56:04,Kerala,Wayanad,Kuppadi,24.2,82.0,Zone 4,Zone 5
+2026-03-31 10:38:02,Kerala,Wayanad,Kuppadi,28.4,58.0,Zone 4,Zone 5
+2026-03-31 10:59:12,Kerala,Wayanad,Kuppadi,28.4,,,
+2026-03-31 12:23:42,Kerala,Wayanad,Kuppadi,31.8,36.0,Zone 4,Zone 5
+2026-03-31 12:39:25,Kerala,Wayanad,Kuppadi,31.8,31.0,Zone 4,Zone 4
+2026-03-31 15:15:28,Kerala,Wayanad,Kuppadi,31.5,27.0,Zone 4,Zone 4
+2026-03-31 15:35:23,Kerala,Wayanad,Kuppadi,30.9,30.0,Zone 4,Zone 4
+2026-03-31 17:16:26,Kerala,Wayanad,Kuppadi,29.0,56.0,Zone 4,Zone 5
+2026-03-31 17:30:22,Kerala,Wayanad,Kuppadi,29.0,56.0,Zone 4,Zone 5
+2026-03-31 22:07:37,Kerala,Wayanad,Kuppadi,22.7,100.0,Zone 3,Zone 5
+2026-03-31 23:25:37,Kerala,Wayanad,Kuppadi,22.9,100.0,Zone 3,Zone 5
+2026-03-31 23:33:27,Kerala,Wayanad,Kuppadi,,100.0,,
+2026-04-01 00:28:57,Kerala,Wayanad,Kuppadi,21.7,100.0,Zone 3,Zone 5
+2026-04-01 00:47:44,Kerala,Wayanad,Kuppadi,21.6,100.0,Zone 3,Zone 5
+2026-04-01 01:27:07,Kerala,Wayanad,Kuppadi,21.6,100.0,Zone 3,Zone 5
+2026-04-01 01:38:56,Kerala,Wayanad,Kuppadi,21.4,100.0,Zone 3,Zone 5
+2026-04-01 02:11:24,Kerala,Wayanad,Kuppadi,21.7,100.0,Zone 3,Zone 5
+2026-04-01 02:38:27,Kerala,Wayanad,Kuppadi,21.7,100.0,Zone 3,Zone 5
+2026-04-01 03:37:41,Kerala,Wayanad,Kuppadi,20.7,100.0,Zone 3,Zone 5
+2026-04-01 04:02:41,Kerala,Wayanad,Kuppadi,20.9,100.0,Zone 3,Zone 5
+2026-04-01 04:21:43,Kerala,Wayanad,Kuppadi,20.9,100.0,Zone 3,Zone 5
+2026-04-01 09:08:46,Kerala,Wayanad,Kuppadi,23.1,,,
+2026-04-01 10:53:17,Kerala,Wayanad,Kuppadi,29.5,45.0,Zone 4,Zone 5
+2026-04-01 11:33:27,Kerala,Wayanad,Kuppadi,30.4,37.0,Zone 4,Zone 4
+2026-04-02 12:23:41,Kerala,Wayanad,Kuppadi,29.8,45.0,Zone 4,Zone 5
+2026-04-02 15:10:34,Kerala,Wayanad,Kuppadi,30.6,38.0,Zone 4,Zone 4
+2026-04-02 15:31:23,Kerala,Wayanad,Kuppadi,30.2,47.0,Zone 4,Zone 5
+2026-04-02 16:27:30,Kerala,Wayanad,Kuppadi,30.1,47.0,Zone 4,Zone 5
+2026-04-02 16:35:35,Kerala,Wayanad,Kuppadi,,47.0,,
+2026-04-02 19:20:32,Kerala,Wayanad,Kuppadi,24.4,86.0,Zone 4,Zone 5
+2026-04-02 20:25:00,Kerala,Wayanad,Kuppadi,23.8,88.0,Zone 3,Zone 5
+2026-04-02 21:30:05,Kerala,Wayanad,Kuppadi,22.0,99.0,Zone 3,Zone 5
+2026-04-02 22:31:05,Kerala,Wayanad,Kuppadi,21.9,100.0,Zone 3,Zone 5
+2026-04-02 22:59:47,Kerala,Wayanad,Kuppadi,21.9,,,
+2026-04-02 23:24:50,Kerala,Wayanad,Kuppadi,22.1,100.0,Zone 3,Zone 5
+2026-04-02 23:43:16,Kerala,Wayanad,Kuppadi,22.1,,,
+2026-04-03 00:24:38,Kerala,Wayanad,Kuppadi,22.6,100.0,Zone 3,Zone 5
+2026-04-03 01:03:50,Kerala,Wayanad,Kuppadi,22.3,100.0,Zone 3,Zone 5
+2026-04-03 01:19:52,Kerala,Wayanad,Kuppadi,22.3,100.0,Zone 3,Zone 5
+2026-04-03 01:36:25,Kerala,Wayanad,Kuppadi,,100.0,,
+2026-04-03 07:32:01,Kerala,Wayanad,Kuppadi,20.6,100.0,Zone 3,Zone 5
+2026-04-03 10:08:15,Kerala,Wayanad,Kuppadi,28.1,64.0,Zone 4,Zone 5
+2026-04-03 12:21:13,Kerala,Wayanad,Kuppadi,29.2,48.0,Zone 4,Zone 5
+2026-04-03 13:32:27,Kerala,Wayanad,Kuppadi,31.0,37.0,Zone 4,Zone 4
+2026-04-03 13:38:21,Kerala,Wayanad,Kuppadi,31.0,37.0,Zone 4,Zone 4
+2026-04-03 14:38:07,Kerala,Wayanad,Kuppadi,31.8,41.0,Zone 4,Zone 5
+2026-04-03 15:04:16,Kerala,Wayanad,Kuppadi,31.5,43.0,Zone 4,Zone 5
+2026-04-03 16:11:22,Kerala,Wayanad,Kuppadi,29.7,54.0,Zone 4,Zone 5
+2026-04-03 16:55:14,Kerala,Wayanad,Kuppadi,29.7,,,
+2026-04-03 17:35:02,Kerala,Wayanad,Kuppadi,28.1,63.0,Zone 4,Zone 5
+2026-04-03 18:28:27,Kerala,Wayanad,Kuppadi,27.2,66.0,Zone 4,Zone 5
+2026-04-03 20:28:19,Kerala,Wayanad,Kuppadi,19.6,100.0,Zone 3,Zone 4
+2026-04-04 12:28:08,Kerala,Wayanad,Kuppadi,28.1,67.0,Zone 4,Zone 5
+2026-04-04 12:46:27,Kerala,Wayanad,Kuppadi,28.6,64.0,Zone 4,Zone 5
+2026-04-04 13:19:21,Kerala,Wayanad,Kuppadi,28.8,63.0,Zone 4,Zone 5
+2026-04-04 13:36:04,Kerala,Wayanad,Kuppadi,28.4,63.0,Zone 4,Zone 5
+2026-04-04 14:08:55,Kerala,Wayanad,Kuppadi,28.4,,,
+2026-04-04 15:06:00,Kerala,Wayanad,Kuppadi,28.4,64.0,Zone 4,Zone 5
+2026-04-04 15:22:19,Kerala,Wayanad,Kuppadi,28.4,64.0,Zone 4,Zone 5
+2026-04-04 20:33:24,Kerala,Wayanad,Kuppadi,21.5,100.0,Zone 3,Zone 5
+2026-04-04 20:59:21,Kerala,Wayanad,Kuppadi,21.5,,,
+2026-04-04 21:14:47,Kerala,Wayanad,Kuppadi,21.5,,,
+2026-04-04 22:21:01,Kerala,Wayanad,Kuppadi,21.5,100.0,Zone 3,Zone 5
+2026-04-04 22:58:16,Kerala,Wayanad,Kuppadi,21.5,100.0,Zone 3,Zone 5
+2026-04-04 23:12:37,Kerala,Wayanad,Kuppadi,21.5,100.0,Zone 3,Zone 5
+2026-04-05 03:57:50,Kerala,Wayanad,Kuppadi,21.4,100.0,Zone 3,Zone 5
+2026-04-05 04:12:49,Kerala,Wayanad,Kuppadi,21.4,100.0,Zone 3,Zone 5
+2026-04-05 07:37:48,Kerala,Wayanad,Kuppadi,,100.0,,
+2026-04-05 09:04:04,Kerala,Wayanad,Kuppadi,23.5,100.0,Zone 3,Zone 5
+2026-04-05 12:32:48,Kerala,Wayanad,Kuppadi,30.4,51.0,Zone 4,Zone 5
+2026-04-05 13:31:06,Kerala,Wayanad,Kuppadi,30.9,43.0,Zone 4,Zone 5
+2026-04-05 15:07:27,Kerala,Wayanad,Kuppadi,31.3,47.0,Zone 4,Zone 5
+2026-04-05 15:23:14,Kerala,Wayanad,Kuppadi,31.3,47.0,Zone 4,Zone 5
+2026-04-05 16:01:25,Kerala,Wayanad,Kuppadi,30.6,51.0,Zone 4,Zone 5
+2026-04-05 16:21:04,Kerala,Wayanad,Kuppadi,27.5,65.0,Zone 4,Zone 5
+2026-04-05 16:58:54,Kerala,Wayanad,Kuppadi,27.5,,,
+2026-04-05 17:10:59,Kerala,Wayanad,Kuppadi,27.5,,,
+2026-04-05 18:22:47,Kerala,Wayanad,Kuppadi,26.4,72.0,Zone 4,Zone 5
+2026-04-05 18:49:36,Kerala,Wayanad,Kuppadi,25.5,80.0,Zone 4,Zone 5
+2026-04-05 19:24:09,Kerala,Wayanad,Kuppadi,25.5,80.0,Zone 4,Zone 5
+2026-04-05 19:39:15,Kerala,Wayanad,Kuppadi,,80.0,,
+2026-04-06 00:10:46,Kerala,Wayanad,Kuppadi,21.1,100.0,Zone 3,Zone 5
+2026-04-06 00:31:20,Kerala,Wayanad,Kuppadi,21.1,100.0,Zone 3,Zone 5
+2026-04-06 02:18:24,Kerala,Wayanad,Kuppadi,20.7,100.0,Zone 3,Zone 5
+2026-04-06 02:59:58,Kerala,Wayanad,Kuppadi,20.7,,,
+2026-04-06 09:06:23,Kerala,Wayanad,Kuppadi,23.7,97.0,Zone 4,Zone 5
+2026-04-06 10:52:44,Kerala,Wayanad,Kuppadi,28.4,,,
+2026-04-06 12:56:38,Kerala,Wayanad,Kuppadi,31.6,,,
+2026-04-06 13:29:47,Kerala,Wayanad,Kuppadi,33.0,33.0,Zone 4,Zone 5
+2026-04-06 14:36:41,Kerala,Wayanad,Kuppadi,32.3,37.0,Zone 4,Zone 5
+2026-04-06 14:52:03,Kerala,Wayanad,Kuppadi,33.5,34.0,Zone 4,Zone 5
+2026-04-06 17:16:54,Kerala,Wayanad,Kuppadi,29.1,57.0,Zone 4,Zone 5
+2026-04-06 17:27:55,Kerala,Wayanad,Kuppadi,29.1,57.0,Zone 4,Zone 5
+2026-04-06 18:34:12,Kerala,Wayanad,Kuppadi,28.2,68.0,Zone 4,Zone 5
+2026-04-06 20:15:42,Kerala,Wayanad,Kuppadi,24.7,91.0,Zone 4,Zone 5
+2026-04-06 20:32:17,Kerala,Wayanad,Kuppadi,23.5,100.0,Zone 3,Zone 5
+2026-04-06 21:15:15,Kerala,Wayanad,Kuppadi,23.5,,,
+2026-04-07 04:04:41,Kerala,Wayanad,Kuppadi,20.1,100.0,Zone 3,Zone 5
+2026-04-07 04:24:26,Kerala,Wayanad,Kuppadi,20.1,100.0,Zone 3,Zone 5
+2026-04-07 07:35:19,Kerala,Wayanad,Kuppadi,19.2,100.0,Zone 3,Zone 4
+2026-04-07 12:27:50,Kerala,Wayanad,Kuppadi,30.9,24.0,Zone 4,Zone 4
+2026-04-07 15:19:01,Kerala,Wayanad,Kuppadi,32.7,23.0,Zone 4,Zone 4
+2026-04-07 15:41:31,Kerala,Wayanad,Kuppadi,33.3,27.0,Zone 4,Zone 4
+2026-04-07 16:41:50,Kerala,Wayanad,Kuppadi,32.0,,,
+2026-04-07 17:42:10,Kerala,Wayanad,Kuppadi,29.2,43.0,Zone 4,Zone 4
+2026-04-07 18:43:46,Kerala,Wayanad,Kuppadi,26.1,,,
+2026-04-07 20:36:23,Kerala,Wayanad,Kuppadi,22.4,95.0,Zone 3,Zone 5
+2026-04-07 23:28:13,Kerala,Wayanad,Kuppadi,19.6,100.0,Zone 3,Zone 4
+2026-04-08 00:04:29,Kerala,Wayanad,Kuppadi,19.0,100.0,Zone 3,Zone 4
+2026-04-08 00:33:17,Kerala,Wayanad,Kuppadi,18.7,100.0,Zone 3,Zone 4
+2026-04-08 01:12:34,Kerala,Wayanad,Kuppadi,18.8,100.0,Zone 3,Zone 4
+2026-04-08 02:14:27,Kerala,Wayanad,Kuppadi,19.3,100.0,Zone 3,Zone 4
+2026-04-08 02:31:21,Kerala,Wayanad,Kuppadi,19.3,100.0,Zone 3,Zone 4
+2026-04-08 03:11:03,Kerala,Wayanad,Kuppadi,18.3,100.0,Zone 3,Zone 4
+2026-04-08 03:25:20,Kerala,Wayanad,Kuppadi,18.3,100.0,Zone 3,Zone 4
+2026-04-08 08:58:52,Kerala,Wayanad,Kuppadi,24.6,80.0,Zone 4,Zone 5
+2026-04-08 15:39:52,Kerala,Wayanad,Kuppadi,,19.0,,
+2026-04-08 16:43:44,Kerala,Wayanad,Kuppadi,30.9,35.0,Zone 4,Zone 4
+2026-04-08 17:25:11,Kerala,Wayanad,Kuppadi,30.5,38.0,Zone 4,Zone 4
+2026-04-08 17:42:33,Kerala,Wayanad,Kuppadi,29.0,42.0,Zone 4,Zone 4
+2026-04-08 19:43:18,Kerala,Wayanad,Kuppadi,24.3,,,
+2026-04-08 20:38:26,Kerala,Wayanad,Kuppadi,22.1,97.0,Zone 3,Zone 5
+2026-04-08 21:33:35,Kerala,Wayanad,Kuppadi,21.8,100.0,Zone 3,Zone 5
+2026-04-08 22:29:41,Kerala,Wayanad,Kuppadi,21.0,100.0,Zone 3,Zone 5
+2026-04-08 22:48:55,Kerala,Wayanad,Kuppadi,20.8,100.0,Zone 3,Zone 5
+2026-04-08 23:40:25,Kerala,Wayanad,Kuppadi,20.4,,,
+2026-04-09 00:21:08,Kerala,Wayanad,Kuppadi,20.0,100.0,Zone 3,Zone 5
+2026-04-09 01:29:45,Kerala,Wayanad,Kuppadi,19.8,100.0,Zone 3,Zone 5
+2026-04-09 01:34:23,Kerala,Wayanad,Kuppadi,19.8,100.0,Zone 3,Zone 5
+2026-04-09 02:15:15,Kerala,Wayanad,Kuppadi,19.6,100.0,Zone 3,Zone 4
+2026-04-09 02:29:38,Kerala,Wayanad,Kuppadi,19.6,100.0,Zone 3,Zone 4
+2026-04-09 03:10:20,Kerala,Wayanad,Kuppadi,19.4,100.0,Zone 3,Zone 4
+2026-04-09 03:26:58,Kerala,Wayanad,Kuppadi,19.4,100.0,Zone 3,Zone 4
+2026-04-09 04:08:18,Kerala,Wayanad,Kuppadi,19.7,100.0,Zone 3,Zone 4
+2026-04-09 04:26:37,Kerala,Wayanad,Kuppadi,19.7,100.0,Zone 3,Zone 4
+2026-04-09 05:07:11,Kerala,Wayanad,Kuppadi,18.8,100.0,Zone 3,Zone 4
+2026-04-09 05:21:59,Kerala,Wayanad,Kuppadi,18.8,100.0,Zone 3,Zone 4
+2026-04-09 07:28:15,Kerala,Wayanad,Kuppadi,19.3,100.0,Zone 3,Zone 4
+2026-04-09 08:53:07,Kerala,Wayanad,Kuppadi,21.4,,,
+2026-04-09 10:05:39,Kerala,Wayanad,Kuppadi,28.4,62.0,Zone 4,Zone 5
+2026-04-09 11:52:24,Kerala,Wayanad,Kuppadi,30.4,31.0,Zone 4,Zone 4
+2026-04-09 12:34:23,Kerala,Wayanad,Kuppadi,30.4,31.0,Zone 4,Zone 4
+2026-04-09 13:51:29,Kerala,Wayanad,Kuppadi,33.5,29.0,Zone 4,Zone 4
+2026-04-09 13:56:58,Kerala,Wayanad,Kuppadi,33.5,29.0,Zone 4,Zone 4
+2026-04-09 15:26:14,Kerala,Wayanad,Kuppadi,31.5,40.0,Zone 4,Zone 5
+2026-04-09 15:42:02,Kerala,Wayanad,Kuppadi,31.5,,,
+2026-04-09 16:43:22,Kerala,Wayanad,Kuppadi,30.9,,,
+2026-04-09 17:25:12,Kerala,Wayanad,Kuppadi,29.1,53.0,Zone 4,Zone 5
+2026-04-09 18:14:28,Kerala,Wayanad,Kuppadi,29.1,,,
+2026-04-09 18:51:32,Kerala,Wayanad,Kuppadi,25.7,80.0,Zone 4,Zone 5
+2026-04-09 21:55:52,Kerala,Wayanad,Kuppadi,22.0,100.0,Zone 3,Zone 5
+2026-04-09 22:36:10,Kerala,Wayanad,Kuppadi,21.4,100.0,Zone 3,Zone 5
+2026-04-09 23:13:21,Kerala,Wayanad,Kuppadi,21.4,100.0,Zone 3,Zone 5
+2026-04-10 00:32:30,Kerala,Wayanad,Kuppadi,21.4,100.0,Zone 3,Zone 5
+2026-04-10 00:54:54,Kerala,Wayanad,Kuppadi,21.6,100.0,Zone 3,Zone 5
+2026-04-10 01:36:50,Kerala,Wayanad,Kuppadi,21.6,100.0,Zone 3,Zone 5
+2026-04-10 01:59:25,Kerala,Wayanad,Kuppadi,21.6,,,
+2026-04-10 14:36:37,Kerala,Wayanad,Kuppadi,,38.0,,
+2026-04-10 17:02:17,Kerala,Wayanad,Kuppadi,30.8,60.0,Zone 4,Zone 5
+2026-04-10 17:16:08,Kerala,Wayanad,Kuppadi,30.8,60.0,Zone 4,Zone 5
+2026-04-10 19:29:59,Kerala,Wayanad,Kuppadi,21.1,100.0,Zone 3,Zone 5
+2026-04-10 20:15:56,Kerala,Wayanad,Kuppadi,20.8,100.0,Zone 3,Zone 5
+2026-04-10 20:31:17,Kerala,Wayanad,Kuppadi,,100.0,,
+2026-04-10 21:20:48,Kerala,Wayanad,Kuppadi,20.3,100.0,Zone 3,Zone 5
+2026-04-10 21:35:06,Kerala,Wayanad,Kuppadi,20.3,100.0,Zone 3,Zone 5
+2026-04-11 03:06:46,Kerala,Wayanad,Kuppadi,22.1,100.0,Zone 3,Zone 5
+2026-04-11 03:23:19,Kerala,Wayanad,Kuppadi,22.1,100.0,Zone 3,Zone 5
+2026-04-11 09:54:49,Kerala,Wayanad,Kuppadi,26.0,85.0,Zone 4,Zone 5
+2026-04-11 15:09:10,Kerala,Wayanad,Kuppadi,31.5,44.0,Zone 4,Zone 5
+2026-04-11 15:25:38,Kerala,Wayanad,Kuppadi,31.5,44.0,Zone 4,Zone 5
+2026-04-11 20:37:40,Kerala,Wayanad,Kuppadi,23.2,100.0,Zone 3,Zone 5
+2026-04-11 22:04:29,Kerala,Wayanad,Kuppadi,22.5,100.0,Zone 3,Zone 5
+2026-04-11 22:22:37,Kerala,Wayanad,Kuppadi,22.5,100.0,Zone 3,Zone 5
+2026-04-11 23:00:15,Kerala,Wayanad,Kuppadi,22.2,100.0,Zone 3,Zone 5
+2026-04-11 23:13:16,Kerala,Wayanad,Kuppadi,22.2,100.0,Zone 3,Zone 5
+2026-04-12 00:32:44,Kerala,Wayanad,Kuppadi,21.8,100.0,Zone 3,Zone 5
+2026-04-12 01:04:33,Kerala,Wayanad,Kuppadi,21.7,100.0,Zone 3,Zone 5
+2026-04-12 01:13:24,Kerala,Wayanad,Kuppadi,21.5,100.0,Zone 3,Zone 5
+2026-04-12 02:19:42,Kerala,Wayanad,Kuppadi,21.1,100.0,Zone 3,Zone 5
+2026-04-12 05:02:00,Kerala,Wayanad,Kuppadi,20.5,100.0,Zone 3,Zone 5
+2026-04-12 05:19:12,Kerala,Wayanad,Kuppadi,20.4,100.0,Zone 3,Zone 5
+2026-04-12 07:42:27,Kerala,Wayanad,Kuppadi,21.0,,,
+2026-04-12 10:52:27,Kerala,Wayanad,Kuppadi,29.9,61.0,Zone 4,Zone 5
+2026-04-12 11:32:40,Kerala,Wayanad,Kuppadi,28.7,72.0,Zone 4,Zone 5
+2026-04-12 13:10:27,Kerala,Wayanad,Kuppadi,31.5,51.0,Zone 4,Zone 5
+2026-04-12 14:14:43,Kerala,Wayanad,Kuppadi,32.5,56.0,Zone 4,Zone 5
+2026-04-12 14:33:16,Kerala,Wayanad,Kuppadi,,56.0,,
+2026-04-12 16:07:33,Kerala,Wayanad,Kuppadi,31.8,57.0,Zone 4,Zone 5
+2026-04-12 16:24:45,Kerala,Wayanad,Kuppadi,26.9,85.0,Zone 4,Zone 5
+2026-04-12 17:03:30,Kerala,Wayanad,Kuppadi,26.9,,,
+2026-04-12 17:14:34,Kerala,Wayanad,Kuppadi,25.9,90.0,Zone 4,Zone 5
+2026-04-12 19:53:20,Kerala,Wayanad,Kuppadi,23.6,100.0,Zone 4,Zone 5
+2026-04-12 20:15:36,Kerala,Wayanad,Kuppadi,23.1,100.0,Zone 3,Zone 5
+2026-04-12 20:40:26,Kerala,Wayanad,Kuppadi,23.1,,,
+2026-04-12 22:06:27,Kerala,Wayanad,Kuppadi,23.6,100.0,Zone 4,Zone 5
+2026-04-12 22:26:22,Kerala,Wayanad,Kuppadi,23.2,100.0,Zone 3,Zone 5
+2026-04-12 23:04:28,Kerala,Wayanad,Kuppadi,23.3,100.0,Zone 3,Zone 5
+2026-04-12 23:18:36,Kerala,Wayanad,Kuppadi,23.3,100.0,Zone 3,Zone 5
+2026-04-13 01:09:03,Kerala,Wayanad,Kuppadi,22.2,100.0,Zone 3,Zone 5
+2026-04-13 01:20:38,Kerala,Wayanad,Kuppadi,21.9,100.0,Zone 3,Zone 5
+2026-04-13 02:03:43,Kerala,Wayanad,Kuppadi,21.5,100.0,Zone 3,Zone 5
+2026-04-13 02:20:56,Kerala,Wayanad,Kuppadi,21.5,100.0,Zone 3,Zone 5
+2026-04-13 03:03:12,Kerala,Wayanad,Kuppadi,22.5,100.0,Zone 3,Zone 5
+2026-04-13 03:18:03,Kerala,Wayanad,Kuppadi,22.5,100.0,Zone 3,Zone 5
+2026-04-13 05:19:57,Kerala,Wayanad,Kuppadi,20.8,100.0,Zone 3,Zone 5
+2026-04-13 07:55:31,Kerala,Wayanad,Kuppadi,21.0,,,
+2026-04-13 09:18:53,Kerala,Wayanad,Kuppadi,26.3,86.0,Zone 4,Zone 5
+2026-04-13 11:55:59,Kerala,Wayanad,Kuppadi,31.8,44.0,Zone 4,Zone 5
+2026-04-13 14:05:08,Kerala,Wayanad,Kuppadi,33.9,41.0,Zone 4,Zone 5
+2026-04-13 16:48:00,Kerala,Wayanad,Kuppadi,31.1,55.0,Zone 4,Zone 5
+2026-04-13 17:25:55,Kerala,Wayanad,Kuppadi,31.1,55.0,Zone 4,Zone 5
+2026-04-13 18:50:56,Kerala,Wayanad,Kuppadi,25.9,89.0,Zone 4,Zone 5
+2026-04-13 19:35:51,Kerala,Wayanad,Kuppadi,,89.0,,
+2026-04-13 20:46:02,Kerala,Wayanad,Kuppadi,24.1,,,
+2026-04-13 21:14:21,Kerala,Wayanad,Kuppadi,24.1,,,
+2026-04-13 22:33:48,Kerala,Wayanad,Kuppadi,,100.0,,
+2026-04-14 00:20:51,Kerala,Wayanad,Kuppadi,23.6,100.0,Zone 4,Zone 5
+2026-04-14 01:36:09,Kerala,Wayanad,Kuppadi,23.4,100.0,Zone 3,Zone 5
+2026-04-14 01:43:03,Kerala,Wayanad,Kuppadi,23.4,,,
+2026-04-14 02:58:19,Kerala,Wayanad,Kuppadi,21.7,,,
+2026-04-14 07:41:37,Kerala,Wayanad,Kuppadi,21.2,,,
+2026-04-14 09:23:56,Kerala,Wayanad,Kuppadi,26.3,86.0,Zone 4,Zone 5
+2026-04-14 10:53:32,Kerala,Wayanad,Kuppadi,29.8,,,
+2026-04-14 11:38:56,Kerala,Wayanad,Kuppadi,31.5,42.0,Zone 4,Zone 5
+2026-04-14 14:47:25,Kerala,Wayanad,Kuppadi,34.6,,,
+2026-04-14 15:30:56,Kerala,Wayanad,Kuppadi,34.3,17.0,Zone 4,Zone 4
+2026-04-14 17:35:00,Kerala,Wayanad,Kuppadi,29.8,62.0,Zone 4,Zone 5
+2026-04-14 21:36:47,Kerala,Wayanad,Kuppadi,23.3,100.0,Zone 3,Zone 5
+2026-04-14 21:50:41,Kerala,Wayanad,Kuppadi,23.3,100.0,Zone 3,Zone 5
+2026-04-14 23:34:55,Kerala,Wayanad,Kuppadi,22.4,100.0,Zone 3,Zone 5
+2026-04-15 01:10:15,Kerala,Wayanad,Kuppadi,22.8,100.0,Zone 3,Zone 5
+2026-04-15 01:35:48,Kerala,Wayanad,Kuppadi,,100.0,,
+2026-04-15 04:13:47,Kerala,Wayanad,Kuppadi,21.5,100.0,Zone 3,Zone 5
+2026-04-15 04:29:16,Kerala,Wayanad,Kuppadi,21.4,100.0,Zone 3,Zone 5
+2026-04-15 05:11:24,Kerala,Wayanad,Kuppadi,21.4,,,
+2026-04-15 07:39:09,Kerala,Wayanad,Kuppadi,21.8,100.0,Zone 3,Zone 5
+2026-04-15 10:52:45,Kerala,Wayanad,Kuppadi,28.1,,,
+2026-04-15 17:27:28,Kerala,Wayanad,Kuppadi,29.1,70.0,Zone 4,Zone 5
+2026-04-15 18:50:40,Kerala,Wayanad,Kuppadi,25.8,92.0,Zone 4,Zone 5
+2026-04-15 20:21:30,Kerala,Wayanad,Kuppadi,25.2,95.0,Zone 4,Zone 5
+2026-04-15 20:36:03,Kerala,Wayanad,Kuppadi,25.2,95.0,Zone 4,Zone 5
+2026-04-15 21:45:09,Kerala,Wayanad,Kuppadi,23.9,100.0,Zone 4,Zone 5
+2026-04-15 22:32:36,Kerala,Wayanad,Kuppadi,23.5,100.0,Zone 3,Zone 5
+2026-04-15 23:40:18,Kerala,Wayanad,Kuppadi,23.5,100.0,Zone 3,Zone 5
+2026-04-16 01:12:24,Kerala,Wayanad,Kuppadi,23.0,100.0,Zone 3,Zone 5
+2026-04-16 01:33:29,Kerala,Wayanad,Kuppadi,,100.0,,
+2026-04-16 02:35:37,Kerala,Wayanad,Kuppadi,23.2,100.0,Zone 3,Zone 5
+2026-04-16 04:26:20,Kerala,Wayanad,Kuppadi,21.9,100.0,Zone 3,Zone 5
+2026-04-16 05:10:43,Kerala,Wayanad,Kuppadi,21.2,100.0,Zone 3,Zone 5
+2026-04-16 05:27:35,Kerala,Wayanad,Kuppadi,21.2,100.0,Zone 3,Zone 5
+2026-04-16 10:59:47,Kerala,Wayanad,Kuppadi,29.7,61.0,Zone 4,Zone 5
+2026-04-16 11:43:12,Kerala,Wayanad,Kuppadi,29.7,,,
+2026-04-16 15:31:46,Kerala,Wayanad,Kuppadi,33.9,40.0,Zone 4,Zone 5
+2026-04-16 16:32:44,Kerala,Wayanad,Kuppadi,,50.0,,
+2026-04-16 17:34:57,Kerala,Wayanad,Kuppadi,26.2,88.0,Zone 4,Zone 5
+2026-04-16 18:17:07,Kerala,Wayanad,Kuppadi,25.5,89.0,Zone 4,Zone 5
+2026-04-16 20:24:07,Kerala,Wayanad,Kuppadi,23.4,100.0,Zone 3,Zone 5
+2026-04-16 20:35:42,Kerala,Wayanad,Kuppadi,23.4,100.0,Zone 3,Zone 5
+2026-04-16 21:51:46,Kerala,Wayanad,Kuppadi,23.4,100.0,Zone 3,Zone 5
+2026-04-16 22:18:59,Kerala,Wayanad,Kuppadi,23.4,100.0,Zone 3,Zone 5
+2026-04-17 01:19:30,Kerala,Wayanad,Kuppadi,21.8,100.0,Zone 3,Zone 5
+2026-04-17 02:26:58,Kerala,Wayanad,Kuppadi,20.9,100.0,Zone 3,Zone 5
+2026-04-17 02:32:33,Kerala,Wayanad,Kuppadi,20.9,100.0,Zone 3,Zone 5
+2026-04-17 03:12:38,Kerala,Wayanad,Kuppadi,20.9,,,
+2026-04-17 04:27:33,Kerala,Wayanad,Kuppadi,22.3,100.0,Zone 3,Zone 5
+2026-04-17 09:08:59,Kerala,Wayanad,Kuppadi,25.9,87.0,Zone 4,Zone 5
+2026-04-17 12:59:18,Kerala,Wayanad,Kuppadi,32.6,,,
+2026-04-17 13:47:05,Kerala,Wayanad,Kuppadi,34.8,21.0,Zone 4,Zone 4
+2026-04-17 14:45:52,Kerala,Wayanad,Kuppadi,33.2,,,
+2026-04-17 16:23:55,Kerala,Wayanad,Kuppadi,33.1,40.0,Zone 4,Zone 5
+2026-04-17 16:39:12,Kerala,Wayanad,Kuppadi,33.1,40.0,Zone 4,Zone 5
+2026-04-17 17:21:26,Kerala,Wayanad,Kuppadi,29.4,70.0,Zone 4,Zone 5
+2026-04-17 18:10:46,Kerala,Wayanad,Kuppadi,28.2,77.0,Zone 4,Zone 5
+2026-04-17 22:27:22,Kerala,Wayanad,Kuppadi,23.4,100.0,Zone 3,Zone 5
+2026-04-17 22:35:26,Kerala,Wayanad,Kuppadi,23.4,100.0,Zone 3,Zone 5
+2026-04-17 23:19:15,Kerala,Wayanad,Kuppadi,22.9,100.0,Zone 3,Zone 5
+2026-04-17 23:31:04,Kerala,Wayanad,Kuppadi,,100.0,,
+2026-04-18 01:29:10,Kerala,Wayanad,Kuppadi,22.4,100.0,Zone 3,Zone 5
+2026-04-18 01:42:25,Kerala,Wayanad,Kuppadi,22.4,,,
+2026-04-18 03:08:55,Kerala,Wayanad,Kuppadi,21.7,100.0,Zone 3,Zone 5
+2026-04-18 03:40:50,Kerala,Wayanad,Kuppadi,22.2,,,
+2026-04-18 04:06:56,Kerala,Wayanad,Kuppadi,22.2,,,
+2026-04-18 07:33:33,Kerala,Wayanad,Kuppadi,22.6,100.0,Zone 3,Zone 5
+2026-04-18 12:34:34,Kerala,Wayanad,Kuppadi,,43.0,,
+2026-04-18 13:41:35,Kerala,Wayanad,Kuppadi,33.9,,,
+2026-04-18 15:00:05,Kerala,Wayanad,Kuppadi,33.5,36.0,Zone 4,Zone 5
+2026-04-18 15:15:26,Kerala,Wayanad,Kuppadi,33.5,36.0,Zone 4,Zone 5
+2026-04-18 15:43:12,Kerala,Wayanad,Kuppadi,30.6,59.0,Zone 4,Zone 5
+2026-04-18 16:08:53,Kerala,Wayanad,Kuppadi,30.6,59.0,Zone 4,Zone 5
+2026-04-18 16:42:52,Kerala,Wayanad,Kuppadi,31.9,,,
+2026-04-18 17:03:58,Kerala,Wayanad,Kuppadi,31.9,,,
+2026-04-18 20:21:49,Kerala,Wayanad,Kuppadi,24.0,100.0,Zone 4,Zone 5
+2026-04-18 20:42:15,Kerala,Wayanad,Kuppadi,24.0,,,
+2026-04-18 21:06:37,Kerala,Wayanad,Kuppadi,24.0,,,
+2026-04-18 21:37:07,Kerala,Wayanad,Kuppadi,23.6,100.0,Zone 4,Zone 5
+2026-04-18 22:07:21,Kerala,Wayanad,Kuppadi,23.6,,,
+2026-04-18 22:28:57,Kerala,Wayanad,Kuppadi,24.0,100.0,Zone 4,Zone 5
+2026-04-18 23:06:03,Kerala,Wayanad,Kuppadi,24.0,,,
+2026-04-18 23:20:31,Kerala,Wayanad,Kuppadi,24.0,100.0,Zone 4,Zone 5
+2026-04-19 00:14:15,Kerala,Wayanad,Kuppadi,23.9,100.0,Zone 4,Zone 5
+2026-04-19 00:36:25,Kerala,Wayanad,Kuppadi,23.9,100.0,Zone 4,Zone 5
+2026-04-19 02:21:16,Kerala,Wayanad,Kuppadi,22.1,100.0,Zone 3,Zone 5
+2026-04-19 03:03:02,Kerala,Wayanad,Kuppadi,21.9,100.0,Zone 3,Zone 5
+2026-04-19 03:18:59,Kerala,Wayanad,Kuppadi,21.9,100.0,Zone 3,Zone 5
+2026-04-19 04:02:37,Kerala,Wayanad,Kuppadi,22.0,100.0,Zone 3,Zone 5
+2026-04-19 04:20:48,Kerala,Wayanad,Kuppadi,22.3,100.0,Zone 3,Zone 5
+2026-04-19 05:03:16,Kerala,Wayanad,Kuppadi,22.4,100.0,Zone 3,Zone 5
+2026-04-19 05:19:05,Kerala,Wayanad,Kuppadi,22.4,100.0,Zone 3,Zone 5
+2026-04-19 15:15:17,Kerala,Wayanad,Kuppadi,23.7,100.0,Zone 4,Zone 5
+2026-04-19 15:30:41,Kerala,Wayanad,Kuppadi,22.3,100.0,Zone 3,Zone 5
+2026-04-19 16:08:17,Kerala,Wayanad,Kuppadi,22.3,,,
+2026-04-19 16:26:07,Kerala,Wayanad,Kuppadi,20.9,100.0,Zone 3,Zone 5
+2026-04-19 17:04:56,Kerala,Wayanad,Kuppadi,21.2,100.0,Zone 3,Zone 5
+2026-04-19 17:17:54,Kerala,Wayanad,Kuppadi,21.2,100.0,Zone 3,Zone 5
+2026-04-20 00:36:16,Kerala,Wayanad,Kuppadi,19.6,100.0,Zone 3,Zone 4
+2026-04-20 01:10:48,Kerala,Wayanad,Kuppadi,19.6,100.0,Zone 3,Zone 4
+2026-04-20 01:22:21,Kerala,Wayanad,Kuppadi,19.6,100.0,Zone 3,Zone 4
+2026-04-20 07:55:52,Kerala,Wayanad,Kuppadi,20.3,,,
+2026-04-20 16:16:31,Kerala,Wayanad,Kuppadi,30.1,55.0,Zone 4,Zone 5
+2026-04-20 16:28:13,Kerala,Wayanad,Kuppadi,30.1,55.0,Zone 4,Zone 5
+2026-04-20 21:27:05,Kerala,Wayanad,Kuppadi,19.3,100.0,Zone 3,Zone 4
+2026-04-21 00:09:47,Kerala,Wayanad,Kuppadi,21.3,100.0,Zone 3,Zone 5
+2026-04-21 00:32:14,Kerala,Wayanad,Kuppadi,21.3,100.0,Zone 3,Zone 5
+2026-04-21 01:34:51,Kerala,Wayanad,Kuppadi,21.9,100.0,Zone 3,Zone 5
+2026-04-21 01:36:46,Kerala,Wayanad,Kuppadi,21.9,100.0,Zone 3,Zone 5
+2026-04-21 03:14:48,Kerala,Wayanad,Kuppadi,21.3,100.0,Zone 3,Zone 5
+2026-04-21 03:29:27,Kerala,Wayanad,Kuppadi,21.3,100.0,Zone 3,Zone 5
+2026-04-21 04:11:55,Kerala,Wayanad,Kuppadi,21.4,100.0,Zone 3,Zone 5
+2026-04-21 04:29:23,Kerala,Wayanad,Kuppadi,21.4,100.0,Zone 3,Zone 5
+2026-04-21 05:26:50,Kerala,Wayanad,Kuppadi,20.1,100.0,Zone 3,Zone 5
+2026-04-21 07:43:44,Kerala,Wayanad,Kuppadi,21.1,,,
+2026-04-21 09:09:52,Kerala,Wayanad,Kuppadi,26.3,83.0,Zone 4,Zone 5
+2026-04-21 10:56:16,Kerala,Wayanad,Kuppadi,27.8,,,
+2026-04-21 11:42:38,Kerala,Wayanad,Kuppadi,29.9,,,
+2026-04-21 13:51:55,Kerala,Wayanad,Kuppadi,32.3,37.0,Zone 4,Zone 5
+2026-04-21 14:54:09,Kerala,Wayanad,Kuppadi,33.3,,,
+2026-04-21 16:53:24,Kerala,Wayanad,Kuppadi,32.6,32.0,Zone 4,Zone 4
+2026-04-21 18:50:07,Kerala,Wayanad,Kuppadi,25.5,89.0,Zone 4,Zone 5
+2026-04-21 20:24:13,Kerala,Wayanad,Kuppadi,24.5,94.0,Zone 4,Zone 5
+2026-04-21 21:51:12,Kerala,Wayanad,Kuppadi,23.0,100.0,Zone 3,Zone 5
+2026-04-21 22:29:09,Kerala,Wayanad,Kuppadi,23.0,100.0,Zone 3,Zone 5
+2026-04-21 23:09:21,Kerala,Wayanad,Kuppadi,23.2,100.0,Zone 3,Zone 5
+2026-04-21 23:31:19,Kerala,Wayanad,Kuppadi,23.2,100.0,Zone 3,Zone 5
+2026-04-22 00:51:57,Kerala,Wayanad,Kuppadi,22.3,100.0,Zone 3,Zone 5
+2026-04-22 00:56:36,Kerala,Wayanad,Kuppadi,22.3,100.0,Zone 3,Zone 5
+2026-04-22 02:00:43,Kerala,Wayanad,Kuppadi,21.9,100.0,Zone 3,Zone 5
+2026-04-22 02:19:56,Kerala,Wayanad,Kuppadi,22.3,100.0,Zone 3,Zone 5
+2026-04-22 02:56:33,Kerala,Wayanad,Kuppadi,22.3,100.0,Zone 3,Zone 5
+2026-04-22 03:13:47,Kerala,Wayanad,Kuppadi,22.3,100.0,Zone 3,Zone 5
+2026-04-22 04:43:09,Kerala,Wayanad,Kuppadi,22.5,100.0,Zone 3,Zone 5
+2026-04-22 05:04:24,Kerala,Wayanad,Kuppadi,22.5,100.0,Zone 3,Zone 5
+2026-04-22 07:41:24,Kerala,Wayanad,Kuppadi,22.1,,,
+2026-04-22 10:54:36,Kerala,Wayanad,Kuppadi,29.9,,,
+2026-04-22 13:50:10,Kerala,Wayanad,Kuppadi,33.5,,,
+2026-04-22 15:36:55,Kerala,Wayanad,Kuppadi,33.6,38.0,Zone 4,Zone 5
+2026-04-23 00:15:54,Kerala,Wayanad,Kuppadi,20.2,100.0,Zone 3,Zone 5
+2026-04-23 00:51:27,Kerala,Wayanad,Kuppadi,19.8,100.0,Zone 3,Zone 5
+2026-04-23 01:45:06,Kerala,Wayanad,Kuppadi,19.9,,,
+2026-04-23 02:23:39,Kerala,Wayanad,Kuppadi,19.7,100.0,Zone 3,Zone 4
+2026-04-23 03:01:46,Kerala,Wayanad,Kuppadi,19.8,100.0,Zone 3,Zone 5
+2026-04-23 03:19:40,Kerala,Wayanad,Kuppadi,19.8,100.0,Zone 3,Zone 5
+2026-04-23 03:57:55,Kerala,Wayanad,Kuppadi,19.5,100.0,Zone 3,Zone 4
+2026-04-23 04:15:32,Kerala,Wayanad,Kuppadi,19.3,100.0,Zone 3,Zone 4
+2026-04-23 05:00:44,Kerala,Wayanad,Kuppadi,19.4,100.0,Zone 3,Zone 4
+2026-04-23 05:14:46,Kerala,Wayanad,Kuppadi,19.4,100.0,Zone 3,Zone 4
+2026-04-23 06:42:48,Kerala,Wayanad,Kuppadi,19.5,,,
+2026-04-23 10:09:37,Kerala,Wayanad,Kuppadi,27.8,69.0,Zone 4,Zone 5
+2026-04-23 14:33:27,Kerala,Wayanad,Kuppadi,,50.0,,
+2026-04-23 16:37:33,Kerala,Wayanad,Kuppadi,29.6,62.0,Zone 4,Zone 5
+2026-04-23 17:37:44,Kerala,Wayanad,Kuppadi,,62.0,,
+2026-04-23 19:40:01,Kerala,Wayanad,Kuppadi,25.0,97.0,Zone 4,Zone 5
+2026-04-23 21:21:34,Kerala,Wayanad,Kuppadi,24.1,100.0,Zone 4,Zone 5
+2026-04-23 21:51:22,Kerala,Wayanad,Kuppadi,23.8,100.0,Zone 4,Zone 5
+2026-04-23 23:27:19,Kerala,Wayanad,Kuppadi,23.5,100.0,Zone 3,Zone 5
+2026-04-24 00:35:55,Kerala,Wayanad,Kuppadi,22.5,100.0,Zone 3,Zone 5
+2026-04-24 00:59:13,Kerala,Wayanad,Kuppadi,22.5,,,
+2026-04-24 03:43:38,Kerala,Wayanad,Kuppadi,22.3,,,
+2026-04-24 04:12:47,Kerala,Wayanad,Kuppadi,22.3,,,
+2026-04-24 07:46:13,Kerala,Wayanad,Kuppadi,21.9,100.0,Zone 3,Zone 5
+2026-04-24 09:32:31,Kerala,Wayanad,Kuppadi,28.1,69.0,Zone 4,Zone 5
+2026-04-24 13:29:30,Kerala,Wayanad,Kuppadi,32.6,39.0,Zone 4,Zone 5
+2026-04-24 17:14:39,Kerala,Wayanad,Kuppadi,27.9,72.0,Zone 4,Zone 5
+2026-04-24 22:06:51,Kerala,Wayanad,Kuppadi,20.8,97.0,Zone 3,Zone 5
+2026-04-24 22:24:03,Kerala,Wayanad,Kuppadi,20.8,97.0,Zone 3,Zone 5
+2026-04-24 23:41:37,Kerala,Wayanad,Kuppadi,20.8,,,

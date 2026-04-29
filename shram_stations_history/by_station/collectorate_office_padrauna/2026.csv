@@ -1,0 +1,846 @@
+logged_at_ist,state,district,station,Ta_C,RH_pct,zone_light,zone_hard
+2026-01-22 12:38:31,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,15.0,,
+2026-01-22 12:44:22,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,15.0,,
+2026-01-22 13:34:52,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,15.0,,
+2026-01-26 12:39:21,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,25.0,,
+2026-01-26 12:45:13,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,25.0,,
+2026-01-26 13:34:37,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,25.0,,
+2026-01-29 13:00:09,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,43.0,,
+2026-01-29 13:01:28,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,43.0,,
+2026-02-01 13:21:15,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,54.0,,
+2026-02-01 13:22:32,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,54.0,,
+2026-02-04 13:05:12,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,34.0,,
+2026-02-04 13:30:40,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,34.0,,
+2026-02-04 15:40:33,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,35.0,,
+2026-02-05 13:31:59,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,25.0,,
+2026-02-05 13:33:13,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,25.0,,
+2026-02-11 13:24:07,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,22.0,,
+2026-02-11 13:30:10,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,22.0,,
+2026-02-11 14:32:25,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,26.0,,
+2026-02-11 15:20:48,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,25.0,,
+2026-02-11 15:34:40,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,25.0,,
+2026-02-12 14:31:00,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,22.0,,
+2026-02-12 15:15:00,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,18.0,,
+2026-02-12 15:31:54,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,18.0,,
+2026-02-13 12:32:05,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,13.0,,
+2026-02-13 13:26:18,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,16.0,,
+2026-02-14 12:29:48,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,17.0,,
+2026-02-14 13:02:34,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,19.0,,
+2026-02-14 13:11:11,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,19.0,,
+2026-02-14 14:16:53,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,23.0,,
+2026-02-14 14:58:08,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,21.0,,
+2026-02-14 15:11:39,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,21.0,,
+2026-02-15 14:17:30,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,19.0,,
+2026-02-15 14:59:11,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,18.0,,
+2026-02-15 15:12:06,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,18.0,,
+2026-02-18 13:05:48,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,19.0,,
+2026-02-18 13:38:48,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,19.0,,
+2026-02-18 14:11:05,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,19.0,,
+2026-02-18 14:57:55,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,17.0,,
+2026-02-18 15:13:37,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,17.0,,
+2026-02-20 12:22:38,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,24.0,,
+2026-02-20 12:40:44,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,29.0,,
+2026-02-20 13:15:48,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,23.0,,
+2026-02-20 13:35:41,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,26.0,,
+2026-02-20 14:07:20,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,22.0,,
+2026-02-20 14:27:28,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,21.0,,
+2026-02-20 15:07:42,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,20.0,,
+2026-02-20 15:24:16,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,20.0,,
+2026-02-20 16:04:33,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,22.0,,
+2026-02-20 16:22:02,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,22.0,,
+2026-02-21 12:07:44,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,8.6,16.0,Zone 2,Zone 3
+2026-02-21 12:27:08,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,8.6,16.0,Zone 2,Zone 3
+2026-02-21 13:00:39,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,6.7,18.0,Zone 2,Zone 3
+2026-02-21 13:10:21,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,3.5,16.0,Zone 2,Zone 3
+2026-02-21 13:56:37,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,4.8,16.0,Zone 2,Zone 3
+2026-02-21 14:13:34,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,1.8,21.0,Zone 2,Zone 3
+2026-02-21 14:57:08,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,19.0,,
+2026-02-21 15:10:17,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,19.0,,
+2026-02-21 15:52:31,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,18.0,,
+2026-02-21 16:07:50,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,18.0,,
+2026-02-22 12:12:45,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,10.5,22.0,Zone 2,Zone 3
+2026-02-22 12:31:30,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,10.5,22.0,Zone 2,Zone 3
+2026-02-22 13:04:03,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,3.9,22.0,Zone 2,Zone 3
+2026-02-22 13:12:24,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,1.1,24.0,Zone 2,Zone 3
+2026-02-22 13:58:35,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,0.8,16.0,Zone 2,Zone 3
+2026-02-22 14:15:53,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,-3.3,18.0,Zone 2,Zone 3
+2026-02-22 14:57:58,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,16.0,,
+2026-02-22 15:11:24,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,16.0,,
+2026-02-22 15:51:54,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,18.0,,
+2026-02-22 16:07:35,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,18.0,,
+2026-02-22 16:49:15,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,19.0,,
+2026-02-22 17:01:38,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,21.0,,
+2026-02-22 17:18:56,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,21.0,,
+2026-02-23 12:14:22,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,7.3,15.0,Zone 2,Zone 3
+2026-02-23 13:23:03,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,3.5,17.0,Zone 2,Zone 3
+2026-02-23 13:30:54,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,3.5,17.0,Zone 2,Zone 3
+2026-02-23 14:14:55,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,15.0,,
+2026-02-23 14:32:41,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,15.0,,
+2026-02-23 15:22:33,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,19.0,,
+2026-02-23 15:37:21,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,16.0,,
+2026-02-23 16:16:54,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,-1.7,18.0,Zone 2,Zone 3
+2026-02-23 16:54:29,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,-3.0,18.0,Zone 2,Zone 3
+2026-02-23 17:08:32,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,-1.7,20.0,Zone 2,Zone 3
+2026-02-23 17:33:56,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,-1.7,20.0,Zone 2,Zone 3
+2026-02-24 12:29:57,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,4.6,27.0,Zone 2,Zone 3
+2026-02-24 13:05:01,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,26.0,,
+2026-02-24 13:25:56,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,26.0,,
+2026-02-24 13:39:38,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,20.0,,
+2026-02-24 14:12:28,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,21.0,,
+2026-02-24 15:02:34,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,21.0,,
+2026-02-24 15:19:18,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,23.0,,
+2026-02-24 15:59:43,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,19.0,,
+2026-02-24 16:14:55,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,22.0,,
+2026-02-24 16:55:41,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,28.0,,
+2026-02-24 17:08:36,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,28.0,,
+2026-02-24 17:35:15,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,28.0,,
+2026-02-25 12:38:57,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,6.9,23.0,Zone 2,Zone 3
+2026-02-25 13:06:40,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,4.7,26.0,Zone 2,Zone 3
+2026-02-25 14:13:58,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,25.0,,
+2026-02-25 14:32:19,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,26.0,,
+2026-02-25 15:22:06,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,26.0,,
+2026-02-25 15:35:32,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,26.0,,
+2026-02-25 16:17:25,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,27.0,,
+2026-02-25 16:36:47,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,27.0,,
+2026-02-26 12:27:04,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,-3.0,20.0,Zone 2,Zone 3
+2026-02-26 13:05:07,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,24.0,,
+2026-02-26 13:21:50,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,25.0,,
+2026-02-26 13:39:02,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,26.0,,
+2026-02-26 14:12:24,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,31.0,,
+2026-02-26 14:59:31,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,13.0,,
+2026-02-26 15:15:25,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,14.0,,
+2026-02-26 15:57:39,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,14.0,,
+2026-02-26 16:12:19,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,16.0,,
+2026-02-26 16:56:07,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,21.0,,
+2026-02-26 17:08:34,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,21.0,,
+2026-02-26 17:35:18,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,22.0,,
+2026-02-26 18:28:50,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,15.0,,
+2026-02-27 11:31:20,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,11.6,26.0,Zone 2,Zone 3
+2026-02-27 12:19:05,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,-3.3,25.0,Zone 2,Zone 3
+2026-02-27 12:37:42,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,-1.0,27.0,Zone 2,Zone 3
+2026-02-27 13:13:43,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,25.0,,
+2026-02-27 13:34:59,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,21.0,,
+2026-02-27 14:07:42,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,23.0,,
+2026-02-27 14:27:53,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,21.0,,
+2026-02-27 15:07:39,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,20.0,,
+2026-02-27 15:26:03,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,19.0,,
+2026-02-27 16:04:32,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,21.0,,
+2026-02-27 16:23:37,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,23.0,,
+2026-02-27 17:00:21,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,27.0,,
+2026-02-27 17:11:10,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,30.0,,
+2026-02-27 18:22:56,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,28.0,,
+2026-02-27 18:49:55,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,37.0,,
+2026-02-27 19:29:00,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,35.0,,
+2026-02-28 11:28:49,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,10.7,30.0,Zone 2,Zone 3
+2026-02-28 12:04:15,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,7.8,32.0,Zone 2,Zone 3
+2026-02-28 12:24:11,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,6.6,27.0,Zone 2,Zone 3
+2026-02-28 12:54:15,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,5.0,29.0,Zone 2,Zone 3
+2026-02-28 13:05:58,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,3.8,29.0,Zone 2,Zone 3
+2026-02-28 13:22:01,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,0.1,25.0,Zone 2,Zone 3
+2026-02-28 13:55:20,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,-2.1,21.0,Zone 2,Zone 3
+2026-02-28 14:11:27,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,-2.5,23.0,Zone 2,Zone 3
+2026-02-28 14:53:33,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,22.0,,
+2026-02-28 15:06:30,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,23.0,,
+2026-02-28 15:50:33,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,22.0,,
+2026-02-28 16:05:50,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,23.0,,
+2026-02-28 16:24:02,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,26.0,,
+2026-02-28 16:47:25,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,28.0,,
+2026-02-28 16:58:47,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,29.0,,
+2026-02-28 17:16:20,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,31.0,,
+2026-02-28 18:08:34,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,28.0,,
+2026-02-28 18:34:40,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,30.0,,
+2026-02-28 19:04:58,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,35.0,,
+2026-02-28 19:15:59,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,39.0,,
+2026-02-28 20:03:31,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,30.0,,
+2026-02-28 20:22:13,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,29.0,,
+2026-02-28 21:03:16,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,30.0,,
+2026-02-28 21:20:36,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,29.0,,
+2026-03-01 04:04:06,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,10.0,,
+2026-03-01 04:23:02,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,10.0,,
+2026-03-01 11:39:49,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,17.2,35.0,Zone 3,Zone 4
+2026-03-01 12:11:55,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,9.1,30.0,Zone 2,Zone 3
+2026-03-01 12:42:15,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,10.1,29.0,Zone 2,Zone 3
+2026-03-01 13:01:44,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,7.8,24.0,Zone 2,Zone 3
+2026-03-01 13:24:26,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,7.1,20.0,Zone 2,Zone 3
+2026-03-01 13:57:59,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,2.2,19.0,Zone 2,Zone 3
+2026-03-01 14:13:31,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,2.4,21.0,Zone 2,Zone 3
+2026-03-01 14:57:15,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,20.0,,
+2026-03-01 15:10:01,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,16.0,,
+2026-03-01 15:52:17,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,0.7,16.0,Zone 2,Zone 3
+2026-03-01 16:07:08,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,21.0,,
+2026-03-01 16:48:28,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,22.0,,
+2026-03-01 17:00:10,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,26.0,,
+2026-03-01 17:17:31,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,26.0,,
+2026-03-01 18:11:07,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,0.7,26.0,Zone 2,Zone 3
+2026-03-01 18:38:13,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,24.0,,
+2026-03-01 19:07:34,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,26.0,,
+2026-03-01 19:28:34,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,23.0,,
+2026-03-01 19:52:13,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,22.0,,
+2026-03-01 20:05:16,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,22.0,,
+2026-03-01 20:25:03,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,21.0,,
+2026-03-01 20:50:56,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,19.0,,
+2026-03-01 21:04:01,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,21.0,,
+2026-03-01 21:21:42,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,21.0,,
+2026-03-02 03:51:25,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,36.0,,
+2026-03-02 04:05:58,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,26.0,,
+2026-03-02 04:25:29,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,26.0,,
+2026-03-02 11:21:20,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,16.6,35.0,Zone 2,Zone 4
+2026-03-02 11:31:40,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,19.1,38.0,Zone 3,Zone 4
+2026-03-02 12:24:09,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,12.8,35.0,Zone 2,Zone 4
+2026-03-02 12:42:08,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,11.8,38.0,Zone 2,Zone 4
+2026-03-02 13:17:54,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,6.9,35.0,Zone 2,Zone 3
+2026-03-02 13:34:40,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,5.4,33.0,Zone 2,Zone 3
+2026-03-02 14:11:10,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,5.5,29.0,Zone 2,Zone 3
+2026-03-02 14:30:37,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,3.0,25.0,Zone 2,Zone 3
+2026-03-02 15:14:45,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,0.5,29.0,Zone 2,Zone 3
+2026-03-02 15:33:02,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,30.0,,
+2026-03-02 16:11:16,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,0.7,29.0,Zone 2,Zone 3
+2026-03-02 16:27:49,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,1.5,31.0,Zone 2,Zone 3
+2026-03-02 17:00:37,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,32.0,,
+2026-03-02 17:08:13,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,34.0,,
+2026-03-02 18:22:49,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,31.0,,
+2026-03-02 18:51:32,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,28.0,,
+2026-03-02 19:29:20,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,46.0,,
+2026-03-02 19:56:58,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,27.0,,
+2026-03-02 20:19:23,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,26.0,,
+2026-03-02 20:41:03,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,25.0,,
+2026-03-02 21:09:50,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,25.0,,
+2026-03-02 21:36:35,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,25.0,,
+2026-03-02 22:11:39,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,25.0,,
+2026-03-03 03:54:49,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,7.0,,
+2026-03-03 04:09:07,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,18.0,,
+2026-03-03 11:16:39,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,15.0,37.0,Zone 2,Zone 4
+2026-03-03 11:29:14,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,19.9,42.0,Zone 3,Zone 4
+2026-03-03 12:16:04,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,14.5,41.0,Zone 2,Zone 4
+2026-03-03 12:36:25,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,15.1,41.0,Zone 2,Zone 4
+2026-03-03 13:11:15,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,7.8,37.0,Zone 2,Zone 3
+2026-03-03 13:34:21,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,6.3,35.0,Zone 2,Zone 3
+2026-03-03 14:07:29,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,5.6,30.0,Zone 2,Zone 3
+2026-03-03 14:27:58,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,3.3,32.0,Zone 2,Zone 3
+2026-03-03 15:08:39,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,28.0,,
+2026-03-03 15:27:18,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,27.0,,
+2026-03-03 16:05:53,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,0.9,32.0,Zone 2,Zone 3
+2026-03-03 16:25:17,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,0.7,32.0,Zone 2,Zone 3
+2026-03-03 17:00:24,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,33.0,,
+2026-03-03 17:12:14,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,35.0,,
+2026-03-03 18:21:02,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,29.0,,
+2026-03-03 18:49:50,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,25.0,,
+2026-03-03 19:28:39,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,28.0,,
+2026-03-03 19:55:47,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,31.0,,
+2026-03-03 20:16:29,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,26.0,,
+2026-03-03 20:59:59,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,28.0,,
+2026-03-03 21:14:24,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,28.0,,
+2026-03-03 21:41:13,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,28.0,,
+2026-03-04 11:11:24,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,17.4,33.0,Zone 3,Zone 4
+2026-03-04 11:25:38,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,17.4,33.0,Zone 3,Zone 4
+2026-03-04 12:12:33,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,6.5,38.0,Zone 2,Zone 3
+2026-03-04 12:33:31,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,5.7,38.0,Zone 2,Zone 3
+2026-03-04 13:06:42,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,33.0,,
+2026-03-04 13:18:27,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,32.0,,
+2026-03-04 14:05:56,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,31.0,,
+2026-03-04 14:24:07,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,31.0,,
+2026-03-04 15:07:32,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,27.0,,
+2026-03-04 15:24:54,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,27.0,,
+2026-03-04 16:03:52,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,26.0,,
+2026-03-04 16:21:39,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,26.0,,
+2026-03-04 16:58:45,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,29.0,,
+2026-03-04 17:10:17,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,29.0,,
+2026-03-04 18:19:36,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,26.0,,
+2026-03-04 18:48:47,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,19.0,,
+2026-03-04 19:26:27,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,20.0,,
+2026-03-04 19:42:05,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,23.0,,
+2026-03-04 20:07:27,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,22.0,,
+2026-03-04 20:38:51,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,21.0,,
+2026-03-04 21:07:45,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,21.0,,
+2026-03-04 21:37:53,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,22.0,,
+2026-03-05 11:15:33,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,18.0,27.0,Zone 3,Zone 4
+2026-03-05 11:28:21,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,16.0,31.0,Zone 2,Zone 4
+2026-03-05 12:17:08,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,14.8,35.0,Zone 2,Zone 4
+2026-03-05 12:36:20,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,13.4,34.0,Zone 2,Zone 4
+2026-03-05 13:10:36,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,8.4,32.0,Zone 2,Zone 3
+2026-03-05 13:22:46,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,8.0,28.0,Zone 2,Zone 3
+2026-03-05 14:07:14,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,9.2,25.0,Zone 2,Zone 3
+2026-03-05 14:27:30,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,9.9,27.0,Zone 2,Zone 3
+2026-03-05 15:09:52,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,3.3,25.0,Zone 2,Zone 3
+2026-03-05 15:28:32,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,3.6,24.0,Zone 2,Zone 3
+2026-03-05 16:06:11,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,2.6,24.0,Zone 2,Zone 3
+2026-03-05 16:25:44,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,2.5,24.0,Zone 2,Zone 3
+2026-03-05 17:02:17,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,5.6,26.0,Zone 2,Zone 3
+2026-03-05 17:12:58,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,27.0,,
+2026-03-05 18:24:03,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,23.0,,
+2026-03-05 18:52:11,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,23.0,,
+2026-03-05 19:30:46,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,24.0,,
+2026-03-05 19:57:26,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,28.0,,
+2026-03-05 20:25:49,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,27.0,,
+2026-03-05 21:01:10,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,30.0,,
+2026-03-05 21:18:23,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,30.0,,
+2026-03-06 10:20:11,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,28.0,,
+2026-03-06 11:13:14,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,16.6,31.0,Zone 2,Zone 4
+2026-03-06 11:26:02,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,16.6,31.0,Zone 2,Zone 4
+2026-03-06 12:13:05,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,17.4,37.0,Zone 3,Zone 4
+2026-03-06 12:34:29,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,14.1,35.0,Zone 2,Zone 4
+2026-03-06 13:07:20,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,4.8,34.0,Zone 2,Zone 3
+2026-03-06 13:19:38,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,4.8,34.0,Zone 2,Zone 3
+2026-03-06 14:04:45,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,4.0,29.0,Zone 2,Zone 3
+2026-03-06 14:23:25,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,3.6,31.0,Zone 2,Zone 3
+2026-03-06 15:05:43,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,29.0,,
+2026-03-06 15:23:50,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,29.0,,
+2026-03-06 16:02:07,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,28.0,,
+2026-03-06 16:20:48,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,28.0,,
+2026-03-06 16:56:44,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,30.0,,
+2026-03-06 17:09:11,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,35.0,,
+2026-03-06 18:18:13,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,8.8,32.0,Zone 2,Zone 3
+2026-03-06 18:48:04,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,31.0,,
+2026-03-06 19:23:34,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,32.0,,
+2026-03-06 19:39:21,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,36.0,,
+2026-03-06 20:05:31,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,36.0,,
+2026-03-06 20:38:12,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,36.0,,
+2026-03-06 21:05:20,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,36.0,,
+2026-03-06 21:35:05,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,35.0,,
+2026-03-06 22:07:12,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,35.0,,
+2026-03-06 22:28:17,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,35.0,,
+2026-03-07 10:08:40,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,22.6,32.0,Zone 3,Zone 4
+2026-03-07 10:32:02,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,22.6,32.0,Zone 3,Zone 4
+2026-03-07 11:17:12,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,20.6,35.0,Zone 3,Zone 4
+2026-03-07 12:06:27,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,17.7,36.0,Zone 3,Zone 4
+2026-03-07 12:26:26,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,16.3,41.0,Zone 2,Zone 4
+2026-03-07 12:56:58,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,15.5,41.0,Zone 2,Zone 4
+2026-03-07 13:08:10,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,11.9,38.0,Zone 2,Zone 4
+2026-03-07 13:57:44,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,7.7,35.0,Zone 2,Zone 3
+2026-03-07 14:14:49,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,8.5,36.0,Zone 2,Zone 3
+2026-03-07 14:56:26,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,8.5,34.0,Zone 2,Zone 3
+2026-03-07 15:09:34,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,4.6,32.0,Zone 2,Zone 3
+2026-03-07 15:50:42,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,3.9,31.0,Zone 2,Zone 3
+2026-03-07 16:06:26,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,2.4,31.0,Zone 2,Zone 3
+2026-03-07 16:24:42,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,2.3,32.0,Zone 2,Zone 3
+2026-03-07 16:47:59,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,2.4,35.0,Zone 2,Zone 3
+2026-03-07 17:00:55,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,3.2,37.0,Zone 2,Zone 3
+2026-03-07 17:18:04,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,39.0,,
+2026-03-07 18:09:48,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,6.3,33.0,Zone 2,Zone 3
+2026-03-07 18:37:08,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,29.0,,
+2026-03-07 19:07:29,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,31.0,,
+2026-03-07 19:28:05,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,32.0,,
+2026-03-07 19:51:51,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,33.0,,
+2026-03-07 20:05:28,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,33.0,,
+2026-03-07 20:25:34,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,31.0,,
+2026-03-07 20:51:17,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,32.0,,
+2026-03-07 21:03:46,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,34.0,,
+2026-03-07 21:21:10,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,34.0,,
+2026-03-07 21:53:48,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,35.0,,
+2026-03-07 22:10:16,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,34.0,,
+2026-03-07 22:49:14,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,35.0,,
+2026-03-07 23:02:20,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,35.0,,
+2026-03-07 23:21:14,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,35.0,,
+2026-03-08 10:21:55,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,37.0,,
+2026-03-08 11:11:17,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,20.8,36.0,Zone 3,Zone 4
+2026-03-08 11:24:03,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,20.0,35.0,Zone 3,Zone 4
+2026-03-08 12:09:11,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,16.6,37.0,Zone 3,Zone 4
+2026-03-08 12:27:59,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,17.6,38.0,Zone 3,Zone 4
+2026-03-08 12:59:56,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,12.9,35.0,Zone 2,Zone 4
+2026-03-08 13:09:44,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,11.4,35.0,Zone 2,Zone 3
+2026-03-08 13:58:17,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,9.4,33.0,Zone 2,Zone 3
+2026-03-08 14:14:53,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,9.5,33.0,Zone 2,Zone 3
+2026-03-08 14:57:13,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,6.2,34.0,Zone 2,Zone 3
+2026-03-08 15:10:20,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,6.5,33.0,Zone 2,Zone 3
+2026-03-08 15:52:22,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,5.0,36.0,Zone 2,Zone 3
+2026-03-08 16:07:28,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,6.2,34.0,Zone 2,Zone 3
+2026-03-08 16:49:17,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,38.0,,
+2026-03-08 17:01:40,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,36.0,,
+2026-03-08 17:18:33,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,37.0,,
+2026-03-08 18:11:47,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,34.0,,
+2026-03-08 18:39:05,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,35.0,,
+2026-03-08 19:08:24,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,35.0,,
+2026-03-08 19:29:45,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,32.0,,
+2026-03-08 19:52:44,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,34.0,,
+2026-03-08 20:06:00,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,34.0,,
+2026-03-08 20:26:02,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,40.0,,
+2026-03-08 21:04:44,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,38.0,,
+2026-03-08 21:22:09,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,38.0,,
+2026-03-09 13:06:33,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,16.1,36.0,Zone 2,Zone 4
+2026-03-09 13:22:04,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,16.1,36.0,Zone 2,Zone 4
+2026-03-09 13:36:38,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,16.1,36.0,Zone 2,Zone 4
+2026-03-10 10:21:11,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,4.9,33.0,Zone 2,Zone 3
+2026-03-10 11:13:52,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,3.2,34.0,Zone 2,Zone 3
+2026-03-10 11:26:29,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,5.1,36.0,Zone 2,Zone 3
+2026-03-10 12:14:02,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,2.7,36.0,Zone 2,Zone 3
+2026-03-10 12:34:39,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,3.1,35.0,Zone 2,Zone 3
+2026-03-10 13:09:42,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,0.6,36.0,Zone 2,Zone 3
+2026-03-10 13:22:04,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,0.5,35.0,Zone 2,Zone 3
+2026-03-10 14:08:09,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,34.0,,
+2026-03-10 14:28:01,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,35.0,,
+2026-03-10 15:11:10,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,35.0,,
+2026-03-10 15:27:24,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,35.0,,
+2026-03-10 16:07:05,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,37.0,,
+2026-03-10 16:25:23,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,38.0,,
+2026-03-10 17:01:06,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,41.0,,
+2026-03-10 17:12:18,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,39.0,,
+2026-03-10 18:24:42,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,37.0,,
+2026-03-10 18:53:30,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,36.0,,
+2026-03-10 19:31:04,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,38.0,,
+2026-03-11 11:16:43,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,39.0,,
+2026-03-11 11:29:24,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,39.0,,
+2026-03-11 12:18:10,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,38.0,,
+2026-03-11 13:12:26,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,37.0,,
+2026-03-11 13:34:31,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,37.0,,
+2026-03-11 14:07:23,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,36.0,,
+2026-03-11 14:28:45,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,36.0,,
+2026-03-11 15:09:49,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,36.0,,
+2026-03-11 15:26:59,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,36.0,,
+2026-03-11 16:06:54,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,39.0,,
+2026-03-11 16:25:55,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,39.0,,
+2026-03-11 17:01:22,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,38.0,,
+2026-03-11 17:12:30,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,36.0,,
+2026-03-12 10:26:40,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,36.0,,
+2026-03-12 11:19:15,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,0.5,38.0,Zone 2,Zone 3
+2026-03-12 11:31:11,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,37.0,,
+2026-03-12 12:21:21,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,1.7,37.0,Zone 2,Zone 3
+2026-03-12 12:39:55,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,36.0,,
+2026-03-12 13:14:38,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,35.0,,
+2026-03-12 13:34:50,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,37.0,,
+2026-03-12 14:09:16,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,32.0,,
+2026-03-12 14:29:38,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,33.0,,
+2026-03-12 15:10:26,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,40.0,,
+2026-03-12 15:27:56,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,35.0,,
+2026-03-12 16:06:49,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,29.0,,
+2026-03-12 16:24:56,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,26.0,,
+2026-03-12 17:00:26,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,27.0,,
+2026-03-12 17:09:45,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,29.0,,
+2026-03-12 18:23:48,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,32.0,,
+2026-03-12 18:53:45,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,35.0,,
+2026-03-12 19:32:46,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,37.0,,
+2026-03-12 20:00:57,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,41.0,,
+2026-03-13 10:24:01,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,33.0,,
+2026-03-13 11:16:51,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,34.0,,
+2026-03-13 11:29:46,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,38.0,,
+2026-03-13 12:18:31,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,36.0,,
+2026-03-13 12:38:53,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,34.0,,
+2026-03-13 13:13:47,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,35.0,,
+2026-03-13 13:35:17,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,35.0,,
+2026-03-13 14:06:58,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,31.0,,
+2026-03-13 14:26:49,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,32.0,,
+2026-03-13 15:07:08,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,33.0,,
+2026-03-13 15:23:48,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,33.0,,
+2026-03-13 16:04:16,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,32.0,,
+2026-03-13 16:22:21,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,31.0,,
+2026-03-13 16:59:49,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,27.0,,
+2026-03-13 17:10:25,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,27.0,,
+2026-03-13 18:22:56,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,27.0,,
+2026-03-13 18:51:44,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,28.0,,
+2026-03-13 19:29:40,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,28.0,,
+2026-03-13 20:19:12,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,28.0,,
+2026-03-13 20:55:47,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,31.0,,
+2026-03-13 21:37:05,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,32.0,,
+2026-03-13 22:07:19,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,32.0,,
+2026-03-13 22:40:20,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,32.0,,
+2026-03-14 11:13:36,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,79.0,,
+2026-03-14 11:26:47,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,85.0,,
+2026-03-14 12:11:43,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,12.3,73.0,Zone 2,Zone 4
+2026-03-14 12:33:27,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,4.0,68.0,Zone 2,Zone 3
+2026-03-14 13:03:54,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,62.0,,
+2026-03-14 13:14:26,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,3.1,61.0,Zone 2,Zone 3
+2026-03-14 14:02:04,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,58.0,,
+2026-03-14 15:00:35,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,47.0,,
+2026-03-14 15:16:18,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,42.0,,
+2026-03-14 15:55:53,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,42.0,,
+2026-03-14 16:11:09,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,40.0,,
+2026-03-14 16:51:56,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,41.0,,
+2026-03-14 17:05:00,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,43.0,,
+2026-03-14 17:23:53,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,45.0,,
+2026-03-14 18:13:32,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,52.0,,
+2026-03-14 18:43:16,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,51.0,,
+2026-03-14 19:13:54,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,51.0,,
+2026-03-14 19:33:47,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,53.0,,
+2026-03-14 19:56:14,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,54.0,,
+2026-03-14 20:12:41,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,57.0,,
+2026-03-14 20:55:03,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,58.0,,
+2026-03-14 21:08:28,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,60.0,,
+2026-03-15 12:06:36,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,6.0,56.0,Zone 2,Zone 3
+2026-03-15 12:23:18,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,53.0,,
+2026-03-15 13:01:48,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,52.0,,
+2026-03-15 13:13:37,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,49.0,,
+2026-03-15 13:32:39,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,48.0,,
+2026-03-15 14:03:42,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,51.0,,
+2026-03-15 14:22:49,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,49.0,,
+2026-03-15 15:01:49,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,46.0,,
+2026-03-15 15:16:57,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,48.0,,
+2026-03-15 15:56:31,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,48.0,,
+2026-03-15 16:12:54,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,47.0,,
+2026-03-15 16:54:26,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,49.0,,
+2026-03-15 17:06:15,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,50.0,,
+2026-03-15 17:24:49,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,54.0,,
+2026-03-15 18:14:30,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,57.0,,
+2026-03-15 18:44:41,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,60.0,,
+2026-03-15 19:15:09,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,62.0,,
+2026-03-15 19:35:29,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,62.0,,
+2026-03-15 19:58:37,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,66.0,,
+2026-03-15 20:18:06,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,66.0,,
+2026-03-15 21:09:49,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,70.0,,
+2026-03-15 22:55:39,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,62.0,,
+2026-03-15 23:09:47,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,65.0,,
+2026-03-16 10:43:54,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,40.0,,
+2026-03-16 11:02:36,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,12.2,34.0,Zone 2,Zone 4
+2026-03-16 12:26:27,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,16.5,28.0,Zone 2,Zone 4
+2026-03-16 12:42:45,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,16.5,27.0,Zone 2,Zone 4
+2026-03-16 13:43:58,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,13.9,26.0,Zone 2,Zone 4
+2026-03-16 14:23:51,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,12.2,24.0,Zone 2,Zone 3
+2026-03-16 15:15:40,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,6.6,23.0,Zone 2,Zone 3
+2026-03-16 15:34:16,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,7.9,23.0,Zone 2,Zone 3
+2026-03-16 16:37:22,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,2.6,23.0,Zone 2,Zone 3
+2026-03-16 17:14:24,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,1.3,26.0,Zone 2,Zone 3
+2026-03-16 17:38:26,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,25.0,,
+2026-03-16 18:34:28,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,21.0,,
+2026-03-16 19:33:13,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,27.0,,
+2026-03-16 20:27:57,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,31.0,,
+2026-03-16 20:45:48,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,34.0,,
+2026-03-16 21:34:59,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,36.0,,
+2026-03-16 22:11:37,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,34.0,,
+2026-03-16 23:28:53,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,36.0,,
+2026-03-16 23:36:27,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,36.0,,
+2026-03-17 00:36:50,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,37.0,,
+2026-03-17 00:50:02,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,36.0,,
+2026-03-17 01:33:05,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,36.0,,
+2026-03-17 11:28:07,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,24.5,35.0,Zone 3,Zone 4
+2026-03-17 11:38:28,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,21.6,35.0,Zone 3,Zone 4
+2026-03-17 12:36:04,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,13.9,33.0,Zone 2,Zone 4
+2026-03-17 13:09:00,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,7.5,30.0,Zone 2,Zone 3
+2026-03-17 14:20:44,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,4.2,28.0,Zone 2,Zone 3
+2026-03-17 14:34:19,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,0.6,27.0,Zone 2,Zone 3
+2026-03-17 15:24:49,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,27.0,,
+2026-03-17 15:37:08,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,28.0,,
+2026-03-17 16:18:49,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,25.0,,
+2026-03-17 16:36:44,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,27.0,,
+2026-03-17 17:12:41,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,31.0,,
+2026-03-17 17:24:06,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,30.0,,
+2026-03-17 18:34:56,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,31.0,,
+2026-03-17 19:16:45,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,37.0,,
+2026-03-17 20:24:20,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,42.0,,
+2026-03-17 20:40:58,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,39.0,,
+2026-03-17 21:34:32,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,42.0,,
+2026-03-17 22:14:16,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,43.0,,
+2026-03-17 23:28:08,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,49.0,,
+2026-03-17 23:35:27,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,49.0,,
+2026-03-18 00:30:45,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,44.0,,
+2026-03-18 10:46:12,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,22.0,,
+2026-03-18 11:32:31,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,25.4,20.0,Zone 3,Zone 4
+2026-03-18 14:14:24,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,19.0,25.0,Zone 3,Zone 4
+2026-03-18 14:33:33,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,17.6,25.0,Zone 3,Zone 4
+2026-03-18 15:23:09,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,15.1,25.0,Zone 2,Zone 4
+2026-03-18 15:37:34,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,15.1,22.0,Zone 2,Zone 4
+2026-03-18 16:20:23,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,14.2,22.0,Zone 2,Zone 4
+2026-03-18 16:58:44,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,13.5,22.0,Zone 2,Zone 4
+2026-03-18 17:13:51,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,12.9,25.0,Zone 2,Zone 4
+2026-03-18 17:38:52,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,4.1,25.0,Zone 2,Zone 3
+2026-03-18 18:34:15,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,12.0,,
+2026-03-18 19:33:40,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,13.0,,
+2026-03-18 20:31:01,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,11.0,,
+2026-03-18 20:50:45,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,12.0,,
+2026-03-18 21:43:01,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,14.0,,
+2026-03-18 22:11:20,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,15.0,,
+2026-03-18 23:30:26,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,15.0,,
+2026-03-18 23:37:20,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,15.0,,
+2026-03-19 10:43:27,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,27.0,,
+2026-03-19 11:27:15,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,31.2,21.0,Zone 4,Zone 4
+2026-03-19 12:08:05,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,32.5,28.0,Zone 4,Zone 4
+2026-03-19 12:26:13,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,32.6,27.0,Zone 4,Zone 4
+2026-03-19 13:16:06,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,32.8,25.0,Zone 4,Zone 4
+2026-03-19 13:24:54,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,33.1,23.0,Zone 4,Zone 4
+2026-03-19 14:09:37,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,33.5,28.0,Zone 4,Zone 4
+2026-03-19 14:28:26,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,33.6,28.0,Zone 4,Zone 4
+2026-03-19 15:11:34,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,33.4,31.0,Zone 4,Zone 5
+2026-03-19 15:29:07,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,32.9,31.0,Zone 4,Zone 4
+2026-03-19 16:08:17,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,32.7,32.0,Zone 4,Zone 4
+2026-03-19 16:27:00,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,32.5,34.0,Zone 4,Zone 5
+2026-03-19 17:04:43,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,32.7,30.0,Zone 4,Zone 4
+2026-03-19 17:16:14,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,32.7,30.0,Zone 4,Zone 4
+2026-03-19 18:28:17,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,2.0,26.0,Zone 2,Zone 3
+2026-03-19 19:09:55,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,28.0,,
+2026-03-19 19:39:31,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,29.0,,
+2026-03-19 20:31:13,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,32.0,,
+2026-03-19 21:23:18,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,34.0,,
+2026-03-19 21:34:11,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,34.0,,
+2026-03-19 22:26:36,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,35.0,,
+2026-03-20 10:27:19,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,56.0,,
+2026-03-20 11:20:30,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,24.7,43.0,Zone 3,Zone 4
+2026-03-20 11:32:32,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,25.7,44.0,Zone 4,Zone 4
+2026-03-20 12:22:06,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,19.1,42.0,Zone 3,Zone 4
+2026-03-20 12:39:57,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,19.2,41.0,Zone 3,Zone 4
+2026-03-20 13:14:24,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,14.2,38.0,Zone 2,Zone 4
+2026-03-20 13:35:03,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,12.3,36.0,Zone 2,Zone 4
+2026-03-20 14:07:43,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,16.0,35.0,Zone 2,Zone 4
+2026-03-20 14:28:08,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,12.8,33.0,Zone 2,Zone 4
+2026-03-20 15:08:42,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,42.0,,
+2026-03-20 15:26:33,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,34.0,,
+2026-03-20 16:06:16,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,38.0,,
+2026-03-20 16:23:12,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,35.0,,
+2026-03-20 17:00:22,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,37.0,,
+2026-03-20 17:12:03,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,37.0,,
+2026-03-20 18:24:10,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,40.0,,
+2026-03-20 18:51:43,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,40.0,,
+2026-03-20 19:31:23,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,42.0,,
+2026-03-22 12:16:53,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,50.0,,
+2026-03-22 12:56:15,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,6.9,45.0,Zone 2,Zone 3
+2026-03-22 13:07:33,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,43.0,,
+2026-03-22 13:30:48,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,43.0,,
+2026-03-22 14:01:54,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,45.0,,
+2026-03-22 14:20:13,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,44.0,,
+2026-03-22 15:00:04,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,42.0,,
+2026-03-22 15:14:16,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,45.0,,
+2026-03-22 15:55:21,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,39.0,,
+2026-03-22 16:10:42,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,41.0,,
+2026-03-22 16:51:59,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,39.0,,
+2026-03-22 17:04:20,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,39.0,,
+2026-03-22 17:23:02,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,40.0,,
+2026-03-23 03:26:42,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,54.0,,
+2026-03-23 10:53:45,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,18.9,30.0,Zone 3,Zone 4
+2026-03-23 11:39:59,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,28.4,39.0,Zone 4,Zone 4
+2026-03-23 12:21:08,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,29.5,41.0,Zone 4,Zone 4
+2026-03-23 13:31:57,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,30.1,35.0,Zone 4,Zone 4
+2026-03-23 13:37:53,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,30.5,34.0,Zone 4,Zone 4
+2026-03-23 14:41:12,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,30.4,33.0,Zone 4,Zone 4
+2026-03-23 15:11:56,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,30.6,34.0,Zone 4,Zone 4
+2026-03-23 16:21:54,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,29.8,36.0,Zone 4,Zone 4
+2026-03-23 16:35:46,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,29.6,33.0,Zone 4,Zone 4
+2026-03-23 17:13:20,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,5.3,33.0,Zone 2,Zone 3
+2026-03-23 17:23:54,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,34.0,,
+2026-03-23 18:30:57,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,39.0,,
+2026-03-23 19:13:47,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,42.0,,
+2026-03-23 19:49:36,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,45.0,,
+2026-03-23 20:39:22,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,51.0,,
+2026-03-23 21:23:25,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,53.0,,
+2026-03-23 22:02:57,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,54.0,,
+2026-03-23 22:29:22,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,54.0,,
+2026-03-23 23:00:19,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,53.0,,
+2026-03-23 23:23:53,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,55.0,,
+2026-03-23 23:59:07,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,54.0,,
+2026-03-24 00:20:24,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,54.0,,
+2026-03-24 01:02:32,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,53.0,,
+2026-03-24 01:17:06,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,53.0,,
+2026-03-24 01:36:45,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,53.0,,
+2026-03-24 10:33:44,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,30.0,,
+2026-03-24 11:28:53,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,9.0,31.0,Zone 2,Zone 3
+2026-03-24 11:40:31,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,12.4,32.0,Zone 2,Zone 4
+2026-03-24 12:37:39,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,7.1,30.0,Zone 2,Zone 3
+2026-03-24 13:09:37,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,0.5,30.0,Zone 2,Zone 3
+2026-03-24 14:19:27,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,29.0,,
+2026-03-24 14:35:07,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,30.0,,
+2026-03-24 15:25:00,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,29.0,,
+2026-03-24 15:37:00,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,29.0,,
+2026-03-24 16:20:30,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,28.0,,
+2026-03-24 16:38:02,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,27.0,,
+2026-03-24 17:14:14,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,29.0,,
+2026-03-24 17:38:18,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,33.0,,
+2026-03-24 18:35:31,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,32.0,,
+2026-03-24 19:30:51,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,38.0,,
+2026-03-24 20:26:05,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,43.0,,
+2026-03-24 20:43:41,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,44.0,,
+2026-03-24 21:35:18,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,46.0,,
+2026-03-24 22:11:23,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,46.0,,
+2026-03-24 23:25:21,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,47.0,,
+2026-03-24 23:34:01,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,47.0,,
+2026-03-25 00:29:51,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,50.0,,
+2026-03-25 00:49:49,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,52.0,,
+2026-03-25 01:25:39,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,53.0,,
+2026-03-25 01:35:59,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,53.0,,
+2026-03-25 02:09:17,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,57.0,,
+2026-03-25 02:27:02,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,57.0,,
+2026-03-25 03:06:20,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,58.0,,
+2026-03-25 03:20:13,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,57.0,,
+2026-03-25 03:58:09,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,60.0,,
+2026-03-25 04:14:13,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,62.0,,
+2026-03-25 05:00:00,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,60.0,,
+2026-03-25 05:12:23,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,59.0,,
+2026-03-25 07:25:35,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,61.0,,
+2026-03-25 08:27:45,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,56.0,,
+2026-03-25 09:50:14,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,47.0,,
+2026-03-25 10:35:00,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,16.1,39.0,Zone 2,Zone 4
+2026-03-25 11:29:51,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,25.4,35.0,Zone 3,Zone 4
+2026-03-25 11:42:41,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,24.8,40.0,Zone 3,Zone 4
+2026-03-25 12:39:12,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,21.6,33.0,Zone 3,Zone 4
+2026-03-25 13:08:43,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,18.0,31.0,Zone 3,Zone 4
+2026-03-25 14:16:01,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,14.5,28.0,Zone 2,Zone 4
+2026-03-25 14:34:44,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,13.6,26.0,Zone 2,Zone 4
+2026-03-25 15:23:08,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,14.9,24.0,Zone 2,Zone 4
+2026-03-25 15:35:56,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,14.9,24.0,Zone 2,Zone 4
+2026-03-25 16:16:06,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,12.7,20.0,Zone 2,Zone 4
+2026-03-25 16:34:43,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,10.7,20.0,Zone 2,Zone 3
+2026-03-25 17:11:06,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,11.4,20.0,Zone 2,Zone 3
+2026-03-25 17:24:09,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,10.2,22.0,Zone 2,Zone 3
+2026-03-25 18:32:49,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,26.0,,
+2026-03-25 19:15:28,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,27.0,,
+2026-03-25 20:27:15,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,33.0,,
+2026-03-25 20:45:29,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,31.0,,
+2026-03-25 21:39:19,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,34.0,,
+2026-03-25 22:15:41,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,37.0,,
+2026-03-25 23:27:20,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,44.0,,
+2026-03-25 23:36:07,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,44.0,,
+2026-03-26 00:23:54,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,45.0,,
+2026-03-26 00:41:08,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,48.0,,
+2026-03-26 01:15:48,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,47.0,,
+2026-03-26 01:35:30,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,48.0,,
+2026-03-26 02:06:37,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,49.0,,
+2026-03-26 02:25:03,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,52.0,,
+2026-03-26 03:07:05,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,54.0,,
+2026-03-26 03:22:03,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,54.0,,
+2026-03-26 04:03:48,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,56.0,,
+2026-03-26 04:21:50,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,55.0,,
+2026-03-26 05:02:45,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,58.0,,
+2026-03-26 05:17:22,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,59.0,,
+2026-03-26 07:32:33,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,66.0,,
+2026-03-26 10:34:12,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,20.6,47.0,Zone 3,Zone 4
+2026-03-26 10:55:48,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,28.8,42.0,Zone 4,Zone 4
+2026-03-26 12:19:13,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,30.0,41.0,Zone 4,Zone 4
+2026-03-26 12:34:24,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,29.8,41.0,Zone 4,Zone 4
+2026-03-26 13:38:47,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,29.1,30.0,Zone 4,Zone 4
+2026-03-26 14:21:38,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,29.1,29.0,Zone 4,Zone 4
+2026-03-26 15:10:06,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,28.5,31.0,Zone 4,Zone 4
+2026-03-26 15:29:29,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,28.1,31.0,Zone 4,Zone 4
+2026-03-26 16:26:38,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,27.7,32.0,Zone 4,Zone 4
+2026-03-26 16:38:20,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,27.6,32.0,Zone 4,Zone 4
+2026-03-26 17:19:23,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,27.4,31.0,Zone 4,Zone 4
+2026-03-26 17:41:51,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,18.7,38.0,Zone 3,Zone 4
+2026-03-26 18:37:59,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,31.0,,
+2026-03-26 19:38:55,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,41.0,,
+2026-03-26 20:32:08,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,45.0,,
+2026-03-26 21:24:37,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,50.0,,
+2026-03-26 21:50:14,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,50.0,,
+2026-03-26 22:46:55,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,50.0,,
+2026-03-26 23:31:04,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,53.0,,
+2026-03-27 00:08:11,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,55.0,,
+2026-03-27 00:49:26,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,57.0,,
+2026-03-27 01:28:23,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,58.0,,
+2026-03-27 02:06:57,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,59.0,,
+2026-03-27 02:18:51,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,60.0,,
+2026-03-27 02:59:52,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,63.0,,
+2026-03-27 03:11:54,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,66.0,,
+2026-03-27 03:57:29,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,68.0,,
+2026-03-27 04:15:13,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,68.0,,
+2026-03-27 05:00:40,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,65.0,,
+2026-03-27 05:13:40,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,65.0,,
+2026-03-27 07:33:27,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,68.0,,
+2026-03-27 08:56:34,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,71.0,,
+2026-03-27 10:36:40,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,60.0,,
+2026-03-27 10:57:12,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,10.9,56.0,Zone 2,Zone 3
+2026-03-27 12:19:30,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,31.4,50.0,Zone 4,Zone 5
+2026-03-27 12:34:08,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,31.9,50.0,Zone 4,Zone 5
+2026-03-27 13:34:55,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,32.6,43.0,Zone 4,Zone 5
+2026-03-27 14:17:32,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,32.1,45.0,Zone 4,Zone 5
+2026-03-27 14:37:08,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,31.8,45.0,Zone 4,Zone 5
+2026-03-27 15:23:33,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,32.6,41.0,Zone 4,Zone 5
+2026-03-27 15:35:53,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,32.6,41.0,Zone 4,Zone 5
+2026-03-27 16:14:51,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,32.6,35.0,Zone 4,Zone 5
+2026-03-27 16:34:07,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,32.6,35.0,Zone 4,Zone 5
+2026-03-27 17:10:45,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,31.5,37.0,Zone 4,Zone 4
+2026-03-27 17:23:20,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,31.2,39.0,Zone 4,Zone 5
+2026-03-27 18:29:51,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,43.0,,
+2026-03-27 18:58:21,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,46.0,,
+2026-03-27 20:03:59,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,46.0,,
+2026-03-27 20:59:41,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,48.0,,
+2026-03-27 21:21:31,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,48.0,,
+2026-03-28 09:49:29,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,48.0,,
+2026-03-28 10:33:30,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,48.0,,
+2026-03-28 11:25:46,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,19.7,41.0,Zone 3,Zone 4
+2026-03-28 11:37:13,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,18.6,44.0,Zone 3,Zone 4
+2026-03-28 12:26:15,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,15.2,44.0,Zone 2,Zone 4
+2026-03-28 13:01:35,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,12.4,44.0,Zone 2,Zone 4
+2026-03-28 13:14:15,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,10.4,41.0,Zone 2,Zone 3
+2026-03-28 13:34:29,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,10.1,41.0,Zone 2,Zone 3
+2026-03-28 14:06:40,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,9.1,40.0,Zone 2,Zone 3
+2026-03-28 14:26:29,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,10.1,39.0,Zone 2,Zone 3
+2026-03-28 15:05:15,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,9.5,39.0,Zone 2,Zone 3
+2026-03-28 15:20:27,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,8.7,38.0,Zone 2,Zone 3
+2026-03-28 16:00:00,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,41.0,,
+2026-03-28 16:14:29,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,39.0,,
+2026-03-28 16:56:47,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,34.0,,
+2026-03-28 17:08:35,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,35.0,,
+2026-03-28 18:18:32,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,21.1,40.0,Zone 3,Zone 4
+2026-03-28 18:46:59,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,41.0,,
+2026-03-28 19:20:03,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,46.0,,
+2026-03-28 19:37:25,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,45.0,,
+2026-03-28 20:00:33,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,50.0,,
+2026-03-28 20:32:22,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,50.0,,
+2026-03-29 09:01:27,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,63.0,,
+2026-03-29 10:40:10,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,55.0,,
+2026-03-29 10:57:34,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,54.0,,
+2026-03-29 12:16:32,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,14.9,50.0,Zone 2,Zone 4
+2026-03-29 12:30:45,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,11.8,49.0,Zone 2,Zone 4
+2026-03-29 13:25:50,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,8.6,48.0,Zone 2,Zone 3
+2026-03-29 13:28:17,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,13.4,49.0,Zone 2,Zone 4
+2026-03-29 14:07:38,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,8.9,47.0,Zone 2,Zone 3
+2026-03-29 14:25:15,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,8.7,45.0,Zone 2,Zone 3
+2026-03-29 15:05:04,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,5.7,47.0,Zone 2,Zone 3
+2026-03-29 15:20:57,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,3.8,46.0,Zone 2,Zone 3
+2026-03-29 16:00:52,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,46.0,,
+2026-03-29 16:19:24,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,45.0,,
+2026-03-29 16:57:12,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,44.0,,
+2026-03-29 17:09:33,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,43.0,,
+2026-03-29 18:19:18,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,46.0,,
+2026-03-30 09:04:17,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,66.0,,
+2026-03-30 10:52:43,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,56.0,,
+2026-03-30 11:11:07,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,54.0,,
+2026-03-30 12:54:16,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,51.0,,
+2026-03-30 13:28:56,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,49.0,,
+2026-03-30 14:39:25,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,47.0,,
+2026-03-30 14:56:14,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,0.8,47.0,Zone 2,Zone 3
+2026-03-30 16:19:01,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,47.0,,
+2026-03-30 16:30:49,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,47.0,,
+2026-03-30 17:28:16,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,48.0,,
+2026-03-30 17:33:58,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,48.0,,
+2026-03-31 12:23:42,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,56.0,,
+2026-03-31 12:39:25,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,56.0,,
+2026-03-31 14:25:54,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,52.0,,
+2026-03-31 15:15:28,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,48.0,,
+2026-03-31 15:35:23,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,49.0,,
+2026-03-31 16:37:19,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,48.0,,
+2026-03-31 17:16:26,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,49.0,,
+2026-03-31 17:30:22,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,49.0,,
+2026-04-01 10:53:17,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,46.0,,
+2026-04-01 11:33:27,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,40.0,,
+2026-04-02 13:35:48,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,15.3,23.0,Zone 2,Zone 4
+2026-04-02 13:44:01,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,11.5,22.0,Zone 2,Zone 3
+2026-04-02 15:10:34,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,12.3,18.0,Zone 2,Zone 4
+2026-04-02 15:31:23,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,12.7,18.0,Zone 2,Zone 4
+2026-04-02 16:27:30,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,8.4,19.0,Zone 2,Zone 3
+2026-04-02 16:35:35,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,8.4,19.0,Zone 2,Zone 3
+2026-04-02 17:14:50,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,6.5,20.0,Zone 2,Zone 3
+2026-04-02 17:26:42,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,6.5,20.0,Zone 2,Zone 3
+2026-04-02 18:36:38,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,22.0,,
+2026-04-03 10:55:40,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,33.9,50.0,Zone 4,Zone 5
+2026-04-03 11:42:25,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,36.4,41.0,Zone 4,Zone 5
+2026-04-03 12:21:13,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,36.9,38.0,Zone 4,Zone 5
+2026-04-03 13:32:27,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,37.5,38.0,Zone 4,Zone 5
+2026-04-03 13:38:21,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,38.0,36.0,Zone 4,Zone 5
+2026-04-03 14:38:07,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,36.8,28.0,Zone 4,Zone 5
+2026-04-03 15:04:16,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,36.7,28.0,Zone 4,Zone 5
+2026-04-03 15:54:35,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,36.1,30.0,Zone 4,Zone 5
+2026-04-03 16:11:22,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,35.6,31.0,Zone 4,Zone 5
+2026-04-03 16:55:14,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,35.1,30.0,Zone 4,Zone 5
+2026-04-03 17:06:56,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,35.1,30.0,Zone 4,Zone 5
+2026-04-03 17:35:02,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,35.1,30.0,Zone 4,Zone 5
+2026-04-04 09:47:07,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,60.0,,
+2026-04-04 10:31:48,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,30.4,53.0,Zone 4,Zone 5
+2026-04-04 11:26:18,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,33.3,50.0,Zone 4,Zone 5
+2026-04-04 11:36:35,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,33.3,50.0,Zone 4,Zone 5
+2026-04-04 12:28:08,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,34.2,38.0,Zone 4,Zone 5
+2026-04-04 12:46:27,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,34.4,38.0,Zone 4,Zone 5
+2026-04-04 13:19:21,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,34.7,36.0,Zone 4,Zone 5
+2026-04-04 13:36:04,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,34.8,35.0,Zone 4,Zone 5
+2026-04-04 14:08:55,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,34.8,33.0,Zone 4,Zone 5
+2026-04-04 14:27:38,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,34.9,32.0,Zone 4,Zone 5
+2026-04-04 15:06:00,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,34.6,32.0,Zone 4,Zone 5
+2026-04-04 15:22:19,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,35.1,30.0,Zone 4,Zone 5
+2026-04-04 16:01:12,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,35.2,30.0,Zone 4,Zone 5
+2026-04-04 16:18:48,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,35.1,30.0,Zone 4,Zone 5
+2026-04-04 16:57:38,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,34.6,31.0,Zone 4,Zone 5
+2026-04-04 17:09:28,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,34.5,32.0,Zone 4,Zone 5
+2026-04-05 09:04:04,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,44.0,,
+2026-04-05 10:40:30,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,29.6,35.0,Zone 4,Zone 4
+2026-04-05 10:59:22,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,29.6,35.0,Zone 4,Zone 4
+2026-04-05 12:17:57,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,32.8,36.0,Zone 4,Zone 5
+2026-04-05 12:32:48,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,32.8,36.0,Zone 4,Zone 5
+2026-04-05 13:31:06,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,33.7,31.0,Zone 4,Zone 5
+2026-04-09 01:29:45,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,43.0,,
+2026-04-09 01:34:23,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,,43.0,,
+2026-04-13 11:55:59,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,25.8,28.0,Zone 3,Zone 4
+2026-04-13 14:05:08,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,27.3,20.0,Zone 4,Zone 4
+2026-04-13 15:28:22,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,25.4,16.0,Zone 3,Zone 4
+2026-04-13 15:50:52,Uttar Pradesh,Kushinagar,Collectorate Office Padrauna,24.9,15.0,Zone 3,Zone 4

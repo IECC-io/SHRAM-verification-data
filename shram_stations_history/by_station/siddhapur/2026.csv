@@ -1,0 +1,1221 @@
+logged_at_ist,state,district,station,Ta_C,RH_pct,zone_light,zone_hard
+2026-01-21 04:39:01,Telangana,Warangal Rural,Siddhapur,19.4,100.0,Zone 3,Zone 4
+2026-01-21 08:10:40,Telangana,Warangal Rural,Siddhapur,18.8,100.0,Zone 3,Zone 4
+2026-01-21 08:17:18,Telangana,Warangal Rural,Siddhapur,18.8,100.0,Zone 3,Zone 4
+2026-01-21 10:39:37,Telangana,Warangal Rural,Siddhapur,25.4,59.0,Zone 4,Zone 4
+2026-01-21 10:44:59,Telangana,Warangal Rural,Siddhapur,25.4,59.0,Zone 4,Zone 4
+2026-01-21 11:35:32,Telangana,Warangal Rural,Siddhapur,,59.0,,
+2026-01-21 14:38:36,Telangana,Warangal Rural,Siddhapur,28.0,41.0,Zone 4,Zone 4
+2026-01-21 14:45:04,Telangana,Warangal Rural,Siddhapur,28.0,41.0,Zone 4,Zone 4
+2026-01-21 15:35:54,Telangana,Warangal Rural,Siddhapur,28.1,38.0,Zone 4,Zone 4
+2026-01-21 15:41:30,Telangana,Warangal Rural,Siddhapur,28.1,38.0,Zone 4,Zone 4
+2026-01-21 16:35:49,Telangana,Warangal Rural,Siddhapur,27.9,40.0,Zone 4,Zone 4
+2026-01-21 16:40:44,Telangana,Warangal Rural,Siddhapur,27.9,40.0,Zone 4,Zone 4
+2026-01-21 17:35:20,Telangana,Warangal Rural,Siddhapur,26.6,46.0,Zone 4,Zone 4
+2026-01-21 17:45:32,Telangana,Warangal Rural,Siddhapur,26.6,46.0,Zone 4,Zone 4
+2026-01-21 18:48:41,Telangana,Warangal Rural,Siddhapur,23.5,69.0,Zone 3,Zone 4
+2026-01-21 18:53:23,Telangana,Warangal Rural,Siddhapur,22.8,69.0,Zone 3,Zone 4
+2026-01-21 19:39:21,Telangana,Warangal Rural,Siddhapur,22.0,72.0,Zone 3,Zone 4
+2026-01-21 19:45:39,Telangana,Warangal Rural,Siddhapur,22.0,72.0,Zone 3,Zone 4
+2026-01-21 20:38:20,Telangana,Warangal Rural,Siddhapur,21.7,80.0,Zone 3,Zone 4
+2026-01-21 20:43:45,Telangana,Warangal Rural,Siddhapur,21.7,,,
+2026-01-21 21:38:05,Telangana,Warangal Rural,Siddhapur,21.7,71.0,Zone 3,Zone 4
+2026-01-21 21:45:18,Telangana,Warangal Rural,Siddhapur,21.7,71.0,Zone 3,Zone 4
+2026-01-21 22:52:55,Telangana,Warangal Rural,Siddhapur,20.5,86.0,Zone 3,Zone 4
+2026-01-21 22:59:29,Telangana,Warangal Rural,Siddhapur,20.5,86.0,Zone 3,Zone 4
+2026-01-21 23:43:45,Telangana,Warangal Rural,Siddhapur,20.0,93.0,Zone 3,Zone 4
+2026-01-21 23:50:07,Telangana,Warangal Rural,Siddhapur,20.0,93.0,Zone 3,Zone 4
+2026-01-22 00:41:10,Telangana,Warangal Rural,Siddhapur,21.0,91.0,Zone 3,Zone 4
+2026-01-22 00:45:21,Telangana,Warangal Rural,Siddhapur,21.0,91.0,Zone 3,Zone 4
+2026-01-22 01:37:18,Telangana,Warangal Rural,Siddhapur,21.1,86.0,Zone 3,Zone 4
+2026-01-22 01:43:44,Telangana,Warangal Rural,Siddhapur,21.1,86.0,Zone 3,Zone 4
+2026-01-22 02:37:50,Telangana,Warangal Rural,Siddhapur,20.9,84.0,Zone 3,Zone 4
+2026-01-22 02:43:36,Telangana,Warangal Rural,Siddhapur,20.9,84.0,Zone 3,Zone 4
+2026-01-22 03:35:38,Telangana,Warangal Rural,Siddhapur,19.8,90.0,Zone 3,Zone 4
+2026-01-22 03:40:28,Telangana,Warangal Rural,Siddhapur,19.8,90.0,Zone 3,Zone 4
+2026-01-22 04:36:04,Telangana,Warangal Rural,Siddhapur,18.8,92.0,Zone 3,Zone 4
+2026-01-22 04:40:52,Telangana,Warangal Rural,Siddhapur,18.8,92.0,Zone 3,Zone 4
+2026-01-22 07:02:57,Telangana,Warangal Rural,Siddhapur,18.2,98.0,Zone 3,Zone 4
+2026-01-22 07:07:59,Telangana,Warangal Rural,Siddhapur,18.3,98.0,Zone 3,Zone 4
+2026-01-22 08:13:53,Telangana,Warangal Rural,Siddhapur,20.2,94.0,Zone 3,Zone 4
+2026-01-22 08:21:39,Telangana,Warangal Rural,Siddhapur,20.8,93.0,Zone 3,Zone 5
+2026-01-22 09:03:32,Telangana,Warangal Rural,Siddhapur,22.3,85.0,Zone 3,Zone 5
+2026-01-22 09:09:51,Telangana,Warangal Rural,Siddhapur,22.5,78.0,Zone 3,Zone 4
+2026-01-22 09:52:39,Telangana,Warangal Rural,Siddhapur,24.5,62.0,Zone 3,Zone 4
+2026-01-22 09:57:44,Telangana,Warangal Rural,Siddhapur,24.5,62.0,Zone 3,Zone 4
+2026-01-22 10:40:02,Telangana,Warangal Rural,Siddhapur,25.4,57.0,Zone 4,Zone 4
+2026-01-22 10:45:26,Telangana,Warangal Rural,Siddhapur,25.4,,,
+2026-01-22 12:38:31,Telangana,Warangal Rural,Siddhapur,27.9,36.0,Zone 4,Zone 4
+2026-01-22 12:44:22,Telangana,Warangal Rural,Siddhapur,27.9,36.0,Zone 4,Zone 4
+2026-01-22 13:34:52,Telangana,Warangal Rural,Siddhapur,28.1,35.0,Zone 4,Zone 4
+2026-01-22 13:42:34,Telangana,Warangal Rural,Siddhapur,28.1,35.0,Zone 4,Zone 4
+2026-01-22 14:39:04,Telangana,Warangal Rural,Siddhapur,28.3,34.0,Zone 4,Zone 4
+2026-01-22 14:45:07,Telangana,Warangal Rural,Siddhapur,28.3,34.0,Zone 4,Zone 4
+2026-01-22 15:42:04,Telangana,Warangal Rural,Siddhapur,27.8,37.0,Zone 4,Zone 4
+2026-01-22 16:36:05,Telangana,Warangal Rural,Siddhapur,27.2,39.0,Zone 4,Zone 4
+2026-01-22 16:41:08,Telangana,Warangal Rural,Siddhapur,27.2,39.0,Zone 4,Zone 4
+2026-01-22 17:35:22,Telangana,Warangal Rural,Siddhapur,26.1,46.0,Zone 4,Zone 4
+2026-01-22 17:46:08,Telangana,Warangal Rural,Siddhapur,26.1,46.0,Zone 4,Zone 4
+2026-01-22 18:48:50,Telangana,Warangal Rural,Siddhapur,25.1,,,
+2026-01-22 18:54:01,Telangana,Warangal Rural,Siddhapur,25.1,,,
+2026-01-22 19:40:03,Telangana,Warangal Rural,Siddhapur,22.0,72.0,Zone 3,Zone 4
+2026-01-22 20:38:12,Telangana,Warangal Rural,Siddhapur,21.3,76.0,Zone 3,Zone 4
+2026-01-22 20:43:51,Telangana,Warangal Rural,Siddhapur,21.3,76.0,Zone 3,Zone 4
+2026-01-22 21:37:02,Telangana,Warangal Rural,Siddhapur,21.3,75.0,Zone 3,Zone 4
+2026-01-22 21:43:32,Telangana,Warangal Rural,Siddhapur,21.3,75.0,Zone 3,Zone 4
+2026-01-22 22:38:56,Telangana,Warangal Rural,Siddhapur,21.0,77.0,Zone 3,Zone 4
+2026-01-22 22:43:38,Telangana,Warangal Rural,Siddhapur,21.0,77.0,Zone 3,Zone 4
+2026-01-22 23:35:34,Telangana,Warangal Rural,Siddhapur,20.2,81.0,Zone 3,Zone 4
+2026-01-22 23:41:53,Telangana,Warangal Rural,Siddhapur,20.2,81.0,Zone 3,Zone 4
+2026-01-23 00:38:15,Telangana,Warangal Rural,Siddhapur,19.4,90.0,Zone 3,Zone 4
+2026-01-23 00:42:02,Telangana,Warangal Rural,Siddhapur,19.4,90.0,Zone 3,Zone 4
+2026-01-23 01:34:34,Telangana,Warangal Rural,Siddhapur,20.1,90.0,Zone 3,Zone 4
+2026-01-23 01:40:32,Telangana,Warangal Rural,Siddhapur,20.4,88.0,Zone 3,Zone 4
+2026-01-23 02:35:20,Telangana,Warangal Rural,Siddhapur,19.8,90.0,Zone 3,Zone 4
+2026-01-23 02:40:03,Telangana,Warangal Rural,Siddhapur,19.8,90.0,Zone 3,Zone 4
+2026-01-23 03:34:28,Telangana,Warangal Rural,Siddhapur,19.8,94.0,Zone 3,Zone 4
+2026-01-23 03:39:22,Telangana,Warangal Rural,Siddhapur,19.5,95.0,Zone 3,Zone 4
+2026-01-23 04:34:47,Telangana,Warangal Rural,Siddhapur,19.1,98.0,Zone 3,Zone 4
+2026-01-23 04:39:54,Telangana,Warangal Rural,Siddhapur,19.3,98.0,Zone 3,Zone 4
+2026-01-23 07:02:38,Telangana,Warangal Rural,Siddhapur,18.2,100.0,Zone 3,Zone 4
+2026-01-23 07:08:03,Telangana,Warangal Rural,Siddhapur,18.2,100.0,Zone 3,Zone 4
+2026-01-23 08:10:25,Telangana,Warangal Rural,Siddhapur,19.9,100.0,Zone 3,Zone 5
+2026-01-23 08:18:21,Telangana,Warangal Rural,Siddhapur,19.9,100.0,Zone 3,Zone 5
+2026-01-23 09:02:46,Telangana,Warangal Rural,Siddhapur,21.7,92.0,Zone 3,Zone 5
+2026-01-23 09:07:57,Telangana,Warangal Rural,Siddhapur,22.4,89.0,Zone 3,Zone 5
+2026-01-23 09:49:09,Telangana,Warangal Rural,Siddhapur,24.2,68.0,Zone 3,Zone 4
+2026-01-23 09:55:00,Telangana,Warangal Rural,Siddhapur,24.2,68.0,Zone 3,Zone 4
+2026-01-23 10:38:57,Telangana,Warangal Rural,Siddhapur,25.7,54.0,Zone 4,Zone 4
+2026-01-23 10:44:04,Telangana,Warangal Rural,Siddhapur,25.7,54.0,Zone 4,Zone 4
+2026-01-23 11:35:01,Telangana,Warangal Rural,Siddhapur,26.4,51.0,Zone 4,Zone 4
+2026-01-23 11:43:02,Telangana,Warangal Rural,Siddhapur,26.4,51.0,Zone 4,Zone 4
+2026-01-23 12:37:38,Telangana,Warangal Rural,Siddhapur,27.5,41.0,Zone 4,Zone 4
+2026-01-23 12:42:24,Telangana,Warangal Rural,Siddhapur,27.5,41.0,Zone 4,Zone 4
+2026-01-23 13:34:39,Telangana,Warangal Rural,Siddhapur,28.6,31.0,Zone 4,Zone 4
+2026-01-23 13:41:53,Telangana,Warangal Rural,Siddhapur,28.1,31.0,Zone 4,Zone 4
+2026-01-23 14:37:11,Telangana,Warangal Rural,Siddhapur,28.8,31.0,Zone 4,Zone 4
+2026-01-23 14:43:22,Telangana,Warangal Rural,Siddhapur,28.8,31.0,Zone 4,Zone 4
+2026-01-23 15:34:41,Telangana,Warangal Rural,Siddhapur,28.5,31.0,Zone 4,Zone 4
+2026-01-23 15:40:25,Telangana,Warangal Rural,Siddhapur,28.6,31.0,Zone 4,Zone 4
+2026-01-23 16:35:32,Telangana,Warangal Rural,Siddhapur,27.9,35.0,Zone 4,Zone 4
+2026-01-23 16:39:46,Telangana,Warangal Rural,Siddhapur,27.9,35.0,Zone 4,Zone 4
+2026-01-23 17:35:40,Telangana,Warangal Rural,Siddhapur,26.4,37.0,Zone 4,Zone 4
+2026-01-23 17:45:31,Telangana,Warangal Rural,Siddhapur,26.4,37.0,Zone 4,Zone 4
+2026-01-23 18:47:42,Telangana,Warangal Rural,Siddhapur,23.8,50.0,Zone 3,Zone 4
+2026-01-23 18:52:44,Telangana,Warangal Rural,Siddhapur,22.9,52.0,Zone 3,Zone 4
+2026-01-23 19:36:45,Telangana,Warangal Rural,Siddhapur,21.4,62.0,Zone 3,Zone 4
+2026-01-23 19:41:23,Telangana,Warangal Rural,Siddhapur,21.4,62.0,Zone 3,Zone 4
+2026-01-23 20:35:52,Telangana,Warangal Rural,Siddhapur,21.5,62.0,Zone 3,Zone 4
+2026-01-23 20:41:36,Telangana,Warangal Rural,Siddhapur,21.5,62.0,Zone 3,Zone 4
+2026-01-23 21:35:42,Telangana,Warangal Rural,Siddhapur,20.9,68.0,Zone 3,Zone 4
+2026-01-23 21:41:54,Telangana,Warangal Rural,Siddhapur,20.9,68.0,Zone 3,Zone 4
+2026-01-23 22:37:30,Telangana,Warangal Rural,Siddhapur,19.8,72.0,Zone 3,Zone 4
+2026-01-23 22:42:32,Telangana,Warangal Rural,Siddhapur,19.8,72.0,Zone 3,Zone 4
+2026-01-23 23:35:04,Telangana,Warangal Rural,Siddhapur,19.7,77.0,Zone 3,Zone 4
+2026-01-23 23:42:45,Telangana,Warangal Rural,Siddhapur,19.7,77.0,Zone 3,Zone 4
+2026-01-24 00:37:35,Telangana,Warangal Rural,Siddhapur,18.5,91.0,Zone 3,Zone 4
+2026-01-24 00:42:23,Telangana,Warangal Rural,Siddhapur,18.5,91.0,Zone 3,Zone 4
+2026-01-24 01:34:30,Telangana,Warangal Rural,Siddhapur,19.6,83.0,Zone 3,Zone 4
+2026-01-24 01:39:53,Telangana,Warangal Rural,Siddhapur,19.6,83.0,Zone 3,Zone 4
+2026-01-24 02:34:32,Telangana,Warangal Rural,Siddhapur,19.5,84.0,Zone 3,Zone 4
+2026-01-24 02:38:42,Telangana,Warangal Rural,Siddhapur,19.5,85.0,Zone 3,Zone 4
+2026-01-24 03:34:11,Telangana,Warangal Rural,Siddhapur,18.7,92.0,Zone 3,Zone 4
+2026-01-24 03:38:11,Telangana,Warangal Rural,Siddhapur,18.3,95.0,Zone 3,Zone 4
+2026-01-24 04:34:34,Telangana,Warangal Rural,Siddhapur,18.4,99.0,Zone 3,Zone 4
+2026-01-24 04:39:17,Telangana,Warangal Rural,Siddhapur,18.4,99.0,Zone 3,Zone 4
+2026-01-24 07:02:16,Telangana,Warangal Rural,Siddhapur,18.0,100.0,Zone 3,Zone 4
+2026-01-24 07:07:37,Telangana,Warangal Rural,Siddhapur,18.0,100.0,Zone 3,Zone 4
+2026-01-24 08:07:20,Telangana,Warangal Rural,Siddhapur,19.7,100.0,Zone 3,Zone 4
+2026-01-24 08:14:18,Telangana,Warangal Rural,Siddhapur,19.7,100.0,Zone 3,Zone 4
+2026-01-24 09:01:37,Telangana,Warangal Rural,Siddhapur,22.0,96.0,Zone 3,Zone 5
+2026-01-24 09:06:56,Telangana,Warangal Rural,Siddhapur,22.4,94.0,Zone 3,Zone 5
+2026-01-24 09:44:59,Telangana,Warangal Rural,Siddhapur,24.0,86.0,Zone 4,Zone 5
+2026-01-24 09:49:47,Telangana,Warangal Rural,Siddhapur,23.9,84.0,Zone 3,Zone 5
+2026-01-24 10:35:34,Telangana,Warangal Rural,Siddhapur,25.6,71.0,Zone 4,Zone 5
+2026-01-24 10:39:57,Telangana,Warangal Rural,Siddhapur,25.6,71.0,Zone 4,Zone 5
+2026-01-24 11:34:21,Telangana,Warangal Rural,Siddhapur,26.6,59.0,Zone 4,Zone 5
+2026-01-24 11:42:08,Telangana,Warangal Rural,Siddhapur,26.8,56.0,Zone 4,Zone 5
+2026-01-24 12:35:07,Telangana,Warangal Rural,Siddhapur,28.0,38.0,Zone 4,Zone 4
+2026-01-24 12:39:01,Telangana,Warangal Rural,Siddhapur,28.0,38.0,Zone 4,Zone 4
+2026-01-24 13:34:39,Telangana,Warangal Rural,Siddhapur,28.4,37.0,Zone 4,Zone 4
+2026-01-24 13:40:44,Telangana,Warangal Rural,Siddhapur,28.3,39.0,Zone 4,Zone 4
+2026-01-24 14:33:59,Telangana,Warangal Rural,Siddhapur,28.3,36.0,Zone 4,Zone 4
+2026-01-24 14:38:51,Telangana,Warangal Rural,Siddhapur,28.9,35.0,Zone 4,Zone 4
+2026-01-24 15:34:14,Telangana,Warangal Rural,Siddhapur,29.0,32.0,Zone 4,Zone 4
+2026-01-24 15:38:46,Telangana,Warangal Rural,Siddhapur,29.4,32.0,Zone 4,Zone 4
+2026-01-24 16:34:19,Telangana,Warangal Rural,Siddhapur,28.2,35.0,Zone 4,Zone 4
+2026-01-24 16:37:51,Telangana,Warangal Rural,Siddhapur,28.1,35.0,Zone 4,Zone 4
+2026-01-24 17:34:48,Telangana,Warangal Rural,Siddhapur,27.5,40.0,Zone 4,Zone 4
+2026-01-24 17:42:45,Telangana,Warangal Rural,Siddhapur,27.2,40.0,Zone 4,Zone 4
+2026-01-24 18:43:00,Telangana,Warangal Rural,Siddhapur,23.7,58.0,Zone 3,Zone 4
+2026-01-24 18:46:54,Telangana,Warangal Rural,Siddhapur,23.7,58.0,Zone 3,Zone 4
+2026-01-24 19:34:16,Telangana,Warangal Rural,Siddhapur,22.6,56.0,Zone 3,Zone 4
+2026-01-24 19:38:06,Telangana,Warangal Rural,Siddhapur,23.0,57.0,Zone 3,Zone 4
+2026-01-24 20:34:23,Telangana,Warangal Rural,Siddhapur,21.7,68.0,Zone 3,Zone 4
+2026-01-24 20:37:58,Telangana,Warangal Rural,Siddhapur,21.7,68.0,Zone 3,Zone 4
+2026-01-24 21:34:17,Telangana,Warangal Rural,Siddhapur,20.9,77.0,Zone 3,Zone 4
+2026-01-24 21:44:13,Telangana,Warangal Rural,Siddhapur,21.2,85.0,Zone 3,Zone 4
+2026-01-24 22:34:16,Telangana,Warangal Rural,Siddhapur,20.8,73.0,Zone 3,Zone 4
+2026-01-24 22:38:03,Telangana,Warangal Rural,Siddhapur,20.4,75.0,Zone 3,Zone 4
+2026-01-24 23:34:48,Telangana,Warangal Rural,Siddhapur,20.4,72.0,Zone 3,Zone 4
+2026-01-24 23:41:35,Telangana,Warangal Rural,Siddhapur,20.3,74.0,Zone 3,Zone 4
+2026-01-25 00:33:57,Telangana,Warangal Rural,Siddhapur,19.6,83.0,Zone 3,Zone 4
+2026-01-25 00:37:40,Telangana,Warangal Rural,Siddhapur,20.0,82.0,Zone 3,Zone 4
+2026-01-25 01:34:44,Telangana,Warangal Rural,Siddhapur,20.5,83.0,Zone 3,Zone 4
+2026-01-25 01:38:53,Telangana,Warangal Rural,Siddhapur,20.4,84.0,Zone 3,Zone 4
+2026-01-25 02:34:22,Telangana,Warangal Rural,Siddhapur,20.5,87.0,Zone 3,Zone 4
+2026-01-25 02:38:10,Telangana,Warangal Rural,Siddhapur,20.3,88.0,Zone 3,Zone 4
+2026-01-25 03:34:23,Telangana,Warangal Rural,Siddhapur,19.8,94.0,Zone 3,Zone 4
+2026-01-25 03:38:41,Telangana,Warangal Rural,Siddhapur,19.2,95.0,Zone 3,Zone 4
+2026-01-25 04:34:20,Telangana,Warangal Rural,Siddhapur,19.5,93.0,Zone 3,Zone 4
+2026-01-25 04:38:30,Telangana,Warangal Rural,Siddhapur,19.5,93.0,Zone 3,Zone 4
+2026-01-25 07:02:57,Telangana,Warangal Rural,Siddhapur,18.5,100.0,Zone 3,Zone 4
+2026-01-25 07:08:10,Telangana,Warangal Rural,Siddhapur,18.5,100.0,Zone 3,Zone 4
+2026-01-25 08:18:22,Telangana,Warangal Rural,Siddhapur,19.8,100.0,Zone 3,Zone 5
+2026-01-25 08:26:30,Telangana,Warangal Rural,Siddhapur,20.9,99.0,Zone 3,Zone 5
+2026-01-25 09:06:32,Telangana,Warangal Rural,Siddhapur,22.1,95.0,Zone 3,Zone 5
+2026-01-25 09:11:47,Telangana,Warangal Rural,Siddhapur,22.1,95.0,Zone 3,Zone 5
+2026-01-25 09:55:20,Telangana,Warangal Rural,Siddhapur,23.5,92.0,Zone 3,Zone 5
+2026-01-25 10:00:12,Telangana,Warangal Rural,Siddhapur,23.5,92.0,Zone 3,Zone 5
+2026-01-25 10:41:03,Telangana,Warangal Rural,Siddhapur,25.1,80.0,Zone 4,Zone 5
+2026-01-25 10:45:10,Telangana,Warangal Rural,Siddhapur,25.1,80.0,Zone 4,Zone 5
+2026-01-25 11:34:42,Telangana,Warangal Rural,Siddhapur,26.6,63.0,Zone 4,Zone 5
+2026-01-25 11:42:25,Telangana,Warangal Rural,Siddhapur,27.3,59.0,Zone 4,Zone 5
+2026-01-25 12:35:31,Telangana,Warangal Rural,Siddhapur,28.2,46.0,Zone 4,Zone 4
+2026-01-25 12:40:18,Telangana,Warangal Rural,Siddhapur,28.2,46.0,Zone 4,Zone 4
+2026-01-25 13:34:25,Telangana,Warangal Rural,Siddhapur,28.7,43.0,Zone 4,Zone 4
+2026-01-25 13:41:00,Telangana,Warangal Rural,Siddhapur,29.1,42.0,Zone 4,Zone 4
+2026-01-25 14:34:18,Telangana,Warangal Rural,Siddhapur,29.4,40.0,Zone 4,Zone 4
+2026-01-25 14:39:23,Telangana,Warangal Rural,Siddhapur,29.1,40.0,Zone 4,Zone 4
+2026-01-25 15:34:17,Telangana,Warangal Rural,Siddhapur,29.1,38.0,Zone 4,Zone 4
+2026-01-25 15:38:51,Telangana,Warangal Rural,Siddhapur,29.5,37.0,Zone 4,Zone 4
+2026-01-25 16:33:55,Telangana,Warangal Rural,Siddhapur,28.8,41.0,Zone 4,Zone 4
+2026-01-25 16:37:50,Telangana,Warangal Rural,Siddhapur,28.1,45.0,Zone 4,Zone 4
+2026-01-25 17:35:08,Telangana,Warangal Rural,Siddhapur,27.2,48.0,Zone 4,Zone 4
+2026-01-25 17:44:02,Telangana,Warangal Rural,Siddhapur,27.2,48.0,Zone 4,Zone 4
+2026-01-25 18:47:56,Telangana,Warangal Rural,Siddhapur,25.6,60.0,Zone 4,Zone 4
+2026-01-25 19:34:22,Telangana,Warangal Rural,Siddhapur,24.7,63.0,Zone 3,Zone 4
+2026-01-25 19:38:18,Telangana,Warangal Rural,Siddhapur,23.7,70.0,Zone 3,Zone 4
+2026-01-25 20:34:29,Telangana,Warangal Rural,Siddhapur,23.6,69.0,Zone 3,Zone 4
+2026-01-25 20:38:10,Telangana,Warangal Rural,Siddhapur,23.0,75.0,Zone 3,Zone 4
+2026-01-25 21:34:23,Telangana,Warangal Rural,Siddhapur,23.2,79.0,Zone 3,Zone 5
+2026-01-25 21:39:38,Telangana,Warangal Rural,Siddhapur,23.5,73.0,Zone 3,Zone 4
+2026-01-25 22:34:10,Telangana,Warangal Rural,Siddhapur,23.2,69.0,Zone 3,Zone 4
+2026-01-25 22:38:00,Telangana,Warangal Rural,Siddhapur,23.0,69.0,Zone 3,Zone 4
+2026-01-25 23:34:30,Telangana,Warangal Rural,Siddhapur,22.9,70.0,Zone 3,Zone 4
+2026-01-25 23:41:43,Telangana,Warangal Rural,Siddhapur,22.4,72.0,Zone 3,Zone 4
+2026-01-26 00:34:02,Telangana,Warangal Rural,Siddhapur,21.4,82.0,Zone 3,Zone 4
+2026-01-26 00:37:40,Telangana,Warangal Rural,Siddhapur,22.7,80.0,Zone 3,Zone 4
+2026-01-26 01:34:37,Telangana,Warangal Rural,Siddhapur,22.7,81.0,Zone 3,Zone 4
+2026-01-26 01:39:52,Telangana,Warangal Rural,Siddhapur,22.8,81.0,Zone 3,Zone 5
+2026-01-26 02:34:16,Telangana,Warangal Rural,Siddhapur,22.3,83.0,Zone 3,Zone 5
+2026-01-26 02:38:16,Telangana,Warangal Rural,Siddhapur,22.2,80.0,Zone 3,Zone 4
+2026-01-26 03:34:12,Telangana,Warangal Rural,Siddhapur,21.9,77.0,Zone 3,Zone 4
+2026-01-26 03:38:49,Telangana,Warangal Rural,Siddhapur,21.8,78.0,Zone 3,Zone 4
+2026-01-26 04:34:21,Telangana,Warangal Rural,Siddhapur,21.5,81.0,Zone 3,Zone 4
+2026-01-26 04:38:25,Telangana,Warangal Rural,Siddhapur,21.6,81.0,Zone 3,Zone 4
+2026-01-26 07:03:05,Telangana,Warangal Rural,Siddhapur,21.1,83.0,Zone 3,Zone 4
+2026-01-26 07:09:20,Telangana,Warangal Rural,Siddhapur,20.9,83.0,Zone 3,Zone 4
+2026-01-26 08:26:58,Telangana,Warangal Rural,Siddhapur,22.0,81.0,Zone 3,Zone 4
+2026-01-26 09:08:22,Telangana,Warangal Rural,Siddhapur,23.4,80.0,Zone 3,Zone 5
+2026-01-26 09:14:29,Telangana,Warangal Rural,Siddhapur,23.4,80.0,Zone 3,Zone 5
+2026-01-26 09:56:39,Telangana,Warangal Rural,Siddhapur,24.6,76.0,Zone 4,Zone 5
+2026-01-26 10:02:15,Telangana,Warangal Rural,Siddhapur,24.6,76.0,Zone 4,Zone 5
+2026-01-26 10:43:15,Telangana,Warangal Rural,Siddhapur,25.5,64.0,Zone 4,Zone 5
+2026-01-26 10:47:49,Telangana,Warangal Rural,Siddhapur,25.5,64.0,Zone 4,Zone 5
+2026-01-26 11:36:08,Telangana,Warangal Rural,Siddhapur,27.1,49.0,Zone 4,Zone 4
+2026-01-26 11:45:19,Telangana,Warangal Rural,Siddhapur,27.1,49.0,Zone 4,Zone 4
+2026-01-26 12:39:21,Telangana,Warangal Rural,Siddhapur,28.1,42.0,Zone 4,Zone 4
+2026-01-26 12:45:13,Telangana,Warangal Rural,Siddhapur,28.1,42.0,Zone 4,Zone 4
+2026-01-26 13:34:37,Telangana,Warangal Rural,Siddhapur,28.9,39.0,Zone 4,Zone 4
+2026-01-26 13:43:10,Telangana,Warangal Rural,Siddhapur,28.7,40.0,Zone 4,Zone 4
+2026-01-26 14:39:22,Telangana,Warangal Rural,Siddhapur,29.4,38.0,Zone 4,Zone 4
+2026-01-26 14:46:06,Telangana,Warangal Rural,Siddhapur,29.4,38.0,Zone 4,Zone 4
+2026-01-26 15:36:17,Telangana,Warangal Rural,Siddhapur,29.1,37.0,Zone 4,Zone 4
+2026-01-26 15:41:15,Telangana,Warangal Rural,Siddhapur,29.1,37.0,Zone 4,Zone 4
+2026-01-26 16:35:12,Telangana,Warangal Rural,Siddhapur,28.9,40.0,Zone 4,Zone 4
+2026-01-26 16:39:48,Telangana,Warangal Rural,Siddhapur,28.9,40.0,Zone 4,Zone 4
+2026-01-26 17:35:21,Telangana,Warangal Rural,Siddhapur,27.8,42.0,Zone 4,Zone 4
+2026-01-26 17:46:09,Telangana,Warangal Rural,Siddhapur,27.8,42.0,Zone 4,Zone 4
+2026-01-26 18:48:20,Telangana,Warangal Rural,Siddhapur,25.4,57.0,Zone 4,Zone 4
+2026-01-26 18:53:36,Telangana,Warangal Rural,Siddhapur,25.0,59.0,Zone 4,Zone 4
+2026-01-26 19:38:06,Telangana,Warangal Rural,Siddhapur,23.4,72.0,Zone 3,Zone 4
+2026-01-26 19:43:57,Telangana,Warangal Rural,Siddhapur,23.4,72.0,Zone 3,Zone 4
+2026-01-26 20:37:05,Telangana,Warangal Rural,Siddhapur,23.8,65.0,Zone 3,Zone 4
+2026-01-26 20:42:30,Telangana,Warangal Rural,Siddhapur,23.8,65.0,Zone 3,Zone 4
+2026-01-26 21:36:21,Telangana,Warangal Rural,Siddhapur,22.4,75.0,Zone 3,Zone 4
+2026-01-26 21:43:15,Telangana,Warangal Rural,Siddhapur,22.4,75.0,Zone 3,Zone 4
+2026-01-26 22:38:49,Telangana,Warangal Rural,Siddhapur,22.6,73.0,Zone 3,Zone 4
+2026-01-26 22:44:10,Telangana,Warangal Rural,Siddhapur,22.6,73.0,Zone 3,Zone 4
+2026-01-27 00:34:20,Telangana,Warangal Rural,Siddhapur,21.7,80.0,Zone 3,Zone 4
+2026-01-27 00:36:14,Telangana,Warangal Rural,Siddhapur,21.8,81.0,Zone 3,Zone 4
+2026-01-27 02:24:36,Telangana,Warangal Rural,Siddhapur,21.1,78.0,Zone 3,Zone 4
+2026-01-27 02:25:20,Telangana,Warangal Rural,Siddhapur,21.1,78.0,Zone 3,Zone 4
+2026-01-27 03:17:48,Telangana,Warangal Rural,Siddhapur,20.6,81.0,Zone 3,Zone 4
+2026-01-27 03:19:54,Telangana,Warangal Rural,Siddhapur,20.3,83.0,Zone 3,Zone 4
+2026-01-27 04:19:55,Telangana,Warangal Rural,Siddhapur,19.8,88.0,Zone 3,Zone 4
+2026-01-27 04:22:01,Telangana,Warangal Rural,Siddhapur,19.8,88.0,Zone 3,Zone 4
+2026-01-27 05:13:01,Telangana,Warangal Rural,Siddhapur,19.3,93.0,Zone 3,Zone 4
+2026-01-27 05:17:17,Telangana,Warangal Rural,Siddhapur,19.3,93.0,Zone 3,Zone 4
+2026-01-27 09:44:17,Telangana,Warangal Rural,Siddhapur,23.9,81.0,Zone 3,Zone 5
+2026-01-27 09:45:23,Telangana,Warangal Rural,Siddhapur,23.9,81.0,Zone 3,Zone 5
+2026-01-27 11:23:41,Telangana,Warangal Rural,Siddhapur,26.7,51.0,Zone 4,Zone 4
+2026-01-27 11:25:03,Telangana,Warangal Rural,Siddhapur,26.7,51.0,Zone 4,Zone 4
+2026-01-27 12:34:06,Telangana,Warangal Rural,Siddhapur,27.8,44.0,Zone 4,Zone 4
+2026-01-27 12:35:37,Telangana,Warangal Rural,Siddhapur,27.5,41.0,Zone 4,Zone 4
+2026-01-27 14:33:16,Telangana,Warangal Rural,Siddhapur,28.8,39.0,Zone 4,Zone 4
+2026-01-27 14:35:07,Telangana,Warangal Rural,Siddhapur,29.0,39.0,Zone 4,Zone 4
+2026-01-27 16:29:35,Telangana,Warangal Rural,Siddhapur,28.1,41.0,Zone 4,Zone 4
+2026-01-27 16:31:08,Telangana,Warangal Rural,Siddhapur,28.1,41.0,Zone 4,Zone 4
+2026-01-27 17:16:32,Telangana,Warangal Rural,Siddhapur,27.7,43.0,Zone 4,Zone 4
+2026-01-27 17:19:21,Telangana,Warangal Rural,Siddhapur,27.4,45.0,Zone 4,Zone 4
+2026-01-27 19:30:25,Telangana,Warangal Rural,Siddhapur,23.3,65.0,Zone 3,Zone 4
+2026-01-27 19:31:59,Telangana,Warangal Rural,Siddhapur,23.3,65.0,Zone 3,Zone 4
+2026-01-27 20:34:38,Telangana,Warangal Rural,Siddhapur,22.1,70.0,Zone 3,Zone 4
+2026-01-27 21:26:29,Telangana,Warangal Rural,Siddhapur,21.1,81.0,Zone 3,Zone 4
+2026-01-27 22:32:58,Telangana,Warangal Rural,Siddhapur,21.9,74.0,Zone 3,Zone 4
+2026-01-27 22:34:12,Telangana,Warangal Rural,Siddhapur,21.9,74.0,Zone 3,Zone 4
+2026-01-28 00:47:52,Telangana,Warangal Rural,Siddhapur,20.4,84.0,Zone 3,Zone 4
+2026-01-28 00:49:10,Telangana,Warangal Rural,Siddhapur,20.0,87.0,Zone 3,Zone 4
+2026-01-28 02:19:16,Telangana,Warangal Rural,Siddhapur,20.8,89.0,Zone 3,Zone 4
+2026-01-28 02:21:14,Telangana,Warangal Rural,Siddhapur,20.8,89.0,Zone 3,Zone 4
+2026-01-28 03:08:35,Telangana,Warangal Rural,Siddhapur,20.4,92.0,Zone 3,Zone 4
+2026-01-28 03:10:36,Telangana,Warangal Rural,Siddhapur,20.4,92.0,Zone 3,Zone 4
+2026-01-28 04:16:41,Telangana,Warangal Rural,Siddhapur,19.3,93.0,Zone 3,Zone 4
+2026-01-28 04:19:51,Telangana,Warangal Rural,Siddhapur,19.6,91.0,Zone 3,Zone 4
+2026-01-28 05:11:46,Telangana,Warangal Rural,Siddhapur,19.2,92.0,Zone 3,Zone 4
+2026-01-28 05:15:03,Telangana,Warangal Rural,Siddhapur,19.2,92.0,Zone 3,Zone 4
+2026-01-28 09:36:33,Telangana,Warangal Rural,Siddhapur,23.7,74.0,Zone 3,Zone 4
+2026-01-28 09:43:01,Telangana,Warangal Rural,Siddhapur,23.7,74.0,Zone 3,Zone 4
+2026-01-28 11:25:13,Telangana,Warangal Rural,Siddhapur,27.2,40.0,Zone 4,Zone 4
+2026-01-28 11:26:16,Telangana,Warangal Rural,Siddhapur,27.2,40.0,Zone 4,Zone 4
+2026-01-28 12:33:49,Telangana,Warangal Rural,Siddhapur,27.9,41.0,Zone 4,Zone 4
+2026-01-28 12:35:12,Telangana,Warangal Rural,Siddhapur,28.1,38.0,Zone 4,Zone 4
+2026-01-28 14:34:33,Telangana,Warangal Rural,Siddhapur,29.3,37.0,Zone 4,Zone 4
+2026-01-28 14:36:07,Telangana,Warangal Rural,Siddhapur,29.3,37.0,Zone 4,Zone 4
+2026-01-28 21:34:54,Telangana,Warangal Rural,Siddhapur,22.5,74.0,Zone 3,Zone 4
+2026-01-29 00:35:06,Telangana,Warangal Rural,Siddhapur,20.6,88.0,Zone 3,Zone 4
+2026-01-29 00:47:14,Telangana,Warangal Rural,Siddhapur,20.6,,,
+2026-01-29 10:24:41,Telangana,Warangal Rural,Siddhapur,25.4,73.0,Zone 4,Zone 5
+2026-01-29 10:26:07,Telangana,Warangal Rural,Siddhapur,25.4,73.0,Zone 4,Zone 5
+2026-01-29 15:33:23,Telangana,Warangal Rural,Siddhapur,29.3,50.0,Zone 4,Zone 5
+2026-01-29 15:35:50,Telangana,Warangal Rural,Siddhapur,29.3,50.0,Zone 4,Zone 5
+2026-01-29 19:58:21,Telangana,Warangal Rural,Siddhapur,23.4,84.0,Zone 3,Zone 5
+2026-01-30 02:27:47,Telangana,Warangal Rural,Siddhapur,20.6,98.0,Zone 3,Zone 5
+2026-01-30 02:28:43,Telangana,Warangal Rural,Siddhapur,20.6,98.0,Zone 3,Zone 5
+2026-01-30 05:22:10,Telangana,Warangal Rural,Siddhapur,20.4,100.0,Zone 3,Zone 5
+2026-01-30 05:24:12,Telangana,Warangal Rural,Siddhapur,20.4,100.0,Zone 3,Zone 5
+2026-01-30 17:13:51,Telangana,Warangal Rural,Siddhapur,27.7,50.0,Zone 4,Zone 4
+2026-01-31 14:30:03,Telangana,Warangal Rural,Siddhapur,28.7,46.0,Zone 4,Zone 4
+2026-01-31 14:31:12,Telangana,Warangal Rural,Siddhapur,28.7,46.0,Zone 4,Zone 4
+2026-01-31 16:24:41,Telangana,Warangal Rural,Siddhapur,28.6,45.0,Zone 4,Zone 4
+2026-01-31 16:26:00,Telangana,Warangal Rural,Siddhapur,28.6,45.0,Zone 4,Zone 4
+2026-01-31 19:23:59,Telangana,Warangal Rural,Siddhapur,24.0,73.0,Zone 3,Zone 5
+2026-01-31 19:25:02,Telangana,Warangal Rural,Siddhapur,24.0,73.0,Zone 3,Zone 5
+2026-01-31 22:28:38,Telangana,Warangal Rural,Siddhapur,22.2,93.0,Zone 3,Zone 5
+2026-01-31 22:30:10,Telangana,Warangal Rural,Siddhapur,22.2,93.0,Zone 3,Zone 5
+2026-02-01 00:30:37,Telangana,Warangal Rural,Siddhapur,21.3,98.0,Zone 3,Zone 5
+2026-02-01 00:32:15,Telangana,Warangal Rural,Siddhapur,21.3,98.0,Zone 3,Zone 5
+2026-02-01 01:08:57,Telangana,Warangal Rural,Siddhapur,21.3,,,
+2026-02-01 10:47:57,Telangana,Warangal Rural,Siddhapur,24.5,,,
+2026-02-01 10:48:48,Telangana,Warangal Rural,Siddhapur,24.5,,,
+2026-02-01 19:25:47,Telangana,Warangal Rural,Siddhapur,24.9,66.0,Zone 4,Zone 5
+2026-02-01 19:26:40,Telangana,Warangal Rural,Siddhapur,24.9,66.0,Zone 4,Zone 5
+2026-02-01 22:29:08,Telangana,Warangal Rural,Siddhapur,22.6,91.0,Zone 3,Zone 5
+2026-02-01 22:31:27,Telangana,Warangal Rural,Siddhapur,22.6,91.0,Zone 3,Zone 5
+2026-02-02 00:35:16,Telangana,Warangal Rural,Siddhapur,20.3,100.0,Zone 3,Zone 5
+2026-02-02 00:36:17,Telangana,Warangal Rural,Siddhapur,20.3,100.0,Zone 3,Zone 5
+2026-02-02 03:18:53,Telangana,Warangal Rural,Siddhapur,,100.0,,
+2026-02-02 10:49:11,Telangana,Warangal Rural,Siddhapur,25.9,71.0,Zone 4,Zone 5
+2026-02-02 19:56:19,Telangana,Warangal Rural,Siddhapur,23.3,85.0,Zone 3,Zone 5
+2026-02-02 19:58:49,Telangana,Warangal Rural,Siddhapur,23.3,85.0,Zone 3,Zone 5
+2026-02-02 21:35:01,Telangana,Warangal Rural,Siddhapur,22.2,95.0,Zone 3,Zone 5
+2026-02-02 21:36:06,Telangana,Warangal Rural,Siddhapur,22.2,95.0,Zone 3,Zone 5
+2026-02-03 13:28:20,Telangana,Warangal Rural,Siddhapur,28.1,54.0,Zone 4,Zone 5
+2026-02-03 13:29:24,Telangana,Warangal Rural,Siddhapur,28.1,54.0,Zone 4,Zone 5
+2026-02-03 17:31:02,Telangana,Warangal Rural,Siddhapur,27.5,51.0,Zone 4,Zone 4
+2026-02-03 17:31:50,Telangana,Warangal Rural,Siddhapur,27.5,51.0,Zone 4,Zone 4
+2026-02-03 21:05:56,Telangana,Warangal Rural,Siddhapur,23.5,,,
+2026-02-03 21:07:10,Telangana,Warangal Rural,Siddhapur,23.5,,,
+2026-02-04 00:07:40,Telangana,Warangal Rural,Siddhapur,22.6,89.0,Zone 3,Zone 5
+2026-02-04 00:08:59,Telangana,Warangal Rural,Siddhapur,22.6,89.0,Zone 3,Zone 5
+2026-02-04 01:35:58,Telangana,Warangal Rural,Siddhapur,22.3,82.0,Zone 3,Zone 5
+2026-02-04 01:36:40,Telangana,Warangal Rural,Siddhapur,22.3,82.0,Zone 3,Zone 5
+2026-02-04 05:24:56,Telangana,Warangal Rural,Siddhapur,21.1,96.0,Zone 3,Zone 5
+2026-02-04 05:26:33,Telangana,Warangal Rural,Siddhapur,21.1,96.0,Zone 3,Zone 5
+2026-02-04 20:02:08,Telangana,Warangal Rural,Siddhapur,23.9,,,
+2026-02-04 20:04:18,Telangana,Warangal Rural,Siddhapur,23.9,,,
+2026-02-04 23:04:11,Telangana,Warangal Rural,Siddhapur,22.6,,,
+2026-02-04 23:05:10,Telangana,Warangal Rural,Siddhapur,22.6,,,
+2026-02-05 01:24:13,Telangana,Warangal Rural,Siddhapur,21.8,78.0,Zone 3,Zone 4
+2026-02-05 01:26:01,Telangana,Warangal Rural,Siddhapur,21.8,78.0,Zone 3,Zone 4
+2026-02-05 04:26:09,Telangana,Warangal Rural,Siddhapur,19.6,91.0,Zone 3,Zone 4
+2026-02-05 04:27:41,Telangana,Warangal Rural,Siddhapur,19.6,91.0,Zone 3,Zone 4
+2026-02-05 16:40:55,Telangana,Warangal Rural,Siddhapur,28.9,45.0,Zone 4,Zone 4
+2026-02-05 16:41:58,Telangana,Warangal Rural,Siddhapur,28.9,,,
+2026-02-05 20:05:52,Telangana,Warangal Rural,Siddhapur,23.1,81.0,Zone 3,Zone 5
+2026-02-05 23:06:01,Telangana,Warangal Rural,Siddhapur,21.6,100.0,Zone 3,Zone 5
+2026-02-05 23:08:07,Telangana,Warangal Rural,Siddhapur,21.6,100.0,Zone 3,Zone 5
+2026-02-06 02:34:54,Telangana,Warangal Rural,Siddhapur,21.5,93.0,Zone 3,Zone 5
+2026-02-06 02:36:23,Telangana,Warangal Rural,Siddhapur,21.5,93.0,Zone 3,Zone 5
+2026-02-06 05:22:34,Telangana,Warangal Rural,Siddhapur,19.5,98.0,Zone 3,Zone 4
+2026-02-06 16:39:47,Telangana,Warangal Rural,Siddhapur,29.4,39.0,Zone 4,Zone 4
+2026-02-06 20:00:08,Telangana,Warangal Rural,Siddhapur,23.9,,,
+2026-02-06 23:00:12,Telangana,Warangal Rural,Siddhapur,21.1,,,
+2026-02-07 01:22:07,Telangana,Warangal Rural,Siddhapur,20.2,97.0,Zone 3,Zone 4
+2026-02-07 10:25:26,Telangana,Warangal Rural,Siddhapur,25.3,63.0,Zone 4,Zone 4
+2026-02-07 14:31:31,Telangana,Warangal Rural,Siddhapur,29.9,33.0,Zone 4,Zone 4
+2026-02-07 14:32:43,Telangana,Warangal Rural,Siddhapur,29.9,33.0,Zone 4,Zone 4
+2026-02-07 20:26:20,Telangana,Warangal Rural,Siddhapur,22.5,66.0,Zone 3,Zone 4
+2026-02-07 20:27:55,Telangana,Warangal Rural,Siddhapur,22.5,66.0,Zone 3,Zone 4
+2026-02-07 22:31:46,Telangana,Warangal Rural,Siddhapur,20.2,79.0,Zone 3,Zone 4
+2026-02-08 00:35:09,Telangana,Warangal Rural,Siddhapur,19.3,81.0,Zone 3,Zone 4
+2026-02-08 00:36:58,Telangana,Warangal Rural,Siddhapur,19.3,81.0,Zone 3,Zone 4
+2026-02-08 01:17:08,Telangana,Warangal Rural,Siddhapur,19.3,81.0,Zone 3,Zone 4
+2026-02-08 03:24:55,Telangana,Warangal Rural,Siddhapur,17.4,97.0,Zone 3,Zone 4
+2026-02-08 03:52:00,Telangana,Warangal Rural,Siddhapur,17.4,,,
+2026-02-08 10:31:09,Telangana,Warangal Rural,Siddhapur,23.7,58.0,Zone 3,Zone 4
+2026-02-08 13:59:24,Telangana,Warangal Rural,Siddhapur,29.1,,,
+2026-02-08 14:15:59,Telangana,Warangal Rural,Siddhapur,29.1,,,
+2026-02-08 17:20:54,Telangana,Warangal Rural,Siddhapur,27.9,29.0,Zone 4,Zone 4
+2026-02-08 18:11:47,Telangana,Warangal Rural,Siddhapur,26.0,42.0,Zone 4,Zone 4
+2026-02-08 18:40:32,Telangana,Warangal Rural,Siddhapur,26.0,42.0,Zone 4,Zone 4
+2026-02-08 21:06:41,Telangana,Warangal Rural,Siddhapur,19.9,82.0,Zone 3,Zone 4
+2026-02-08 21:56:27,Telangana,Warangal Rural,Siddhapur,19.9,,,
+2026-02-09 00:02:01,Telangana,Warangal Rural,Siddhapur,19.1,80.0,Zone 3,Zone 4
+2026-02-09 00:22:10,Telangana,Warangal Rural,Siddhapur,19.1,80.0,Zone 3,Zone 4
+2026-02-09 01:53:02,Telangana,Warangal Rural,Siddhapur,17.2,96.0,Zone 3,Zone 4
+2026-02-09 02:09:36,Telangana,Warangal Rural,Siddhapur,17.2,96.0,Zone 3,Zone 4
+2026-02-09 03:53:38,Telangana,Warangal Rural,Siddhapur,16.4,97.0,Zone 3,Zone 4
+2026-02-09 04:09:49,Telangana,Warangal Rural,Siddhapur,16.4,97.0,Zone 3,Zone 4
+2026-02-09 10:49:12,Telangana,Warangal Rural,Siddhapur,25.4,74.0,Zone 4,Zone 5
+2026-02-09 11:36:03,Telangana,Warangal Rural,Siddhapur,,74.0,,
+2026-02-09 15:29:27,Telangana,Warangal Rural,Siddhapur,29.6,28.0,Zone 4,Zone 4
+2026-02-09 17:23:27,Telangana,Warangal Rural,Siddhapur,28.5,35.0,Zone 4,Zone 4
+2026-02-09 20:18:58,Telangana,Warangal Rural,Siddhapur,21.5,68.0,Zone 3,Zone 4
+2026-02-09 20:34:17,Telangana,Warangal Rural,Siddhapur,21.5,68.0,Zone 3,Zone 4
+2026-02-09 23:00:31,Telangana,Warangal Rural,Siddhapur,20.0,,,
+2026-02-10 01:18:19,Telangana,Warangal Rural,Siddhapur,18.3,97.0,Zone 3,Zone 4
+2026-02-10 01:32:15,Telangana,Warangal Rural,Siddhapur,,97.0,,
+2026-02-10 03:07:00,Telangana,Warangal Rural,Siddhapur,18.6,82.0,Zone 3,Zone 4
+2026-02-10 03:21:43,Telangana,Warangal Rural,Siddhapur,18.6,82.0,Zone 3,Zone 4
+2026-02-10 07:36:18,Telangana,Warangal Rural,Siddhapur,,100.0,,
+2026-02-10 10:31:29,Telangana,Warangal Rural,Siddhapur,,100.0,,
+2026-02-10 14:39:29,Telangana,Warangal Rural,Siddhapur,28.8,40.0,Zone 4,Zone 4
+2026-02-10 18:35:49,Telangana,Warangal Rural,Siddhapur,26.1,48.0,Zone 4,Zone 4
+2026-02-10 21:34:37,Telangana,Warangal Rural,Siddhapur,21.5,78.0,Zone 3,Zone 4
+2026-02-11 00:47:32,Telangana,Warangal Rural,Siddhapur,20.3,,,
+2026-02-11 03:09:43,Telangana,Warangal Rural,Siddhapur,20.6,100.0,Zone 3,Zone 5
+2026-02-11 03:25:07,Telangana,Warangal Rural,Siddhapur,20.6,100.0,Zone 3,Zone 5
+2026-02-11 08:50:39,Telangana,Warangal Rural,Siddhapur,20.9,,,
+2026-02-11 10:48:35,Telangana,Warangal Rural,Siddhapur,25.4,80.0,Zone 4,Zone 5
+2026-02-11 15:20:48,Telangana,Warangal Rural,Siddhapur,28.8,46.0,Zone 4,Zone 4
+2026-02-11 15:34:40,Telangana,Warangal Rural,Siddhapur,28.8,46.0,Zone 4,Zone 4
+2026-02-11 19:13:12,Telangana,Warangal Rural,Siddhapur,25.6,66.0,Zone 4,Zone 5
+2026-02-11 21:28:36,Telangana,Warangal Rural,Siddhapur,22.1,95.0,Zone 3,Zone 5
+2026-02-12 00:29:00,Telangana,Warangal Rural,Siddhapur,22.0,93.0,Zone 3,Zone 5
+2026-02-12 00:48:45,Telangana,Warangal Rural,Siddhapur,22.0,,,
+2026-02-12 03:01:14,Telangana,Warangal Rural,Siddhapur,21.3,96.0,Zone 3,Zone 5
+2026-02-12 03:12:26,Telangana,Warangal Rural,Siddhapur,21.3,96.0,Zone 3,Zone 5
+2026-02-12 13:19:55,Telangana,Warangal Rural,Siddhapur,29.1,41.0,Zone 4,Zone 4
+2026-02-12 13:28:12,Telangana,Warangal Rural,Siddhapur,29.1,41.0,Zone 4,Zone 4
+2026-02-12 14:11:42,Telangana,Warangal Rural,Siddhapur,29.1,,,
+2026-02-12 18:30:40,Telangana,Warangal Rural,Siddhapur,26.1,62.0,Zone 4,Zone 5
+2026-02-12 19:11:01,Telangana,Warangal Rural,Siddhapur,26.1,,,
+2026-02-12 21:19:43,Telangana,Warangal Rural,Siddhapur,22.3,80.0,Zone 3,Zone 4
+2026-02-12 21:33:33,Telangana,Warangal Rural,Siddhapur,22.3,80.0,Zone 3,Zone 4
+2026-02-13 00:29:14,Telangana,Warangal Rural,Siddhapur,22.1,91.0,Zone 3,Zone 5
+2026-02-13 03:00:20,Telangana,Warangal Rural,Siddhapur,20.2,97.0,Zone 3,Zone 4
+2026-02-13 03:15:08,Telangana,Warangal Rural,Siddhapur,20.2,97.0,Zone 3,Zone 4
+2026-02-13 09:52:59,Telangana,Warangal Rural,Siddhapur,25.0,64.0,Zone 4,Zone 4
+2026-02-13 10:41:13,Telangana,Warangal Rural,Siddhapur,,64.0,,
+2026-02-13 14:08:49,Telangana,Warangal Rural,Siddhapur,30.4,32.0,Zone 4,Zone 4
+2026-02-13 14:26:50,Telangana,Warangal Rural,Siddhapur,30.4,32.0,Zone 4,Zone 4
+2026-02-13 15:10:12,Telangana,Warangal Rural,Siddhapur,30.5,31.0,Zone 4,Zone 4
+2026-02-13 15:27:51,Telangana,Warangal Rural,Siddhapur,30.5,31.0,Zone 4,Zone 4
+2026-02-13 18:22:45,Telangana,Warangal Rural,Siddhapur,26.7,50.0,Zone 4,Zone 4
+2026-02-13 18:52:10,Telangana,Warangal Rural,Siddhapur,26.7,,,
+2026-02-13 21:09:16,Telangana,Warangal Rural,Siddhapur,22.3,71.0,Zone 3,Zone 4
+2026-02-13 21:40:56,Telangana,Warangal Rural,Siddhapur,22.3,71.0,Zone 3,Zone 4
+2026-02-14 00:13:09,Telangana,Warangal Rural,Siddhapur,20.6,86.0,Zone 3,Zone 4
+2026-02-14 02:23:36,Telangana,Warangal Rural,Siddhapur,19.5,97.0,Zone 3,Zone 4
+2026-02-14 03:02:00,Telangana,Warangal Rural,Siddhapur,19.5,,,
+2026-02-14 05:10:05,Telangana,Warangal Rural,Siddhapur,18.7,100.0,Zone 3,Zone 4
+2026-02-14 08:18:09,Telangana,Warangal Rural,Siddhapur,20.3,98.0,Zone 3,Zone 5
+2026-02-14 12:10:15,Telangana,Warangal Rural,Siddhapur,29.8,37.0,Zone 4,Zone 4
+2026-02-14 12:29:48,Telangana,Warangal Rural,Siddhapur,29.8,37.0,Zone 4,Zone 4
+2026-02-14 13:02:34,Telangana,Warangal Rural,Siddhapur,29.9,37.0,Zone 4,Zone 4
+2026-02-14 13:11:11,Telangana,Warangal Rural,Siddhapur,29.9,37.0,Zone 4,Zone 4
+2026-02-14 14:58:08,Telangana,Warangal Rural,Siddhapur,30.9,28.0,Zone 4,Zone 4
+2026-02-14 15:11:39,Telangana,Warangal Rural,Siddhapur,30.9,28.0,Zone 4,Zone 4
+2026-02-14 18:10:26,Telangana,Warangal Rural,Siddhapur,28.1,45.0,Zone 4,Zone 4
+2026-02-14 18:39:32,Telangana,Warangal Rural,Siddhapur,28.1,45.0,Zone 4,Zone 4
+2026-02-14 21:24:27,Telangana,Warangal Rural,Siddhapur,23.2,68.0,Zone 3,Zone 4
+2026-02-14 21:54:55,Telangana,Warangal Rural,Siddhapur,23.2,,,
+2026-02-14 22:13:14,Telangana,Warangal Rural,Siddhapur,23.2,,,
+2026-02-15 00:00:07,Telangana,Warangal Rural,Siddhapur,22.1,82.0,Zone 3,Zone 4
+2026-02-15 00:20:29,Telangana,Warangal Rural,Siddhapur,22.1,82.0,Zone 3,Zone 4
+2026-02-15 02:51:15,Telangana,Warangal Rural,Siddhapur,20.0,89.0,Zone 3,Zone 4
+2026-02-15 03:04:44,Telangana,Warangal Rural,Siddhapur,20.0,89.0,Zone 3,Zone 4
+2026-02-15 03:23:39,Telangana,Warangal Rural,Siddhapur,20.0,89.0,Zone 3,Zone 4
+2026-02-15 05:24:07,Telangana,Warangal Rural,Siddhapur,19.1,98.0,Zone 3,Zone 4
+2026-02-15 09:53:09,Telangana,Warangal Rural,Siddhapur,25.8,64.0,Zone 4,Zone 5
+2026-02-15 10:40:38,Telangana,Warangal Rural,Siddhapur,,64.0,,
+2026-02-15 13:06:32,Telangana,Warangal Rural,Siddhapur,30.6,43.0,Zone 4,Zone 5
+2026-02-15 13:29:32,Telangana,Warangal Rural,Siddhapur,30.6,43.0,Zone 4,Zone 5
+2026-02-15 13:59:33,Telangana,Warangal Rural,Siddhapur,30.6,,,
+2026-02-15 17:20:46,Telangana,Warangal Rural,Siddhapur,29.4,46.0,Zone 4,Zone 5
+2026-02-15 18:12:24,Telangana,Warangal Rural,Siddhapur,29.4,,,
+2026-02-15 20:52:01,Telangana,Warangal Rural,Siddhapur,23.7,,,
+2026-02-15 21:05:29,Telangana,Warangal Rural,Siddhapur,23.7,,,
+2026-02-15 23:26:21,Telangana,Warangal Rural,Siddhapur,21.9,89.0,Zone 3,Zone 5
+2026-02-16 00:01:24,Telangana,Warangal Rural,Siddhapur,21.9,,,
+2026-02-16 02:09:06,Telangana,Warangal Rural,Siddhapur,20.6,100.0,Zone 3,Zone 5
+2026-02-16 02:51:35,Telangana,Warangal Rural,Siddhapur,20.6,,,
+2026-02-16 04:52:59,Telangana,Warangal Rural,Siddhapur,20.1,100.0,Zone 3,Zone 5
+2026-02-16 05:07:04,Telangana,Warangal Rural,Siddhapur,20.1,100.0,Zone 3,Zone 5
+2026-02-16 08:26:33,Telangana,Warangal Rural,Siddhapur,21.7,93.0,Zone 3,Zone 5
+2026-02-16 13:22:10,Telangana,Warangal Rural,Siddhapur,30.4,37.0,Zone 4,Zone 4
+2026-02-16 13:29:31,Telangana,Warangal Rural,Siddhapur,30.4,37.0,Zone 4,Zone 4
+2026-02-16 17:08:22,Telangana,Warangal Rural,Siddhapur,30.3,38.0,Zone 4,Zone 4
+2026-02-16 17:21:34,Telangana,Warangal Rural,Siddhapur,30.3,38.0,Zone 4,Zone 4
+2026-02-16 19:57:58,Telangana,Warangal Rural,Siddhapur,25.7,66.0,Zone 4,Zone 5
+2026-02-16 20:42:15,Telangana,Warangal Rural,Siddhapur,25.7,,,
+2026-02-16 22:52:42,Telangana,Warangal Rural,Siddhapur,24.0,71.0,Zone 3,Zone 4
+2026-02-16 23:06:05,Telangana,Warangal Rural,Siddhapur,24.0,71.0,Zone 3,Zone 4
+2026-02-16 23:35:30,Telangana,Warangal Rural,Siddhapur,24.0,71.0,Zone 3,Zone 4
+2026-02-17 01:57:13,Telangana,Warangal Rural,Siddhapur,22.2,84.0,Zone 3,Zone 4
+2026-02-17 02:12:27,Telangana,Warangal Rural,Siddhapur,22.2,84.0,Zone 3,Zone 4
+2026-02-17 04:56:30,Telangana,Warangal Rural,Siddhapur,20.7,95.0,Zone 3,Zone 4
+2026-02-17 05:09:39,Telangana,Warangal Rural,Siddhapur,20.7,95.0,Zone 3,Zone 4
+2026-02-17 08:23:20,Telangana,Warangal Rural,Siddhapur,20.4,99.0,Zone 3,Zone 5
+2026-02-17 10:31:34,Telangana,Warangal Rural,Siddhapur,26.4,67.0,Zone 4,Zone 5
+2026-02-17 14:59:24,Telangana,Warangal Rural,Siddhapur,31.0,30.0,Zone 4,Zone 4
+2026-02-17 15:14:20,Telangana,Warangal Rural,Siddhapur,31.0,30.0,Zone 4,Zone 4
+2026-02-17 18:26:57,Telangana,Warangal Rural,Siddhapur,28.9,42.0,Zone 4,Zone 4
+2026-02-17 21:20:08,Telangana,Warangal Rural,Siddhapur,24.3,65.0,Zone 3,Zone 4
+2026-02-17 21:32:44,Telangana,Warangal Rural,Siddhapur,24.3,65.0,Zone 3,Zone 4
+2026-02-17 22:25:07,Telangana,Warangal Rural,Siddhapur,23.8,68.0,Zone 3,Zone 4
+2026-02-18 00:23:47,Telangana,Warangal Rural,Siddhapur,23.0,89.0,Zone 3,Zone 5
+2026-02-18 01:01:23,Telangana,Warangal Rural,Siddhapur,23.0,,,
+2026-02-18 01:15:03,Telangana,Warangal Rural,Siddhapur,23.0,,,
+2026-02-18 03:57:42,Telangana,Warangal Rural,Siddhapur,21.3,,,
+2026-02-18 04:14:56,Telangana,Warangal Rural,Siddhapur,21.3,,,
+2026-02-18 09:50:34,Telangana,Warangal Rural,Siddhapur,24.6,88.0,Zone 4,Zone 5
+2026-02-18 10:32:35,Telangana,Warangal Rural,Siddhapur,,88.0,,
+2026-02-18 14:11:05,Telangana,Warangal Rural,Siddhapur,29.4,45.0,Zone 4,Zone 5
+2026-02-18 14:57:55,Telangana,Warangal Rural,Siddhapur,29.4,,,
+2026-02-18 18:27:29,Telangana,Warangal Rural,Siddhapur,27.0,58.0,Zone 4,Zone 5
+2026-02-18 21:18:39,Telangana,Warangal Rural,Siddhapur,,76.0,,
+2026-02-18 21:32:37,Telangana,Warangal Rural,Siddhapur,23.7,76.0,Zone 3,Zone 5
+2026-02-19 00:20:12,Telangana,Warangal Rural,Siddhapur,23.1,81.0,Zone 3,Zone 5
+2026-02-19 01:02:01,Telangana,Warangal Rural,Siddhapur,23.1,,,
+2026-02-19 01:15:21,Telangana,Warangal Rural,Siddhapur,23.1,,,
+2026-02-19 03:30:59,Telangana,Warangal Rural,Siddhapur,21.5,98.0,Zone 3,Zone 5
+2026-02-19 03:59:39,Telangana,Warangal Rural,Siddhapur,21.5,,,
+2026-02-19 04:15:33,Telangana,Warangal Rural,Siddhapur,21.5,,,
+2026-02-19 07:23:49,Telangana,Warangal Rural,Siddhapur,20.1,100.0,Zone 3,Zone 5
+2026-02-19 11:27:17,Telangana,Warangal Rural,Siddhapur,27.5,53.0,Zone 4,Zone 4
+2026-02-19 11:39:20,Telangana,Warangal Rural,Siddhapur,27.5,53.0,Zone 4,Zone 4
+2026-02-19 15:55:42,Telangana,Warangal Rural,Siddhapur,30.1,43.0,Zone 4,Zone 5
+2026-02-19 16:09:53,Telangana,Warangal Rural,Siddhapur,30.1,43.0,Zone 4,Zone 5
+2026-02-19 19:40:28,Telangana,Warangal Rural,Siddhapur,25.7,69.0,Zone 4,Zone 5
+2026-02-19 22:36:16,Telangana,Warangal Rural,Siddhapur,23.8,82.0,Zone 3,Zone 5
+2026-02-19 23:18:11,Telangana,Warangal Rural,Siddhapur,23.8,82.0,Zone 3,Zone 5
+2026-02-20 01:59:11,Telangana,Warangal Rural,Siddhapur,22.9,87.0,Zone 3,Zone 5
+2026-02-20 02:15:35,Telangana,Warangal Rural,Siddhapur,22.9,87.0,Zone 3,Zone 5
+2026-02-20 02:59:28,Telangana,Warangal Rural,Siddhapur,21.7,96.0,Zone 3,Zone 5
+2026-02-20 03:13:31,Telangana,Warangal Rural,Siddhapur,21.7,96.0,Zone 3,Zone 5
+2026-02-20 03:58:37,Telangana,Warangal Rural,Siddhapur,21.7,96.0,Zone 3,Zone 5
+2026-02-20 04:13:54,Telangana,Warangal Rural,Siddhapur,21.7,96.0,Zone 3,Zone 5
+2026-02-20 13:35:41,Telangana,Warangal Rural,Siddhapur,31.4,32.0,Zone 4,Zone 4
+2026-02-20 14:07:20,Telangana,Warangal Rural,Siddhapur,31.4,,,
+2026-02-20 16:04:33,Telangana,Warangal Rural,Siddhapur,31.6,32.0,Zone 4,Zone 4
+2026-02-20 16:22:02,Telangana,Warangal Rural,Siddhapur,31.6,32.0,Zone 4,Zone 4
+2026-02-20 18:22:21,Telangana,Warangal Rural,Siddhapur,29.4,40.0,Zone 4,Zone 4
+2026-02-20 18:50:20,Telangana,Warangal Rural,Siddhapur,29.4,,,
+2026-02-20 21:36:06,Telangana,Warangal Rural,Siddhapur,24.7,71.0,Zone 4,Zone 5
+2026-02-20 22:04:24,Telangana,Warangal Rural,Siddhapur,24.7,,,
+2026-02-20 23:05:19,Telangana,Warangal Rural,Siddhapur,23.2,77.0,Zone 3,Zone 4
+2026-02-20 23:19:34,Telangana,Warangal Rural,Siddhapur,23.2,77.0,Zone 3,Zone 4
+2026-02-21 01:57:58,Telangana,Warangal Rural,Siddhapur,22.9,66.0,Zone 3,Zone 4
+2026-02-21 02:14:48,Telangana,Warangal Rural,Siddhapur,22.9,66.0,Zone 3,Zone 4
+2026-02-21 04:56:05,Telangana,Warangal Rural,Siddhapur,21.1,92.0,Zone 3,Zone 5
+2026-02-21 05:08:12,Telangana,Warangal Rural,Siddhapur,21.1,92.0,Zone 3,Zone 5
+2026-02-21 08:14:09,Telangana,Warangal Rural,Siddhapur,20.6,,,
+2026-02-21 12:07:44,Telangana,Warangal Rural,Siddhapur,30.9,29.0,Zone 4,Zone 4
+2026-02-21 12:27:08,Telangana,Warangal Rural,Siddhapur,30.9,29.0,Zone 4,Zone 4
+2026-02-21 13:00:39,Telangana,Warangal Rural,Siddhapur,30.9,,,
+2026-02-21 16:50:05,Telangana,Warangal Rural,Siddhapur,31.7,33.0,Zone 4,Zone 4
+2026-02-21 17:01:59,Telangana,Warangal Rural,Siddhapur,31.7,33.0,Zone 4,Zone 4
+2026-02-21 17:20:04,Telangana,Warangal Rural,Siddhapur,31.7,33.0,Zone 4,Zone 4
+2026-02-21 19:53:28,Telangana,Warangal Rural,Siddhapur,24.8,77.0,Zone 4,Zone 5
+2026-02-21 20:07:20,Telangana,Warangal Rural,Siddhapur,24.8,77.0,Zone 4,Zone 5
+2026-02-21 22:52:23,Telangana,Warangal Rural,Siddhapur,24.3,72.0,Zone 3,Zone 5
+2026-02-21 23:05:50,Telangana,Warangal Rural,Siddhapur,24.3,72.0,Zone 3,Zone 5
+2026-02-21 23:25:30,Telangana,Warangal Rural,Siddhapur,24.3,72.0,Zone 3,Zone 5
+2026-02-22 00:00:11,Telangana,Warangal Rural,Siddhapur,23.9,72.0,Zone 3,Zone 5
+2026-02-22 00:20:57,Telangana,Warangal Rural,Siddhapur,23.9,72.0,Zone 3,Zone 5
+2026-02-22 03:22:11,Telangana,Warangal Rural,Siddhapur,22.7,95.0,Zone 3,Zone 5
+2026-02-22 03:50:09,Telangana,Warangal Rural,Siddhapur,22.7,,,
+2026-02-22 11:19:06,Telangana,Warangal Rural,Siddhapur,29.1,60.0,Zone 4,Zone 5
+2026-02-22 11:30:25,Telangana,Warangal Rural,Siddhapur,29.1,60.0,Zone 4,Zone 5
+2026-02-22 13:04:03,Telangana,Warangal Rural,Siddhapur,31.2,46.0,Zone 4,Zone 5
+2026-02-22 13:12:24,Telangana,Warangal Rural,Siddhapur,31.2,46.0,Zone 4,Zone 5
+2026-02-22 17:18:56,Telangana,Warangal Rural,Siddhapur,30.7,47.0,Zone 4,Zone 5
+2026-02-22 20:52:04,Telangana,Warangal Rural,Siddhapur,25.3,93.0,Zone 4,Zone 5
+2026-02-22 21:06:19,Telangana,Warangal Rural,Siddhapur,25.3,93.0,Zone 4,Zone 5
+2026-02-23 00:00:52,Telangana,Warangal Rural,Siddhapur,23.7,97.0,Zone 4,Zone 5
+2026-02-23 00:21:11,Telangana,Warangal Rural,Siddhapur,23.7,97.0,Zone 4,Zone 5
+2026-02-23 03:23:41,Telangana,Warangal Rural,Siddhapur,23.5,97.0,Zone 3,Zone 5
+2026-02-23 03:50:31,Telangana,Warangal Rural,Siddhapur,23.5,,,
+2026-02-23 09:52:46,Telangana,Warangal Rural,Siddhapur,25.8,92.0,Zone 4,Zone 5
+2026-02-23 10:38:10,Telangana,Warangal Rural,Siddhapur,,92.0,,
+2026-02-23 14:14:55,Telangana,Warangal Rural,Siddhapur,29.1,61.0,Zone 4,Zone 5
+2026-02-23 14:32:41,Telangana,Warangal Rural,Siddhapur,29.1,61.0,Zone 4,Zone 5
+2026-02-23 18:27:31,Telangana,Warangal Rural,Siddhapur,28.2,67.0,Zone 4,Zone 5
+2026-02-23 21:12:27,Telangana,Warangal Rural,Siddhapur,25.1,88.0,Zone 4,Zone 5
+2026-02-23 21:27:38,Telangana,Warangal Rural,Siddhapur,25.1,88.0,Zone 4,Zone 5
+2026-02-24 00:07:56,Telangana,Warangal Rural,Siddhapur,22.6,87.0,Zone 3,Zone 5
+2026-02-24 00:42:35,Telangana,Warangal Rural,Siddhapur,22.6,,,
+2026-02-24 03:11:52,Telangana,Warangal Rural,Siddhapur,22.2,96.0,Zone 3,Zone 5
+2026-02-24 03:27:12,Telangana,Warangal Rural,Siddhapur,22.2,96.0,Zone 3,Zone 5
+2026-02-24 13:05:01,Telangana,Warangal Rural,Siddhapur,29.9,52.0,Zone 4,Zone 5
+2026-02-24 13:25:56,Telangana,Warangal Rural,Siddhapur,29.9,52.0,Zone 4,Zone 5
+2026-02-24 13:39:38,Telangana,Warangal Rural,Siddhapur,29.9,52.0,Zone 4,Zone 5
+2026-02-24 17:35:15,Telangana,Warangal Rural,Siddhapur,29.2,51.0,Zone 4,Zone 5
+2026-02-24 21:24:50,Telangana,Warangal Rural,Siddhapur,25.3,77.0,Zone 4,Zone 5
+2026-02-24 21:40:48,Telangana,Warangal Rural,Siddhapur,,77.0,,
+2026-02-25 00:27:36,Telangana,Warangal Rural,Siddhapur,24.0,93.0,Zone 4,Zone 5
+2026-02-25 00:45:23,Telangana,Warangal Rural,Siddhapur,24.0,,,
+2026-02-25 03:01:43,Telangana,Warangal Rural,Siddhapur,22.1,99.0,Zone 3,Zone 5
+2026-02-25 03:17:44,Telangana,Warangal Rural,Siddhapur,22.1,99.0,Zone 3,Zone 5
+2026-02-25 09:49:03,Telangana,Warangal Rural,Siddhapur,26.5,80.0,Zone 4,Zone 5
+2026-02-25 10:32:40,Telangana,Warangal Rural,Siddhapur,26.5,80.0,Zone 4,Zone 5
+2026-02-25 11:29:19,Telangana,Warangal Rural,Siddhapur,29.0,56.0,Zone 4,Zone 5
+2026-02-25 11:41:43,Telangana,Warangal Rural,Siddhapur,29.0,,,
+2026-02-25 16:17:25,Telangana,Warangal Rural,Siddhapur,32.1,37.0,Zone 4,Zone 5
+2026-02-25 16:36:47,Telangana,Warangal Rural,Siddhapur,32.1,37.0,Zone 4,Zone 5
+2026-02-25 19:09:17,Telangana,Warangal Rural,Siddhapur,27.0,68.0,Zone 4,Zone 5
+2026-02-25 19:41:01,Telangana,Warangal Rural,Siddhapur,26.5,64.0,Zone 4,Zone 5
+2026-02-25 21:29:44,Telangana,Warangal Rural,Siddhapur,24.9,71.0,Zone 4,Zone 5
+2026-02-25 21:46:07,Telangana,Warangal Rural,Siddhapur,24.2,82.0,Zone 4,Zone 5
+2026-02-26 00:48:22,Telangana,Warangal Rural,Siddhapur,22.7,96.0,Zone 3,Zone 5
+2026-02-26 01:32:06,Telangana,Warangal Rural,Siddhapur,,96.0,,
+2026-02-26 04:00:06,Telangana,Warangal Rural,Siddhapur,22.2,92.0,Zone 3,Zone 5
+2026-02-26 04:16:24,Telangana,Warangal Rural,Siddhapur,22.2,92.0,Zone 3,Zone 5
+2026-02-26 11:25:54,Telangana,Warangal Rural,Siddhapur,28.3,68.0,Zone 4,Zone 5
+2026-02-26 11:36:23,Telangana,Warangal Rural,Siddhapur,28.3,68.0,Zone 4,Zone 5
+2026-02-26 15:57:39,Telangana,Warangal Rural,Siddhapur,31.9,,,
+2026-02-26 16:12:19,Telangana,Warangal Rural,Siddhapur,31.9,,,
+2026-02-26 18:28:50,Telangana,Warangal Rural,Siddhapur,29.5,40.0,Zone 4,Zone 4
+2026-02-26 21:21:47,Telangana,Warangal Rural,Siddhapur,23.8,81.0,Zone 3,Zone 5
+2026-02-26 21:32:35,Telangana,Warangal Rural,Siddhapur,23.8,81.0,Zone 3,Zone 5
+2026-02-27 00:18:50,Telangana,Warangal Rural,Siddhapur,23.0,79.0,Zone 3,Zone 5
+2026-02-27 00:58:14,Telangana,Warangal Rural,Siddhapur,23.0,,,
+2026-02-27 03:11:43,Telangana,Warangal Rural,Siddhapur,22.2,89.0,Zone 3,Zone 5
+2026-02-27 04:00:31,Telangana,Warangal Rural,Siddhapur,22.2,,,
+2026-02-27 09:41:06,Telangana,Warangal Rural,Siddhapur,,95.0,,
+2026-02-27 13:13:43,Telangana,Warangal Rural,Siddhapur,32.0,39.0,Zone 4,Zone 5
+2026-02-27 13:34:59,Telangana,Warangal Rural,Siddhapur,32.0,39.0,Zone 4,Zone 5
+2026-02-27 20:41:06,Telangana,Warangal Rural,Siddhapur,25.9,66.0,Zone 4,Zone 5
+2026-02-27 21:05:35,Telangana,Warangal Rural,Siddhapur,25.9,,,
+2026-02-28 00:07:31,Telangana,Warangal Rural,Siddhapur,24.2,,,
+2026-02-28 02:56:54,Telangana,Warangal Rural,Siddhapur,23.7,,,
+2026-02-28 03:09:15,Telangana,Warangal Rural,Siddhapur,23.7,,,
+2026-02-28 05:24:23,Telangana,Warangal Rural,Siddhapur,22.1,97.0,Zone 3,Zone 5
+2026-02-28 09:22:17,Telangana,Warangal Rural,Siddhapur,26.0,81.0,Zone 4,Zone 5
+2026-02-28 09:52:08,Telangana,Warangal Rural,Siddhapur,26.0,,,
+2026-02-28 13:55:20,Telangana,Warangal Rural,Siddhapur,31.4,39.0,Zone 4,Zone 5
+2026-02-28 14:11:27,Telangana,Warangal Rural,Siddhapur,31.4,39.0,Zone 4,Zone 5
+2026-02-28 18:08:34,Telangana,Warangal Rural,Siddhapur,29.1,43.0,Zone 4,Zone 4
+2026-02-28 18:34:40,Telangana,Warangal Rural,Siddhapur,29.1,43.0,Zone 4,Zone 4
+2026-02-28 21:20:36,Telangana,Warangal Rural,Siddhapur,26.3,61.0,Zone 4,Zone 5
+2026-02-28 21:52:48,Telangana,Warangal Rural,Siddhapur,26.3,,,
+2026-03-01 00:49:17,Telangana,Warangal Rural,Siddhapur,25.4,70.0,Zone 4,Zone 5
+2026-03-01 00:59:39,Telangana,Warangal Rural,Siddhapur,25.4,70.0,Zone 4,Zone 5
+2026-03-01 01:16:07,Telangana,Warangal Rural,Siddhapur,25.4,70.0,Zone 4,Zone 5
+2026-03-01 03:49:47,Telangana,Warangal Rural,Siddhapur,24.1,80.0,Zone 3,Zone 5
+2026-03-01 04:04:06,Telangana,Warangal Rural,Siddhapur,24.1,80.0,Zone 3,Zone 5
+2026-03-01 04:23:02,Telangana,Warangal Rural,Siddhapur,24.0,82.0,Zone 3,Zone 5
+2026-03-01 04:49:19,Telangana,Warangal Rural,Siddhapur,24.0,,,
+2026-03-01 05:02:08,Telangana,Warangal Rural,Siddhapur,24.0,,,
+2026-03-01 09:57:12,Telangana,Warangal Rural,Siddhapur,26.4,88.0,Zone 4,Zone 5
+2026-03-01 10:39:32,Telangana,Warangal Rural,Siddhapur,,88.0,,
+2026-03-01 13:24:26,Telangana,Warangal Rural,Siddhapur,31.1,46.0,Zone 4,Zone 5
+2026-03-01 13:57:59,Telangana,Warangal Rural,Siddhapur,31.1,,,
+2026-03-01 18:11:07,Telangana,Warangal Rural,Siddhapur,30.4,,,
+2026-03-01 20:50:56,Telangana,Warangal Rural,Siddhapur,26.7,63.0,Zone 4,Zone 5
+2026-03-01 21:04:01,Telangana,Warangal Rural,Siddhapur,26.7,63.0,Zone 4,Zone 5
+2026-03-01 21:21:42,Telangana,Warangal Rural,Siddhapur,26.7,63.0,Zone 4,Zone 5
+2026-03-02 00:19:30,Telangana,Warangal Rural,Siddhapur,24.7,74.0,Zone 4,Zone 5
+2026-03-02 00:51:12,Telangana,Warangal Rural,Siddhapur,24.7,,,
+2026-03-02 01:01:33,Telangana,Warangal Rural,Siddhapur,24.7,,,
+2026-03-02 03:51:25,Telangana,Warangal Rural,Siddhapur,23.0,82.0,Zone 3,Zone 5
+2026-03-02 04:05:58,Telangana,Warangal Rural,Siddhapur,23.0,82.0,Zone 3,Zone 5
+2026-03-02 04:25:29,Telangana,Warangal Rural,Siddhapur,23.0,82.0,Zone 3,Zone 5
+2026-03-02 07:21:19,Telangana,Warangal Rural,Siddhapur,21.1,97.0,Zone 3,Zone 5
+2026-03-02 09:42:07,Telangana,Warangal Rural,Siddhapur,25.1,,,
+2026-03-02 14:11:10,Telangana,Warangal Rural,Siddhapur,32.5,46.0,Zone 4,Zone 5
+2026-03-02 14:30:37,Telangana,Warangal Rural,Siddhapur,32.5,46.0,Zone 4,Zone 5
+2026-03-02 18:22:49,Telangana,Warangal Rural,Siddhapur,30.9,54.0,Zone 4,Zone 5
+2026-03-02 21:36:35,Telangana,Warangal Rural,Siddhapur,26.0,90.0,Zone 4,Zone 5
+2026-03-02 22:11:39,Telangana,Warangal Rural,Siddhapur,26.0,,,
+2026-03-02 22:56:51,Telangana,Warangal Rural,Siddhapur,26.1,76.0,Zone 4,Zone 5
+2026-03-02 23:12:35,Telangana,Warangal Rural,Siddhapur,26.1,76.0,Zone 4,Zone 5
+2026-03-02 23:37:45,Telangana,Warangal Rural,Siddhapur,25.2,79.0,Zone 4,Zone 5
+2026-03-03 00:11:35,Telangana,Warangal Rural,Siddhapur,25.2,79.0,Zone 4,Zone 5
+2026-03-03 03:00:01,Telangana,Warangal Rural,Siddhapur,23.5,89.0,Zone 3,Zone 5
+2026-03-03 03:16:10,Telangana,Warangal Rural,Siddhapur,23.5,89.0,Zone 3,Zone 5
+2026-03-03 11:16:39,Telangana,Warangal Rural,Siddhapur,29.9,58.0,Zone 4,Zone 5
+2026-03-03 11:29:14,Telangana,Warangal Rural,Siddhapur,29.9,58.0,Zone 4,Zone 5
+2026-03-03 15:27:18,Telangana,Warangal Rural,Siddhapur,33.3,34.0,Zone 4,Zone 5
+2026-03-03 16:05:53,Telangana,Warangal Rural,Siddhapur,33.3,,,
+2026-03-03 19:28:39,Telangana,Warangal Rural,Siddhapur,27.8,55.0,Zone 4,Zone 5
+2026-03-03 19:55:47,Telangana,Warangal Rural,Siddhapur,27.8,,,
+2026-03-03 20:59:59,Telangana,Warangal Rural,Siddhapur,26.1,59.0,Zone 4,Zone 4
+2026-03-03 21:14:24,Telangana,Warangal Rural,Siddhapur,26.1,59.0,Zone 4,Zone 4
+2026-03-03 21:41:13,Telangana,Warangal Rural,Siddhapur,,59.0,,
+2026-03-03 23:39:59,Telangana,Warangal Rural,Siddhapur,24.8,60.0,Zone 3,Zone 4
+2026-03-04 00:13:10,Telangana,Warangal Rural,Siddhapur,24.8,60.0,Zone 3,Zone 4
+2026-03-04 01:59:46,Telangana,Warangal Rural,Siddhapur,22.3,78.0,Zone 3,Zone 4
+2026-03-04 02:12:32,Telangana,Warangal Rural,Siddhapur,22.3,78.0,Zone 3,Zone 4
+2026-03-04 04:54:34,Telangana,Warangal Rural,Siddhapur,20.8,88.0,Zone 3,Zone 4
+2026-03-04 05:07:52,Telangana,Warangal Rural,Siddhapur,20.8,88.0,Zone 3,Zone 4
+2026-03-04 07:17:46,Telangana,Warangal Rural,Siddhapur,19.8,100.0,Zone 3,Zone 5
+2026-03-04 12:12:33,Telangana,Warangal Rural,Siddhapur,31.7,40.0,Zone 4,Zone 5
+2026-03-04 12:33:31,Telangana,Warangal Rural,Siddhapur,31.7,40.0,Zone 4,Zone 5
+2026-03-04 16:58:45,Telangana,Warangal Rural,Siddhapur,32.2,34.0,Zone 4,Zone 4
+2026-03-04 17:10:17,Telangana,Warangal Rural,Siddhapur,32.2,34.0,Zone 4,Zone 4
+2026-03-04 20:07:27,Telangana,Warangal Rural,Siddhapur,26.2,49.0,Zone 4,Zone 4
+2026-03-04 20:38:51,Telangana,Warangal Rural,Siddhapur,26.2,49.0,Zone 4,Zone 4
+2026-03-04 22:43:08,Telangana,Warangal Rural,Siddhapur,24.0,56.0,Zone 3,Zone 4
+2026-03-04 23:06:50,Telangana,Warangal Rural,Siddhapur,23.2,62.0,Zone 3,Zone 4
+2026-03-04 23:37:04,Telangana,Warangal Rural,Siddhapur,23.2,62.0,Zone 3,Zone 4
+2026-03-05 02:13:58,Telangana,Warangal Rural,Siddhapur,20.6,73.0,Zone 3,Zone 4
+2026-03-05 04:57:39,Telangana,Warangal Rural,Siddhapur,19.2,92.0,Zone 3,Zone 4
+2026-03-05 05:10:24,Telangana,Warangal Rural,Siddhapur,19.2,92.0,Zone 3,Zone 4
+2026-03-05 09:40:27,Telangana,Warangal Rural,Siddhapur,26.8,58.0,Zone 4,Zone 5
+2026-03-05 14:07:14,Telangana,Warangal Rural,Siddhapur,33.6,24.0,Zone 4,Zone 4
+2026-03-05 14:27:30,Telangana,Warangal Rural,Siddhapur,33.6,24.0,Zone 4,Zone 4
+2026-03-05 18:24:03,Telangana,Warangal Rural,Siddhapur,30.8,33.0,Zone 4,Zone 4
+2026-03-05 18:52:11,Telangana,Warangal Rural,Siddhapur,30.8,,,
+2026-03-05 21:18:23,Telangana,Warangal Rural,Siddhapur,24.7,53.0,Zone 3,Zone 4
+2026-03-06 02:35:15,Telangana,Warangal Rural,Siddhapur,22.5,55.0,Zone 3,Zone 4
+2026-03-06 03:02:49,Telangana,Warangal Rural,Siddhapur,22.5,55.0,Zone 3,Zone 4
+2026-03-06 03:20:31,Telangana,Warangal Rural,Siddhapur,22.5,55.0,Zone 3,Zone 4
+2026-03-06 04:43:14,Telangana,Warangal Rural,Siddhapur,20.5,62.0,Zone 3,Zone 4
+2026-03-06 05:19:08,Telangana,Warangal Rural,Siddhapur,20.5,62.0,Zone 3,Zone 4
+2026-03-06 07:21:27,Telangana,Warangal Rural,Siddhapur,19.3,74.0,Zone 3,Zone 4
+2026-03-06 12:13:05,Telangana,Warangal Rural,Siddhapur,32.2,31.0,Zone 4,Zone 4
+2026-03-06 12:34:29,Telangana,Warangal Rural,Siddhapur,,31.0,,
+2026-03-06 16:20:48,Telangana,Warangal Rural,Siddhapur,33.9,28.0,Zone 4,Zone 4
+2026-03-06 16:56:44,Telangana,Warangal Rural,Siddhapur,33.9,,,
+2026-03-06 19:39:21,Telangana,Warangal Rural,Siddhapur,26.7,48.0,Zone 4,Zone 4
+2026-03-06 20:05:31,Telangana,Warangal Rural,Siddhapur,26.7,48.0,Zone 4,Zone 4
+2026-03-06 20:38:12,Telangana,Warangal Rural,Siddhapur,,48.0,,
+2026-03-06 21:35:05,Telangana,Warangal Rural,Siddhapur,25.0,47.0,Zone 3,Zone 4
+2026-03-06 22:07:12,Telangana,Warangal Rural,Siddhapur,25.0,47.0,Zone 3,Zone 4
+2026-03-06 22:28:17,Telangana,Warangal Rural,Siddhapur,25.0,47.0,Zone 3,Zone 4
+2026-03-07 01:02:35,Telangana,Warangal Rural,Siddhapur,23.5,58.0,Zone 3,Zone 4
+2026-03-07 01:11:15,Telangana,Warangal Rural,Siddhapur,23.5,58.0,Zone 3,Zone 4
+2026-03-07 02:57:08,Telangana,Warangal Rural,Siddhapur,20.6,83.0,Zone 3,Zone 4
+2026-03-07 03:09:19,Telangana,Warangal Rural,Siddhapur,20.6,83.0,Zone 3,Zone 4
+2026-03-07 10:08:40,Telangana,Warangal Rural,Siddhapur,29.3,49.0,Zone 4,Zone 5
+2026-03-07 10:32:02,Telangana,Warangal Rural,Siddhapur,29.3,49.0,Zone 4,Zone 5
+2026-03-07 15:09:34,Telangana,Warangal Rural,Siddhapur,35.2,22.0,Zone 4,Zone 4
+2026-03-07 15:50:42,Telangana,Warangal Rural,Siddhapur,35.2,,,
+2026-03-07 19:07:29,Telangana,Warangal Rural,Siddhapur,28.3,41.0,Zone 4,Zone 4
+2026-03-07 19:28:05,Telangana,Warangal Rural,Siddhapur,28.3,41.0,Zone 4,Zone 4
+2026-03-07 22:10:16,Telangana,Warangal Rural,Siddhapur,25.4,54.0,Zone 4,Zone 4
+2026-03-07 22:49:14,Telangana,Warangal Rural,Siddhapur,26.2,61.0,Zone 4,Zone 5
+2026-03-07 23:02:20,Telangana,Warangal Rural,Siddhapur,26.2,61.0,Zone 4,Zone 5
+2026-03-07 23:21:14,Telangana,Warangal Rural,Siddhapur,26.2,61.0,Zone 4,Zone 5
+2026-03-08 00:50:05,Telangana,Warangal Rural,Siddhapur,24.7,82.0,Zone 4,Zone 5
+2026-03-08 01:00:53,Telangana,Warangal Rural,Siddhapur,24.7,82.0,Zone 4,Zone 5
+2026-03-08 01:17:53,Telangana,Warangal Rural,Siddhapur,24.7,82.0,Zone 4,Zone 5
+2026-03-08 03:50:24,Telangana,Warangal Rural,Siddhapur,22.7,100.0,Zone 3,Zone 5
+2026-03-08 04:04:59,Telangana,Warangal Rural,Siddhapur,22.7,100.0,Zone 3,Zone 5
+2026-03-08 04:24:52,Telangana,Warangal Rural,Siddhapur,22.7,100.0,Zone 3,Zone 5
+2026-03-08 07:21:22,Telangana,Warangal Rural,Siddhapur,22.8,100.0,Zone 3,Zone 5
+2026-03-08 11:24:03,Telangana,Warangal Rural,Siddhapur,29.0,68.0,Zone 4,Zone 5
+2026-03-08 12:09:11,Telangana,Warangal Rural,Siddhapur,29.0,,,
+2026-03-09 12:28:33,Telangana,Warangal Rural,Siddhapur,28.6,74.0,Zone 4,Zone 5
+2026-03-09 16:12:20,Telangana,Warangal Rural,Siddhapur,31.6,50.0,Zone 4,Zone 5
+2026-03-09 16:42:36,Telangana,Warangal Rural,Siddhapur,31.6,,,
+2026-03-09 18:26:18,Telangana,Warangal Rural,Siddhapur,28.5,68.0,Zone 4,Zone 5
+2026-03-09 18:56:00,Telangana,Warangal Rural,Siddhapur,28.5,,,
+2026-03-10 01:09:38,Telangana,Warangal Rural,Siddhapur,24.7,97.0,Zone 4,Zone 5
+2026-03-10 01:19:24,Telangana,Warangal Rural,Siddhapur,24.7,97.0,Zone 4,Zone 5
+2026-03-10 02:01:01,Telangana,Warangal Rural,Siddhapur,24.7,97.0,Zone 4,Zone 5
+2026-03-10 02:17:29,Telangana,Warangal Rural,Siddhapur,24.7,97.0,Zone 4,Zone 5
+2026-03-10 04:55:44,Telangana,Warangal Rural,Siddhapur,23.1,100.0,Zone 3,Zone 5
+2026-03-10 05:08:16,Telangana,Warangal Rural,Siddhapur,23.1,100.0,Zone 3,Zone 5
+2026-03-10 08:16:46,Telangana,Warangal Rural,Siddhapur,24.3,100.0,Zone 4,Zone 5
+2026-03-10 13:09:42,Telangana,Warangal Rural,Siddhapur,29.9,47.0,Zone 4,Zone 5
+2026-03-10 13:22:04,Telangana,Warangal Rural,Siddhapur,29.9,47.0,Zone 4,Zone 5
+2026-03-10 17:01:06,Telangana,Warangal Rural,Siddhapur,30.1,49.0,Zone 4,Zone 5
+2026-03-10 17:12:18,Telangana,Warangal Rural,Siddhapur,30.1,49.0,Zone 4,Zone 5
+2026-03-10 20:30:55,Telangana,Warangal Rural,Siddhapur,25.9,73.0,Zone 4,Zone 5
+2026-03-10 23:28:48,Telangana,Warangal Rural,Siddhapur,24.3,83.0,Zone 4,Zone 5
+2026-03-11 00:13:33,Telangana,Warangal Rural,Siddhapur,24.3,,,
+2026-03-11 02:57:20,Telangana,Warangal Rural,Siddhapur,23.4,,,
+2026-03-11 03:08:53,Telangana,Warangal Rural,Siddhapur,23.4,,,
+2026-03-11 10:22:26,Telangana,Warangal Rural,Siddhapur,28.7,48.0,Zone 4,Zone 4
+2026-03-11 15:09:49,Telangana,Warangal Rural,Siddhapur,33.5,29.0,Zone 4,Zone 4
+2026-03-11 15:26:59,Telangana,Warangal Rural,Siddhapur,33.5,29.0,Zone 4,Zone 4
+2026-03-11 18:53:44,Telangana,Warangal Rural,Siddhapur,28.2,54.0,Zone 4,Zone 5
+2026-03-11 19:35:41,Telangana,Warangal Rural,Siddhapur,28.2,54.0,Zone 4,Zone 5
+2026-03-11 20:00:30,Telangana,Warangal Rural,Siddhapur,26.7,62.0,Zone 4,Zone 5
+2026-03-11 23:00:58,Telangana,Warangal Rural,Siddhapur,24.7,86.0,Zone 4,Zone 5
+2026-03-11 23:16:53,Telangana,Warangal Rural,Siddhapur,24.7,86.0,Zone 4,Zone 5
+2026-03-12 00:21:06,Telangana,Warangal Rural,Siddhapur,24.4,80.0,Zone 4,Zone 5
+2026-03-12 00:58:11,Telangana,Warangal Rural,Siddhapur,24.4,,,
+2026-03-12 03:13:41,Telangana,Warangal Rural,Siddhapur,23.2,81.0,Zone 3,Zone 5
+2026-03-12 03:54:52,Telangana,Warangal Rural,Siddhapur,23.2,,,
+2026-03-12 11:19:15,Telangana,Warangal Rural,Siddhapur,29.4,51.0,Zone 4,Zone 5
+2026-03-12 11:31:11,Telangana,Warangal Rural,Siddhapur,29.4,51.0,Zone 4,Zone 5
+2026-03-12 15:10:26,Telangana,Warangal Rural,Siddhapur,34.6,31.0,Zone 4,Zone 5
+2026-03-12 15:27:56,Telangana,Warangal Rural,Siddhapur,34.6,31.0,Zone 4,Zone 5
+2026-03-12 18:23:48,Telangana,Warangal Rural,Siddhapur,32.0,39.0,Zone 4,Zone 5
+2026-03-12 21:26:50,Telangana,Warangal Rural,Siddhapur,26.5,54.0,Zone 4,Zone 4
+2026-03-13 00:20:55,Telangana,Warangal Rural,Siddhapur,25.0,61.0,Zone 4,Zone 4
+2026-03-13 00:37:19,Telangana,Warangal Rural,Siddhapur,25.0,61.0,Zone 4,Zone 4
+2026-03-13 02:20:06,Telangana,Warangal Rural,Siddhapur,24.2,74.0,Zone 3,Zone 5
+2026-03-13 03:00:44,Telangana,Warangal Rural,Siddhapur,24.2,,,
+2026-03-13 03:14:29,Telangana,Warangal Rural,Siddhapur,23.6,87.0,Zone 3,Zone 5
+2026-03-13 03:53:03,Telangana,Warangal Rural,Siddhapur,23.6,,,
+2026-03-13 11:16:51,Telangana,Warangal Rural,Siddhapur,30.3,55.0,Zone 4,Zone 5
+2026-03-13 11:29:46,Telangana,Warangal Rural,Siddhapur,30.3,55.0,Zone 4,Zone 5
+2026-03-13 15:23:48,Telangana,Warangal Rural,Siddhapur,34.3,36.0,Zone 4,Zone 5
+2026-03-13 16:04:16,Telangana,Warangal Rural,Siddhapur,34.3,,,
+2026-03-13 18:51:44,Telangana,Warangal Rural,Siddhapur,28.8,61.0,Zone 4,Zone 5
+2026-03-13 19:29:40,Telangana,Warangal Rural,Siddhapur,28.8,61.0,Zone 4,Zone 5
+2026-03-13 22:40:20,Telangana,Warangal Rural,Siddhapur,26.8,77.0,Zone 4,Zone 5
+2026-03-13 23:03:42,Telangana,Warangal Rural,Siddhapur,26.8,,,
+2026-03-14 02:02:17,Telangana,Warangal Rural,Siddhapur,24.1,95.0,Zone 4,Zone 5
+2026-03-14 02:20:54,Telangana,Warangal Rural,Siddhapur,24.1,95.0,Zone 4,Zone 5
+2026-03-14 04:56:04,Telangana,Warangal Rural,Siddhapur,23.3,99.0,Zone 3,Zone 5
+2026-03-14 05:09:06,Telangana,Warangal Rural,Siddhapur,23.3,99.0,Zone 3,Zone 5
+2026-03-14 08:18:01,Telangana,Warangal Rural,Siddhapur,22.8,100.0,Zone 3,Zone 5
+2026-03-14 09:38:57,Telangana,Warangal Rural,Siddhapur,,100.0,,
+2026-03-14 13:14:26,Telangana,Warangal Rural,Siddhapur,30.9,57.0,Zone 4,Zone 5
+2026-03-14 17:23:53,Telangana,Warangal Rural,Siddhapur,30.1,59.0,Zone 4,Zone 5
+2026-03-14 18:13:32,Telangana,Warangal Rural,Siddhapur,30.1,,,
+2026-03-14 19:56:14,Telangana,Warangal Rural,Siddhapur,27.5,76.0,Zone 4,Zone 5
+2026-03-14 20:12:41,Telangana,Warangal Rural,Siddhapur,27.5,76.0,Zone 4,Zone 5
+2026-03-15 00:04:04,Telangana,Warangal Rural,Siddhapur,25.1,,,
+2026-03-15 02:54:35,Telangana,Warangal Rural,Siddhapur,23.2,100.0,Zone 3,Zone 5
+2026-03-15 03:06:27,Telangana,Warangal Rural,Siddhapur,23.2,100.0,Zone 3,Zone 5
+2026-03-15 03:26:18,Telangana,Warangal Rural,Siddhapur,23.2,100.0,Zone 3,Zone 5
+2026-03-15 14:03:42,Telangana,Warangal Rural,Siddhapur,31.8,44.0,Zone 4,Zone 5
+2026-03-15 14:22:49,Telangana,Warangal Rural,Siddhapur,31.8,44.0,Zone 4,Zone 5
+2026-03-15 18:14:30,Telangana,Warangal Rural,Siddhapur,29.9,49.0,Zone 4,Zone 5
+2026-03-15 18:44:41,Telangana,Warangal Rural,Siddhapur,28.1,63.0,Zone 4,Zone 5
+2026-03-15 19:15:09,Telangana,Warangal Rural,Siddhapur,28.1,63.0,Zone 4,Zone 5
+2026-03-15 19:35:29,Telangana,Warangal Rural,Siddhapur,,63.0,,
+2026-03-16 01:07:45,Telangana,Warangal Rural,Siddhapur,24.5,95.0,Zone 4,Zone 5
+2026-03-16 01:55:57,Telangana,Warangal Rural,Siddhapur,24.5,,,
+2026-03-16 04:57:34,Telangana,Warangal Rural,Siddhapur,23.8,,,
+2026-03-16 05:10:06,Telangana,Warangal Rural,Siddhapur,23.8,,,
+2026-03-16 09:00:00,Telangana,Warangal Rural,Siddhapur,24.9,95.0,Zone 4,Zone 5
+2026-03-16 12:26:27,Telangana,Warangal Rural,Siddhapur,28.6,67.0,Zone 4,Zone 5
+2026-03-16 16:37:22,Telangana,Warangal Rural,Siddhapur,30.2,58.0,Zone 4,Zone 5
+2026-03-16 19:33:13,Telangana,Warangal Rural,Siddhapur,27.2,66.0,Zone 4,Zone 5
+2026-03-16 23:28:53,Telangana,Warangal Rural,Siddhapur,26.5,66.0,Zone 4,Zone 5
+2026-03-16 23:36:27,Telangana,Warangal Rural,Siddhapur,26.3,61.0,Zone 4,Zone 5
+2026-03-17 00:36:50,Telangana,Warangal Rural,Siddhapur,,61.0,,
+2026-03-17 03:07:23,Telangana,Warangal Rural,Siddhapur,23.7,62.0,Zone 3,Zone 4
+2026-03-17 03:22:06,Telangana,Warangal Rural,Siddhapur,23.7,62.0,Zone 3,Zone 4
+2026-03-17 13:09:00,Telangana,Warangal Rural,Siddhapur,30.0,51.0,Zone 4,Zone 5
+2026-03-17 17:12:41,Telangana,Warangal Rural,Siddhapur,29.6,56.0,Zone 4,Zone 5
+2026-03-17 17:24:06,Telangana,Warangal Rural,Siddhapur,29.6,56.0,Zone 4,Zone 5
+2026-03-17 20:40:58,Telangana,Warangal Rural,Siddhapur,26.5,66.0,Zone 4,Zone 5
+2026-03-17 21:34:32,Telangana,Warangal Rural,Siddhapur,,66.0,,
+2026-03-18 00:30:45,Telangana,Warangal Rural,Siddhapur,25.2,76.0,Zone 4,Zone 5
+2026-03-18 03:06:13,Telangana,Warangal Rural,Siddhapur,23.9,97.0,Zone 4,Zone 5
+2026-03-18 03:21:09,Telangana,Warangal Rural,Siddhapur,23.9,97.0,Zone 4,Zone 5
+2026-03-18 09:54:10,Telangana,Warangal Rural,Siddhapur,23.8,,,
+2026-03-18 10:46:12,Telangana,Warangal Rural,Siddhapur,23.1,85.0,Zone 3,Zone 5
+2026-03-18 11:32:31,Telangana,Warangal Rural,Siddhapur,,85.0,,
+2026-03-18 14:14:24,Telangana,Warangal Rural,Siddhapur,23.6,79.0,Zone 3,Zone 5
+2026-03-18 14:33:33,Telangana,Warangal Rural,Siddhapur,23.6,79.0,Zone 3,Zone 5
+2026-03-18 17:38:52,Telangana,Warangal Rural,Siddhapur,25.3,60.0,Zone 4,Zone 4
+2026-03-18 18:34:15,Telangana,Warangal Rural,Siddhapur,,60.0,,
+2026-03-18 19:33:40,Telangana,Warangal Rural,Siddhapur,,81.0,,
+2026-03-18 21:43:01,Telangana,Warangal Rural,Siddhapur,20.3,,,
+2026-03-19 00:39:27,Telangana,Warangal Rural,Siddhapur,19.3,100.0,Zone 3,Zone 4
+2026-03-19 00:47:58,Telangana,Warangal Rural,Siddhapur,19.3,100.0,Zone 3,Zone 4
+2026-03-19 01:32:51,Telangana,Warangal Rural,Siddhapur,,100.0,,
+2026-03-19 02:03:47,Telangana,Warangal Rural,Siddhapur,20.3,98.0,Zone 3,Zone 5
+2026-03-19 02:23:20,Telangana,Warangal Rural,Siddhapur,20.3,98.0,Zone 3,Zone 5
+2026-03-19 04:00:37,Telangana,Warangal Rural,Siddhapur,19.0,100.0,Zone 3,Zone 4
+2026-03-19 04:12:55,Telangana,Warangal Rural,Siddhapur,19.0,100.0,Zone 3,Zone 4
+2026-03-19 07:27:36,Telangana,Warangal Rural,Siddhapur,19.3,100.0,Zone 3,Zone 4
+2026-03-19 11:27:15,Telangana,Warangal Rural,Siddhapur,29.0,54.0,Zone 4,Zone 5
+2026-03-19 16:08:17,Telangana,Warangal Rural,Siddhapur,31.6,40.0,Zone 4,Zone 5
+2026-03-19 16:27:00,Telangana,Warangal Rural,Siddhapur,31.6,40.0,Zone 4,Zone 5
+2026-03-19 19:09:55,Telangana,Warangal Rural,Siddhapur,27.1,55.0,Zone 4,Zone 4
+2026-03-19 19:39:31,Telangana,Warangal Rural,Siddhapur,26.4,58.0,Zone 4,Zone 4
+2026-03-19 20:31:13,Telangana,Warangal Rural,Siddhapur,26.4,58.0,Zone 4,Zone 4
+2026-03-19 22:26:36,Telangana,Warangal Rural,Siddhapur,25.1,64.0,Zone 4,Zone 4
+2026-03-19 22:41:51,Telangana,Warangal Rural,Siddhapur,25.1,,,
+2026-03-20 01:34:09,Telangana,Warangal Rural,Siddhapur,22.3,84.0,Zone 3,Zone 5
+2026-03-20 02:04:43,Telangana,Warangal Rural,Siddhapur,22.3,,,
+2026-03-20 04:58:15,Telangana,Warangal Rural,Siddhapur,21.5,,,
+2026-03-20 05:10:44,Telangana,Warangal Rural,Siddhapur,21.5,,,
+2026-03-20 10:27:19,Telangana,Warangal Rural,Siddhapur,26.2,79.0,Zone 4,Zone 5
+2026-03-20 15:08:42,Telangana,Warangal Rural,Siddhapur,31.6,40.0,Zone 4,Zone 5
+2026-03-20 15:26:33,Telangana,Warangal Rural,Siddhapur,31.6,40.0,Zone 4,Zone 5
+2026-03-20 18:24:10,Telangana,Warangal Rural,Siddhapur,28.4,59.0,Zone 4,Zone 5
+2026-03-20 18:51:43,Telangana,Warangal Rural,Siddhapur,28.4,,,
+2026-03-20 19:57:50,Telangana,Warangal Rural,Siddhapur,26.4,75.0,Zone 4,Zone 5
+2026-03-20 20:22:50,Telangana,Warangal Rural,Siddhapur,26.4,75.0,Zone 4,Zone 5
+2026-03-20 21:40:48,Telangana,Warangal Rural,Siddhapur,24.9,83.0,Zone 4,Zone 5
+2026-03-20 22:10:26,Telangana,Warangal Rural,Siddhapur,24.9,83.0,Zone 4,Zone 5
+2026-03-21 00:13:59,Telangana,Warangal Rural,Siddhapur,24.8,84.0,Zone 4,Zone 5
+2026-03-21 00:36:14,Telangana,Warangal Rural,Siddhapur,,84.0,,
+2026-03-21 02:58:19,Telangana,Warangal Rural,Siddhapur,23.6,96.0,Zone 3,Zone 5
+2026-03-21 03:10:41,Telangana,Warangal Rural,Siddhapur,23.6,96.0,Zone 3,Zone 5
+2026-03-21 07:16:01,Telangana,Warangal Rural,Siddhapur,23.4,100.0,Zone 3,Zone 5
+2026-03-21 09:33:55,Telangana,Warangal Rural,Siddhapur,25.7,97.0,Zone 4,Zone 5
+2026-03-21 10:16:07,Telangana,Warangal Rural,Siddhapur,27.0,89.0,Zone 4,Zone 5
+2026-03-21 14:59:59,Telangana,Warangal Rural,Siddhapur,32.0,40.0,Zone 4,Zone 5
+2026-03-21 15:12:44,Telangana,Warangal Rural,Siddhapur,32.0,40.0,Zone 4,Zone 5
+2026-03-21 16:51:38,Telangana,Warangal Rural,Siddhapur,31.4,48.0,Zone 4,Zone 5
+2026-03-21 17:03:38,Telangana,Warangal Rural,Siddhapur,31.4,48.0,Zone 4,Zone 5
+2026-03-21 17:22:09,Telangana,Warangal Rural,Siddhapur,31.4,48.0,Zone 4,Zone 5
+2026-03-21 19:55:13,Telangana,Warangal Rural,Siddhapur,26.0,79.0,Zone 4,Zone 5
+2026-03-21 20:08:25,Telangana,Warangal Rural,Siddhapur,26.0,79.0,Zone 4,Zone 5
+2026-03-21 23:06:34,Telangana,Warangal Rural,Siddhapur,25.1,91.0,Zone 4,Zone 5
+2026-03-21 23:26:36,Telangana,Warangal Rural,Siddhapur,25.1,91.0,Zone 4,Zone 5
+2026-03-22 02:52:54,Telangana,Warangal Rural,Siddhapur,24.1,,,
+2026-03-22 03:06:01,Telangana,Warangal Rural,Siddhapur,24.1,,,
+2026-03-22 03:51:37,Telangana,Warangal Rural,Siddhapur,23.0,100.0,Zone 3,Zone 5
+2026-03-22 04:07:45,Telangana,Warangal Rural,Siddhapur,23.0,100.0,Zone 3,Zone 5
+2026-03-22 07:27:07,Telangana,Warangal Rural,Siddhapur,22.3,100.0,Zone 3,Zone 5
+2026-03-22 11:22:34,Telangana,Warangal Rural,Siddhapur,29.7,62.0,Zone 4,Zone 5
+2026-03-22 12:00:03,Telangana,Warangal Rural,Siddhapur,29.7,,,
+2026-03-22 12:16:53,Telangana,Warangal Rural,Siddhapur,29.7,,,
+2026-03-22 15:55:21,Telangana,Warangal Rural,Siddhapur,32.0,49.0,Zone 4,Zone 5
+2026-03-22 16:10:42,Telangana,Warangal Rural,Siddhapur,32.0,49.0,Zone 4,Zone 5
+2026-03-22 19:55:52,Telangana,Warangal Rural,Siddhapur,27.1,73.0,Zone 4,Zone 5
+2026-03-22 20:10:48,Telangana,Warangal Rural,Siddhapur,27.1,73.0,Zone 4,Zone 5
+2026-03-22 22:53:16,Telangana,Warangal Rural,Siddhapur,25.7,98.0,Zone 4,Zone 5
+2026-03-22 23:06:14,Telangana,Warangal Rural,Siddhapur,25.7,98.0,Zone 4,Zone 5
+2026-03-22 23:26:48,Telangana,Warangal Rural,Siddhapur,25.7,98.0,Zone 4,Zone 5
+2026-03-23 01:53:53,Telangana,Warangal Rural,Siddhapur,25.0,97.0,Zone 4,Zone 5
+2026-03-23 02:10:50,Telangana,Warangal Rural,Siddhapur,25.0,97.0,Zone 4,Zone 5
+2026-03-23 04:55:30,Telangana,Warangal Rural,Siddhapur,23.8,100.0,Zone 4,Zone 5
+2026-03-23 05:09:16,Telangana,Warangal Rural,Siddhapur,23.8,100.0,Zone 4,Zone 5
+2026-03-23 07:28:26,Telangana,Warangal Rural,Siddhapur,23.3,100.0,Zone 3,Zone 5
+2026-03-23 11:39:59,Telangana,Warangal Rural,Siddhapur,30.7,58.0,Zone 4,Zone 5
+2026-03-23 13:31:57,Telangana,Warangal Rural,Siddhapur,32.1,42.0,Zone 4,Zone 5
+2026-03-23 13:37:53,Telangana,Warangal Rural,Siddhapur,32.1,42.0,Zone 4,Zone 5
+2026-03-23 18:30:57,Telangana,Warangal Rural,Siddhapur,33.2,34.0,Zone 4,Zone 5
+2026-03-23 21:23:25,Telangana,Warangal Rural,Siddhapur,26.9,72.0,Zone 4,Zone 5
+2026-03-24 01:02:32,Telangana,Warangal Rural,Siddhapur,25.4,81.0,Zone 4,Zone 5
+2026-03-24 01:17:06,Telangana,Warangal Rural,Siddhapur,25.4,81.0,Zone 4,Zone 5
+2026-03-24 01:36:45,Telangana,Warangal Rural,Siddhapur,,81.0,,
+2026-03-24 04:00:08,Telangana,Warangal Rural,Siddhapur,23.5,,,
+2026-03-24 04:16:27,Telangana,Warangal Rural,Siddhapur,23.5,,,
+2026-03-24 07:20:02,Telangana,Warangal Rural,Siddhapur,23.1,100.0,Zone 3,Zone 5
+2026-03-24 11:28:53,Telangana,Warangal Rural,Siddhapur,29.1,61.0,Zone 4,Zone 5
+2026-03-24 11:40:31,Telangana,Warangal Rural,Siddhapur,29.1,61.0,Zone 4,Zone 5
+2026-03-24 15:25:00,Telangana,Warangal Rural,Siddhapur,32.4,45.0,Zone 4,Zone 5
+2026-03-24 15:37:00,Telangana,Warangal Rural,Siddhapur,32.4,45.0,Zone 4,Zone 5
+2026-03-24 17:38:18,Telangana,Warangal Rural,Siddhapur,31.5,49.0,Zone 4,Zone 5
+2026-03-24 21:35:18,Telangana,Warangal Rural,Siddhapur,26.9,69.0,Zone 4,Zone 5
+2026-03-25 00:29:51,Telangana,Warangal Rural,Siddhapur,25.6,91.0,Zone 4,Zone 5
+2026-03-25 00:49:49,Telangana,Warangal Rural,Siddhapur,25.6,,,
+2026-03-25 03:20:13,Telangana,Warangal Rural,Siddhapur,23.6,100.0,Zone 4,Zone 5
+2026-03-25 03:58:09,Telangana,Warangal Rural,Siddhapur,23.6,,,
+2026-03-25 04:14:13,Telangana,Warangal Rural,Siddhapur,23.6,,,
+2026-03-25 08:27:45,Telangana,Warangal Rural,Siddhapur,24.2,100.0,Zone 4,Zone 5
+2026-03-25 13:08:43,Telangana,Warangal Rural,Siddhapur,31.7,52.0,Zone 4,Zone 5
+2026-03-25 15:23:08,Telangana,Warangal Rural,Siddhapur,32.8,45.0,Zone 4,Zone 5
+2026-03-25 15:35:56,Telangana,Warangal Rural,Siddhapur,,45.0,,
+2026-03-25 19:15:28,Telangana,Warangal Rural,Siddhapur,29.1,61.0,Zone 4,Zone 5
+2026-03-25 21:39:19,Telangana,Warangal Rural,Siddhapur,27.3,68.0,Zone 4,Zone 5
+2026-03-25 22:15:41,Telangana,Warangal Rural,Siddhapur,27.3,68.0,Zone 4,Zone 5
+2026-03-26 01:15:48,Telangana,Warangal Rural,Siddhapur,25.5,87.0,Zone 4,Zone 5
+2026-03-26 01:35:30,Telangana,Warangal Rural,Siddhapur,25.5,87.0,Zone 4,Zone 5
+2026-03-26 04:21:50,Telangana,Warangal Rural,Siddhapur,23.6,100.0,Zone 4,Zone 5
+2026-03-26 05:02:45,Telangana,Warangal Rural,Siddhapur,23.6,,,
+2026-03-26 12:34:24,Telangana,Warangal Rural,Siddhapur,31.9,47.0,Zone 4,Zone 5
+2026-03-26 15:10:06,Telangana,Warangal Rural,Siddhapur,34.0,36.0,Zone 4,Zone 5
+2026-03-26 15:29:29,Telangana,Warangal Rural,Siddhapur,34.0,36.0,Zone 4,Zone 5
+2026-03-26 16:26:38,Telangana,Warangal Rural,Siddhapur,34.7,27.0,Zone 4,Zone 4
+2026-03-26 16:38:20,Telangana,Warangal Rural,Siddhapur,,27.0,,
+2026-03-26 19:38:55,Telangana,Warangal Rural,Siddhapur,28.8,57.0,Zone 4,Zone 5
+2026-03-26 22:46:55,Telangana,Warangal Rural,Siddhapur,27.2,58.0,Zone 4,Zone 5
+2026-03-26 23:31:04,Telangana,Warangal Rural,Siddhapur,27.2,58.0,Zone 4,Zone 5
+2026-03-27 00:49:26,Telangana,Warangal Rural,Siddhapur,25.4,76.0,Zone 4,Zone 5
+2026-03-27 01:28:23,Telangana,Warangal Rural,Siddhapur,25.4,76.0,Zone 4,Zone 5
+2026-03-27 03:57:29,Telangana,Warangal Rural,Siddhapur,23.7,82.0,Zone 3,Zone 5
+2026-03-27 04:15:13,Telangana,Warangal Rural,Siddhapur,23.7,82.0,Zone 3,Zone 5
+2026-03-27 10:36:40,Telangana,Warangal Rural,Siddhapur,29.1,61.0,Zone 4,Zone 5
+2026-03-27 14:37:08,Telangana,Warangal Rural,Siddhapur,35.1,36.0,Zone 4,Zone 5
+2026-03-27 15:23:33,Telangana,Warangal Rural,Siddhapur,35.1,36.0,Zone 4,Zone 5
+2026-03-27 15:35:53,Telangana,Warangal Rural,Siddhapur,,36.0,,
+2026-03-27 18:58:21,Telangana,Warangal Rural,Siddhapur,31.2,43.0,Zone 4,Zone 5
+2026-03-27 22:22:46,Telangana,Warangal Rural,Siddhapur,27.6,58.0,Zone 4,Zone 5
+2026-03-27 23:01:24,Telangana,Warangal Rural,Siddhapur,27.6,,,
+2026-03-28 02:06:24,Telangana,Warangal Rural,Siddhapur,25.5,80.0,Zone 4,Zone 5
+2026-03-28 02:24:01,Telangana,Warangal Rural,Siddhapur,25.5,80.0,Zone 4,Zone 5
+2026-03-28 05:00:45,Telangana,Warangal Rural,Siddhapur,24.4,86.0,Zone 4,Zone 5
+2026-03-28 05:13:12,Telangana,Warangal Rural,Siddhapur,24.4,86.0,Zone 4,Zone 5
+2026-03-28 12:26:15,Telangana,Warangal Rural,Siddhapur,32.8,45.0,Zone 4,Zone 5
+2026-03-28 16:56:47,Telangana,Warangal Rural,Siddhapur,35.2,,,
+2026-03-28 17:08:35,Telangana,Warangal Rural,Siddhapur,35.2,,,
+2026-03-28 19:20:03,Telangana,Warangal Rural,Siddhapur,30.3,51.0,Zone 4,Zone 5
+2026-03-28 19:37:25,Telangana,Warangal Rural,Siddhapur,30.3,51.0,Zone 4,Zone 5
+2026-03-28 20:00:33,Telangana,Warangal Rural,Siddhapur,30.3,,,
+2026-03-28 22:57:15,Telangana,Warangal Rural,Siddhapur,26.9,67.0,Zone 4,Zone 5
+2026-03-28 23:11:05,Telangana,Warangal Rural,Siddhapur,26.9,67.0,Zone 4,Zone 5
+2026-03-29 01:57:21,Telangana,Warangal Rural,Siddhapur,26.3,83.0,Zone 4,Zone 5
+2026-03-29 02:15:09,Telangana,Warangal Rural,Siddhapur,26.3,83.0,Zone 4,Zone 5
+2026-03-29 04:58:58,Telangana,Warangal Rural,Siddhapur,24.4,93.0,Zone 4,Zone 5
+2026-03-29 05:12:29,Telangana,Warangal Rural,Siddhapur,24.4,93.0,Zone 4,Zone 5
+2026-03-29 09:01:27,Telangana,Warangal Rural,Siddhapur,27.2,86.0,Zone 4,Zone 5
+2026-03-29 10:40:10,Telangana,Warangal Rural,Siddhapur,,71.0,,
+2026-03-29 16:00:52,Telangana,Warangal Rural,Siddhapur,35.3,39.0,Zone 4,Zone 5
+2026-03-29 16:19:24,Telangana,Warangal Rural,Siddhapur,35.3,39.0,Zone 4,Zone 5
+2026-03-29 19:38:37,Telangana,Warangal Rural,Siddhapur,29.1,57.0,Zone 4,Zone 5
+2026-03-29 20:02:43,Telangana,Warangal Rural,Siddhapur,29.1,57.0,Zone 4,Zone 5
+2026-03-29 20:34:28,Telangana,Warangal Rural,Siddhapur,,57.0,,
+2026-03-29 22:58:30,Telangana,Warangal Rural,Siddhapur,27.5,,,
+2026-03-29 23:12:51,Telangana,Warangal Rural,Siddhapur,27.5,,,
+2026-03-30 01:59:16,Telangana,Warangal Rural,Siddhapur,26.6,87.0,Zone 4,Zone 5
+2026-03-30 02:17:40,Telangana,Warangal Rural,Siddhapur,26.6,87.0,Zone 4,Zone 5
+2026-03-30 03:00:10,Telangana,Warangal Rural,Siddhapur,25.7,97.0,Zone 4,Zone 5
+2026-03-30 03:13:24,Telangana,Warangal Rural,Siddhapur,25.7,97.0,Zone 4,Zone 5
+2026-03-30 12:54:16,Telangana,Warangal Rural,Siddhapur,31.7,,,
+2026-03-30 16:30:49,Telangana,Warangal Rural,Siddhapur,33.0,49.0,Zone 4,Zone 5
+2026-03-30 20:32:50,Telangana,Warangal Rural,Siddhapur,29.3,65.0,Zone 4,Zone 5
+2026-03-30 23:04:44,Telangana,Warangal Rural,Siddhapur,27.6,70.0,Zone 4,Zone 5
+2026-03-30 23:23:57,Telangana,Warangal Rural,Siddhapur,27.6,70.0,Zone 4,Zone 5
+2026-03-31 02:29:13,Telangana,Warangal Rural,Siddhapur,25.4,99.0,Zone 4,Zone 5
+2026-03-31 03:10:24,Telangana,Warangal Rural,Siddhapur,25.4,,,
+2026-03-31 04:22:07,Telangana,Warangal Rural,Siddhapur,22.6,92.0,Zone 3,Zone 5
+2026-03-31 05:03:43,Telangana,Warangal Rural,Siddhapur,22.6,,,
+2026-03-31 08:56:04,Telangana,Warangal Rural,Siddhapur,23.2,,,
+2026-03-31 12:23:42,Telangana,Warangal Rural,Siddhapur,26.3,84.0,Zone 4,Zone 5
+2026-03-31 12:39:25,Telangana,Warangal Rural,Siddhapur,26.3,84.0,Zone 4,Zone 5
+2026-03-31 16:37:19,Telangana,Warangal Rural,Siddhapur,32.5,40.0,Zone 4,Zone 5
+2026-03-31 17:16:26,Telangana,Warangal Rural,Siddhapur,32.5,,,
+2026-03-31 20:31:03,Telangana,Warangal Rural,Siddhapur,26.5,76.0,Zone 4,Zone 5
+2026-03-31 20:46:11,Telangana,Warangal Rural,Siddhapur,26.5,,,
+2026-03-31 23:25:37,Telangana,Warangal Rural,Siddhapur,25.0,94.0,Zone 4,Zone 5
+2026-03-31 23:33:27,Telangana,Warangal Rural,Siddhapur,25.0,94.0,Zone 4,Zone 5
+2026-04-01 02:38:27,Telangana,Warangal Rural,Siddhapur,25.2,100.0,Zone 4,Zone 5
+2026-04-01 03:07:22,Telangana,Warangal Rural,Siddhapur,25.2,,,
+2026-04-01 10:53:17,Telangana,Warangal Rural,Siddhapur,29.4,,,
+2026-04-02 12:23:41,Telangana,Warangal Rural,Siddhapur,30.4,50.0,Zone 4,Zone 5
+2026-04-02 16:27:30,Telangana,Warangal Rural,Siddhapur,33.0,42.0,Zone 4,Zone 5
+2026-04-02 16:35:35,Telangana,Warangal Rural,Siddhapur,33.0,42.0,Zone 4,Zone 5
+2026-04-02 20:25:00,Telangana,Warangal Rural,Siddhapur,28.5,63.0,Zone 4,Zone 5
+2026-04-02 23:24:50,Telangana,Warangal Rural,Siddhapur,26.8,75.0,Zone 4,Zone 5
+2026-04-02 23:43:16,Telangana,Warangal Rural,Siddhapur,26.8,,,
+2026-04-03 02:22:37,Telangana,Warangal Rural,Siddhapur,26.4,79.0,Zone 4,Zone 5
+2026-04-03 03:05:44,Telangana,Warangal Rural,Siddhapur,26.4,,,
+2026-04-03 10:55:40,Telangana,Warangal Rural,Siddhapur,30.0,,,
+2026-04-03 11:42:25,Telangana,Warangal Rural,Siddhapur,31.8,49.0,Zone 4,Zone 5
+2026-04-03 12:21:13,Telangana,Warangal Rural,Siddhapur,31.8,49.0,Zone 4,Zone 5
+2026-04-03 16:55:14,Telangana,Warangal Rural,Siddhapur,35.3,36.0,Zone 4,Zone 5
+2026-04-03 17:06:56,Telangana,Warangal Rural,Siddhapur,35.3,36.0,Zone 4,Zone 5
+2026-04-03 17:35:02,Telangana,Warangal Rural,Siddhapur,,36.0,,
+2026-04-03 20:28:19,Telangana,Warangal Rural,Siddhapur,29.2,64.0,Zone 4,Zone 5
+2026-04-03 21:08:36,Telangana,Warangal Rural,Siddhapur,29.2,,,
+2026-04-04 00:13:43,Telangana,Warangal Rural,Siddhapur,27.6,,,
+2026-04-04 02:03:49,Telangana,Warangal Rural,Siddhapur,25.8,79.0,Zone 4,Zone 5
+2026-04-04 02:21:26,Telangana,Warangal Rural,Siddhapur,25.8,79.0,Zone 4,Zone 5
+2026-04-04 05:01:47,Telangana,Warangal Rural,Siddhapur,23.6,93.0,Zone 3,Zone 5
+2026-04-04 05:16:08,Telangana,Warangal Rural,Siddhapur,23.6,93.0,Zone 3,Zone 5
+2026-04-04 09:47:07,Telangana,Warangal Rural,Siddhapur,27.1,,,
+2026-04-04 14:08:55,Telangana,Warangal Rural,Siddhapur,34.3,38.0,Zone 4,Zone 5
+2026-04-04 14:27:38,Telangana,Warangal Rural,Siddhapur,34.3,38.0,Zone 4,Zone 5
+2026-04-04 15:06:00,Telangana,Warangal Rural,Siddhapur,33.7,37.0,Zone 4,Zone 5
+2026-04-04 15:22:19,Telangana,Warangal Rural,Siddhapur,33.7,37.0,Zone 4,Zone 5
+2026-04-04 19:22:25,Telangana,Warangal Rural,Siddhapur,29.8,53.0,Zone 4,Zone 5
+2026-04-04 19:38:51,Telangana,Warangal Rural,Siddhapur,29.8,53.0,Zone 4,Zone 5
+2026-04-04 22:21:01,Telangana,Warangal Rural,Siddhapur,27.1,65.0,Zone 4,Zone 5
+2026-04-04 22:58:16,Telangana,Warangal Rural,Siddhapur,27.1,,,
+2026-04-05 01:58:29,Telangana,Warangal Rural,Siddhapur,26.4,,,
+2026-04-05 04:59:42,Telangana,Warangal Rural,Siddhapur,24.7,94.0,Zone 4,Zone 5
+2026-04-05 05:11:54,Telangana,Warangal Rural,Siddhapur,24.7,94.0,Zone 4,Zone 5
+2026-04-05 10:40:30,Telangana,Warangal Rural,Siddhapur,29.4,,,
+2026-04-05 10:59:22,Telangana,Warangal Rural,Siddhapur,29.4,,,
+2026-04-05 15:07:27,Telangana,Warangal Rural,Siddhapur,33.8,44.0,Zone 4,Zone 5
+2026-04-05 15:23:14,Telangana,Warangal Rural,Siddhapur,33.8,44.0,Zone 4,Zone 5
+2026-04-05 19:24:09,Telangana,Warangal Rural,Siddhapur,29.4,63.0,Zone 4,Zone 5
+2026-04-05 19:39:15,Telangana,Warangal Rural,Siddhapur,29.4,63.0,Zone 4,Zone 5
+2026-04-05 20:04:07,Telangana,Warangal Rural,Siddhapur,29.4,,,
+2026-04-05 20:35:58,Telangana,Warangal Rural,Siddhapur,28.7,67.0,Zone 4,Zone 5
+2026-04-05 21:01:00,Telangana,Warangal Rural,Siddhapur,28.7,,,
+2026-04-05 22:58:42,Telangana,Warangal Rural,Siddhapur,27.7,80.0,Zone 4,Zone 5
+2026-04-05 23:13:51,Telangana,Warangal Rural,Siddhapur,27.7,80.0,Zone 4,Zone 5
+2026-04-06 02:18:24,Telangana,Warangal Rural,Siddhapur,26.3,84.0,Zone 4,Zone 5
+2026-04-06 02:59:58,Telangana,Warangal Rural,Siddhapur,26.3,,,
+2026-04-06 10:52:44,Telangana,Warangal Rural,Siddhapur,32.2,,,
+2026-04-06 16:11:28,Telangana,Warangal Rural,Siddhapur,34.4,,,
+2026-04-06 16:24:45,Telangana,Warangal Rural,Siddhapur,34.3,32.0,Zone 4,Zone 5
+2026-04-06 20:15:42,Telangana,Warangal Rural,Siddhapur,28.8,52.0,Zone 4,Zone 5
+2026-04-06 20:32:17,Telangana,Warangal Rural,Siddhapur,28.8,52.0,Zone 4,Zone 5
+2026-04-07 00:26:26,Telangana,Warangal Rural,Siddhapur,26.4,77.0,Zone 4,Zone 5
+2026-04-07 03:06:37,Telangana,Warangal Rural,Siddhapur,24.7,95.0,Zone 4,Zone 5
+2026-04-07 03:34:26,Telangana,Warangal Rural,Siddhapur,24.7,95.0,Zone 4,Zone 5
+2026-04-07 11:00:18,Telangana,Warangal Rural,Siddhapur,32.5,40.0,Zone 4,Zone 5
+2026-04-07 15:41:31,Telangana,Warangal Rural,Siddhapur,34.5,31.0,Zone 4,Zone 5
+2026-04-07 19:42:15,Telangana,Warangal Rural,Siddhapur,28.4,,,
+2026-04-07 20:36:23,Telangana,Warangal Rural,Siddhapur,28.5,43.0,Zone 4,Zone 4
+2026-04-07 23:28:13,Telangana,Warangal Rural,Siddhapur,26.1,66.0,Zone 4,Zone 5
+2026-04-08 00:04:29,Telangana,Warangal Rural,Siddhapur,25.5,70.0,Zone 4,Zone 5
+2026-04-08 00:33:17,Telangana,Warangal Rural,Siddhapur,,70.0,,
+2026-04-08 03:11:03,Telangana,Warangal Rural,Siddhapur,25.3,72.0,Zone 4,Zone 5
+2026-04-08 03:25:20,Telangana,Warangal Rural,Siddhapur,25.3,72.0,Zone 4,Zone 5
+2026-04-08 10:40:12,Telangana,Warangal Rural,Siddhapur,31.1,58.0,Zone 4,Zone 5
+2026-04-08 11:01:39,Telangana,Warangal Rural,Siddhapur,31.1,58.0,Zone 4,Zone 5
+2026-04-08 15:20:01,Telangana,Warangal Rural,Siddhapur,35.2,26.0,Zone 4,Zone 4
+2026-04-08 15:39:52,Telangana,Warangal Rural,Siddhapur,35.2,26.0,Zone 4,Zone 4
+2026-04-08 19:43:18,Telangana,Warangal Rural,Siddhapur,29.5,,,
+2026-04-08 22:48:55,Telangana,Warangal Rural,Siddhapur,28.1,54.0,Zone 4,Zone 5
+2026-04-09 02:15:15,Telangana,Warangal Rural,Siddhapur,26.4,94.0,Zone 4,Zone 5
+2026-04-09 02:29:38,Telangana,Warangal Rural,Siddhapur,26.4,94.0,Zone 4,Zone 5
+2026-04-09 05:07:11,Telangana,Warangal Rural,Siddhapur,25.4,100.0,Zone 4,Zone 5
+2026-04-09 05:21:59,Telangana,Warangal Rural,Siddhapur,25.4,100.0,Zone 4,Zone 5
+2026-04-09 15:26:14,Telangana,Warangal Rural,Siddhapur,34.7,32.0,Zone 4,Zone 5
+2026-04-09 15:42:02,Telangana,Warangal Rural,Siddhapur,34.7,,,
+2026-04-09 22:36:10,Telangana,Warangal Rural,Siddhapur,26.8,60.0,Zone 4,Zone 5
+2026-04-10 01:36:50,Telangana,Warangal Rural,Siddhapur,27.1,73.0,Zone 4,Zone 5
+2026-04-10 01:59:25,Telangana,Warangal Rural,Siddhapur,27.1,73.0,Zone 4,Zone 5
+2026-04-10 05:06:51,Telangana,Warangal Rural,Siddhapur,25.4,100.0,Zone 4,Zone 5
+2026-04-10 09:09:31,Telangana,Warangal Rural,Siddhapur,29.7,90.0,Zone 5,Zone 5
+2026-04-10 14:36:37,Telangana,Warangal Rural,Siddhapur,35.4,39.0,Zone 4,Zone 5
+2026-04-10 18:33:47,Telangana,Warangal Rural,Siddhapur,32.0,42.0,Zone 4,Zone 5
+2026-04-10 22:18:04,Telangana,Warangal Rural,Siddhapur,27.2,60.0,Zone 4,Zone 5
+2026-04-10 22:35:08,Telangana,Warangal Rural,Siddhapur,27.2,60.0,Zone 4,Zone 5
+2026-04-11 01:36:00,Telangana,Warangal Rural,Siddhapur,,74.0,,
+2026-04-11 02:04:24,Telangana,Warangal Rural,Siddhapur,27.1,74.0,Zone 4,Zone 5
+2026-04-11 02:24:21,Telangana,Warangal Rural,Siddhapur,27.1,74.0,Zone 4,Zone 5
+2026-04-11 05:19:35,Telangana,Warangal Rural,Siddhapur,25.7,100.0,Zone 4,Zone 5
+2026-04-11 10:45:35,Telangana,Warangal Rural,Siddhapur,30.4,,,
+2026-04-11 11:29:55,Telangana,Warangal Rural,Siddhapur,31.4,67.0,Zone 4,Zone 5
+2026-04-11 16:02:28,Telangana,Warangal Rural,Siddhapur,35.4,33.0,Zone 4,Zone 5
+2026-04-11 16:20:13,Telangana,Warangal Rural,Siddhapur,35.4,33.0,Zone 4,Zone 5
+2026-04-11 19:40:57,Telangana,Warangal Rural,Siddhapur,28.9,57.0,Zone 4,Zone 5
+2026-04-11 20:05:35,Telangana,Warangal Rural,Siddhapur,28.9,57.0,Zone 4,Zone 5
+2026-04-11 20:37:40,Telangana,Warangal Rural,Siddhapur,,57.0,,
+2026-04-11 23:13:16,Telangana,Warangal Rural,Siddhapur,25.7,94.0,Zone 4,Zone 5
+2026-04-12 00:10:57,Telangana,Warangal Rural,Siddhapur,25.8,91.0,Zone 4,Zone 5
+2026-04-12 00:32:44,Telangana,Warangal Rural,Siddhapur,,91.0,,
+2026-04-12 03:15:34,Telangana,Warangal Rural,Siddhapur,25.8,85.0,Zone 4,Zone 5
+2026-04-12 04:00:04,Telangana,Warangal Rural,Siddhapur,25.8,,,
+2026-04-12 16:24:45,Telangana,Warangal Rural,Siddhapur,35.8,34.0,Zone 4,Zone 5
+2026-04-12 17:03:30,Telangana,Warangal Rural,Siddhapur,35.8,,,
+2026-04-12 17:14:34,Telangana,Warangal Rural,Siddhapur,35.8,,,
+2026-04-12 18:26:31,Telangana,Warangal Rural,Siddhapur,32.5,47.0,Zone 4,Zone 5
+2026-04-12 18:52:49,Telangana,Warangal Rural,Siddhapur,32.5,,,
+2026-04-12 22:26:22,Telangana,Warangal Rural,Siddhapur,28.9,66.0,Zone 4,Zone 5
+2026-04-12 23:04:28,Telangana,Warangal Rural,Siddhapur,28.9,,,
+2026-04-13 01:09:03,Telangana,Warangal Rural,Siddhapur,26.9,72.0,Zone 4,Zone 5
+2026-04-13 01:20:38,Telangana,Warangal Rural,Siddhapur,26.9,72.0,Zone 4,Zone 5
+2026-04-13 02:03:43,Telangana,Warangal Rural,Siddhapur,26.4,79.0,Zone 4,Zone 5
+2026-04-13 02:20:56,Telangana,Warangal Rural,Siddhapur,26.4,79.0,Zone 4,Zone 5
+2026-04-13 05:19:57,Telangana,Warangal Rural,Siddhapur,25.0,100.0,Zone 4,Zone 5
+2026-04-13 09:18:53,Telangana,Warangal Rural,Siddhapur,28.5,89.0,Zone 4,Zone 5
+2026-04-13 14:05:08,Telangana,Warangal Rural,Siddhapur,35.7,37.0,Zone 4,Zone 5
+2026-04-13 18:50:56,Telangana,Warangal Rural,Siddhapur,34.2,,,
+2026-04-13 22:33:48,Telangana,Warangal Rural,Siddhapur,30.7,50.0,Zone 4,Zone 5
+2026-04-14 01:36:09,Telangana,Warangal Rural,Siddhapur,26.9,72.0,Zone 4,Zone 5
+2026-04-14 01:43:03,Telangana,Warangal Rural,Siddhapur,26.9,72.0,Zone 4,Zone 5
+2026-04-14 05:11:23,Telangana,Warangal Rural,Siddhapur,25.4,97.0,Zone 4,Zone 5
+2026-04-14 14:47:25,Telangana,Warangal Rural,Siddhapur,36.2,,,
+2026-04-14 16:32:56,Telangana,Warangal Rural,Siddhapur,36.4,38.0,Zone 4,Zone 5
+2026-04-14 16:45:39,Telangana,Warangal Rural,Siddhapur,36.4,,,
+2026-04-14 20:20:42,Telangana,Warangal Rural,Siddhapur,31.5,40.0,Zone 4,Zone 5
+2026-04-14 20:28:39,Telangana,Warangal Rural,Siddhapur,31.5,40.0,Zone 4,Zone 5
+2026-04-15 03:19:45,Telangana,Warangal Rural,Siddhapur,,58.0,,
+2026-04-15 03:34:08,Telangana,Warangal Rural,Siddhapur,25.8,58.0,Zone 4,Zone 4
+2026-04-15 04:13:47,Telangana,Warangal Rural,Siddhapur,25.8,,,
+2026-04-15 07:39:09,Telangana,Warangal Rural,Siddhapur,,95.0,,
+2026-04-15 16:29:22,Telangana,Warangal Rural,Siddhapur,37.3,32.0,Zone 4,Zone 5
+2026-04-15 17:27:28,Telangana,Warangal Rural,Siddhapur,36.7,32.0,Zone 4,Zone 5
+2026-04-15 18:13:13,Telangana,Warangal Rural,Siddhapur,35.0,37.0,Zone 4,Zone 5
+2026-04-15 22:32:36,Telangana,Warangal Rural,Siddhapur,30.7,48.0,Zone 4,Zone 5
+2026-04-16 01:12:24,Telangana,Warangal Rural,Siddhapur,27.8,69.0,Zone 4,Zone 5
+2026-04-16 01:33:29,Telangana,Warangal Rural,Siddhapur,,69.0,,
+2026-04-16 04:10:33,Telangana,Warangal Rural,Siddhapur,26.0,100.0,Zone 4,Zone 5
+2026-04-16 04:26:20,Telangana,Warangal Rural,Siddhapur,26.0,100.0,Zone 4,Zone 5
+2026-04-16 07:46:52,Telangana,Warangal Rural,Siddhapur,26.9,100.0,Zone 4,Zone 5
+2026-04-16 12:58:30,Telangana,Warangal Rural,Siddhapur,35.9,41.0,Zone 4,Zone 5
+2026-04-16 18:17:07,Telangana,Warangal Rural,Siddhapur,34.1,45.0,Zone 4,Zone 5
+2026-04-16 20:24:07,Telangana,Warangal Rural,Siddhapur,31.8,53.0,Zone 4,Zone 5
+2026-04-16 20:35:42,Telangana,Warangal Rural,Siddhapur,,53.0,,
+2026-04-16 23:37:50,Telangana,Warangal Rural,Siddhapur,28.1,82.0,Zone 4,Zone 5
+2026-04-16 23:46:21,Telangana,Warangal Rural,Siddhapur,28.1,82.0,Zone 4,Zone 5
+2026-04-17 03:12:38,Telangana,Warangal Rural,Siddhapur,26.3,100.0,Zone 4,Zone 5
+2026-04-17 03:26:34,Telangana,Warangal Rural,Siddhapur,26.3,100.0,Zone 4,Zone 5
+2026-04-17 11:42:19,Telangana,Warangal Rural,Siddhapur,33.3,59.0,Zone 4,Zone 5
+2026-04-17 16:23:55,Telangana,Warangal Rural,Siddhapur,37.1,23.0,Zone 4,Zone 5
+2026-04-17 16:39:12,Telangana,Warangal Rural,Siddhapur,37.1,23.0,Zone 4,Zone 5
+2026-04-17 20:24:35,Telangana,Warangal Rural,Siddhapur,31.8,49.0,Zone 4,Zone 5
+2026-04-17 21:11:56,Telangana,Warangal Rural,Siddhapur,31.8,,,
+2026-04-18 00:27:40,Telangana,Warangal Rural,Siddhapur,28.2,64.0,Zone 4,Zone 5
+2026-04-18 00:47:12,Telangana,Warangal Rural,Siddhapur,27.9,68.0,Zone 4,Zone 5
+2026-04-18 01:29:10,Telangana,Warangal Rural,Siddhapur,27.9,68.0,Zone 4,Zone 5
+2026-04-18 04:42:40,Telangana,Warangal Rural,Siddhapur,26.0,,,
+2026-04-18 05:08:09,Telangana,Warangal Rural,Siddhapur,26.0,,,
+2026-04-18 12:54:42,Telangana,Warangal Rural,Siddhapur,35.2,45.0,Zone 4,Zone 5
+2026-04-18 17:33:08,Telangana,Warangal Rural,Siddhapur,35.9,35.0,Zone 4,Zone 5
+2026-04-18 19:54:00,Telangana,Warangal Rural,Siddhapur,31.4,53.0,Zone 4,Zone 5
+2026-04-18 20:21:49,Telangana,Warangal Rural,Siddhapur,31.4,53.0,Zone 4,Zone 5
+2026-04-18 20:42:15,Telangana,Warangal Rural,Siddhapur,31.4,,,
+2026-04-19 00:14:15,Telangana,Warangal Rural,Siddhapur,29.6,60.0,Zone 4,Zone 5
+2026-04-19 00:36:25,Telangana,Warangal Rural,Siddhapur,,60.0,,
+2026-04-19 03:18:59,Telangana,Warangal Rural,Siddhapur,26.5,84.0,Zone 4,Zone 5
+2026-04-19 13:16:06,Telangana,Warangal Rural,Siddhapur,34.8,47.0,Zone 4,Zone 5
+2026-04-19 14:22:15,Telangana,Warangal Rural,Siddhapur,35.7,41.0,Zone 4,Zone 5
+2026-04-19 14:35:27,Telangana,Warangal Rural,Siddhapur,,41.0,,
+2026-04-19 18:26:45,Telangana,Warangal Rural,Siddhapur,33.5,44.0,Zone 4,Zone 5
+2026-04-19 18:53:50,Telangana,Warangal Rural,Siddhapur,33.5,,,
+2026-04-19 19:54:03,Telangana,Warangal Rural,Siddhapur,32.0,47.0,Zone 4,Zone 5
+2026-04-19 20:16:57,Telangana,Warangal Rural,Siddhapur,32.0,47.0,Zone 4,Zone 5
+2026-04-19 23:20:03,Telangana,Warangal Rural,Siddhapur,29.2,50.0,Zone 4,Zone 5
+2026-04-20 00:14:59,Telangana,Warangal Rural,Siddhapur,29.2,,,
+2026-04-20 03:04:36,Telangana,Warangal Rural,Siddhapur,27.1,68.0,Zone 4,Zone 5
+2026-04-20 03:19:41,Telangana,Warangal Rural,Siddhapur,27.1,68.0,Zone 4,Zone 5
+2026-04-20 17:33:50,Telangana,Warangal Rural,Siddhapur,,24.0,,
+2026-04-20 22:48:49,Telangana,Warangal Rural,Siddhapur,28.3,,,
+2026-04-21 02:31:27,Telangana,Warangal Rural,Siddhapur,27.1,91.0,Zone 4,Zone 5
+2026-04-21 05:11:32,Telangana,Warangal Rural,Siddhapur,26.3,96.0,Zone 4,Zone 5
+2026-04-21 05:26:50,Telangana,Warangal Rural,Siddhapur,26.3,96.0,Zone 4,Zone 5
+2026-04-21 09:09:52,Telangana,Warangal Rural,Siddhapur,28.7,91.0,Zone 4,Zone 5
+2026-04-21 13:51:55,Telangana,Warangal Rural,Siddhapur,36.3,33.0,Zone 4,Zone 5
+2026-04-21 18:50:07,Telangana,Warangal Rural,Siddhapur,34.0,,,
+2026-04-21 22:29:09,Telangana,Warangal Rural,Siddhapur,30.9,54.0,Zone 4,Zone 5
+2026-04-21 23:09:21,Telangana,Warangal Rural,Siddhapur,30.9,,,
+2026-04-22 02:19:56,Telangana,Warangal Rural,Siddhapur,29.1,56.0,Zone 4,Zone 5
+2026-04-22 02:56:33,Telangana,Warangal Rural,Siddhapur,29.1,,,
+2026-04-22 10:54:36,Telangana,Warangal Rural,Siddhapur,33.9,,,
+2026-04-22 11:39:34,Telangana,Warangal Rural,Siddhapur,34.5,33.0,Zone 4,Zone 5
+2026-04-22 16:33:54,Telangana,Warangal Rural,Siddhapur,37.2,27.0,Zone 4,Zone 5
+2026-04-22 16:51:52,Telangana,Warangal Rural,Siddhapur,37.2,,,
+2026-04-22 20:24:36,Telangana,Warangal Rural,Siddhapur,30.9,35.0,Zone 4,Zone 4
+2026-04-22 20:41:20,Telangana,Warangal Rural,Siddhapur,30.9,,,
+2026-04-23 00:15:54,Telangana,Warangal Rural,Siddhapur,29.0,47.0,Zone 4,Zone 5
+2026-04-23 00:51:27,Telangana,Warangal Rural,Siddhapur,28.6,50.0,Zone 4,Zone 5
+2026-04-23 04:15:32,Telangana,Warangal Rural,Siddhapur,26.4,65.0,Zone 4,Zone 5
+2026-04-23 14:33:27,Telangana,Warangal Rural,Siddhapur,,26.0,,
+2026-04-23 18:52:26,Telangana,Warangal Rural,Siddhapur,33.5,,,
+2026-04-23 21:51:22,Telangana,Warangal Rural,Siddhapur,30.4,46.0,Zone 4,Zone 5
+2026-04-24 02:06:08,Telangana,Warangal Rural,Siddhapur,27.8,55.0,Zone 4,Zone 5
+2026-04-24 02:20:45,Telangana,Warangal Rural,Siddhapur,27.8,55.0,Zone 4,Zone 5
+2026-04-24 04:59:24,Telangana,Warangal Rural,Siddhapur,26.3,61.0,Zone 4,Zone 5
+2026-04-24 05:13:23,Telangana,Warangal Rural,Siddhapur,26.3,61.0,Zone 4,Zone 5
+2026-04-24 09:32:31,Telangana,Warangal Rural,Siddhapur,30.4,52.0,Zone 4,Zone 5
+2026-04-24 15:18:08,Telangana,Warangal Rural,Siddhapur,38.1,25.0,Zone 4,Zone 5
+2026-04-24 19:33:59,Telangana,Warangal Rural,Siddhapur,33.4,38.0,Zone 4,Zone 5
+2026-04-24 23:05:55,Telangana,Warangal Rural,Siddhapur,30.1,52.0,Zone 4,Zone 5
+2026-04-24 23:19:21,Telangana,Warangal Rural,Siddhapur,30.1,52.0,Zone 4,Zone 5
+2026-04-24 23:41:37,Telangana,Warangal Rural,Siddhapur,30.1,,,

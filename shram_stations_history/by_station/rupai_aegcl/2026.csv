@@ -1,0 +1,983 @@
+logged_at_ist,state,district,station,Ta_C,RH_pct,zone_light,zone_hard
+2026-01-21 03:34:30,Assam,Tinsukia,Rupai Aegcl,,100.0,,
+2026-01-21 03:39:30,Assam,Tinsukia,Rupai Aegcl,,100.0,,
+2026-01-21 07:08:27,Assam,Tinsukia,Rupai Aegcl,12.1,100.0,Zone 2,Zone 4
+2026-01-21 08:10:40,Assam,Tinsukia,Rupai Aegcl,14.9,100.0,Zone 3,Zone 4
+2026-01-21 08:17:18,Assam,Tinsukia,Rupai Aegcl,14.9,100.0,Zone 3,Zone 4
+2026-01-21 14:38:36,Assam,Tinsukia,Rupai Aegcl,25.4,47.0,Zone 4,Zone 4
+2026-01-21 14:45:04,Assam,Tinsukia,Rupai Aegcl,25.4,47.0,Zone 4,Zone 4
+2026-01-21 15:35:54,Assam,Tinsukia,Rupai Aegcl,25.4,48.0,Zone 4,Zone 4
+2026-01-21 15:41:30,Assam,Tinsukia,Rupai Aegcl,25.4,48.0,Zone 4,Zone 4
+2026-01-21 16:35:49,Assam,Tinsukia,Rupai Aegcl,22.3,67.0,Zone 3,Zone 4
+2026-01-21 16:40:44,Assam,Tinsukia,Rupai Aegcl,22.3,67.0,Zone 3,Zone 4
+2026-01-21 17:35:20,Assam,Tinsukia,Rupai Aegcl,18.3,88.0,Zone 3,Zone 4
+2026-01-21 17:45:32,Assam,Tinsukia,Rupai Aegcl,18.3,88.0,Zone 3,Zone 4
+2026-01-21 18:48:41,Assam,Tinsukia,Rupai Aegcl,17.3,95.0,Zone 3,Zone 4
+2026-01-21 18:53:23,Assam,Tinsukia,Rupai Aegcl,17.0,96.0,Zone 3,Zone 4
+2026-01-21 19:39:21,Assam,Tinsukia,Rupai Aegcl,16.3,100.0,Zone 3,Zone 4
+2026-01-21 19:45:39,Assam,Tinsukia,Rupai Aegcl,16.3,100.0,Zone 3,Zone 4
+2026-01-21 20:38:20,Assam,Tinsukia,Rupai Aegcl,15.1,100.0,Zone 3,Zone 4
+2026-01-21 20:43:45,Assam,Tinsukia,Rupai Aegcl,15.1,100.0,Zone 3,Zone 4
+2026-01-21 21:38:05,Assam,Tinsukia,Rupai Aegcl,14.2,100.0,Zone 3,Zone 4
+2026-01-21 21:45:18,Assam,Tinsukia,Rupai Aegcl,14.2,100.0,Zone 3,Zone 4
+2026-01-21 22:52:55,Assam,Tinsukia,Rupai Aegcl,14.1,100.0,Zone 3,Zone 4
+2026-01-21 22:59:29,Assam,Tinsukia,Rupai Aegcl,14.1,100.0,Zone 3,Zone 4
+2026-01-21 23:43:45,Assam,Tinsukia,Rupai Aegcl,13.6,100.0,Zone 2,Zone 4
+2026-01-21 23:50:07,Assam,Tinsukia,Rupai Aegcl,13.6,100.0,Zone 2,Zone 4
+2026-01-22 00:41:10,Assam,Tinsukia,Rupai Aegcl,12.9,100.0,Zone 2,Zone 4
+2026-01-22 00:45:21,Assam,Tinsukia,Rupai Aegcl,12.9,100.0,Zone 2,Zone 4
+2026-01-22 01:37:18,Assam,Tinsukia,Rupai Aegcl,12.4,100.0,Zone 2,Zone 4
+2026-01-22 01:43:44,Assam,Tinsukia,Rupai Aegcl,12.4,100.0,Zone 2,Zone 4
+2026-01-22 02:37:50,Assam,Tinsukia,Rupai Aegcl,11.9,100.0,Zone 2,Zone 4
+2026-01-22 02:43:36,Assam,Tinsukia,Rupai Aegcl,11.9,100.0,Zone 2,Zone 4
+2026-01-22 03:35:38,Assam,Tinsukia,Rupai Aegcl,11.4,100.0,Zone 2,Zone 4
+2026-01-22 03:40:28,Assam,Tinsukia,Rupai Aegcl,11.4,100.0,Zone 2,Zone 4
+2026-01-22 04:36:04,Assam,Tinsukia,Rupai Aegcl,10.8,100.0,Zone 2,Zone 4
+2026-01-22 04:40:52,Assam,Tinsukia,Rupai Aegcl,10.8,100.0,Zone 2,Zone 4
+2026-01-22 07:02:57,Assam,Tinsukia,Rupai Aegcl,10.9,100.0,Zone 2,Zone 4
+2026-01-22 07:07:59,Assam,Tinsukia,Rupai Aegcl,11.4,100.0,Zone 2,Zone 4
+2026-01-22 08:13:53,Assam,Tinsukia,Rupai Aegcl,14.2,100.0,Zone 3,Zone 4
+2026-01-22 08:21:39,Assam,Tinsukia,Rupai Aegcl,15.4,100.0,Zone 3,Zone 4
+2026-01-22 09:03:32,Assam,Tinsukia,Rupai Aegcl,17.7,90.0,Zone 3,Zone 4
+2026-01-22 09:09:51,Assam,Tinsukia,Rupai Aegcl,19.0,81.0,Zone 3,Zone 4
+2026-01-22 09:52:39,Assam,Tinsukia,Rupai Aegcl,21.0,72.0,Zone 3,Zone 4
+2026-01-22 09:57:44,Assam,Tinsukia,Rupai Aegcl,21.0,72.0,Zone 3,Zone 4
+2026-01-22 10:40:02,Assam,Tinsukia,Rupai Aegcl,22.6,63.0,Zone 3,Zone 4
+2026-01-22 10:45:26,Assam,Tinsukia,Rupai Aegcl,22.6,,,
+2026-01-22 11:35:11,Assam,Tinsukia,Rupai Aegcl,25.1,49.0,Zone 3,Zone 4
+2026-01-22 11:43:29,Assam,Tinsukia,Rupai Aegcl,25.1,49.0,Zone 3,Zone 4
+2026-01-22 12:38:31,Assam,Tinsukia,Rupai Aegcl,25.5,48.0,Zone 4,Zone 4
+2026-01-22 12:44:22,Assam,Tinsukia,Rupai Aegcl,25.5,48.0,Zone 4,Zone 4
+2026-01-22 13:34:52,Assam,Tinsukia,Rupai Aegcl,26.3,43.0,Zone 4,Zone 4
+2026-01-22 13:42:34,Assam,Tinsukia,Rupai Aegcl,26.6,43.0,Zone 4,Zone 4
+2026-01-22 14:39:04,Assam,Tinsukia,Rupai Aegcl,26.0,44.0,Zone 4,Zone 4
+2026-01-22 14:45:07,Assam,Tinsukia,Rupai Aegcl,26.0,44.0,Zone 4,Zone 4
+2026-01-22 15:42:04,Assam,Tinsukia,Rupai Aegcl,25.0,54.0,Zone 3,Zone 4
+2026-01-22 16:36:05,Assam,Tinsukia,Rupai Aegcl,22.3,71.0,Zone 3,Zone 4
+2026-01-22 16:41:08,Assam,Tinsukia,Rupai Aegcl,22.3,71.0,Zone 3,Zone 4
+2026-01-22 17:35:22,Assam,Tinsukia,Rupai Aegcl,18.2,91.0,Zone 3,Zone 4
+2026-01-22 17:46:08,Assam,Tinsukia,Rupai Aegcl,18.2,91.0,Zone 3,Zone 4
+2026-01-22 18:48:50,Assam,Tinsukia,Rupai Aegcl,17.1,,,
+2026-01-22 18:54:01,Assam,Tinsukia,Rupai Aegcl,17.1,,,
+2026-01-22 19:40:03,Assam,Tinsukia,Rupai Aegcl,15.7,100.0,Zone 3,Zone 4
+2026-01-22 20:38:12,Assam,Tinsukia,Rupai Aegcl,14.8,100.0,Zone 3,Zone 4
+2026-01-22 20:43:51,Assam,Tinsukia,Rupai Aegcl,14.8,100.0,Zone 3,Zone 4
+2026-01-22 21:37:02,Assam,Tinsukia,Rupai Aegcl,14.2,100.0,Zone 3,Zone 4
+2026-01-22 21:43:32,Assam,Tinsukia,Rupai Aegcl,14.2,100.0,Zone 3,Zone 4
+2026-01-22 22:38:56,Assam,Tinsukia,Rupai Aegcl,13.6,100.0,Zone 2,Zone 4
+2026-01-22 22:43:38,Assam,Tinsukia,Rupai Aegcl,13.6,100.0,Zone 2,Zone 4
+2026-01-22 23:35:34,Assam,Tinsukia,Rupai Aegcl,13.4,100.0,Zone 2,Zone 4
+2026-01-22 23:41:53,Assam,Tinsukia,Rupai Aegcl,13.4,100.0,Zone 2,Zone 4
+2026-01-23 00:38:15,Assam,Tinsukia,Rupai Aegcl,12.8,100.0,Zone 2,Zone 4
+2026-01-23 00:42:02,Assam,Tinsukia,Rupai Aegcl,12.8,100.0,Zone 2,Zone 4
+2026-01-23 01:34:34,Assam,Tinsukia,Rupai Aegcl,12.5,100.0,Zone 2,Zone 4
+2026-01-23 01:40:32,Assam,Tinsukia,Rupai Aegcl,12.1,100.0,Zone 2,Zone 4
+2026-01-23 02:35:20,Assam,Tinsukia,Rupai Aegcl,11.9,100.0,Zone 2,Zone 4
+2026-01-23 02:40:03,Assam,Tinsukia,Rupai Aegcl,11.9,100.0,Zone 2,Zone 4
+2026-01-23 03:34:28,Assam,Tinsukia,Rupai Aegcl,11.5,100.0,Zone 2,Zone 4
+2026-01-23 03:39:22,Assam,Tinsukia,Rupai Aegcl,11.4,100.0,Zone 2,Zone 4
+2026-01-23 04:34:47,Assam,Tinsukia,Rupai Aegcl,11.4,100.0,Zone 2,Zone 4
+2026-01-23 04:39:54,Assam,Tinsukia,Rupai Aegcl,11.3,100.0,Zone 2,Zone 4
+2026-01-23 07:02:38,Assam,Tinsukia,Rupai Aegcl,11.0,100.0,Zone 2,Zone 4
+2026-01-23 07:08:03,Assam,Tinsukia,Rupai Aegcl,11.7,100.0,Zone 2,Zone 4
+2026-01-23 08:10:25,Assam,Tinsukia,Rupai Aegcl,14.7,100.0,Zone 3,Zone 4
+2026-01-23 08:18:21,Assam,Tinsukia,Rupai Aegcl,14.7,100.0,Zone 3,Zone 4
+2026-01-23 09:02:46,Assam,Tinsukia,Rupai Aegcl,18.5,88.0,Zone 3,Zone 4
+2026-01-23 09:07:57,Assam,Tinsukia,Rupai Aegcl,18.9,86.0,Zone 3,Zone 4
+2026-01-23 09:49:09,Assam,Tinsukia,Rupai Aegcl,21.8,69.0,Zone 3,Zone 4
+2026-01-23 09:55:00,Assam,Tinsukia,Rupai Aegcl,21.8,69.0,Zone 3,Zone 4
+2026-01-23 10:38:57,Assam,Tinsukia,Rupai Aegcl,23.7,60.0,Zone 3,Zone 4
+2026-01-23 10:44:04,Assam,Tinsukia,Rupai Aegcl,23.7,60.0,Zone 3,Zone 4
+2026-01-23 11:35:01,Assam,Tinsukia,Rupai Aegcl,25.6,52.0,Zone 4,Zone 4
+2026-01-23 11:43:02,Assam,Tinsukia,Rupai Aegcl,25.6,52.0,Zone 4,Zone 4
+2026-01-23 12:37:38,Assam,Tinsukia,Rupai Aegcl,26.0,47.0,Zone 4,Zone 4
+2026-01-23 12:42:24,Assam,Tinsukia,Rupai Aegcl,26.0,47.0,Zone 4,Zone 4
+2026-01-23 13:34:39,Assam,Tinsukia,Rupai Aegcl,27.2,43.0,Zone 4,Zone 4
+2026-01-23 13:41:53,Assam,Tinsukia,Rupai Aegcl,26.3,45.0,Zone 4,Zone 4
+2026-01-23 14:37:11,Assam,Tinsukia,Rupai Aegcl,27.6,41.0,Zone 4,Zone 4
+2026-01-23 14:43:22,Assam,Tinsukia,Rupai Aegcl,27.6,41.0,Zone 4,Zone 4
+2026-01-23 15:34:41,Assam,Tinsukia,Rupai Aegcl,26.6,45.0,Zone 4,Zone 4
+2026-01-23 15:40:25,Assam,Tinsukia,Rupai Aegcl,26.9,46.0,Zone 4,Zone 4
+2026-01-23 16:35:32,Assam,Tinsukia,Rupai Aegcl,22.9,67.0,Zone 3,Zone 4
+2026-01-23 16:39:46,Assam,Tinsukia,Rupai Aegcl,22.9,67.0,Zone 3,Zone 4
+2026-01-23 17:35:40,Assam,Tinsukia,Rupai Aegcl,18.8,90.0,Zone 3,Zone 4
+2026-01-23 17:45:31,Assam,Tinsukia,Rupai Aegcl,18.8,90.0,Zone 3,Zone 4
+2026-01-23 18:47:42,Assam,Tinsukia,Rupai Aegcl,17.1,100.0,Zone 3,Zone 4
+2026-01-23 18:52:44,Assam,Tinsukia,Rupai Aegcl,16.9,100.0,Zone 3,Zone 4
+2026-01-23 19:36:45,Assam,Tinsukia,Rupai Aegcl,16.0,100.0,Zone 3,Zone 4
+2026-01-23 19:41:23,Assam,Tinsukia,Rupai Aegcl,16.0,100.0,Zone 3,Zone 4
+2026-01-23 20:35:52,Assam,Tinsukia,Rupai Aegcl,15.0,100.0,Zone 3,Zone 4
+2026-01-23 20:41:36,Assam,Tinsukia,Rupai Aegcl,15.0,100.0,Zone 3,Zone 4
+2026-01-23 21:35:42,Assam,Tinsukia,Rupai Aegcl,14.6,100.0,Zone 3,Zone 4
+2026-01-23 21:41:54,Assam,Tinsukia,Rupai Aegcl,14.6,100.0,Zone 3,Zone 4
+2026-01-23 22:37:30,Assam,Tinsukia,Rupai Aegcl,14.0,100.0,Zone 2,Zone 4
+2026-01-23 22:42:32,Assam,Tinsukia,Rupai Aegcl,14.0,100.0,Zone 2,Zone 4
+2026-01-23 23:35:04,Assam,Tinsukia,Rupai Aegcl,13.9,100.0,Zone 2,Zone 4
+2026-01-23 23:42:45,Assam,Tinsukia,Rupai Aegcl,13.9,100.0,Zone 2,Zone 4
+2026-01-24 00:37:35,Assam,Tinsukia,Rupai Aegcl,13.3,100.0,Zone 2,Zone 4
+2026-01-24 00:42:23,Assam,Tinsukia,Rupai Aegcl,13.3,100.0,Zone 2,Zone 4
+2026-01-24 01:34:30,Assam,Tinsukia,Rupai Aegcl,12.7,100.0,Zone 2,Zone 4
+2026-01-24 01:39:53,Assam,Tinsukia,Rupai Aegcl,12.8,100.0,Zone 2,Zone 4
+2026-01-24 02:34:32,Assam,Tinsukia,Rupai Aegcl,12.8,100.0,Zone 2,Zone 4
+2026-01-24 02:38:42,Assam,Tinsukia,Rupai Aegcl,12.8,100.0,Zone 2,Zone 4
+2026-01-24 03:34:11,Assam,Tinsukia,Rupai Aegcl,12.3,100.0,Zone 2,Zone 4
+2026-01-24 03:38:11,Assam,Tinsukia,Rupai Aegcl,11.7,100.0,Zone 2,Zone 4
+2026-01-24 04:34:34,Assam,Tinsukia,Rupai Aegcl,11.5,100.0,Zone 2,Zone 4
+2026-01-24 04:39:17,Assam,Tinsukia,Rupai Aegcl,11.4,100.0,Zone 2,Zone 4
+2026-01-24 07:02:16,Assam,Tinsukia,Rupai Aegcl,11.4,100.0,Zone 2,Zone 4
+2026-01-24 07:07:37,Assam,Tinsukia,Rupai Aegcl,12.0,100.0,Zone 2,Zone 4
+2026-01-24 08:07:20,Assam,Tinsukia,Rupai Aegcl,15.7,100.0,Zone 3,Zone 4
+2026-01-24 08:14:18,Assam,Tinsukia,Rupai Aegcl,15.7,100.0,Zone 3,Zone 4
+2026-01-24 09:01:37,Assam,Tinsukia,Rupai Aegcl,18.5,86.0,Zone 3,Zone 4
+2026-01-24 09:06:56,Assam,Tinsukia,Rupai Aegcl,19.8,77.0,Zone 3,Zone 4
+2026-01-24 09:44:59,Assam,Tinsukia,Rupai Aegcl,21.1,69.0,Zone 3,Zone 4
+2026-01-24 09:49:47,Assam,Tinsukia,Rupai Aegcl,22.9,63.0,Zone 3,Zone 4
+2026-01-24 10:35:34,Assam,Tinsukia,Rupai Aegcl,23.5,56.0,Zone 3,Zone 4
+2026-01-24 10:39:57,Assam,Tinsukia,Rupai Aegcl,23.5,56.0,Zone 3,Zone 4
+2026-01-24 11:34:21,Assam,Tinsukia,Rupai Aegcl,25.0,50.0,Zone 3,Zone 4
+2026-01-24 11:42:08,Assam,Tinsukia,Rupai Aegcl,25.2,50.0,Zone 3,Zone 4
+2026-01-24 12:35:07,Assam,Tinsukia,Rupai Aegcl,26.7,46.0,Zone 4,Zone 4
+2026-01-24 12:39:01,Assam,Tinsukia,Rupai Aegcl,26.7,46.0,Zone 4,Zone 4
+2026-01-24 13:34:39,Assam,Tinsukia,Rupai Aegcl,26.8,43.0,Zone 4,Zone 4
+2026-01-24 13:40:44,Assam,Tinsukia,Rupai Aegcl,26.4,42.0,Zone 4,Zone 4
+2026-01-24 14:33:59,Assam,Tinsukia,Rupai Aegcl,27.5,43.0,Zone 4,Zone 4
+2026-01-24 14:38:51,Assam,Tinsukia,Rupai Aegcl,26.9,45.0,Zone 4,Zone 4
+2026-01-24 15:34:14,Assam,Tinsukia,Rupai Aegcl,26.4,48.0,Zone 4,Zone 4
+2026-01-24 15:38:46,Assam,Tinsukia,Rupai Aegcl,26.0,50.0,Zone 4,Zone 4
+2026-01-24 16:34:19,Assam,Tinsukia,Rupai Aegcl,24.2,60.0,Zone 3,Zone 4
+2026-01-24 16:37:51,Assam,Tinsukia,Rupai Aegcl,23.2,65.0,Zone 3,Zone 4
+2026-01-24 17:34:48,Assam,Tinsukia,Rupai Aegcl,19.7,86.0,Zone 3,Zone 4
+2026-01-24 17:42:45,Assam,Tinsukia,Rupai Aegcl,18.9,86.0,Zone 3,Zone 4
+2026-01-24 18:43:00,Assam,Tinsukia,Rupai Aegcl,16.8,97.0,Zone 3,Zone 4
+2026-01-24 18:46:54,Assam,Tinsukia,Rupai Aegcl,16.8,97.0,Zone 3,Zone 4
+2026-01-24 19:34:16,Assam,Tinsukia,Rupai Aegcl,16.0,100.0,Zone 3,Zone 4
+2026-01-24 19:38:06,Assam,Tinsukia,Rupai Aegcl,15.7,100.0,Zone 3,Zone 4
+2026-01-24 20:34:23,Assam,Tinsukia,Rupai Aegcl,15.0,100.0,Zone 3,Zone 4
+2026-01-24 20:37:58,Assam,Tinsukia,Rupai Aegcl,15.0,100.0,Zone 3,Zone 4
+2026-01-24 21:34:17,Assam,Tinsukia,Rupai Aegcl,14.5,100.0,Zone 3,Zone 4
+2026-01-24 21:44:13,Assam,Tinsukia,Rupai Aegcl,13.8,100.0,Zone 2,Zone 4
+2026-01-24 22:34:16,Assam,Tinsukia,Rupai Aegcl,13.9,100.0,Zone 2,Zone 4
+2026-01-24 22:38:03,Assam,Tinsukia,Rupai Aegcl,14.2,100.0,Zone 3,Zone 4
+2026-01-24 23:34:48,Assam,Tinsukia,Rupai Aegcl,14.4,100.0,Zone 3,Zone 4
+2026-01-24 23:41:35,Assam,Tinsukia,Rupai Aegcl,14.1,100.0,Zone 3,Zone 4
+2026-01-25 00:33:57,Assam,Tinsukia,Rupai Aegcl,13.7,100.0,Zone 2,Zone 4
+2026-01-25 00:37:40,Assam,Tinsukia,Rupai Aegcl,14.0,100.0,Zone 2,Zone 4
+2026-01-25 01:34:44,Assam,Tinsukia,Rupai Aegcl,12.6,100.0,Zone 2,Zone 4
+2026-01-25 01:38:53,Assam,Tinsukia,Rupai Aegcl,12.6,100.0,Zone 2,Zone 4
+2026-01-25 02:34:22,Assam,Tinsukia,Rupai Aegcl,12.6,100.0,Zone 2,Zone 4
+2026-01-25 02:38:10,Assam,Tinsukia,Rupai Aegcl,12.6,100.0,Zone 2,Zone 4
+2026-01-25 03:34:23,Assam,Tinsukia,Rupai Aegcl,12.6,100.0,Zone 2,Zone 4
+2026-01-25 03:38:41,Assam,Tinsukia,Rupai Aegcl,12.5,100.0,Zone 2,Zone 4
+2026-01-25 04:34:20,Assam,Tinsukia,Rupai Aegcl,12.2,100.0,Zone 2,Zone 4
+2026-01-25 04:38:30,Assam,Tinsukia,Rupai Aegcl,11.6,100.0,Zone 2,Zone 4
+2026-01-25 07:02:57,Assam,Tinsukia,Rupai Aegcl,12.1,100.0,Zone 2,Zone 4
+2026-01-25 07:08:10,Assam,Tinsukia,Rupai Aegcl,12.7,100.0,Zone 2,Zone 4
+2026-01-25 08:18:22,Assam,Tinsukia,Rupai Aegcl,16.6,90.0,Zone 3,Zone 4
+2026-01-25 08:26:30,Assam,Tinsukia,Rupai Aegcl,17.5,85.0,Zone 3,Zone 4
+2026-01-25 09:06:32,Assam,Tinsukia,Rupai Aegcl,21.3,60.0,Zone 3,Zone 4
+2026-01-25 09:11:47,Assam,Tinsukia,Rupai Aegcl,21.3,60.0,Zone 3,Zone 4
+2026-01-25 09:55:20,Assam,Tinsukia,Rupai Aegcl,23.0,53.0,Zone 3,Zone 4
+2026-01-25 10:00:12,Assam,Tinsukia,Rupai Aegcl,23.0,53.0,Zone 3,Zone 4
+2026-01-25 10:41:03,Assam,Tinsukia,Rupai Aegcl,24.5,48.0,Zone 3,Zone 4
+2026-01-25 10:45:10,Assam,Tinsukia,Rupai Aegcl,24.5,48.0,Zone 3,Zone 4
+2026-01-25 11:34:42,Assam,Tinsukia,Rupai Aegcl,26.0,44.0,Zone 4,Zone 4
+2026-01-25 11:42:25,Assam,Tinsukia,Rupai Aegcl,26.0,45.0,Zone 4,Zone 4
+2026-01-25 12:35:31,Assam,Tinsukia,Rupai Aegcl,25.4,44.0,Zone 3,Zone 4
+2026-01-25 12:40:18,Assam,Tinsukia,Rupai Aegcl,25.4,44.0,Zone 3,Zone 4
+2026-01-25 13:34:25,Assam,Tinsukia,Rupai Aegcl,26.8,39.0,Zone 4,Zone 4
+2026-01-25 13:41:00,Assam,Tinsukia,Rupai Aegcl,27.3,39.0,Zone 4,Zone 4
+2026-01-25 14:34:18,Assam,Tinsukia,Rupai Aegcl,27.2,37.0,Zone 4,Zone 4
+2026-01-25 14:39:23,Assam,Tinsukia,Rupai Aegcl,26.2,41.0,Zone 4,Zone 4
+2026-01-25 15:34:17,Assam,Tinsukia,Rupai Aegcl,25.7,46.0,Zone 4,Zone 4
+2026-01-25 15:38:51,Assam,Tinsukia,Rupai Aegcl,25.3,48.0,Zone 3,Zone 4
+2026-01-25 16:33:55,Assam,Tinsukia,Rupai Aegcl,24.5,57.0,Zone 3,Zone 4
+2026-01-25 16:37:50,Assam,Tinsukia,Rupai Aegcl,23.1,63.0,Zone 3,Zone 4
+2026-01-25 17:35:08,Assam,Tinsukia,Rupai Aegcl,18.9,84.0,Zone 3,Zone 4
+2026-01-25 17:44:02,Assam,Tinsukia,Rupai Aegcl,18.9,84.0,Zone 3,Zone 4
+2026-01-25 18:47:56,Assam,Tinsukia,Rupai Aegcl,16.9,96.0,Zone 3,Zone 4
+2026-01-25 19:34:22,Assam,Tinsukia,Rupai Aegcl,17.1,93.0,Zone 3,Zone 4
+2026-01-25 19:38:18,Assam,Tinsukia,Rupai Aegcl,17.1,93.0,Zone 3,Zone 4
+2026-01-25 20:34:29,Assam,Tinsukia,Rupai Aegcl,16.2,99.0,Zone 3,Zone 4
+2026-01-25 20:38:10,Assam,Tinsukia,Rupai Aegcl,15.5,100.0,Zone 3,Zone 4
+2026-01-25 21:34:23,Assam,Tinsukia,Rupai Aegcl,14.7,100.0,Zone 3,Zone 4
+2026-01-25 21:39:38,Assam,Tinsukia,Rupai Aegcl,14.7,100.0,Zone 3,Zone 4
+2026-01-25 22:34:10,Assam,Tinsukia,Rupai Aegcl,14.1,100.0,Zone 3,Zone 4
+2026-01-25 22:38:00,Assam,Tinsukia,Rupai Aegcl,14.2,100.0,Zone 3,Zone 4
+2026-01-25 23:34:30,Assam,Tinsukia,Rupai Aegcl,13.3,100.0,Zone 2,Zone 4
+2026-01-25 23:41:43,Assam,Tinsukia,Rupai Aegcl,13.0,100.0,Zone 2,Zone 4
+2026-01-26 00:34:02,Assam,Tinsukia,Rupai Aegcl,12.6,100.0,Zone 2,Zone 4
+2026-01-26 00:37:40,Assam,Tinsukia,Rupai Aegcl,12.3,100.0,Zone 2,Zone 4
+2026-01-26 01:34:37,Assam,Tinsukia,Rupai Aegcl,11.7,100.0,Zone 2,Zone 4
+2026-01-26 01:39:52,Assam,Tinsukia,Rupai Aegcl,11.6,100.0,Zone 2,Zone 4
+2026-01-26 02:34:16,Assam,Tinsukia,Rupai Aegcl,12.0,100.0,Zone 2,Zone 4
+2026-01-26 02:38:16,Assam,Tinsukia,Rupai Aegcl,11.7,100.0,Zone 2,Zone 4
+2026-01-26 03:34:12,Assam,Tinsukia,Rupai Aegcl,12.4,100.0,Zone 2,Zone 4
+2026-01-26 03:38:49,Assam,Tinsukia,Rupai Aegcl,12.6,100.0,Zone 2,Zone 4
+2026-01-26 04:34:21,Assam,Tinsukia,Rupai Aegcl,11.9,100.0,Zone 2,Zone 4
+2026-01-26 04:38:25,Assam,Tinsukia,Rupai Aegcl,11.7,100.0,Zone 2,Zone 4
+2026-01-26 07:03:05,Assam,Tinsukia,Rupai Aegcl,11.9,100.0,Zone 2,Zone 4
+2026-01-26 07:09:20,Assam,Tinsukia,Rupai Aegcl,12.1,100.0,Zone 2,Zone 4
+2026-01-26 08:26:58,Assam,Tinsukia,Rupai Aegcl,16.4,94.0,Zone 3,Zone 4
+2026-01-26 09:08:22,Assam,Tinsukia,Rupai Aegcl,19.5,72.0,Zone 3,Zone 4
+2026-01-26 09:14:29,Assam,Tinsukia,Rupai Aegcl,19.5,72.0,Zone 3,Zone 4
+2026-01-26 09:56:39,Assam,Tinsukia,Rupai Aegcl,21.7,65.0,Zone 3,Zone 4
+2026-01-26 10:02:15,Assam,Tinsukia,Rupai Aegcl,21.7,65.0,Zone 3,Zone 4
+2026-01-26 10:43:15,Assam,Tinsukia,Rupai Aegcl,23.6,58.0,Zone 3,Zone 4
+2026-01-26 10:47:49,Assam,Tinsukia,Rupai Aegcl,23.6,58.0,Zone 3,Zone 4
+2026-01-26 11:36:08,Assam,Tinsukia,Rupai Aegcl,24.9,51.0,Zone 3,Zone 4
+2026-01-26 11:45:19,Assam,Tinsukia,Rupai Aegcl,24.9,51.0,Zone 3,Zone 4
+2026-01-26 12:39:21,Assam,Tinsukia,Rupai Aegcl,26.0,43.0,Zone 4,Zone 4
+2026-01-26 12:45:13,Assam,Tinsukia,Rupai Aegcl,26.0,43.0,Zone 4,Zone 4
+2026-01-26 13:34:37,Assam,Tinsukia,Rupai Aegcl,26.6,39.0,Zone 4,Zone 4
+2026-01-26 13:43:10,Assam,Tinsukia,Rupai Aegcl,26.7,41.0,Zone 4,Zone 4
+2026-01-26 14:39:22,Assam,Tinsukia,Rupai Aegcl,26.8,35.0,Zone 4,Zone 4
+2026-01-26 14:46:06,Assam,Tinsukia,Rupai Aegcl,26.8,35.0,Zone 4,Zone 4
+2026-01-26 15:36:17,Assam,Tinsukia,Rupai Aegcl,26.4,36.0,Zone 4,Zone 4
+2026-01-26 15:41:15,Assam,Tinsukia,Rupai Aegcl,26.4,36.0,Zone 4,Zone 4
+2026-01-26 16:35:12,Assam,Tinsukia,Rupai Aegcl,22.9,54.0,Zone 3,Zone 4
+2026-01-26 16:39:48,Assam,Tinsukia,Rupai Aegcl,22.9,54.0,Zone 3,Zone 4
+2026-01-26 17:35:21,Assam,Tinsukia,Rupai Aegcl,18.1,78.0,Zone 3,Zone 4
+2026-01-26 17:46:09,Assam,Tinsukia,Rupai Aegcl,18.1,78.0,Zone 3,Zone 4
+2026-01-26 18:48:20,Assam,Tinsukia,Rupai Aegcl,16.3,89.0,Zone 3,Zone 4
+2026-01-26 18:53:36,Assam,Tinsukia,Rupai Aegcl,15.8,91.0,Zone 3,Zone 4
+2026-01-26 19:38:06,Assam,Tinsukia,Rupai Aegcl,14.9,97.0,Zone 3,Zone 4
+2026-01-26 19:43:57,Assam,Tinsukia,Rupai Aegcl,14.9,,,
+2026-01-26 20:37:05,Assam,Tinsukia,Rupai Aegcl,13.8,100.0,Zone 2,Zone 4
+2026-01-26 20:42:30,Assam,Tinsukia,Rupai Aegcl,13.8,100.0,Zone 2,Zone 4
+2026-01-26 21:36:21,Assam,Tinsukia,Rupai Aegcl,12.9,100.0,Zone 2,Zone 4
+2026-01-26 21:43:15,Assam,Tinsukia,Rupai Aegcl,12.9,100.0,Zone 2,Zone 4
+2026-01-26 22:38:49,Assam,Tinsukia,Rupai Aegcl,12.8,100.0,Zone 2,Zone 4
+2026-01-26 22:44:10,Assam,Tinsukia,Rupai Aegcl,12.8,100.0,Zone 2,Zone 4
+2026-01-27 00:34:20,Assam,Tinsukia,Rupai Aegcl,11.6,100.0,Zone 2,Zone 4
+2026-01-27 00:36:14,Assam,Tinsukia,Rupai Aegcl,11.4,100.0,Zone 2,Zone 4
+2026-01-27 02:24:36,Assam,Tinsukia,Rupai Aegcl,10.3,100.0,Zone 2,Zone 3
+2026-01-27 02:25:20,Assam,Tinsukia,Rupai Aegcl,10.3,100.0,Zone 2,Zone 3
+2026-01-27 03:17:48,Assam,Tinsukia,Rupai Aegcl,10.7,100.0,Zone 2,Zone 3
+2026-01-27 03:19:54,Assam,Tinsukia,Rupai Aegcl,10.7,100.0,Zone 2,Zone 3
+2026-01-27 04:19:55,Assam,Tinsukia,Rupai Aegcl,10.7,100.0,Zone 2,Zone 3
+2026-01-27 04:22:01,Assam,Tinsukia,Rupai Aegcl,10.7,100.0,Zone 2,Zone 3
+2026-01-27 05:13:01,Assam,Tinsukia,Rupai Aegcl,10.7,100.0,Zone 2,Zone 3
+2026-01-27 05:17:17,Assam,Tinsukia,Rupai Aegcl,10.7,100.0,Zone 2,Zone 3
+2026-01-27 09:44:17,Assam,Tinsukia,Rupai Aegcl,22.9,50.0,Zone 3,Zone 4
+2026-01-27 09:45:23,Assam,Tinsukia,Rupai Aegcl,22.9,50.0,Zone 3,Zone 4
+2026-01-27 11:23:41,Assam,Tinsukia,Rupai Aegcl,25.6,45.0,Zone 4,Zone 4
+2026-01-27 11:25:03,Assam,Tinsukia,Rupai Aegcl,25.6,45.0,Zone 4,Zone 4
+2026-01-27 12:34:06,Assam,Tinsukia,Rupai Aegcl,26.2,39.0,Zone 4,Zone 4
+2026-01-27 12:35:37,Assam,Tinsukia,Rupai Aegcl,26.2,39.0,Zone 4,Zone 4
+2026-01-27 14:33:16,Assam,Tinsukia,Rupai Aegcl,28.0,31.0,Zone 4,Zone 4
+2026-01-27 14:35:07,Assam,Tinsukia,Rupai Aegcl,28.1,30.0,Zone 4,Zone 4
+2026-01-27 16:29:35,Assam,Tinsukia,Rupai Aegcl,24.2,48.0,Zone 3,Zone 4
+2026-01-27 16:31:08,Assam,Tinsukia,Rupai Aegcl,24.2,48.0,Zone 3,Zone 4
+2026-01-27 17:16:32,Assam,Tinsukia,Rupai Aegcl,20.6,70.0,Zone 3,Zone 4
+2026-01-27 17:19:21,Assam,Tinsukia,Rupai Aegcl,19.2,75.0,Zone 3,Zone 4
+2026-01-27 19:30:25,Assam,Tinsukia,Rupai Aegcl,15.2,94.0,Zone 3,Zone 4
+2026-01-27 19:31:59,Assam,Tinsukia,Rupai Aegcl,15.2,94.0,Zone 3,Zone 4
+2026-01-27 20:34:38,Assam,Tinsukia,Rupai Aegcl,13.9,100.0,Zone 2,Zone 4
+2026-01-27 21:26:29,Assam,Tinsukia,Rupai Aegcl,13.2,100.0,Zone 2,Zone 4
+2026-01-27 22:32:58,Assam,Tinsukia,Rupai Aegcl,12.5,100.0,Zone 2,Zone 4
+2026-01-27 22:34:12,Assam,Tinsukia,Rupai Aegcl,12.5,100.0,Zone 2,Zone 4
+2026-01-28 00:47:52,Assam,Tinsukia,Rupai Aegcl,11.5,100.0,Zone 2,Zone 4
+2026-01-28 00:49:10,Assam,Tinsukia,Rupai Aegcl,11.4,100.0,Zone 2,Zone 4
+2026-01-28 02:19:16,Assam,Tinsukia,Rupai Aegcl,10.9,100.0,Zone 2,Zone 4
+2026-01-28 02:21:14,Assam,Tinsukia,Rupai Aegcl,10.9,100.0,Zone 2,Zone 4
+2026-01-28 03:08:35,Assam,Tinsukia,Rupai Aegcl,11.1,100.0,Zone 2,Zone 4
+2026-01-28 03:10:36,Assam,Tinsukia,Rupai Aegcl,11.1,100.0,Zone 2,Zone 4
+2026-01-28 04:16:41,Assam,Tinsukia,Rupai Aegcl,11.1,100.0,Zone 2,Zone 4
+2026-01-28 04:19:51,Assam,Tinsukia,Rupai Aegcl,10.9,100.0,Zone 2,Zone 4
+2026-01-28 05:11:46,Assam,Tinsukia,Rupai Aegcl,10.4,100.0,Zone 2,Zone 3
+2026-01-28 05:15:03,Assam,Tinsukia,Rupai Aegcl,10.4,100.0,Zone 2,Zone 3
+2026-01-28 09:36:33,Assam,Tinsukia,Rupai Aegcl,21.8,53.0,Zone 3,Zone 4
+2026-01-28 09:43:01,Assam,Tinsukia,Rupai Aegcl,21.8,53.0,Zone 3,Zone 4
+2026-01-28 11:25:13,Assam,Tinsukia,Rupai Aegcl,25.1,43.0,Zone 3,Zone 4
+2026-01-28 11:26:16,Assam,Tinsukia,Rupai Aegcl,25.1,43.0,Zone 3,Zone 4
+2026-01-28 12:33:49,Assam,Tinsukia,Rupai Aegcl,26.7,38.0,Zone 4,Zone 4
+2026-01-28 12:35:12,Assam,Tinsukia,Rupai Aegcl,26.6,36.0,Zone 4,Zone 4
+2026-01-28 14:34:33,Assam,Tinsukia,Rupai Aegcl,28.7,32.0,Zone 4,Zone 4
+2026-01-28 14:36:07,Assam,Tinsukia,Rupai Aegcl,28.1,33.0,Zone 4,Zone 4
+2026-01-28 21:34:54,Assam,Tinsukia,Rupai Aegcl,,100.0,,
+2026-01-29 04:28:40,Assam,Tinsukia,Rupai Aegcl,14.0,100.0,Zone 2,Zone 4
+2026-01-29 04:30:07,Assam,Tinsukia,Rupai Aegcl,14.0,100.0,Zone 2,Zone 4
+2026-01-29 17:27:37,Assam,Tinsukia,Rupai Aegcl,22.5,65.0,Zone 3,Zone 4
+2026-01-29 17:28:41,Assam,Tinsukia,Rupai Aegcl,22.5,65.0,Zone 3,Zone 4
+2026-01-29 22:35:37,Assam,Tinsukia,Rupai Aegcl,,100.0,,
+2026-01-29 22:37:59,Assam,Tinsukia,Rupai Aegcl,,100.0,,
+2026-01-30 02:27:47,Assam,Tinsukia,Rupai Aegcl,15.2,100.0,Zone 3,Zone 4
+2026-01-30 02:28:43,Assam,Tinsukia,Rupai Aegcl,15.2,100.0,Zone 3,Zone 4
+2026-01-30 03:25:31,Assam,Tinsukia,Rupai Aegcl,15.6,100.0,Zone 3,Zone 4
+2026-01-30 03:27:15,Assam,Tinsukia,Rupai Aegcl,15.6,100.0,Zone 3,Zone 4
+2026-01-31 13:20:27,Assam,Tinsukia,Rupai Aegcl,25.8,42.0,Zone 4,Zone 4
+2026-01-31 13:22:44,Assam,Tinsukia,Rupai Aegcl,25.8,42.0,Zone 4,Zone 4
+2026-01-31 22:28:38,Assam,Tinsukia,Rupai Aegcl,13.6,100.0,Zone 2,Zone 4
+2026-01-31 22:30:10,Assam,Tinsukia,Rupai Aegcl,13.6,100.0,Zone 2,Zone 4
+2026-02-01 02:21:25,Assam,Tinsukia,Rupai Aegcl,11.2,100.0,Zone 2,Zone 4
+2026-02-01 02:23:30,Assam,Tinsukia,Rupai Aegcl,11.2,100.0,Zone 2,Zone 4
+2026-02-01 03:11:55,Assam,Tinsukia,Rupai Aegcl,11.2,,,
+2026-02-01 03:15:15,Assam,Tinsukia,Rupai Aegcl,11.2,,,
+2026-02-01 16:26:59,Assam,Tinsukia,Rupai Aegcl,27.1,43.0,Zone 4,Zone 4
+2026-02-01 16:28:17,Assam,Tinsukia,Rupai Aegcl,27.1,43.0,Zone 4,Zone 4
+2026-02-01 21:20:33,Assam,Tinsukia,Rupai Aegcl,15.6,100.0,Zone 3,Zone 4
+2026-02-01 21:22:38,Assam,Tinsukia,Rupai Aegcl,15.6,100.0,Zone 3,Zone 4
+2026-02-02 05:21:26,Assam,Tinsukia,Rupai Aegcl,11.0,100.0,Zone 2,Zone 4
+2026-02-02 05:23:36,Assam,Tinsukia,Rupai Aegcl,11.0,100.0,Zone 2,Zone 4
+2026-02-03 04:45:08,Assam,Tinsukia,Rupai Aegcl,11.7,,,
+2026-02-03 13:28:20,Assam,Tinsukia,Rupai Aegcl,28.0,38.0,Zone 4,Zone 4
+2026-02-03 13:29:24,Assam,Tinsukia,Rupai Aegcl,28.0,38.0,Zone 4,Zone 4
+2026-02-03 15:36:35,Assam,Tinsukia,Rupai Aegcl,27.9,39.0,Zone 4,Zone 4
+2026-02-03 15:39:02,Assam,Tinsukia,Rupai Aegcl,27.9,39.0,Zone 4,Zone 4
+2026-02-04 00:07:40,Assam,Tinsukia,Rupai Aegcl,13.0,100.0,Zone 2,Zone 4
+2026-02-04 00:08:59,Assam,Tinsukia,Rupai Aegcl,13.0,100.0,Zone 2,Zone 4
+2026-02-04 01:35:58,Assam,Tinsukia,Rupai Aegcl,12.5,100.0,Zone 2,Zone 4
+2026-02-04 01:36:40,Assam,Tinsukia,Rupai Aegcl,12.5,100.0,Zone 2,Zone 4
+2026-02-04 05:24:56,Assam,Tinsukia,Rupai Aegcl,11.6,100.0,Zone 2,Zone 4
+2026-02-04 05:26:33,Assam,Tinsukia,Rupai Aegcl,11.6,100.0,Zone 2,Zone 4
+2026-02-04 15:40:33,Assam,Tinsukia,Rupai Aegcl,28.4,33.0,Zone 4,Zone 4
+2026-02-04 15:41:30,Assam,Tinsukia,Rupai Aegcl,28.4,33.0,Zone 4,Zone 4
+2026-02-04 17:29:35,Assam,Tinsukia,Rupai Aegcl,26.0,44.0,Zone 4,Zone 4
+2026-02-04 17:30:33,Assam,Tinsukia,Rupai Aegcl,26.0,44.0,Zone 4,Zone 4
+2026-02-05 02:35:46,Assam,Tinsukia,Rupai Aegcl,15.2,100.0,Zone 3,Zone 4
+2026-02-05 04:26:09,Assam,Tinsukia,Rupai Aegcl,15.2,100.0,Zone 3,Zone 4
+2026-02-05 04:27:41,Assam,Tinsukia,Rupai Aegcl,15.2,100.0,Zone 3,Zone 4
+2026-02-05 20:04:28,Assam,Tinsukia,Rupai Aegcl,15.3,,,
+2026-02-05 20:05:52,Assam,Tinsukia,Rupai Aegcl,15.3,,,
+2026-02-06 04:29:55,Assam,Tinsukia,Rupai Aegcl,10.8,100.0,Zone 2,Zone 4
+2026-02-06 04:31:41,Assam,Tinsukia,Rupai Aegcl,10.8,100.0,Zone 2,Zone 4
+2026-02-07 01:22:07,Assam,Tinsukia,Rupai Aegcl,15.8,100.0,Zone 3,Zone 4
+2026-02-07 07:07:53,Assam,Tinsukia,Rupai Aegcl,15.3,100.0,Zone 3,Zone 4
+2026-02-07 16:26:41,Assam,Tinsukia,Rupai Aegcl,24.2,59.0,Zone 3,Zone 4
+2026-02-07 16:28:02,Assam,Tinsukia,Rupai Aegcl,24.2,59.0,Zone 3,Zone 4
+2026-02-07 21:21:13,Assam,Tinsukia,Rupai Aegcl,15.1,100.0,Zone 3,Zone 4
+2026-02-07 21:22:41,Assam,Tinsukia,Rupai Aegcl,15.1,100.0,Zone 3,Zone 4
+2026-02-08 01:17:08,Assam,Tinsukia,Rupai Aegcl,13.1,100.0,Zone 2,Zone 4
+2026-02-08 05:11:28,Assam,Tinsukia,Rupai Aegcl,11.9,100.0,Zone 2,Zone 4
+2026-02-08 13:59:24,Assam,Tinsukia,Rupai Aegcl,26.7,39.0,Zone 4,Zone 4
+2026-02-08 14:15:59,Assam,Tinsukia,Rupai Aegcl,27.9,37.0,Zone 4,Zone 4
+2026-02-08 14:57:51,Assam,Tinsukia,Rupai Aegcl,26.6,42.0,Zone 4,Zone 4
+2026-02-08 15:10:27,Assam,Tinsukia,Rupai Aegcl,26.8,40.0,Zone 4,Zone 4
+2026-02-08 15:53:25,Assam,Tinsukia,Rupai Aegcl,26.8,,,
+2026-02-08 16:50:57,Assam,Tinsukia,Rupai Aegcl,23.5,59.0,Zone 3,Zone 4
+2026-02-08 17:03:15,Assam,Tinsukia,Rupai Aegcl,23.5,59.0,Zone 3,Zone 4
+2026-02-08 17:20:54,Assam,Tinsukia,Rupai Aegcl,23.5,59.0,Zone 3,Zone 4
+2026-02-08 21:56:27,Assam,Tinsukia,Rupai Aegcl,14.8,100.0,Zone 3,Zone 4
+2026-02-08 22:13:07,Assam,Tinsukia,Rupai Aegcl,14.8,100.0,Zone 3,Zone 4
+2026-02-09 02:09:36,Assam,Tinsukia,Rupai Aegcl,12.4,100.0,Zone 2,Zone 4
+2026-02-09 02:53:50,Assam,Tinsukia,Rupai Aegcl,12.4,,,
+2026-02-09 07:25:38,Assam,Tinsukia,Rupai Aegcl,13.7,100.0,Zone 2,Zone 4
+2026-02-09 16:07:38,Assam,Tinsukia,Rupai Aegcl,28.1,39.0,Zone 4,Zone 4
+2026-02-09 16:30:59,Assam,Tinsukia,Rupai Aegcl,28.1,39.0,Zone 4,Zone 4
+2026-02-09 21:23:05,Assam,Tinsukia,Rupai Aegcl,14.6,100.0,Zone 3,Zone 4
+2026-02-09 21:38:09,Assam,Tinsukia,Rupai Aegcl,14.6,100.0,Zone 3,Zone 4
+2026-02-10 02:25:04,Assam,Tinsukia,Rupai Aegcl,12.3,100.0,Zone 2,Zone 4
+2026-02-10 05:19:58,Assam,Tinsukia,Rupai Aegcl,10.7,100.0,Zone 2,Zone 3
+2026-02-10 14:39:29,Assam,Tinsukia,Rupai Aegcl,29.4,31.0,Zone 4,Zone 4
+2026-02-10 15:28:31,Assam,Tinsukia,Rupai Aegcl,28.8,36.0,Zone 4,Zone 4
+2026-02-10 16:03:12,Assam,Tinsukia,Rupai Aegcl,28.2,36.0,Zone 4,Zone 4
+2026-02-10 16:26:54,Assam,Tinsukia,Rupai Aegcl,28.2,36.0,Zone 4,Zone 4
+2026-02-10 20:25:54,Assam,Tinsukia,Rupai Aegcl,16.7,92.0,Zone 3,Zone 4
+2026-02-10 20:46:09,Assam,Tinsukia,Rupai Aegcl,16.7,,,
+2026-02-10 21:34:37,Assam,Tinsukia,Rupai Aegcl,15.7,100.0,Zone 3,Zone 4
+2026-02-10 22:11:47,Assam,Tinsukia,Rupai Aegcl,15.2,100.0,Zone 3,Zone 4
+2026-02-11 03:09:43,Assam,Tinsukia,Rupai Aegcl,15.1,100.0,Zone 3,Zone 4
+2026-02-11 03:25:07,Assam,Tinsukia,Rupai Aegcl,15.1,100.0,Zone 3,Zone 4
+2026-02-11 16:15:58,Assam,Tinsukia,Rupai Aegcl,25.9,45.0,Zone 4,Zone 4
+2026-02-11 16:35:25,Assam,Tinsukia,Rupai Aegcl,25.9,45.0,Zone 4,Zone 4
+2026-02-11 21:28:36,Assam,Tinsukia,Rupai Aegcl,15.4,100.0,Zone 3,Zone 4
+2026-02-12 02:07:57,Assam,Tinsukia,Rupai Aegcl,13.3,100.0,Zone 2,Zone 4
+2026-02-12 02:24:01,Assam,Tinsukia,Rupai Aegcl,13.3,100.0,Zone 2,Zone 4
+2026-02-12 03:01:14,Assam,Tinsukia,Rupai Aegcl,13.3,,,
+2026-02-12 03:12:26,Assam,Tinsukia,Rupai Aegcl,12.7,100.0,Zone 2,Zone 4
+2026-02-12 03:56:44,Assam,Tinsukia,Rupai Aegcl,12.7,,,
+2026-02-12 16:12:04,Assam,Tinsukia,Rupai Aegcl,28.1,38.0,Zone 4,Zone 4
+2026-02-12 16:29:28,Assam,Tinsukia,Rupai Aegcl,27.0,39.0,Zone 4,Zone 4
+2026-02-12 17:07:31,Assam,Tinsukia,Rupai Aegcl,27.0,,,
+2026-02-12 21:19:43,Assam,Tinsukia,Rupai Aegcl,15.2,100.0,Zone 3,Zone 4
+2026-02-12 21:33:33,Assam,Tinsukia,Rupai Aegcl,15.2,100.0,Zone 3,Zone 4
+2026-02-13 02:01:59,Assam,Tinsukia,Rupai Aegcl,12.7,100.0,Zone 2,Zone 4
+2026-02-13 02:17:34,Assam,Tinsukia,Rupai Aegcl,12.7,100.0,Zone 2,Zone 4
+2026-02-13 03:15:08,Assam,Tinsukia,Rupai Aegcl,12.9,100.0,Zone 2,Zone 4
+2026-02-13 03:59:25,Assam,Tinsukia,Rupai Aegcl,12.9,,,
+2026-02-13 08:46:52,Assam,Tinsukia,Rupai Aegcl,18.0,,,
+2026-02-13 16:59:32,Assam,Tinsukia,Rupai Aegcl,24.3,51.0,Zone 3,Zone 4
+2026-02-13 17:09:50,Assam,Tinsukia,Rupai Aegcl,23.1,56.0,Zone 3,Zone 4
+2026-02-13 22:56:58,Assam,Tinsukia,Rupai Aegcl,15.5,99.0,Zone 3,Zone 4
+2026-02-13 23:08:25,Assam,Tinsukia,Rupai Aegcl,15.5,99.0,Zone 3,Zone 4
+2026-02-13 23:37:06,Assam,Tinsukia,Rupai Aegcl,14.8,100.0,Zone 3,Zone 4
+2026-02-14 00:13:09,Assam,Tinsukia,Rupai Aegcl,14.8,100.0,Zone 3,Zone 4
+2026-02-14 04:14:50,Assam,Tinsukia,Rupai Aegcl,12.9,100.0,Zone 2,Zone 4
+2026-02-14 04:58:18,Assam,Tinsukia,Rupai Aegcl,12.9,,,
+2026-02-14 13:02:34,Assam,Tinsukia,Rupai Aegcl,28.4,36.0,Zone 4,Zone 4
+2026-02-14 13:11:11,Assam,Tinsukia,Rupai Aegcl,27.9,39.0,Zone 4,Zone 4
+2026-02-14 13:58:03,Assam,Tinsukia,Rupai Aegcl,28.1,36.0,Zone 4,Zone 4
+2026-02-14 14:16:53,Assam,Tinsukia,Rupai Aegcl,29.1,34.0,Zone 4,Zone 4
+2026-02-14 14:58:08,Assam,Tinsukia,Rupai Aegcl,28.5,36.0,Zone 4,Zone 4
+2026-02-14 15:11:39,Assam,Tinsukia,Rupai Aegcl,28.5,36.0,Zone 4,Zone 4
+2026-02-14 16:50:19,Assam,Tinsukia,Rupai Aegcl,25.5,49.0,Zone 4,Zone 4
+2026-02-14 17:02:11,Assam,Tinsukia,Rupai Aegcl,25.5,49.0,Zone 4,Zone 4
+2026-02-14 17:20:40,Assam,Tinsukia,Rupai Aegcl,25.5,49.0,Zone 4,Zone 4
+2026-02-14 22:53:23,Assam,Tinsukia,Rupai Aegcl,17.5,97.0,Zone 3,Zone 4
+2026-02-14 23:05:21,Assam,Tinsukia,Rupai Aegcl,17.5,97.0,Zone 3,Zone 4
+2026-02-14 23:24:46,Assam,Tinsukia,Rupai Aegcl,17.5,97.0,Zone 3,Zone 4
+2026-02-15 03:50:04,Assam,Tinsukia,Rupai Aegcl,14.3,100.0,Zone 3,Zone 4
+2026-02-15 04:06:17,Assam,Tinsukia,Rupai Aegcl,14.4,100.0,Zone 3,Zone 4
+2026-02-15 04:50:58,Assam,Tinsukia,Rupai Aegcl,14.4,,,
+2026-02-15 12:54:20,Assam,Tinsukia,Rupai Aegcl,26.6,35.0,Zone 4,Zone 4
+2026-02-15 13:06:32,Assam,Tinsukia,Rupai Aegcl,26.8,35.0,Zone 4,Zone 4
+2026-02-15 13:29:32,Assam,Tinsukia,Rupai Aegcl,26.8,35.0,Zone 4,Zone 4
+2026-02-15 13:59:33,Assam,Tinsukia,Rupai Aegcl,26.8,,,
+2026-02-15 18:41:31,Assam,Tinsukia,Rupai Aegcl,18.7,81.0,Zone 3,Zone 4
+2026-02-15 19:12:54,Assam,Tinsukia,Rupai Aegcl,18.7,81.0,Zone 3,Zone 4
+2026-02-15 19:33:11,Assam,Tinsukia,Rupai Aegcl,,81.0,,
+2026-02-16 00:01:24,Assam,Tinsukia,Rupai Aegcl,14.4,100.0,Zone 3,Zone 4
+2026-02-16 00:21:26,Assam,Tinsukia,Rupai Aegcl,14.4,100.0,Zone 3,Zone 4
+2026-02-16 04:06:53,Assam,Tinsukia,Rupai Aegcl,12.6,100.0,Zone 2,Zone 4
+2026-02-16 04:52:59,Assam,Tinsukia,Rupai Aegcl,12.6,,,
+2026-02-16 15:20:58,Assam,Tinsukia,Rupai Aegcl,28.4,35.0,Zone 4,Zone 4
+2026-02-16 15:35:45,Assam,Tinsukia,Rupai Aegcl,28.1,37.0,Zone 4,Zone 4
+2026-02-16 16:15:36,Assam,Tinsukia,Rupai Aegcl,28.1,37.0,Zone 4,Zone 4
+2026-02-16 16:34:30,Assam,Tinsukia,Rupai Aegcl,,37.0,,
+2026-02-16 17:08:22,Assam,Tinsukia,Rupai Aegcl,24.6,57.0,Zone 3,Zone 4
+2026-02-16 17:21:34,Assam,Tinsukia,Rupai Aegcl,24.6,57.0,Zone 3,Zone 4
+2026-02-16 22:09:05,Assam,Tinsukia,Rupai Aegcl,15.1,100.0,Zone 3,Zone 4
+2026-02-16 22:52:42,Assam,Tinsukia,Rupai Aegcl,14.6,100.0,Zone 3,Zone 4
+2026-02-16 23:06:05,Assam,Tinsukia,Rupai Aegcl,14.6,100.0,Zone 3,Zone 4
+2026-02-16 23:35:30,Assam,Tinsukia,Rupai Aegcl,14.6,100.0,Zone 3,Zone 4
+2026-02-17 03:09:05,Assam,Tinsukia,Rupai Aegcl,12.3,100.0,Zone 2,Zone 4
+2026-02-17 03:54:54,Assam,Tinsukia,Rupai Aegcl,12.3,,,
+2026-02-17 08:23:20,Assam,Tinsukia,Rupai Aegcl,18.7,78.0,Zone 3,Zone 4
+2026-02-17 09:47:32,Assam,Tinsukia,Rupai Aegcl,22.7,,,
+2026-02-17 11:26:17,Assam,Tinsukia,Rupai Aegcl,27.9,34.0,Zone 4,Zone 4
+2026-02-17 11:34:32,Assam,Tinsukia,Rupai Aegcl,27.9,34.0,Zone 4,Zone 4
+2026-02-17 16:12:12,Assam,Tinsukia,Rupai Aegcl,29.5,30.0,Zone 4,Zone 4
+2026-02-17 16:56:17,Assam,Tinsukia,Rupai Aegcl,29.1,,,
+2026-02-17 17:07:46,Assam,Tinsukia,Rupai Aegcl,29.1,,,
+2026-02-17 21:20:08,Assam,Tinsukia,Rupai Aegcl,15.5,92.0,Zone 3,Zone 4
+2026-02-17 21:32:44,Assam,Tinsukia,Rupai Aegcl,15.5,92.0,Zone 3,Zone 4
+2026-02-17 22:25:07,Assam,Tinsukia,Rupai Aegcl,15.0,93.0,Zone 3,Zone 4
+2026-02-17 22:41:25,Assam,Tinsukia,Rupai Aegcl,15.0,,,
+2026-02-18 03:02:40,Assam,Tinsukia,Rupai Aegcl,12.9,100.0,Zone 2,Zone 4
+2026-02-18 03:15:08,Assam,Tinsukia,Rupai Aegcl,12.9,100.0,Zone 2,Zone 4
+2026-02-18 03:57:42,Assam,Tinsukia,Rupai Aegcl,12.3,,,
+2026-02-18 04:14:56,Assam,Tinsukia,Rupai Aegcl,12.3,,,
+2026-02-18 12:36:55,Assam,Tinsukia,Rupai Aegcl,29.5,33.0,Zone 4,Zone 4
+2026-02-18 13:05:48,Assam,Tinsukia,Rupai Aegcl,29.9,32.0,Zone 4,Zone 4
+2026-02-18 13:38:48,Assam,Tinsukia,Rupai Aegcl,31.1,28.0,Zone 4,Zone 4
+2026-02-18 14:11:05,Assam,Tinsukia,Rupai Aegcl,30.9,30.0,Zone 4,Zone 4
+2026-02-18 14:57:55,Assam,Tinsukia,Rupai Aegcl,31.1,28.0,Zone 4,Zone 4
+2026-02-18 15:13:37,Assam,Tinsukia,Rupai Aegcl,30.6,31.0,Zone 4,Zone 4
+2026-02-18 15:56:27,Assam,Tinsukia,Rupai Aegcl,30.1,32.0,Zone 4,Zone 4
+2026-02-18 16:11:19,Assam,Tinsukia,Rupai Aegcl,29.8,34.0,Zone 4,Zone 4
+2026-02-18 16:54:56,Assam,Tinsukia,Rupai Aegcl,29.1,,,
+2026-02-18 17:06:40,Assam,Tinsukia,Rupai Aegcl,29.1,,,
+2026-02-18 19:08:44,Assam,Tinsukia,Rupai Aegcl,19.8,80.0,Zone 3,Zone 4
+2026-02-18 19:37:52,Assam,Tinsukia,Rupai Aegcl,,80.0,,
+2026-02-18 23:39:38,Assam,Tinsukia,Rupai Aegcl,15.3,100.0,Zone 3,Zone 4
+2026-02-19 00:20:12,Assam,Tinsukia,Rupai Aegcl,15.3,100.0,Zone 3,Zone 4
+2026-02-19 04:15:33,Assam,Tinsukia,Rupai Aegcl,13.4,100.0,Zone 2,Zone 4
+2026-02-19 04:56:49,Assam,Tinsukia,Rupai Aegcl,13.4,,,
+2026-02-19 07:23:49,Assam,Tinsukia,Rupai Aegcl,14.9,100.0,Zone 3,Zone 4
+2026-02-19 08:24:58,Assam,Tinsukia,Rupai Aegcl,15.9,100.0,Zone 3,Zone 4
+2026-02-19 16:54:52,Assam,Tinsukia,Rupai Aegcl,28.9,38.0,Zone 4,Zone 4
+2026-02-19 17:06:40,Assam,Tinsukia,Rupai Aegcl,28.9,38.0,Zone 4,Zone 4
+2026-02-19 17:33:35,Assam,Tinsukia,Rupai Aegcl,,38.0,,
+2026-02-19 22:18:10,Assam,Tinsukia,Rupai Aegcl,16.8,94.0,Zone 3,Zone 4
+2026-02-19 22:36:16,Assam,Tinsukia,Rupai Aegcl,16.8,94.0,Zone 3,Zone 4
+2026-02-20 02:59:28,Assam,Tinsukia,Rupai Aegcl,13.1,,,
+2026-02-20 03:13:31,Assam,Tinsukia,Rupai Aegcl,13.1,,,
+2026-02-20 07:19:55,Assam,Tinsukia,Rupai Aegcl,13.7,100.0,Zone 2,Zone 4
+2026-02-20 16:22:02,Assam,Tinsukia,Rupai Aegcl,31.1,31.0,Zone 4,Zone 4
+2026-02-20 17:00:05,Assam,Tinsukia,Rupai Aegcl,29.2,36.0,Zone 4,Zone 4
+2026-02-20 17:10:45,Assam,Tinsukia,Rupai Aegcl,29.2,36.0,Zone 4,Zone 4
+2026-02-20 21:36:06,Assam,Tinsukia,Rupai Aegcl,16.6,92.0,Zone 3,Zone 4
+2026-02-20 22:04:24,Assam,Tinsukia,Rupai Aegcl,16.6,92.0,Zone 3,Zone 4
+2026-02-20 22:26:56,Assam,Tinsukia,Rupai Aegcl,16.6,92.0,Zone 3,Zone 4
+2026-02-21 02:14:48,Assam,Tinsukia,Rupai Aegcl,13.5,100.0,Zone 2,Zone 4
+2026-02-21 02:51:34,Assam,Tinsukia,Rupai Aegcl,13.5,,,
+2026-02-21 07:15:02,Assam,Tinsukia,Rupai Aegcl,13.1,100.0,Zone 2,Zone 4
+2026-02-21 15:52:31,Assam,Tinsukia,Rupai Aegcl,29.0,35.0,Zone 4,Zone 4
+2026-02-21 16:07:50,Assam,Tinsukia,Rupai Aegcl,29.0,35.0,Zone 4,Zone 4
+2026-02-21 21:54:36,Assam,Tinsukia,Rupai Aegcl,16.7,,,
+2026-02-21 22:12:18,Assam,Tinsukia,Rupai Aegcl,16.7,,,
+2026-02-22 02:50:14,Assam,Tinsukia,Rupai Aegcl,14.8,,,
+2026-02-22 03:04:06,Assam,Tinsukia,Rupai Aegcl,14.8,,,
+2026-02-22 07:22:41,Assam,Tinsukia,Rupai Aegcl,16.2,100.0,Zone 3,Zone 4
+2026-02-22 15:11:24,Assam,Tinsukia,Rupai Aegcl,25.3,49.0,Zone 3,Zone 4
+2026-02-22 15:51:54,Assam,Tinsukia,Rupai Aegcl,25.3,,,
+2026-02-22 20:52:04,Assam,Tinsukia,Rupai Aegcl,16.4,95.0,Zone 3,Zone 4
+2026-02-22 21:06:19,Assam,Tinsukia,Rupai Aegcl,16.4,95.0,Zone 3,Zone 4
+2026-02-22 21:56:09,Assam,Tinsukia,Rupai Aegcl,15.9,100.0,Zone 3,Zone 4
+2026-02-22 22:12:57,Assam,Tinsukia,Rupai Aegcl,15.9,100.0,Zone 3,Zone 4
+2026-02-23 03:23:41,Assam,Tinsukia,Rupai Aegcl,16.0,100.0,Zone 3,Zone 4
+2026-02-23 03:50:31,Assam,Tinsukia,Rupai Aegcl,16.0,,,
+2026-02-23 11:34:11,Assam,Tinsukia,Rupai Aegcl,25.6,46.0,Zone 4,Zone 4
+2026-02-23 12:14:22,Assam,Tinsukia,Rupai Aegcl,25.6,,,
+2026-02-23 18:27:31,Assam,Tinsukia,Rupai Aegcl,20.3,78.0,Zone 3,Zone 4
+2026-02-23 23:30:28,Assam,Tinsukia,Rupai Aegcl,15.6,100.0,Zone 3,Zone 4
+2026-02-24 00:42:35,Assam,Tinsukia,Rupai Aegcl,15.0,,,
+2026-02-24 05:02:56,Assam,Tinsukia,Rupai Aegcl,13.2,100.0,Zone 2,Zone 4
+2026-02-24 05:11:56,Assam,Tinsukia,Rupai Aegcl,13.2,100.0,Zone 2,Zone 4
+2026-02-24 14:12:28,Assam,Tinsukia,Rupai Aegcl,28.5,35.0,Zone 4,Zone 4
+2026-02-24 18:28:38,Assam,Tinsukia,Rupai Aegcl,21.5,69.0,Zone 3,Zone 4
+2026-02-25 02:01:38,Assam,Tinsukia,Rupai Aegcl,16.9,99.0,Zone 3,Zone 4
+2026-02-25 02:20:00,Assam,Tinsukia,Rupai Aegcl,16.9,99.0,Zone 3,Zone 4
+2026-02-25 15:22:06,Assam,Tinsukia,Rupai Aegcl,29.5,32.0,Zone 4,Zone 4
+2026-02-25 15:35:32,Assam,Tinsukia,Rupai Aegcl,29.4,32.0,Zone 4,Zone 4
+2026-02-25 16:17:25,Assam,Tinsukia,Rupai Aegcl,29.4,32.0,Zone 4,Zone 4
+2026-02-25 16:36:47,Assam,Tinsukia,Rupai Aegcl,,32.0,,
+2026-02-25 21:29:44,Assam,Tinsukia,Rupai Aegcl,18.0,86.0,Zone 3,Zone 4
+2026-02-25 21:46:07,Assam,Tinsukia,Rupai Aegcl,18.0,,,
+2026-02-26 02:20:12,Assam,Tinsukia,Rupai Aegcl,15.6,93.0,Zone 3,Zone 4
+2026-02-26 07:19:19,Assam,Tinsukia,Rupai Aegcl,16.9,87.0,Zone 3,Zone 4
+2026-02-26 15:57:39,Assam,Tinsukia,Rupai Aegcl,26.2,,,
+2026-02-26 16:12:19,Assam,Tinsukia,Rupai Aegcl,26.2,,,
+2026-02-26 21:21:47,Assam,Tinsukia,Rupai Aegcl,17.6,92.0,Zone 3,Zone 4
+2026-02-26 21:32:35,Assam,Tinsukia,Rupai Aegcl,17.6,92.0,Zone 3,Zone 4
+2026-02-27 01:35:35,Assam,Tinsukia,Rupai Aegcl,15.3,100.0,Zone 3,Zone 4
+2026-02-27 02:03:50,Assam,Tinsukia,Rupai Aegcl,15.3,,,
+2026-02-27 13:34:59,Assam,Tinsukia,Rupai Aegcl,24.6,55.0,Zone 3,Zone 4
+2026-02-27 14:07:42,Assam,Tinsukia,Rupai Aegcl,24.6,55.0,Zone 3,Zone 4
+2026-02-27 14:27:53,Assam,Tinsukia,Rupai Aegcl,24.6,55.0,Zone 3,Zone 4
+2026-02-27 17:00:21,Assam,Tinsukia,Rupai Aegcl,22.6,69.0,Zone 3,Zone 4
+2026-02-27 17:11:10,Assam,Tinsukia,Rupai Aegcl,22.0,75.0,Zone 3,Zone 4
+2026-02-27 18:49:55,Assam,Tinsukia,Rupai Aegcl,20.7,79.0,Zone 3,Zone 4
+2026-02-27 19:29:00,Assam,Tinsukia,Rupai Aegcl,20.7,79.0,Zone 3,Zone 4
+2026-02-27 19:41:53,Assam,Tinsukia,Rupai Aegcl,20.7,,,
+2026-02-28 01:01:46,Assam,Tinsukia,Rupai Aegcl,17.0,96.0,Zone 3,Zone 4
+2026-02-28 01:11:01,Assam,Tinsukia,Rupai Aegcl,17.0,96.0,Zone 3,Zone 4
+2026-02-28 06:59:30,Assam,Tinsukia,Rupai Aegcl,16.9,,,
+2026-02-28 08:06:52,Assam,Tinsukia,Rupai Aegcl,17.0,100.0,Zone 3,Zone 4
+2026-02-28 14:11:27,Assam,Tinsukia,Rupai Aegcl,19.0,95.0,Zone 3,Zone 4
+2026-02-28 14:53:33,Assam,Tinsukia,Rupai Aegcl,19.0,,,
+2026-02-28 19:04:58,Assam,Tinsukia,Rupai Aegcl,18.1,94.0,Zone 3,Zone 4
+2026-02-28 19:15:59,Assam,Tinsukia,Rupai Aegcl,18.1,94.0,Zone 3,Zone 4
+2026-03-01 00:49:17,Assam,Tinsukia,Rupai Aegcl,16.3,,,
+2026-03-01 00:59:39,Assam,Tinsukia,Rupai Aegcl,16.3,,,
+2026-03-01 01:16:07,Assam,Tinsukia,Rupai Aegcl,16.3,,,
+2026-03-01 11:39:49,Assam,Tinsukia,Rupai Aegcl,17.6,100.0,Zone 3,Zone 4
+2026-03-01 12:11:55,Assam,Tinsukia,Rupai Aegcl,17.6,100.0,Zone 3,Zone 4
+2026-03-01 18:11:07,Assam,Tinsukia,Rupai Aegcl,17.9,100.0,Zone 3,Zone 4
+2026-03-01 18:38:13,Assam,Tinsukia,Rupai Aegcl,,100.0,,
+2026-03-01 22:50:42,Assam,Tinsukia,Rupai Aegcl,16.9,100.0,Zone 3,Zone 4
+2026-03-01 23:02:41,Assam,Tinsukia,Rupai Aegcl,16.9,100.0,Zone 3,Zone 4
+2026-03-01 23:21:49,Assam,Tinsukia,Rupai Aegcl,16.9,100.0,Zone 3,Zone 4
+2026-03-02 04:05:58,Assam,Tinsukia,Rupai Aegcl,16.2,100.0,Zone 3,Zone 4
+2026-03-02 04:25:29,Assam,Tinsukia,Rupai Aegcl,16.2,100.0,Zone 3,Zone 4
+2026-03-02 04:51:03,Assam,Tinsukia,Rupai Aegcl,16.2,,,
+2026-03-02 10:26:47,Assam,Tinsukia,Rupai Aegcl,18.5,100.0,Zone 3,Zone 4
+2026-03-02 11:21:20,Assam,Tinsukia,Rupai Aegcl,19.2,98.0,Zone 3,Zone 4
+2026-03-02 11:31:40,Assam,Tinsukia,Rupai Aegcl,19.2,98.0,Zone 3,Zone 4
+2026-03-02 17:08:13,Assam,Tinsukia,Rupai Aegcl,18.6,98.0,Zone 3,Zone 4
+2026-03-02 22:56:51,Assam,Tinsukia,Rupai Aegcl,17.2,100.0,Zone 3,Zone 4
+2026-03-02 23:12:35,Assam,Tinsukia,Rupai Aegcl,17.2,100.0,Zone 3,Zone 4
+2026-03-02 23:37:45,Assam,Tinsukia,Rupai Aegcl,,100.0,,
+2026-03-03 04:09:07,Assam,Tinsukia,Rupai Aegcl,16.2,100.0,Zone 3,Zone 4
+2026-03-03 04:52:57,Assam,Tinsukia,Rupai Aegcl,16.2,,,
+2026-03-03 12:36:25,Assam,Tinsukia,Rupai Aegcl,27.2,51.0,Zone 4,Zone 4
+2026-03-03 13:11:15,Assam,Tinsukia,Rupai Aegcl,28.1,47.0,Zone 4,Zone 4
+2026-03-03 13:34:21,Assam,Tinsukia,Rupai Aegcl,28.5,44.0,Zone 4,Zone 4
+2026-03-03 14:07:29,Assam,Tinsukia,Rupai Aegcl,28.9,42.0,Zone 4,Zone 4
+2026-03-03 14:27:58,Assam,Tinsukia,Rupai Aegcl,28.3,43.0,Zone 4,Zone 4
+2026-03-03 15:08:39,Assam,Tinsukia,Rupai Aegcl,28.3,43.0,Zone 4,Zone 4
+2026-03-03 15:27:18,Assam,Tinsukia,Rupai Aegcl,28.2,42.0,Zone 4,Zone 4
+2026-03-03 16:05:53,Assam,Tinsukia,Rupai Aegcl,28.4,42.0,Zone 4,Zone 4
+2026-03-03 16:25:17,Assam,Tinsukia,Rupai Aegcl,27.5,47.0,Zone 4,Zone 4
+2026-03-03 17:00:24,Assam,Tinsukia,Rupai Aegcl,26.7,50.0,Zone 4,Zone 4
+2026-03-03 17:12:14,Assam,Tinsukia,Rupai Aegcl,26.7,50.0,Zone 4,Zone 4
+2026-03-03 22:15:29,Assam,Tinsukia,Rupai Aegcl,16.9,100.0,Zone 3,Zone 4
+2026-03-03 22:56:19,Assam,Tinsukia,Rupai Aegcl,16.9,,,
+2026-03-04 03:56:08,Assam,Tinsukia,Rupai Aegcl,14.0,100.0,Zone 2,Zone 4
+2026-03-04 04:11:40,Assam,Tinsukia,Rupai Aegcl,14.0,100.0,Zone 2,Zone 4
+2026-03-04 12:33:31,Assam,Tinsukia,Rupai Aegcl,29.1,41.0,Zone 4,Zone 4
+2026-03-04 13:06:42,Assam,Tinsukia,Rupai Aegcl,30.6,33.0,Zone 4,Zone 4
+2026-03-04 13:18:27,Assam,Tinsukia,Rupai Aegcl,30.6,33.0,Zone 4,Zone 4
+2026-03-04 14:05:56,Assam,Tinsukia,Rupai Aegcl,30.3,31.0,Zone 4,Zone 4
+2026-03-04 14:24:07,Assam,Tinsukia,Rupai Aegcl,29.9,34.0,Zone 4,Zone 4
+2026-03-04 15:07:32,Assam,Tinsukia,Rupai Aegcl,30.1,37.0,Zone 4,Zone 4
+2026-03-04 15:24:54,Assam,Tinsukia,Rupai Aegcl,30.0,36.0,Zone 4,Zone 4
+2026-03-04 16:03:52,Assam,Tinsukia,Rupai Aegcl,30.1,33.0,Zone 4,Zone 4
+2026-03-04 16:21:39,Assam,Tinsukia,Rupai Aegcl,29.7,38.0,Zone 4,Zone 4
+2026-03-04 16:58:45,Assam,Tinsukia,Rupai Aegcl,28.5,44.0,Zone 4,Zone 4
+2026-03-04 17:10:17,Assam,Tinsukia,Rupai Aegcl,28.5,44.0,Zone 4,Zone 4
+2026-03-04 19:26:27,Assam,Tinsukia,Rupai Aegcl,21.4,84.0,Zone 3,Zone 4
+2026-03-04 19:42:05,Assam,Tinsukia,Rupai Aegcl,21.4,,,
+2026-03-05 00:54:45,Assam,Tinsukia,Rupai Aegcl,17.0,100.0,Zone 3,Zone 4
+2026-03-05 01:06:53,Assam,Tinsukia,Rupai Aegcl,17.0,100.0,Zone 3,Zone 4
+2026-03-05 01:32:22,Assam,Tinsukia,Rupai Aegcl,,100.0,,
+2026-03-05 16:06:11,Assam,Tinsukia,Rupai Aegcl,29.7,37.0,Zone 4,Zone 4
+2026-03-05 16:25:44,Assam,Tinsukia,Rupai Aegcl,29.1,41.0,Zone 4,Zone 4
+2026-03-05 17:02:17,Assam,Tinsukia,Rupai Aegcl,28.4,44.0,Zone 4,Zone 4
+2026-03-05 17:12:58,Assam,Tinsukia,Rupai Aegcl,28.4,44.0,Zone 4,Zone 4
+2026-03-06 03:20:31,Assam,Tinsukia,Rupai Aegcl,15.8,100.0,Zone 3,Zone 4
+2026-03-06 03:58:41,Assam,Tinsukia,Rupai Aegcl,15.8,,,
+2026-03-06 12:13:05,Assam,Tinsukia,Rupai Aegcl,29.0,43.0,Zone 4,Zone 4
+2026-03-06 12:34:29,Assam,Tinsukia,Rupai Aegcl,28.9,42.0,Zone 4,Zone 4
+2026-03-06 13:07:20,Assam,Tinsukia,Rupai Aegcl,28.3,46.0,Zone 4,Zone 4
+2026-03-06 13:19:38,Assam,Tinsukia,Rupai Aegcl,28.3,46.0,Zone 4,Zone 4
+2026-03-06 16:56:44,Assam,Tinsukia,Rupai Aegcl,26.9,50.0,Zone 4,Zone 4
+2026-03-06 17:09:11,Assam,Tinsukia,Rupai Aegcl,26.9,50.0,Zone 4,Zone 4
+2026-03-06 22:07:12,Assam,Tinsukia,Rupai Aegcl,19.2,98.0,Zone 3,Zone 4
+2026-03-06 22:28:17,Assam,Tinsukia,Rupai Aegcl,19.2,98.0,Zone 3,Zone 4
+2026-03-07 03:55:19,Assam,Tinsukia,Rupai Aegcl,17.7,100.0,Zone 3,Zone 4
+2026-03-07 04:10:53,Assam,Tinsukia,Rupai Aegcl,17.7,100.0,Zone 3,Zone 4
+2026-03-07 13:57:44,Assam,Tinsukia,Rupai Aegcl,31.6,35.0,Zone 4,Zone 4
+2026-03-07 14:14:49,Assam,Tinsukia,Rupai Aegcl,32.0,32.0,Zone 4,Zone 4
+2026-03-07 14:56:26,Assam,Tinsukia,Rupai Aegcl,31.5,36.0,Zone 4,Zone 4
+2026-03-07 15:09:34,Assam,Tinsukia,Rupai Aegcl,31.5,36.0,Zone 4,Zone 4
+2026-03-07 15:50:42,Assam,Tinsukia,Rupai Aegcl,30.2,39.0,Zone 4,Zone 4
+2026-03-07 16:06:26,Assam,Tinsukia,Rupai Aegcl,29.9,42.0,Zone 4,Zone 4
+2026-03-07 16:24:42,Assam,Tinsukia,Rupai Aegcl,29.2,48.0,Zone 4,Zone 5
+2026-03-07 16:47:59,Assam,Tinsukia,Rupai Aegcl,29.2,,,
+2026-03-07 17:00:55,Assam,Tinsukia,Rupai Aegcl,29.2,,,
+2026-03-07 22:49:14,Assam,Tinsukia,Rupai Aegcl,20.9,92.0,Zone 3,Zone 5
+2026-03-07 23:02:20,Assam,Tinsukia,Rupai Aegcl,20.9,92.0,Zone 3,Zone 5
+2026-03-07 23:21:14,Assam,Tinsukia,Rupai Aegcl,20.9,92.0,Zone 3,Zone 5
+2026-03-07 23:59:24,Assam,Tinsukia,Rupai Aegcl,19.8,99.0,Zone 3,Zone 4
+2026-03-08 00:19:33,Assam,Tinsukia,Rupai Aegcl,19.8,99.0,Zone 3,Zone 4
+2026-03-08 05:21:16,Assam,Tinsukia,Rupai Aegcl,18.9,100.0,Zone 3,Zone 4
+2026-03-08 13:58:17,Assam,Tinsukia,Rupai Aegcl,27.4,,,
+2026-03-08 14:14:53,Assam,Tinsukia,Rupai Aegcl,27.4,,,
+2026-03-09 11:26:07,Assam,Tinsukia,Rupai Aegcl,27.8,54.0,Zone 4,Zone 5
+2026-03-09 11:36:43,Assam,Tinsukia,Rupai Aegcl,27.8,54.0,Zone 4,Zone 5
+2026-03-09 18:26:18,Assam,Tinsukia,Rupai Aegcl,24.3,83.0,Zone 4,Zone 5
+2026-03-09 18:56:00,Assam,Tinsukia,Rupai Aegcl,24.3,,,
+2026-03-10 00:35:59,Assam,Tinsukia,Rupai Aegcl,20.8,99.0,Zone 3,Zone 5
+2026-03-10 01:09:38,Assam,Tinsukia,Rupai Aegcl,20.8,99.0,Zone 3,Zone 5
+2026-03-10 01:19:24,Assam,Tinsukia,Rupai Aegcl,20.8,99.0,Zone 3,Zone 5
+2026-03-10 12:14:02,Assam,Tinsukia,Rupai Aegcl,30.9,44.0,Zone 4,Zone 5
+2026-03-10 12:34:39,Assam,Tinsukia,Rupai Aegcl,31.3,43.0,Zone 4,Zone 5
+2026-03-10 13:09:42,Assam,Tinsukia,Rupai Aegcl,31.5,46.0,Zone 4,Zone 5
+2026-03-10 13:22:04,Assam,Tinsukia,Rupai Aegcl,31.8,45.0,Zone 4,Zone 5
+2026-03-10 14:08:09,Assam,Tinsukia,Rupai Aegcl,31.5,41.0,Zone 4,Zone 5
+2026-03-10 14:28:01,Assam,Tinsukia,Rupai Aegcl,31.3,44.0,Zone 4,Zone 5
+2026-03-10 15:11:10,Assam,Tinsukia,Rupai Aegcl,30.9,44.0,Zone 4,Zone 5
+2026-03-10 15:27:24,Assam,Tinsukia,Rupai Aegcl,30.8,45.0,Zone 4,Zone 5
+2026-03-10 16:07:05,Assam,Tinsukia,Rupai Aegcl,30.5,45.0,Zone 4,Zone 5
+2026-03-10 16:25:23,Assam,Tinsukia,Rupai Aegcl,30.5,45.0,Zone 4,Zone 5
+2026-03-10 17:01:06,Assam,Tinsukia,Rupai Aegcl,30.5,,,
+2026-03-10 22:34:50,Assam,Tinsukia,Rupai Aegcl,21.5,94.0,Zone 3,Zone 5
+2026-03-11 03:56:05,Assam,Tinsukia,Rupai Aegcl,18.9,100.0,Zone 3,Zone 4
+2026-03-11 04:10:37,Assam,Tinsukia,Rupai Aegcl,18.9,100.0,Zone 3,Zone 4
+2026-03-11 13:12:26,Assam,Tinsukia,Rupai Aegcl,31.4,47.0,Zone 4,Zone 5
+2026-03-11 13:34:31,Assam,Tinsukia,Rupai Aegcl,31.5,46.0,Zone 4,Zone 5
+2026-03-11 14:07:23,Assam,Tinsukia,Rupai Aegcl,31.4,46.0,Zone 4,Zone 5
+2026-03-11 14:28:45,Assam,Tinsukia,Rupai Aegcl,31.3,46.0,Zone 4,Zone 5
+2026-03-11 15:09:49,Assam,Tinsukia,Rupai Aegcl,31.1,47.0,Zone 4,Zone 5
+2026-03-11 15:26:59,Assam,Tinsukia,Rupai Aegcl,31.1,47.0,Zone 4,Zone 5
+2026-03-11 16:06:54,Assam,Tinsukia,Rupai Aegcl,30.6,50.0,Zone 4,Zone 5
+2026-03-11 16:25:55,Assam,Tinsukia,Rupai Aegcl,30.6,50.0,Zone 4,Zone 5
+2026-03-11 17:01:22,Assam,Tinsukia,Rupai Aegcl,30.6,,,
+2026-03-11 19:35:41,Assam,Tinsukia,Rupai Aegcl,24.7,86.0,Zone 4,Zone 5
+2026-03-11 20:00:30,Assam,Tinsukia,Rupai Aegcl,24.7,,,
+2026-03-12 02:16:14,Assam,Tinsukia,Rupai Aegcl,22.2,75.0,Zone 3,Zone 4
+2026-03-12 03:00:35,Assam,Tinsukia,Rupai Aegcl,22.2,,,
+2026-03-12 08:21:50,Assam,Tinsukia,Rupai Aegcl,18.8,100.0,Zone 3,Zone 4
+2026-03-12 16:06:49,Assam,Tinsukia,Rupai Aegcl,24.8,75.0,Zone 4,Zone 5
+2026-03-12 16:24:56,Assam,Tinsukia,Rupai Aegcl,24.8,75.0,Zone 4,Zone 5
+2026-03-12 22:10:17,Assam,Tinsukia,Rupai Aegcl,20.8,100.0,Zone 3,Zone 5
+2026-03-12 22:27:47,Assam,Tinsukia,Rupai Aegcl,20.6,100.0,Zone 3,Zone 5
+2026-03-12 23:19:47,Assam,Tinsukia,Rupai Aegcl,20.5,100.0,Zone 3,Zone 5
+2026-03-12 23:28:18,Assam,Tinsukia,Rupai Aegcl,20.5,100.0,Zone 3,Zone 5
+2026-03-13 01:11:42,Assam,Tinsukia,Rupai Aegcl,20.3,100.0,Zone 3,Zone 5
+2026-03-13 01:33:07,Assam,Tinsukia,Rupai Aegcl,20.3,100.0,Zone 3,Zone 5
+2026-03-13 10:24:01,Assam,Tinsukia,Rupai Aegcl,21.3,100.0,Zone 3,Zone 5
+2026-03-13 14:06:58,Assam,Tinsukia,Rupai Aegcl,20.9,88.0,Zone 3,Zone 4
+2026-03-13 14:26:49,Assam,Tinsukia,Rupai Aegcl,20.9,88.0,Zone 3,Zone 4
+2026-03-13 15:07:08,Assam,Tinsukia,Rupai Aegcl,19.7,100.0,Zone 3,Zone 4
+2026-03-13 15:23:48,Assam,Tinsukia,Rupai Aegcl,19.7,100.0,Zone 3,Zone 4
+2026-03-13 20:55:47,Assam,Tinsukia,Rupai Aegcl,18.6,100.0,Zone 3,Zone 4
+2026-03-13 21:37:05,Assam,Tinsukia,Rupai Aegcl,,100.0,,
+2026-03-14 02:20:54,Assam,Tinsukia,Rupai Aegcl,16.7,100.0,Zone 3,Zone 4
+2026-03-14 03:00:31,Assam,Tinsukia,Rupai Aegcl,16.7,,,
+2026-03-14 08:18:01,Assam,Tinsukia,Rupai Aegcl,17.5,100.0,Zone 3,Zone 4
+2026-03-14 14:02:04,Assam,Tinsukia,Rupai Aegcl,18.7,,,
+2026-03-14 18:43:16,Assam,Tinsukia,Rupai Aegcl,17.5,100.0,Zone 3,Zone 4
+2026-03-14 19:13:54,Assam,Tinsukia,Rupai Aegcl,17.5,100.0,Zone 3,Zone 4
+2026-03-14 19:33:47,Assam,Tinsukia,Rupai Aegcl,,100.0,,
+2026-03-15 00:24:25,Assam,Tinsukia,Rupai Aegcl,17.0,100.0,Zone 3,Zone 4
+2026-03-15 00:55:30,Assam,Tinsukia,Rupai Aegcl,17.0,,,
+2026-03-15 13:01:48,Assam,Tinsukia,Rupai Aegcl,19.8,94.0,Zone 3,Zone 4
+2026-03-15 13:13:37,Assam,Tinsukia,Rupai Aegcl,19.8,94.0,Zone 3,Zone 4
+2026-03-15 13:32:39,Assam,Tinsukia,Rupai Aegcl,19.8,94.0,Zone 3,Zone 4
+2026-03-15 15:56:31,Assam,Tinsukia,Rupai Aegcl,17.7,100.0,Zone 3,Zone 4
+2026-03-15 16:12:54,Assam,Tinsukia,Rupai Aegcl,17.7,100.0,Zone 3,Zone 4
+2026-03-15 21:09:49,Assam,Tinsukia,Rupai Aegcl,15.9,100.0,Zone 3,Zone 4
+2026-03-16 01:55:57,Assam,Tinsukia,Rupai Aegcl,15.5,100.0,Zone 3,Zone 4
+2026-03-16 02:11:35,Assam,Tinsukia,Rupai Aegcl,15.5,100.0,Zone 3,Zone 4
+2026-03-16 02:55:33,Assam,Tinsukia,Rupai Aegcl,15.3,100.0,Zone 3,Zone 4
+2026-03-16 03:09:01,Assam,Tinsukia,Rupai Aegcl,15.3,100.0,Zone 3,Zone 4
+2026-03-16 09:00:00,Assam,Tinsukia,Rupai Aegcl,16.3,,,
+2026-03-16 14:23:51,Assam,Tinsukia,Rupai Aegcl,18.2,100.0,Zone 3,Zone 4
+2026-03-16 15:15:40,Assam,Tinsukia,Rupai Aegcl,18.2,,,
+2026-03-16 20:27:57,Assam,Tinsukia,Rupai Aegcl,17.0,100.0,Zone 3,Zone 4
+2026-03-16 20:45:48,Assam,Tinsukia,Rupai Aegcl,17.0,,,
+2026-03-17 00:50:02,Assam,Tinsukia,Rupai Aegcl,16.7,100.0,Zone 3,Zone 4
+2026-03-17 01:33:05,Assam,Tinsukia,Rupai Aegcl,16.7,100.0,Zone 3,Zone 4
+2026-03-17 02:06:56,Assam,Tinsukia,Rupai Aegcl,16.5,100.0,Zone 3,Zone 4
+2026-03-17 02:23:56,Assam,Tinsukia,Rupai Aegcl,16.5,100.0,Zone 3,Zone 4
+2026-03-17 07:22:09,Assam,Tinsukia,Rupai Aegcl,17.2,100.0,Zone 3,Zone 4
+2026-03-17 13:09:00,Assam,Tinsukia,Rupai Aegcl,21.3,79.0,Zone 3,Zone 4
+2026-03-17 19:16:45,Assam,Tinsukia,Rupai Aegcl,18.3,88.0,Zone 3,Zone 4
+2026-03-18 00:30:45,Assam,Tinsukia,Rupai Aegcl,16.9,99.0,Zone 3,Zone 4
+2026-03-18 00:50:09,Assam,Tinsukia,Rupai Aegcl,16.9,,,
+2026-03-18 05:00:19,Assam,Tinsukia,Rupai Aegcl,15.6,,,
+2026-03-18 05:12:45,Assam,Tinsukia,Rupai Aegcl,15.6,,,
+2026-03-18 17:38:52,Assam,Tinsukia,Rupai Aegcl,18.4,93.0,Zone 3,Zone 4
+2026-03-18 18:34:15,Assam,Tinsukia,Rupai Aegcl,,93.0,,
+2026-03-18 23:30:26,Assam,Tinsukia,Rupai Aegcl,17.7,90.0,Zone 3,Zone 4
+2026-03-18 23:37:20,Assam,Tinsukia,Rupai Aegcl,17.7,90.0,Zone 3,Zone 4
+2026-03-19 04:59:06,Assam,Tinsukia,Rupai Aegcl,16.5,100.0,Zone 3,Zone 4
+2026-03-19 05:10:06,Assam,Tinsukia,Rupai Aegcl,16.6,100.0,Zone 3,Zone 4
+2026-03-19 12:08:05,Assam,Tinsukia,Rupai Aegcl,18.8,100.0,Zone 3,Zone 4
+2026-03-19 12:26:13,Assam,Tinsukia,Rupai Aegcl,18.8,100.0,Zone 3,Zone 4
+2026-03-19 18:28:17,Assam,Tinsukia,Rupai Aegcl,20.3,87.0,Zone 3,Zone 4
+2026-03-19 21:23:18,Assam,Tinsukia,Rupai Aegcl,18.8,100.0,Zone 3,Zone 4
+2026-03-19 21:34:11,Assam,Tinsukia,Rupai Aegcl,18.8,100.0,Zone 3,Zone 4
+2026-03-20 03:03:12,Assam,Tinsukia,Rupai Aegcl,17.5,100.0,Zone 3,Zone 4
+2026-03-20 03:17:40,Assam,Tinsukia,Rupai Aegcl,17.5,100.0,Zone 3,Zone 4
+2026-03-20 04:58:15,Assam,Tinsukia,Rupai Aegcl,16.7,100.0,Zone 3,Zone 4
+2026-03-20 05:10:44,Assam,Tinsukia,Rupai Aegcl,16.7,100.0,Zone 3,Zone 4
+2026-03-20 13:14:24,Assam,Tinsukia,Rupai Aegcl,25.0,65.0,Zone 4,Zone 4
+2026-03-20 13:35:03,Assam,Tinsukia,Rupai Aegcl,25.0,65.0,Zone 4,Zone 4
+2026-03-20 15:26:33,Assam,Tinsukia,Rupai Aegcl,22.9,80.0,Zone 3,Zone 5
+2026-03-20 16:06:16,Assam,Tinsukia,Rupai Aegcl,23.2,81.0,Zone 3,Zone 5
+2026-03-20 16:23:12,Assam,Tinsukia,Rupai Aegcl,23.2,81.0,Zone 3,Zone 5
+2026-03-20 17:00:22,Assam,Tinsukia,Rupai Aegcl,22.7,86.0,Zone 3,Zone 5
+2026-03-20 17:12:03,Assam,Tinsukia,Rupai Aegcl,22.7,86.0,Zone 3,Zone 5
+2026-03-20 20:55:28,Assam,Tinsukia,Rupai Aegcl,20.0,100.0,Zone 3,Zone 5
+2026-03-20 21:09:22,Assam,Tinsukia,Rupai Aegcl,20.0,100.0,Zone 3,Zone 5
+2026-03-20 21:40:48,Assam,Tinsukia,Rupai Aegcl,20.0,100.0,Zone 3,Zone 5
+2026-03-20 22:10:26,Assam,Tinsukia,Rupai Aegcl,19.8,100.0,Zone 3,Zone 5
+2026-03-20 23:35:00,Assam,Tinsukia,Rupai Aegcl,19.7,100.0,Zone 3,Zone 4
+2026-03-21 08:14:45,Assam,Tinsukia,Rupai Aegcl,19.6,,,
+2026-03-21 15:54:06,Assam,Tinsukia,Rupai Aegcl,28.1,50.0,Zone 4,Zone 4
+2026-03-21 16:10:33,Assam,Tinsukia,Rupai Aegcl,28.1,50.0,Zone 4,Zone 4
+2026-03-21 22:12:50,Assam,Tinsukia,Rupai Aegcl,20.9,100.0,Zone 3,Zone 5
+2026-03-22 03:51:37,Assam,Tinsukia,Rupai Aegcl,19.9,100.0,Zone 3,Zone 5
+2026-03-22 04:07:45,Assam,Tinsukia,Rupai Aegcl,19.9,100.0,Zone 3,Zone 5
+2026-03-22 09:49:30,Assam,Tinsukia,Rupai Aegcl,19.6,100.0,Zone 3,Zone 4
+2026-03-22 10:41:00,Assam,Tinsukia,Rupai Aegcl,,100.0,,
+2026-03-22 16:51:59,Assam,Tinsukia,Rupai Aegcl,22.2,,,
+2026-03-22 17:04:20,Assam,Tinsukia,Rupai Aegcl,22.2,,,
+2026-03-22 21:57:35,Assam,Tinsukia,Rupai Aegcl,18.1,100.0,Zone 3,Zone 4
+2026-03-22 22:13:16,Assam,Tinsukia,Rupai Aegcl,18.1,100.0,Zone 3,Zone 4
+2026-03-23 03:26:42,Assam,Tinsukia,Rupai Aegcl,18.4,100.0,Zone 3,Zone 4
+2026-03-23 03:53:12,Assam,Tinsukia,Rupai Aegcl,18.4,,,
+2026-03-23 04:08:34,Assam,Tinsukia,Rupai Aegcl,18.4,,,
+2026-03-23 11:39:59,Assam,Tinsukia,Rupai Aegcl,22.6,85.0,Zone 3,Zone 5
+2026-03-23 18:30:57,Assam,Tinsukia,Rupai Aegcl,21.1,98.0,Zone 3,Zone 5
+2026-03-23 19:13:47,Assam,Tinsukia,Rupai Aegcl,20.2,100.0,Zone 3,Zone 5
+2026-03-24 01:02:32,Assam,Tinsukia,Rupai Aegcl,18.7,100.0,Zone 3,Zone 4
+2026-03-24 01:17:06,Assam,Tinsukia,Rupai Aegcl,18.7,100.0,Zone 3,Zone 4
+2026-03-24 01:36:45,Assam,Tinsukia,Rupai Aegcl,18.7,100.0,Zone 3,Zone 4
+2026-03-24 15:25:00,Assam,Tinsukia,Rupai Aegcl,25.0,62.0,Zone 4,Zone 4
+2026-03-24 15:37:00,Assam,Tinsukia,Rupai Aegcl,,62.0,,
+2026-03-24 20:43:41,Assam,Tinsukia,Rupai Aegcl,19.8,100.0,Zone 3,Zone 5
+2026-03-24 21:35:18,Assam,Tinsukia,Rupai Aegcl,19.7,100.0,Zone 3,Zone 4
+2026-03-25 02:27:02,Assam,Tinsukia,Rupai Aegcl,18.1,100.0,Zone 3,Zone 4
+2026-03-25 03:06:20,Assam,Tinsukia,Rupai Aegcl,18.1,,,
+2026-03-25 15:23:08,Assam,Tinsukia,Rupai Aegcl,22.3,78.0,Zone 3,Zone 4
+2026-03-25 15:35:56,Assam,Tinsukia,Rupai Aegcl,,78.0,,
+2026-03-25 16:16:06,Assam,Tinsukia,Rupai Aegcl,21.1,75.0,Zone 3,Zone 4
+2026-03-25 16:34:43,Assam,Tinsukia,Rupai Aegcl,21.1,75.0,Zone 3,Zone 4
+2026-03-25 21:39:19,Assam,Tinsukia,Rupai Aegcl,17.8,92.0,Zone 3,Zone 4
+2026-03-25 22:15:41,Assam,Tinsukia,Rupai Aegcl,16.9,99.0,Zone 3,Zone 4
+2026-03-26 03:07:05,Assam,Tinsukia,Rupai Aegcl,17.3,100.0,Zone 3,Zone 4
+2026-03-26 03:22:03,Assam,Tinsukia,Rupai Aegcl,17.3,100.0,Zone 3,Zone 4
+2026-03-26 10:55:48,Assam,Tinsukia,Rupai Aegcl,26.0,54.0,Zone 4,Zone 4
+2026-03-26 17:19:23,Assam,Tinsukia,Rupai Aegcl,26.7,68.0,Zone 4,Zone 5
+2026-03-26 17:41:51,Assam,Tinsukia,Rupai Aegcl,26.7,,,
+2026-03-26 23:31:04,Assam,Tinsukia,Rupai Aegcl,21.4,94.0,Zone 3,Zone 5
+2026-03-27 05:00:40,Assam,Tinsukia,Rupai Aegcl,19.6,100.0,Zone 3,Zone 4
+2026-03-27 05:13:40,Assam,Tinsukia,Rupai Aegcl,19.6,100.0,Zone 3,Zone 4
+2026-03-27 13:34:55,Assam,Tinsukia,Rupai Aegcl,25.5,64.0,Zone 4,Zone 5
+2026-03-27 19:45:14,Assam,Tinsukia,Rupai Aegcl,21.3,,,
+2026-03-28 00:02:52,Assam,Tinsukia,Rupai Aegcl,20.8,89.0,Zone 3,Zone 4
+2026-03-28 00:23:02,Assam,Tinsukia,Rupai Aegcl,20.8,89.0,Zone 3,Zone 4
+2026-03-28 05:00:45,Assam,Tinsukia,Rupai Aegcl,18.8,100.0,Zone 3,Zone 4
+2026-03-28 05:13:12,Assam,Tinsukia,Rupai Aegcl,18.8,100.0,Zone 3,Zone 4
+2026-03-28 07:24:31,Assam,Tinsukia,Rupai Aegcl,20.6,100.0,Zone 3,Zone 5
+2026-03-28 08:26:19,Assam,Tinsukia,Rupai Aegcl,22.2,88.0,Zone 3,Zone 5
+2026-03-28 14:26:29,Assam,Tinsukia,Rupai Aegcl,19.3,100.0,Zone 3,Zone 4
+2026-03-28 15:05:15,Assam,Tinsukia,Rupai Aegcl,19.3,,,
+2026-03-28 16:56:47,Assam,Tinsukia,Rupai Aegcl,19.0,,,
+2026-03-28 17:08:35,Assam,Tinsukia,Rupai Aegcl,19.0,,,
+2026-03-28 18:46:59,Assam,Tinsukia,Rupai Aegcl,18.4,100.0,Zone 3,Zone 4
+2026-03-28 19:20:03,Assam,Tinsukia,Rupai Aegcl,18.4,100.0,Zone 3,Zone 4
+2026-03-28 19:37:25,Assam,Tinsukia,Rupai Aegcl,,100.0,,
+2026-03-29 00:07:07,Assam,Tinsukia,Rupai Aegcl,18.2,100.0,Zone 3,Zone 4
+2026-03-29 00:27:45,Assam,Tinsukia,Rupai Aegcl,18.2,100.0,Zone 3,Zone 4
+2026-03-29 00:58:42,Assam,Tinsukia,Rupai Aegcl,18.2,100.0,Zone 3,Zone 4
+2026-03-29 01:09:47,Assam,Tinsukia,Rupai Aegcl,18.2,100.0,Zone 3,Zone 4
+2026-03-29 01:57:21,Assam,Tinsukia,Rupai Aegcl,18.1,100.0,Zone 3,Zone 4
+2026-03-29 02:15:09,Assam,Tinsukia,Rupai Aegcl,18.1,100.0,Zone 3,Zone 4
+2026-03-29 09:01:27,Assam,Tinsukia,Rupai Aegcl,20.3,100.0,Zone 3,Zone 5
+2026-03-29 13:25:50,Assam,Tinsukia,Rupai Aegcl,23.1,79.0,Zone 3,Zone 5
+2026-03-29 13:28:17,Assam,Tinsukia,Rupai Aegcl,23.1,79.0,Zone 3,Zone 5
+2026-03-29 14:07:38,Assam,Tinsukia,Rupai Aegcl,23.1,,,
+2026-03-29 19:22:33,Assam,Tinsukia,Rupai Aegcl,21.1,100.0,Zone 3,Zone 5
+2026-03-29 19:38:37,Assam,Tinsukia,Rupai Aegcl,21.1,100.0,Zone 3,Zone 5
+2026-03-29 22:19:24,Assam,Tinsukia,Rupai Aegcl,20.5,100.0,Zone 3,Zone 5
+2026-03-29 22:58:30,Assam,Tinsukia,Rupai Aegcl,20.5,,,
+2026-03-30 04:15:03,Assam,Tinsukia,Rupai Aegcl,19.2,100.0,Zone 3,Zone 4
+2026-03-30 05:00:12,Assam,Tinsukia,Rupai Aegcl,19.2,,,
+2026-03-30 12:54:16,Assam,Tinsukia,Rupai Aegcl,25.2,,,
+2026-03-30 18:45:25,Assam,Tinsukia,Rupai Aegcl,22.8,94.0,Zone 3,Zone 5
+2026-03-30 19:30:10,Assam,Tinsukia,Rupai Aegcl,22.8,94.0,Zone 3,Zone 5
+2026-03-31 01:26:21,Assam,Tinsukia,Rupai Aegcl,20.1,100.0,Zone 3,Zone 5
+2026-03-31 02:29:13,Assam,Tinsukia,Rupai Aegcl,20.2,100.0,Zone 3,Zone 5
+2026-03-31 03:10:24,Assam,Tinsukia,Rupai Aegcl,20.3,100.0,Zone 3,Zone 5
+2026-03-31 03:24:57,Assam,Tinsukia,Rupai Aegcl,20.3,100.0,Zone 3,Zone 5
+2026-03-31 10:59:12,Assam,Tinsukia,Rupai Aegcl,24.9,81.0,Zone 4,Zone 5
+2026-03-31 12:23:42,Assam,Tinsukia,Rupai Aegcl,25.6,76.0,Zone 4,Zone 5
+2026-03-31 12:39:25,Assam,Tinsukia,Rupai Aegcl,25.6,76.0,Zone 4,Zone 5
+2026-03-31 19:27:59,Assam,Tinsukia,Rupai Aegcl,23.3,98.0,Zone 3,Zone 5
+2026-04-01 01:27:07,Assam,Tinsukia,Rupai Aegcl,21.4,100.0,Zone 3,Zone 5
+2026-04-01 01:38:56,Assam,Tinsukia,Rupai Aegcl,21.4,100.0,Zone 3,Zone 5
+2026-04-01 02:11:24,Assam,Tinsukia,Rupai Aegcl,21.4,,,
+2026-04-01 09:08:46,Assam,Tinsukia,Rupai Aegcl,22.2,,,
+2026-04-02 12:23:41,Assam,Tinsukia,Rupai Aegcl,19.8,100.0,Zone 3,Zone 5
+2026-04-02 13:35:48,Assam,Tinsukia,Rupai Aegcl,20.3,100.0,Zone 3,Zone 5
+2026-04-02 13:44:01,Assam,Tinsukia,Rupai Aegcl,20.3,,,
+2026-04-02 20:25:00,Assam,Tinsukia,Rupai Aegcl,20.2,93.0,Zone 3,Zone 4
+2026-04-02 22:04:49,Assam,Tinsukia,Rupai Aegcl,19.7,100.0,Zone 3,Zone 4
+2026-04-02 22:31:05,Assam,Tinsukia,Rupai Aegcl,,100.0,,
+2026-04-03 00:24:38,Assam,Tinsukia,Rupai Aegcl,19.6,100.0,Zone 3,Zone 4
+2026-04-03 03:59:42,Assam,Tinsukia,Rupai Aegcl,19.5,100.0,Zone 3,Zone 4
+2026-04-03 04:15:34,Assam,Tinsukia,Rupai Aegcl,19.5,100.0,Zone 3,Zone 4
+2026-04-03 10:55:40,Assam,Tinsukia,Rupai Aegcl,21.8,100.0,Zone 3,Zone 5
+2026-04-03 18:28:27,Assam,Tinsukia,Rupai Aegcl,21.7,98.0,Zone 3,Zone 5
+2026-04-04 00:13:43,Assam,Tinsukia,Rupai Aegcl,19.6,100.0,Zone 3,Zone 4
+2026-04-04 00:33:21,Assam,Tinsukia,Rupai Aegcl,19.6,100.0,Zone 3,Zone 4
+2026-04-04 15:06:00,Assam,Tinsukia,Rupai Aegcl,26.8,74.0,Zone 4,Zone 5
+2026-04-04 15:22:19,Assam,Tinsukia,Rupai Aegcl,26.8,74.0,Zone 4,Zone 5
+2026-04-04 18:18:26,Assam,Tinsukia,Rupai Aegcl,22.1,100.0,Zone 3,Zone 5
+2026-04-05 01:00:05,Assam,Tinsukia,Rupai Aegcl,20.7,100.0,Zone 3,Zone 5
+2026-04-05 01:10:39,Assam,Tinsukia,Rupai Aegcl,20.7,100.0,Zone 3,Zone 5
+2026-04-05 01:58:29,Assam,Tinsukia,Rupai Aegcl,20.8,100.0,Zone 3,Zone 5
+2026-04-05 02:17:00,Assam,Tinsukia,Rupai Aegcl,20.8,100.0,Zone 3,Zone 5
+2026-04-05 16:01:25,Assam,Tinsukia,Rupai Aegcl,24.2,89.0,Zone 4,Zone 5
+2026-04-05 16:21:04,Assam,Tinsukia,Rupai Aegcl,24.2,89.0,Zone 4,Zone 5
+2026-04-05 18:22:47,Assam,Tinsukia,Rupai Aegcl,22.4,100.0,Zone 3,Zone 5
+2026-04-05 18:49:36,Assam,Tinsukia,Rupai Aegcl,22.4,,,
+2026-04-05 19:24:09,Assam,Tinsukia,Rupai Aegcl,23.6,90.0,Zone 3,Zone 5
+2026-04-05 19:39:15,Assam,Tinsukia,Rupai Aegcl,23.6,90.0,Zone 3,Zone 5
+2026-04-05 20:35:58,Assam,Tinsukia,Rupai Aegcl,21.1,100.0,Zone 3,Zone 5
+2026-04-05 21:01:00,Assam,Tinsukia,Rupai Aegcl,21.1,,,
+2026-04-06 02:59:58,Assam,Tinsukia,Rupai Aegcl,20.1,100.0,Zone 3,Zone 5
+2026-04-06 03:13:34,Assam,Tinsukia,Rupai Aegcl,20.1,100.0,Zone 3,Zone 5
+2026-04-06 12:56:38,Assam,Tinsukia,Rupai Aegcl,31.7,41.0,Zone 4,Zone 5
+2026-04-06 13:29:47,Assam,Tinsukia,Rupai Aegcl,31.9,49.0,Zone 4,Zone 5
+2026-04-06 14:36:41,Assam,Tinsukia,Rupai Aegcl,32.2,40.0,Zone 4,Zone 5
+2026-04-06 14:52:03,Assam,Tinsukia,Rupai Aegcl,32.2,39.0,Zone 4,Zone 5
+2026-04-06 16:11:28,Assam,Tinsukia,Rupai Aegcl,30.7,44.0,Zone 4,Zone 5
+2026-04-06 16:24:45,Assam,Tinsukia,Rupai Aegcl,30.3,49.0,Zone 4,Zone 5
+2026-04-06 17:16:54,Assam,Tinsukia,Rupai Aegcl,27.8,59.0,Zone 4,Zone 5
+2026-04-06 17:27:55,Assam,Tinsukia,Rupai Aegcl,27.8,59.0,Zone 4,Zone 5
+2026-04-06 23:13:21,Assam,Tinsukia,Rupai Aegcl,19.6,100.0,Zone 3,Zone 4
+2026-04-06 23:28:00,Assam,Tinsukia,Rupai Aegcl,19.6,100.0,Zone 3,Zone 4
+2026-04-07 05:03:54,Assam,Tinsukia,Rupai Aegcl,18.5,100.0,Zone 3,Zone 4
+2026-04-07 05:20:46,Assam,Tinsukia,Rupai Aegcl,18.5,100.0,Zone 3,Zone 4
+2026-04-07 17:24:23,Assam,Tinsukia,Rupai Aegcl,21.1,98.0,Zone 3,Zone 5
+2026-04-07 17:42:10,Assam,Tinsukia,Rupai Aegcl,21.1,,,
+2026-04-07 23:28:13,Assam,Tinsukia,Rupai Aegcl,18.9,100.0,Zone 3,Zone 4
+2026-04-08 04:25:18,Assam,Tinsukia,Rupai Aegcl,17.5,100.0,Zone 3,Zone 4
+2026-04-08 05:06:50,Assam,Tinsukia,Rupai Aegcl,17.5,,,
+2026-04-08 13:49:30,Assam,Tinsukia,Rupai Aegcl,25.4,,,
+2026-04-08 17:25:11,Assam,Tinsukia,Rupai Aegcl,23.4,80.0,Zone 3,Zone 5
+2026-04-08 17:42:33,Assam,Tinsukia,Rupai Aegcl,23.4,,,
+2026-04-08 18:45:51,Assam,Tinsukia,Rupai Aegcl,22.1,,,
+2026-04-09 00:21:08,Assam,Tinsukia,Rupai Aegcl,19.4,100.0,Zone 3,Zone 4
+2026-04-09 02:15:15,Assam,Tinsukia,Rupai Aegcl,19.5,100.0,Zone 3,Zone 4
+2026-04-09 02:29:38,Assam,Tinsukia,Rupai Aegcl,19.5,100.0,Zone 3,Zone 4
+2026-04-09 07:28:15,Assam,Tinsukia,Rupai Aegcl,19.9,100.0,Zone 3,Zone 5
+2026-04-09 13:51:29,Assam,Tinsukia,Rupai Aegcl,20.2,,,
+2026-04-09 13:56:58,Assam,Tinsukia,Rupai Aegcl,20.2,,,
+2026-04-09 18:51:32,Assam,Tinsukia,Rupai Aegcl,19.3,100.0,Zone 3,Zone 4
+2026-04-10 00:54:54,Assam,Tinsukia,Rupai Aegcl,18.2,100.0,Zone 3,Zone 4
+2026-04-10 01:36:50,Assam,Tinsukia,Rupai Aegcl,18.2,100.0,Zone 3,Zone 4
+2026-04-10 07:41:23,Assam,Tinsukia,Rupai Aegcl,18.1,,,
+2026-04-10 14:36:37,Assam,Tinsukia,Rupai Aegcl,21.4,93.0,Zone 3,Zone 5
+2026-04-10 14:53:40,Assam,Tinsukia,Rupai Aegcl,21.4,,,
+2026-04-10 16:07:03,Assam,Tinsukia,Rupai Aegcl,22.3,81.0,Zone 3,Zone 4
+2026-04-10 16:23:18,Assam,Tinsukia,Rupai Aegcl,22.3,81.0,Zone 3,Zone 4
+2026-04-10 19:29:59,Assam,Tinsukia,Rupai Aegcl,18.8,100.0,Zone 3,Zone 4
+2026-04-11 01:13:08,Assam,Tinsukia,Rupai Aegcl,16.9,100.0,Zone 3,Zone 4
+2026-04-11 01:36:00,Assam,Tinsukia,Rupai Aegcl,16.9,100.0,Zone 3,Zone 4
+2026-04-11 16:02:28,Assam,Tinsukia,Rupai Aegcl,27.2,53.0,Zone 4,Zone 4
+2026-04-11 16:20:13,Assam,Tinsukia,Rupai Aegcl,24.8,67.0,Zone 4,Zone 5
+2026-04-11 16:59:32,Assam,Tinsukia,Rupai Aegcl,21.9,84.0,Zone 3,Zone 4
+2026-04-11 17:11:16,Assam,Tinsukia,Rupai Aegcl,21.9,84.0,Zone 3,Zone 4
+2026-04-11 23:00:15,Assam,Tinsukia,Rupai Aegcl,20.0,100.0,Zone 3,Zone 5
+2026-04-11 23:13:16,Assam,Tinsukia,Rupai Aegcl,20.0,100.0,Zone 3,Zone 5
+2026-04-12 05:02:00,Assam,Tinsukia,Rupai Aegcl,19.2,,,
+2026-04-12 10:52:27,Assam,Tinsukia,Rupai Aegcl,20.7,98.0,Zone 3,Zone 5
+2026-04-12 11:32:40,Assam,Tinsukia,Rupai Aegcl,20.7,98.0,Zone 3,Zone 5
+2026-04-13 00:13:25,Assam,Tinsukia,Rupai Aegcl,18.3,,,
+2026-04-13 05:19:57,Assam,Tinsukia,Rupai Aegcl,,100.0,,
+2026-04-13 11:55:59,Assam,Tinsukia,Rupai Aegcl,20.5,100.0,Zone 3,Zone 5
+2026-04-13 13:30:58,Assam,Tinsukia,Rupai Aegcl,21.3,90.0,Zone 3,Zone 5
+2026-04-13 19:35:51,Assam,Tinsukia,Rupai Aegcl,18.7,100.0,Zone 3,Zone 4
+2026-04-14 01:36:09,Assam,Tinsukia,Rupai Aegcl,18.1,100.0,Zone 3,Zone 4
+2026-04-14 01:43:03,Assam,Tinsukia,Rupai Aegcl,18.1,,,
+2026-04-14 07:41:37,Assam,Tinsukia,Rupai Aegcl,20.2,100.0,Zone 3,Zone 5
+2026-04-14 15:30:56,Assam,Tinsukia,Rupai Aegcl,25.2,68.0,Zone 4,Zone 5
+2026-04-14 17:35:00,Assam,Tinsukia,Rupai Aegcl,23.0,76.0,Zone 3,Zone 4
+2026-04-14 18:14:28,Assam,Tinsukia,Rupai Aegcl,23.0,,,
+2026-04-14 20:20:42,Assam,Tinsukia,Rupai Aegcl,20.3,95.0,Zone 3,Zone 4
+2026-04-14 20:28:39,Assam,Tinsukia,Rupai Aegcl,20.3,95.0,Zone 3,Zone 4
+2026-04-15 02:36:14,Assam,Tinsukia,Rupai Aegcl,18.0,100.0,Zone 3,Zone 4
+2026-04-15 03:19:45,Assam,Tinsukia,Rupai Aegcl,17.9,100.0,Zone 3,Zone 4
+2026-04-15 03:34:08,Assam,Tinsukia,Rupai Aegcl,17.9,100.0,Zone 3,Zone 4
+2026-04-15 16:43:30,Assam,Tinsukia,Rupai Aegcl,21.7,89.0,Zone 3,Zone 5
+2026-04-15 17:27:28,Assam,Tinsukia,Rupai Aegcl,20.7,88.0,Zone 3,Zone 4
+2026-04-15 18:13:13,Assam,Tinsukia,Rupai Aegcl,20.0,94.0,Zone 3,Zone 4
+2026-04-15 18:50:40,Assam,Tinsukia,Rupai Aegcl,19.6,98.0,Zone 3,Zone 4
+2026-04-16 01:12:24,Assam,Tinsukia,Rupai Aegcl,17.1,100.0,Zone 3,Zone 4
+2026-04-16 01:33:29,Assam,Tinsukia,Rupai Aegcl,17.1,100.0,Zone 3,Zone 4
+2026-04-16 16:32:44,Assam,Tinsukia,Rupai Aegcl,29.3,54.0,Zone 4,Zone 5
+2026-04-16 16:46:22,Assam,Tinsukia,Rupai Aegcl,29.1,59.0,Zone 4,Zone 5
+2026-04-16 17:34:57,Assam,Tinsukia,Rupai Aegcl,,59.0,,
+2026-04-16 23:37:50,Assam,Tinsukia,Rupai Aegcl,20.1,100.0,Zone 3,Zone 5
+2026-04-16 23:46:21,Assam,Tinsukia,Rupai Aegcl,20.1,,,
+2026-04-17 05:25:17,Assam,Tinsukia,Rupai Aegcl,18.6,100.0,Zone 3,Zone 4
+2026-04-17 16:23:55,Assam,Tinsukia,Rupai Aegcl,31.2,48.0,Zone 4,Zone 5
+2026-04-17 16:39:12,Assam,Tinsukia,Rupai Aegcl,31.0,46.0,Zone 4,Zone 5
+2026-04-17 17:21:26,Assam,Tinsukia,Rupai Aegcl,29.8,59.0,Zone 4,Zone 5
+2026-04-18 00:27:40,Assam,Tinsukia,Rupai Aegcl,22.4,100.0,Zone 3,Zone 5
+2026-04-18 15:15:26,Assam,Tinsukia,Rupai Aegcl,29.8,64.0,Zone 4,Zone 5
+2026-04-18 15:43:12,Assam,Tinsukia,Rupai Aegcl,29.8,,,
+2026-04-18 23:06:03,Assam,Tinsukia,Rupai Aegcl,24.2,83.0,Zone 4,Zone 5
+2026-04-18 23:20:31,Assam,Tinsukia,Rupai Aegcl,24.2,83.0,Zone 4,Zone 5
+2026-04-19 05:19:05,Assam,Tinsukia,Rupai Aegcl,22.1,100.0,Zone 3,Zone 5
+2026-04-19 15:30:41,Assam,Tinsukia,Rupai Aegcl,32.2,51.0,Zone 4,Zone 5
+2026-04-19 16:08:17,Assam,Tinsukia,Rupai Aegcl,31.1,52.0,Zone 4,Zone 5
+2026-04-19 16:26:07,Assam,Tinsukia,Rupai Aegcl,31.4,54.0,Zone 4,Zone 5
+2026-04-19 17:04:56,Assam,Tinsukia,Rupai Aegcl,30.9,56.0,Zone 4,Zone 5
+2026-04-19 17:17:54,Assam,Tinsukia,Rupai Aegcl,30.9,56.0,Zone 4,Zone 5
+2026-04-19 19:54:03,Assam,Tinsukia,Rupai Aegcl,26.6,92.0,Zone 4,Zone 5
+2026-04-19 20:16:57,Assam,Tinsukia,Rupai Aegcl,26.6,92.0,Zone 4,Zone 5
+2026-04-19 20:42:18,Assam,Tinsukia,Rupai Aegcl,26.6,,,
+2026-04-20 02:22:50,Assam,Tinsukia,Rupai Aegcl,23.0,97.0,Zone 3,Zone 5
+2026-04-20 03:04:36,Assam,Tinsukia,Rupai Aegcl,23.0,,,
+2026-04-20 04:03:38,Assam,Tinsukia,Rupai Aegcl,22.4,100.0,Zone 3,Zone 5
+2026-04-20 04:21:25,Assam,Tinsukia,Rupai Aegcl,22.4,100.0,Zone 3,Zone 5
+2026-04-20 11:09:22,Assam,Tinsukia,Rupai Aegcl,23.5,,,
+2026-04-21 00:32:14,Assam,Tinsukia,Rupai Aegcl,22.3,100.0,Zone 3,Zone 5
+2026-04-21 07:43:44,Assam,Tinsukia,Rupai Aegcl,22.2,,,
+2026-04-21 15:36:43,Assam,Tinsukia,Rupai Aegcl,26.4,90.0,Zone 4,Zone 5
+2026-04-21 21:51:12,Assam,Tinsukia,Rupai Aegcl,21.8,100.0,Zone 3,Zone 5
+2026-04-21 22:29:09,Assam,Tinsukia,Rupai Aegcl,21.8,100.0,Zone 3,Zone 5
+2026-04-22 03:55:25,Assam,Tinsukia,Rupai Aegcl,20.0,,,
+2026-04-22 04:07:11,Assam,Tinsukia,Rupai Aegcl,20.0,,,
+2026-04-22 11:39:34,Assam,Tinsukia,Rupai Aegcl,24.3,87.0,Zone 4,Zone 5
+2026-04-22 15:36:55,Assam,Tinsukia,Rupai Aegcl,26.2,70.0,Zone 4,Zone 5
+2026-04-22 22:27:14,Assam,Tinsukia,Rupai Aegcl,21.5,100.0,Zone 3,Zone 5
+2026-04-23 03:57:55,Assam,Tinsukia,Rupai Aegcl,20.3,100.0,Zone 3,Zone 5
+2026-04-23 04:15:32,Assam,Tinsukia,Rupai Aegcl,20.3,100.0,Zone 3,Zone 5
+2026-04-23 14:33:27,Assam,Tinsukia,Rupai Aegcl,31.4,59.0,Zone 4,Zone 5
+2026-04-23 14:56:24,Assam,Tinsukia,Rupai Aegcl,31.0,61.0,Zone 4,Zone 5
+2026-04-23 16:14:06,Assam,Tinsukia,Rupai Aegcl,30.9,57.0,Zone 4,Zone 5
+2026-04-23 16:37:33,Assam,Tinsukia,Rupai Aegcl,30.7,59.0,Zone 4,Zone 5
+2026-04-23 17:37:44,Assam,Tinsukia,Rupai Aegcl,29.2,69.0,Zone 4,Zone 5
+2026-04-24 00:35:55,Assam,Tinsukia,Rupai Aegcl,23.7,100.0,Zone 4,Zone 5
+2026-04-24 00:59:13,Assam,Tinsukia,Rupai Aegcl,23.7,,,
+2026-04-24 17:14:39,Assam,Tinsukia,Rupai Aegcl,30.1,68.0,Zone 4,Zone 5
+2026-04-25 00:16:07,Assam,Tinsukia,Rupai Aegcl,25.1,100.0,Zone 4,Zone 5

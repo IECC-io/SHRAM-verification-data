@@ -1,0 +1,701 @@
+logged_at_ist,state,district,station,Ta_C,RH_pct,zone_light,zone_hard
+2026-01-21 19:39:21,Arunachal Pradesh,West Siang,Along,16.0,92.0,Zone 3,Zone 4
+2026-01-21 19:45:39,Arunachal Pradesh,West Siang,Along,16.0,92.0,Zone 3,Zone 4
+2026-01-21 20:38:20,Arunachal Pradesh,West Siang,Along,,92.0,,
+2026-01-27 22:32:58,Arunachal Pradesh,West Siang,Along,11.2,99.0,Zone 2,Zone 4
+2026-01-27 22:34:12,Arunachal Pradesh,West Siang,Along,11.2,99.0,Zone 2,Zone 4
+2026-01-28 00:47:52,Arunachal Pradesh,West Siang,Along,11.6,100.0,Zone 2,Zone 4
+2026-01-28 00:49:10,Arunachal Pradesh,West Siang,Along,11.6,100.0,Zone 2,Zone 4
+2026-01-28 02:19:16,Arunachal Pradesh,West Siang,Along,12.2,100.0,Zone 2,Zone 4
+2026-01-28 02:21:14,Arunachal Pradesh,West Siang,Along,12.2,100.0,Zone 2,Zone 4
+2026-01-28 03:08:35,Arunachal Pradesh,West Siang,Along,12.2,100.0,Zone 2,Zone 4
+2026-01-28 03:10:36,Arunachal Pradesh,West Siang,Along,12.2,100.0,Zone 2,Zone 4
+2026-01-28 04:16:41,Arunachal Pradesh,West Siang,Along,11.9,100.0,Zone 2,Zone 4
+2026-01-28 04:19:51,Arunachal Pradesh,West Siang,Along,11.9,100.0,Zone 2,Zone 4
+2026-01-28 05:11:46,Arunachal Pradesh,West Siang,Along,11.8,100.0,Zone 2,Zone 4
+2026-01-28 05:15:03,Arunachal Pradesh,West Siang,Along,11.8,100.0,Zone 2,Zone 4
+2026-01-28 09:36:33,Arunachal Pradesh,West Siang,Along,13.0,98.0,Zone 2,Zone 4
+2026-01-28 09:43:01,Arunachal Pradesh,West Siang,Along,13.5,97.0,Zone 2,Zone 4
+2026-01-28 11:25:13,Arunachal Pradesh,West Siang,Along,15.9,79.0,Zone 3,Zone 4
+2026-01-28 11:26:16,Arunachal Pradesh,West Siang,Along,15.9,79.0,Zone 3,Zone 4
+2026-01-31 21:17:46,Arunachal Pradesh,West Siang,Along,14.2,98.0,Zone 3,Zone 4
+2026-01-31 21:19:52,Arunachal Pradesh,West Siang,Along,14.2,98.0,Zone 3,Zone 4
+2026-01-31 23:21:26,Arunachal Pradesh,West Siang,Along,13.4,100.0,Zone 2,Zone 4
+2026-01-31 23:23:34,Arunachal Pradesh,West Siang,Along,13.7,100.0,Zone 2,Zone 4
+2026-02-01 00:30:37,Arunachal Pradesh,West Siang,Along,14.1,100.0,Zone 3,Zone 4
+2026-02-01 00:32:15,Arunachal Pradesh,West Siang,Along,14.1,100.0,Zone 3,Zone 4
+2026-02-01 01:08:57,Arunachal Pradesh,West Siang,Along,14.2,100.0,Zone 3,Zone 4
+2026-02-01 02:21:25,Arunachal Pradesh,West Siang,Along,14.5,100.0,Zone 3,Zone 4
+2026-02-01 02:23:30,Arunachal Pradesh,West Siang,Along,14.5,100.0,Zone 3,Zone 4
+2026-02-01 03:11:55,Arunachal Pradesh,West Siang,Along,14.5,99.0,Zone 3,Zone 4
+2026-02-01 03:15:15,Arunachal Pradesh,West Siang,Along,14.5,99.0,Zone 3,Zone 4
+2026-02-01 04:21:41,Arunachal Pradesh,West Siang,Along,14.7,99.0,Zone 3,Zone 4
+2026-02-01 04:23:58,Arunachal Pradesh,West Siang,Along,14.7,99.0,Zone 3,Zone 4
+2026-02-01 05:14:05,Arunachal Pradesh,West Siang,Along,14.6,100.0,Zone 3,Zone 4
+2026-02-01 05:18:21,Arunachal Pradesh,West Siang,Along,14.6,100.0,Zone 3,Zone 4
+2026-02-01 20:26:20,Arunachal Pradesh,West Siang,Along,14.6,99.0,Zone 3,Zone 4
+2026-02-01 20:27:26,Arunachal Pradesh,West Siang,Along,14.4,99.0,Zone 3,Zone 4
+2026-02-01 22:29:08,Arunachal Pradesh,West Siang,Along,13.1,100.0,Zone 2,Zone 4
+2026-02-01 22:31:27,Arunachal Pradesh,West Siang,Along,13.1,100.0,Zone 2,Zone 4
+2026-02-01 23:23:49,Arunachal Pradesh,West Siang,Along,13.6,100.0,Zone 2,Zone 4
+2026-02-01 23:25:27,Arunachal Pradesh,West Siang,Along,13.6,100.0,Zone 2,Zone 4
+2026-02-02 00:35:16,Arunachal Pradesh,West Siang,Along,14.0,100.0,Zone 2,Zone 4
+2026-02-02 00:36:17,Arunachal Pradesh,West Siang,Along,14.0,100.0,Zone 2,Zone 4
+2026-02-02 02:24:37,Arunachal Pradesh,West Siang,Along,14.1,100.0,Zone 3,Zone 4
+2026-02-02 02:25:30,Arunachal Pradesh,West Siang,Along,14.1,100.0,Zone 3,Zone 4
+2026-02-02 03:15:45,Arunachal Pradesh,West Siang,Along,14.4,100.0,Zone 3,Zone 4
+2026-02-02 03:18:53,Arunachal Pradesh,West Siang,Along,14.4,100.0,Zone 3,Zone 4
+2026-02-02 04:25:57,Arunachal Pradesh,West Siang,Along,14.1,100.0,Zone 3,Zone 4
+2026-02-02 04:27:08,Arunachal Pradesh,West Siang,Along,14.1,100.0,Zone 3,Zone 4
+2026-02-02 05:21:26,Arunachal Pradesh,West Siang,Along,14.0,100.0,Zone 2,Zone 4
+2026-02-02 05:23:36,Arunachal Pradesh,West Siang,Along,14.0,100.0,Zone 2,Zone 4
+2026-02-02 10:47:21,Arunachal Pradesh,West Siang,Along,18.8,75.0,Zone 3,Zone 4
+2026-02-02 10:49:11,Arunachal Pradesh,West Siang,Along,18.8,75.0,Zone 3,Zone 4
+2026-02-02 21:35:01,Arunachal Pradesh,West Siang,Along,15.9,98.0,Zone 3,Zone 4
+2026-02-02 21:36:06,Arunachal Pradesh,West Siang,Along,15.9,98.0,Zone 3,Zone 4
+2026-02-04 00:07:40,Arunachal Pradesh,West Siang,Along,13.6,100.0,Zone 2,Zone 4
+2026-02-04 00:08:59,Arunachal Pradesh,West Siang,Along,13.6,100.0,Zone 2,Zone 4
+2026-02-04 01:35:58,Arunachal Pradesh,West Siang,Along,13.8,100.0,Zone 2,Zone 4
+2026-02-04 01:36:40,Arunachal Pradesh,West Siang,Along,13.8,100.0,Zone 2,Zone 4
+2026-02-04 03:33:43,Arunachal Pradesh,West Siang,Along,13.9,100.0,Zone 2,Zone 4
+2026-02-04 03:34:29,Arunachal Pradesh,West Siang,Along,13.9,100.0,Zone 2,Zone 4
+2026-02-04 05:24:56,Arunachal Pradesh,West Siang,Along,12.9,100.0,Zone 2,Zone 4
+2026-02-04 05:26:33,Arunachal Pradesh,West Siang,Along,12.9,100.0,Zone 2,Zone 4
+2026-02-04 10:30:22,Arunachal Pradesh,West Siang,Along,17.6,80.0,Zone 3,Zone 4
+2026-02-04 10:32:16,Arunachal Pradesh,West Siang,Along,17.6,80.0,Zone 3,Zone 4
+2026-02-04 23:04:11,Arunachal Pradesh,West Siang,Along,13.4,100.0,Zone 2,Zone 4
+2026-02-04 23:05:10,Arunachal Pradesh,West Siang,Along,13.4,100.0,Zone 2,Zone 4
+2026-02-05 23:06:01,Arunachal Pradesh,West Siang,Along,13.2,100.0,Zone 2,Zone 4
+2026-02-05 23:08:07,Arunachal Pradesh,West Siang,Along,13.1,100.0,Zone 2,Zone 4
+2026-02-06 01:22:13,Arunachal Pradesh,West Siang,Along,14.4,99.0,Zone 3,Zone 4
+2026-02-06 01:24:00,Arunachal Pradesh,West Siang,Along,14.4,99.0,Zone 3,Zone 4
+2026-02-06 02:34:54,Arunachal Pradesh,West Siang,Along,14.0,99.0,Zone 2,Zone 4
+2026-02-06 02:36:23,Arunachal Pradesh,West Siang,Along,14.0,99.0,Zone 2,Zone 4
+2026-02-06 04:29:55,Arunachal Pradesh,West Siang,Along,13.8,100.0,Zone 2,Zone 4
+2026-02-06 04:31:41,Arunachal Pradesh,West Siang,Along,13.8,100.0,Zone 2,Zone 4
+2026-02-06 05:22:34,Arunachal Pradesh,West Siang,Along,13.7,100.0,Zone 2,Zone 4
+2026-02-06 23:00:12,Arunachal Pradesh,West Siang,Along,12.5,,,
+2026-02-07 21:21:13,Arunachal Pradesh,West Siang,Along,14.5,98.0,Zone 3,Zone 4
+2026-02-07 21:22:41,Arunachal Pradesh,West Siang,Along,14.5,98.0,Zone 3,Zone 4
+2026-02-08 19:12:34,Arunachal Pradesh,West Siang,Along,14.9,99.0,Zone 3,Zone 4
+2026-02-08 19:32:59,Arunachal Pradesh,West Siang,Along,14.9,99.0,Zone 3,Zone 4
+2026-02-08 20:52:49,Arunachal Pradesh,West Siang,Along,13.9,100.0,Zone 2,Zone 4
+2026-02-08 21:06:41,Arunachal Pradesh,West Siang,Along,13.9,100.0,Zone 2,Zone 4
+2026-02-08 21:56:27,Arunachal Pradesh,West Siang,Along,13.9,100.0,Zone 2,Zone 4
+2026-02-08 22:13:07,Arunachal Pradesh,West Siang,Along,14.0,100.0,Zone 2,Zone 4
+2026-02-08 22:53:50,Arunachal Pradesh,West Siang,Along,14.2,99.0,Zone 3,Zone 4
+2026-02-08 23:07:15,Arunachal Pradesh,West Siang,Along,14.4,100.0,Zone 3,Zone 4
+2026-02-09 00:02:01,Arunachal Pradesh,West Siang,Along,14.2,100.0,Zone 3,Zone 4
+2026-02-09 00:22:10,Arunachal Pradesh,West Siang,Along,14.2,100.0,Zone 3,Zone 4
+2026-02-09 00:52:47,Arunachal Pradesh,West Siang,Along,14.1,99.0,Zone 3,Zone 4
+2026-02-09 01:04:13,Arunachal Pradesh,West Siang,Along,14.1,99.0,Zone 3,Zone 4
+2026-02-09 01:21:33,Arunachal Pradesh,West Siang,Along,14.1,99.0,Zone 3,Zone 4
+2026-02-09 01:53:02,Arunachal Pradesh,West Siang,Along,14.3,98.0,Zone 3,Zone 4
+2026-02-09 02:09:36,Arunachal Pradesh,West Siang,Along,14.2,99.0,Zone 3,Zone 4
+2026-02-09 02:53:50,Arunachal Pradesh,West Siang,Along,14.3,98.0,Zone 3,Zone 4
+2026-02-09 03:07:27,Arunachal Pradesh,West Siang,Along,14.0,99.0,Zone 2,Zone 4
+2026-02-09 03:48:29,Arunachal Pradesh,West Siang,Along,14.0,100.0,Zone 2,Zone 4
+2026-02-09 03:53:38,Arunachal Pradesh,West Siang,Along,14.0,100.0,Zone 2,Zone 4
+2026-02-09 04:09:49,Arunachal Pradesh,West Siang,Along,14.1,100.0,Zone 3,Zone 4
+2026-02-09 04:58:03,Arunachal Pradesh,West Siang,Along,13.8,100.0,Zone 2,Zone 4
+2026-02-09 05:11:08,Arunachal Pradesh,West Siang,Along,13.8,100.0,Zone 2,Zone 4
+2026-02-09 07:25:38,Arunachal Pradesh,West Siang,Along,14.5,99.0,Zone 3,Zone 4
+2026-02-09 08:45:09,Arunachal Pradesh,West Siang,Along,15.5,,,
+2026-02-09 19:12:02,Arunachal Pradesh,West Siang,Along,15.1,94.0,Zone 3,Zone 4
+2026-02-09 21:23:05,Arunachal Pradesh,West Siang,Along,13.2,99.0,Zone 2,Zone 4
+2026-02-09 21:38:09,Arunachal Pradesh,West Siang,Along,12.9,99.0,Zone 2,Zone 4
+2026-02-10 20:25:54,Arunachal Pradesh,West Siang,Along,14.4,97.0,Zone 3,Zone 4
+2026-02-10 20:46:09,Arunachal Pradesh,West Siang,Along,14.4,,,
+2026-02-10 21:34:37,Arunachal Pradesh,West Siang,Along,13.3,99.0,Zone 2,Zone 4
+2026-02-10 22:11:47,Arunachal Pradesh,West Siang,Along,12.8,99.0,Zone 2,Zone 4
+2026-02-12 05:12:26,Arunachal Pradesh,West Siang,Along,14.2,100.0,Zone 3,Zone 4
+2026-02-12 07:25:06,Arunachal Pradesh,West Siang,Along,14.6,98.0,Zone 3,Zone 4
+2026-02-12 08:46:33,Arunachal Pradesh,West Siang,Along,15.4,93.0,Zone 3,Zone 4
+2026-02-12 09:53:15,Arunachal Pradesh,West Siang,Along,18.4,,,
+2026-02-12 20:29:42,Arunachal Pradesh,West Siang,Along,15.7,93.0,Zone 3,Zone 4
+2026-02-12 21:19:43,Arunachal Pradesh,West Siang,Along,15.4,96.0,Zone 3,Zone 4
+2026-02-12 21:33:33,Arunachal Pradesh,West Siang,Along,15.2,96.0,Zone 3,Zone 4
+2026-02-13 00:02:40,Arunachal Pradesh,West Siang,Along,13.8,99.0,Zone 2,Zone 4
+2026-02-13 00:29:14,Arunachal Pradesh,West Siang,Along,13.7,100.0,Zone 2,Zone 4
+2026-02-13 01:06:21,Arunachal Pradesh,West Siang,Along,14.0,100.0,Zone 2,Zone 4
+2026-02-13 01:23:58,Arunachal Pradesh,West Siang,Along,13.8,100.0,Zone 2,Zone 4
+2026-02-13 02:01:59,Arunachal Pradesh,West Siang,Along,13.4,100.0,Zone 2,Zone 4
+2026-02-13 02:17:34,Arunachal Pradesh,West Siang,Along,13.6,100.0,Zone 2,Zone 4
+2026-02-13 03:00:20,Arunachal Pradesh,West Siang,Along,13.3,100.0,Zone 2,Zone 4
+2026-02-13 03:15:08,Arunachal Pradesh,West Siang,Along,13.5,100.0,Zone 2,Zone 4
+2026-02-13 03:59:25,Arunachal Pradesh,West Siang,Along,13.6,100.0,Zone 2,Zone 4
+2026-02-13 04:15:39,Arunachal Pradesh,West Siang,Along,13.5,100.0,Zone 2,Zone 4
+2026-02-13 04:55:51,Arunachal Pradesh,West Siang,Along,13.7,100.0,Zone 2,Zone 4
+2026-02-13 05:09:49,Arunachal Pradesh,West Siang,Along,14.0,100.0,Zone 2,Zone 4
+2026-02-13 07:27:30,Arunachal Pradesh,West Siang,Along,13.8,100.0,Zone 2,Zone 4
+2026-02-13 08:46:52,Arunachal Pradesh,West Siang,Along,15.1,95.0,Zone 3,Zone 4
+2026-02-13 19:56:07,Arunachal Pradesh,West Siang,Along,16.5,92.0,Zone 3,Zone 4
+2026-02-13 20:23:26,Arunachal Pradesh,West Siang,Along,16.0,94.0,Zone 3,Zone 4
+2026-02-13 20:54:02,Arunachal Pradesh,West Siang,Along,15.2,97.0,Zone 3,Zone 4
+2026-02-13 21:09:16,Arunachal Pradesh,West Siang,Along,15.2,97.0,Zone 3,Zone 4
+2026-02-13 21:40:56,Arunachal Pradesh,West Siang,Along,15.2,97.0,Zone 3,Zone 4
+2026-02-13 22:56:58,Arunachal Pradesh,West Siang,Along,13.7,99.0,Zone 2,Zone 4
+2026-02-13 23:08:25,Arunachal Pradesh,West Siang,Along,13.6,100.0,Zone 2,Zone 4
+2026-02-13 23:37:06,Arunachal Pradesh,West Siang,Along,13.6,100.0,Zone 2,Zone 4
+2026-02-14 00:13:09,Arunachal Pradesh,West Siang,Along,13.6,,,
+2026-02-14 04:14:50,Arunachal Pradesh,West Siang,Along,13.8,100.0,Zone 2,Zone 4
+2026-02-14 04:58:18,Arunachal Pradesh,West Siang,Along,13.7,100.0,Zone 2,Zone 4
+2026-02-14 05:10:05,Arunachal Pradesh,West Siang,Along,13.7,100.0,Zone 2,Zone 4
+2026-02-14 07:17:30,Arunachal Pradesh,West Siang,Along,13.8,100.0,Zone 2,Zone 4
+2026-02-14 08:18:09,Arunachal Pradesh,West Siang,Along,15.1,98.0,Zone 3,Zone 4
+2026-02-14 09:38:18,Arunachal Pradesh,West Siang,Along,16.8,86.0,Zone 3,Zone 4
+2026-02-14 21:54:55,Arunachal Pradesh,West Siang,Along,17.0,93.0,Zone 3,Zone 4
+2026-02-14 22:13:14,Arunachal Pradesh,West Siang,Along,16.9,94.0,Zone 3,Zone 4
+2026-02-14 22:53:23,Arunachal Pradesh,West Siang,Along,16.5,95.0,Zone 3,Zone 4
+2026-02-14 23:05:21,Arunachal Pradesh,West Siang,Along,16.5,95.0,Zone 3,Zone 4
+2026-02-14 23:24:46,Arunachal Pradesh,West Siang,Along,16.5,95.0,Zone 3,Zone 4
+2026-02-15 20:52:01,Arunachal Pradesh,West Siang,Along,16.0,98.0,Zone 3,Zone 4
+2026-02-15 21:05:29,Arunachal Pradesh,West Siang,Along,16.0,98.0,Zone 3,Zone 4
+2026-02-15 21:24:35,Arunachal Pradesh,West Siang,Along,16.2,98.0,Zone 3,Zone 4
+2026-02-15 21:55:51,Arunachal Pradesh,West Siang,Along,16.0,100.0,Zone 3,Zone 4
+2026-02-15 22:13:12,Arunachal Pradesh,West Siang,Along,16.0,99.0,Zone 3,Zone 4
+2026-02-15 22:53:34,Arunachal Pradesh,West Siang,Along,16.0,,,
+2026-02-16 19:35:04,Arunachal Pradesh,West Siang,Along,15.4,94.0,Zone 3,Zone 4
+2026-02-16 19:57:58,Arunachal Pradesh,West Siang,Along,15.4,,,
+2026-02-16 21:39:29,Arunachal Pradesh,West Siang,Along,13.6,99.0,Zone 2,Zone 4
+2026-02-16 22:09:05,Arunachal Pradesh,West Siang,Along,13.3,99.0,Zone 2,Zone 4
+2026-02-16 22:52:42,Arunachal Pradesh,West Siang,Along,13.2,,,
+2026-02-16 23:06:05,Arunachal Pradesh,West Siang,Along,13.2,,,
+2026-02-17 21:20:08,Arunachal Pradesh,West Siang,Along,14.3,97.0,Zone 3,Zone 4
+2026-02-17 21:32:44,Arunachal Pradesh,West Siang,Along,14.2,98.0,Zone 3,Zone 4
+2026-02-17 22:25:07,Arunachal Pradesh,West Siang,Along,13.8,100.0,Zone 2,Zone 4
+2026-02-17 22:41:25,Arunachal Pradesh,West Siang,Along,13.5,99.0,Zone 2,Zone 4
+2026-02-17 23:24:23,Arunachal Pradesh,West Siang,Along,13.7,99.0,Zone 2,Zone 4
+2026-02-18 00:01:38,Arunachal Pradesh,West Siang,Along,13.3,100.0,Zone 2,Zone 4
+2026-02-18 00:23:47,Arunachal Pradesh,West Siang,Along,13.2,100.0,Zone 2,Zone 4
+2026-02-18 01:01:23,Arunachal Pradesh,West Siang,Along,13.2,100.0,Zone 2,Zone 4
+2026-02-18 01:15:03,Arunachal Pradesh,West Siang,Along,13.2,100.0,Zone 2,Zone 4
+2026-02-18 01:33:01,Arunachal Pradesh,West Siang,Along,,100.0,,
+2026-02-18 22:29:58,Arunachal Pradesh,West Siang,Along,15.4,97.0,Zone 3,Zone 4
+2026-02-18 22:45:58,Arunachal Pradesh,West Siang,Along,15.2,97.0,Zone 3,Zone 4
+2026-02-18 23:25:29,Arunachal Pradesh,West Siang,Along,14.8,98.0,Zone 3,Zone 4
+2026-02-18 23:39:38,Arunachal Pradesh,West Siang,Along,14.5,99.0,Zone 3,Zone 4
+2026-02-19 00:20:12,Arunachal Pradesh,West Siang,Along,14.3,99.0,Zone 3,Zone 4
+2026-02-19 01:02:01,Arunachal Pradesh,West Siang,Along,13.5,100.0,Zone 2,Zone 4
+2026-02-19 01:15:21,Arunachal Pradesh,West Siang,Along,13.3,100.0,Zone 2,Zone 4
+2026-02-19 01:36:35,Arunachal Pradesh,West Siang,Along,13.1,100.0,Zone 2,Zone 4
+2026-02-19 02:05:48,Arunachal Pradesh,West Siang,Along,13.2,100.0,Zone 2,Zone 4
+2026-02-19 02:38:35,Arunachal Pradesh,West Siang,Along,,100.0,,
+2026-02-19 20:29:40,Arunachal Pradesh,West Siang,Along,16.0,93.0,Zone 3,Zone 4
+2026-02-20 01:31:40,Arunachal Pradesh,West Siang,Along,14.2,99.0,Zone 3,Zone 4
+2026-02-20 01:59:11,Arunachal Pradesh,West Siang,Along,13.8,100.0,Zone 2,Zone 4
+2026-02-20 02:15:35,Arunachal Pradesh,West Siang,Along,13.5,100.0,Zone 2,Zone 4
+2026-02-20 02:59:28,Arunachal Pradesh,West Siang,Along,14.0,100.0,Zone 2,Zone 4
+2026-02-20 03:13:31,Arunachal Pradesh,West Siang,Along,14.0,100.0,Zone 2,Zone 4
+2026-02-20 03:58:37,Arunachal Pradesh,West Siang,Along,14.4,100.0,Zone 3,Zone 4
+2026-02-20 04:13:54,Arunachal Pradesh,West Siang,Along,14.5,100.0,Zone 3,Zone 4
+2026-02-20 04:57:05,Arunachal Pradesh,West Siang,Along,14.6,100.0,Zone 3,Zone 4
+2026-02-20 05:10:34,Arunachal Pradesh,West Siang,Along,14.7,100.0,Zone 3,Zone 4
+2026-02-20 07:19:55,Arunachal Pradesh,West Siang,Along,14.1,100.0,Zone 3,Zone 4
+2026-02-20 08:20:03,Arunachal Pradesh,West Siang,Along,14.6,100.0,Zone 3,Zone 4
+2026-02-20 09:43:02,Arunachal Pradesh,West Siang,Along,17.5,,,
+2026-02-21 00:32:00,Arunachal Pradesh,West Siang,Along,14.0,100.0,Zone 2,Zone 4
+2026-02-21 01:05:31,Arunachal Pradesh,West Siang,Along,13.9,99.0,Zone 2,Zone 4
+2026-02-21 01:11:48,Arunachal Pradesh,West Siang,Along,14.1,100.0,Zone 3,Zone 4
+2026-02-21 01:57:58,Arunachal Pradesh,West Siang,Along,13.4,100.0,Zone 2,Zone 4
+2026-02-21 02:14:48,Arunachal Pradesh,West Siang,Along,13.6,100.0,Zone 2,Zone 4
+2026-02-21 02:51:34,Arunachal Pradesh,West Siang,Along,13.8,100.0,Zone 2,Zone 4
+2026-02-21 03:05:44,Arunachal Pradesh,West Siang,Along,13.8,100.0,Zone 2,Zone 4
+2026-02-21 03:25:17,Arunachal Pradesh,West Siang,Along,14.1,100.0,Zone 3,Zone 4
+2026-02-21 03:52:23,Arunachal Pradesh,West Siang,Along,14.1,100.0,Zone 3,Zone 4
+2026-02-21 04:09:16,Arunachal Pradesh,West Siang,Along,14.4,100.0,Zone 3,Zone 4
+2026-02-21 04:56:05,Arunachal Pradesh,West Siang,Along,14.7,100.0,Zone 3,Zone 4
+2026-02-21 05:08:12,Arunachal Pradesh,West Siang,Along,14.6,100.0,Zone 3,Zone 4
+2026-02-21 07:15:02,Arunachal Pradesh,West Siang,Along,14.8,99.0,Zone 3,Zone 4
+2026-02-21 08:14:09,Arunachal Pradesh,West Siang,Along,16.2,94.0,Zone 3,Zone 4
+2026-02-24 01:31:47,Arunachal Pradesh,West Siang,Along,14.2,99.0,Zone 3,Zone 4
+2026-02-24 02:11:48,Arunachal Pradesh,West Siang,Along,14.7,99.0,Zone 3,Zone 4
+2026-02-24 02:28:13,Arunachal Pradesh,West Siang,Along,14.6,99.0,Zone 3,Zone 4
+2026-02-24 03:11:52,Arunachal Pradesh,West Siang,Along,14.9,99.0,Zone 3,Zone 4
+2026-02-24 03:27:12,Arunachal Pradesh,West Siang,Along,15.0,99.0,Zone 3,Zone 4
+2026-02-24 04:08:13,Arunachal Pradesh,West Siang,Along,15.0,100.0,Zone 3,Zone 4
+2026-02-24 04:25:00,Arunachal Pradesh,West Siang,Along,15.1,99.0,Zone 3,Zone 4
+2026-02-24 05:02:56,Arunachal Pradesh,West Siang,Along,15.0,100.0,Zone 3,Zone 4
+2026-02-24 05:11:56,Arunachal Pradesh,West Siang,Along,14.9,100.0,Zone 3,Zone 4
+2026-02-24 07:20:59,Arunachal Pradesh,West Siang,Along,15.4,100.0,Zone 3,Zone 4
+2026-02-24 08:23:55,Arunachal Pradesh,West Siang,Along,15.5,96.0,Zone 3,Zone 4
+2026-03-31 10:38:02,Arunachal Pradesh,West Siang,Along,28.6,50.0,Zone 4,Zone 5
+2026-03-31 10:59:12,Arunachal Pradesh,West Siang,Along,28.9,54.0,Zone 4,Zone 5
+2026-03-31 12:23:42,Arunachal Pradesh,West Siang,Along,31.2,45.0,Zone 4,Zone 5
+2026-03-31 12:39:25,Arunachal Pradesh,West Siang,Along,31.2,49.0,Zone 4,Zone 5
+2026-03-31 13:46:08,Arunachal Pradesh,West Siang,Along,32.1,43.0,Zone 4,Zone 5
+2026-03-31 14:25:54,Arunachal Pradesh,West Siang,Along,,53.0,,
+2026-03-31 15:15:28,Arunachal Pradesh,West Siang,Along,,58.0,,
+2026-03-31 15:35:23,Arunachal Pradesh,West Siang,Along,,64.0,,
+2026-03-31 16:37:19,Arunachal Pradesh,West Siang,Along,,73.0,,
+2026-03-31 17:16:26,Arunachal Pradesh,West Siang,Along,,83.0,,
+2026-03-31 17:30:22,Arunachal Pradesh,West Siang,Along,,85.0,,
+2026-03-31 19:27:59,Arunachal Pradesh,West Siang,Along,,90.0,,
+2026-03-31 20:31:03,Arunachal Pradesh,West Siang,Along,,91.0,,
+2026-03-31 20:46:11,Arunachal Pradesh,West Siang,Along,,91.0,,
+2026-03-31 21:41:25,Arunachal Pradesh,West Siang,Along,,96.0,,
+2026-03-31 22:07:37,Arunachal Pradesh,West Siang,Along,,96.0,,
+2026-03-31 23:25:37,Arunachal Pradesh,West Siang,Along,,97.0,,
+2026-03-31 23:33:27,Arunachal Pradesh,West Siang,Along,,97.0,,
+2026-04-01 00:28:57,Arunachal Pradesh,West Siang,Along,21.0,98.0,Zone 3,Zone 5
+2026-04-01 00:47:44,Arunachal Pradesh,West Siang,Along,20.8,99.0,Zone 3,Zone 5
+2026-04-01 01:27:07,Arunachal Pradesh,West Siang,Along,20.8,99.0,Zone 3,Zone 5
+2026-04-01 01:38:56,Arunachal Pradesh,West Siang,Along,20.6,100.0,Zone 3,Zone 5
+2026-04-01 02:11:24,Arunachal Pradesh,West Siang,Along,20.5,100.0,Zone 3,Zone 5
+2026-04-01 02:38:27,Arunachal Pradesh,West Siang,Along,20.7,100.0,Zone 3,Zone 5
+2026-04-01 03:07:22,Arunachal Pradesh,West Siang,Along,20.5,100.0,Zone 3,Zone 5
+2026-04-01 03:37:41,Arunachal Pradesh,West Siang,Along,20.6,100.0,Zone 3,Zone 5
+2026-04-01 04:02:41,Arunachal Pradesh,West Siang,Along,20.5,100.0,Zone 3,Zone 5
+2026-04-01 04:21:43,Arunachal Pradesh,West Siang,Along,20.5,100.0,Zone 3,Zone 5
+2026-04-01 05:03:00,Arunachal Pradesh,West Siang,Along,20.5,100.0,Zone 3,Zone 5
+2026-04-01 05:15:16,Arunachal Pradesh,West Siang,Along,20.5,100.0,Zone 3,Zone 5
+2026-04-01 07:42:41,Arunachal Pradesh,West Siang,Along,21.1,100.0,Zone 3,Zone 5
+2026-04-01 09:08:46,Arunachal Pradesh,West Siang,Along,22.6,93.0,Zone 3,Zone 5
+2026-04-01 10:53:17,Arunachal Pradesh,West Siang,Along,24.5,80.0,Zone 4,Zone 5
+2026-04-01 11:33:27,Arunachal Pradesh,West Siang,Along,25.7,77.0,Zone 4,Zone 5
+2026-04-02 12:23:41,Arunachal Pradesh,West Siang,Along,24.6,88.0,Zone 4,Zone 5
+2026-04-02 13:35:48,Arunachal Pradesh,West Siang,Along,24.6,84.0,Zone 4,Zone 5
+2026-04-02 13:44:01,Arunachal Pradesh,West Siang,Along,23.7,85.0,Zone 3,Zone 5
+2026-04-02 15:10:34,Arunachal Pradesh,West Siang,Along,23.9,82.0,Zone 3,Zone 5
+2026-04-02 15:31:23,Arunachal Pradesh,West Siang,Along,24.3,84.0,Zone 4,Zone 5
+2026-04-02 16:27:30,Arunachal Pradesh,West Siang,Along,22.8,84.0,Zone 3,Zone 5
+2026-04-02 16:35:35,Arunachal Pradesh,West Siang,Along,22.8,84.0,Zone 3,Zone 5
+2026-04-02 17:14:50,Arunachal Pradesh,West Siang,Along,22.4,84.0,Zone 3,Zone 5
+2026-04-02 17:26:42,Arunachal Pradesh,West Siang,Along,22.4,88.0,Zone 3,Zone 5
+2026-04-02 18:36:38,Arunachal Pradesh,West Siang,Along,21.3,91.0,Zone 3,Zone 5
+2026-04-02 19:20:32,Arunachal Pradesh,West Siang,Along,21.3,94.0,Zone 3,Zone 5
+2026-04-02 20:25:00,Arunachal Pradesh,West Siang,Along,20.6,98.0,Zone 3,Zone 5
+2026-04-02 20:41:25,Arunachal Pradesh,West Siang,Along,20.5,99.0,Zone 3,Zone 5
+2026-04-02 21:30:05,Arunachal Pradesh,West Siang,Along,20.6,99.0,Zone 3,Zone 5
+2026-04-02 22:04:49,Arunachal Pradesh,West Siang,Along,20.4,99.0,Zone 3,Zone 5
+2026-04-02 22:31:05,Arunachal Pradesh,West Siang,Along,20.5,99.0,Zone 3,Zone 5
+2026-04-02 22:59:47,Arunachal Pradesh,West Siang,Along,20.4,100.0,Zone 3,Zone 5
+2026-04-02 23:24:50,Arunachal Pradesh,West Siang,Along,20.7,99.0,Zone 3,Zone 5
+2026-04-02 23:43:16,Arunachal Pradesh,West Siang,Along,20.3,100.0,Zone 3,Zone 5
+2026-04-03 00:24:38,Arunachal Pradesh,West Siang,Along,20.4,100.0,Zone 3,Zone 5
+2026-04-03 01:03:50,Arunachal Pradesh,West Siang,Along,20.5,100.0,Zone 3,Zone 5
+2026-04-03 01:19:52,Arunachal Pradesh,West Siang,Along,20.5,99.0,Zone 3,Zone 5
+2026-04-03 01:36:25,Arunachal Pradesh,West Siang,Along,20.4,100.0,Zone 3,Zone 5
+2026-04-03 02:04:37,Arunachal Pradesh,West Siang,Along,20.4,100.0,Zone 3,Zone 5
+2026-04-03 02:22:37,Arunachal Pradesh,West Siang,Along,20.5,100.0,Zone 3,Zone 5
+2026-04-03 03:05:44,Arunachal Pradesh,West Siang,Along,20.5,100.0,Zone 3,Zone 5
+2026-04-03 03:21:14,Arunachal Pradesh,West Siang,Along,20.5,100.0,Zone 3,Zone 5
+2026-04-03 03:59:42,Arunachal Pradesh,West Siang,Along,20.6,100.0,Zone 3,Zone 5
+2026-04-03 04:15:34,Arunachal Pradesh,West Siang,Along,20.7,99.0,Zone 3,Zone 5
+2026-04-03 05:03:41,Arunachal Pradesh,West Siang,Along,20.4,100.0,Zone 3,Zone 5
+2026-04-03 05:17:45,Arunachal Pradesh,West Siang,Along,20.4,100.0,Zone 3,Zone 5
+2026-04-03 07:32:01,Arunachal Pradesh,West Siang,Along,22.3,91.0,Zone 3,Zone 5
+2026-04-03 08:53:16,Arunachal Pradesh,West Siang,Along,25.9,72.0,Zone 4,Zone 5
+2026-04-03 10:08:15,Arunachal Pradesh,West Siang,Along,27.9,62.0,Zone 4,Zone 5
+2026-04-03 10:55:40,Arunachal Pradesh,West Siang,Along,30.3,50.0,Zone 4,Zone 5
+2026-04-03 11:42:25,Arunachal Pradesh,West Siang,Along,29.1,47.0,Zone 4,Zone 5
+2026-04-03 12:21:13,Arunachal Pradesh,West Siang,Along,,47.0,,
+2026-04-03 13:32:27,Arunachal Pradesh,West Siang,Along,,49.0,,
+2026-04-03 13:38:21,Arunachal Pradesh,West Siang,Along,,51.0,,
+2026-04-03 14:38:07,Arunachal Pradesh,West Siang,Along,,57.0,,
+2026-04-03 15:04:16,Arunachal Pradesh,West Siang,Along,,51.0,,
+2026-04-03 15:54:35,Arunachal Pradesh,West Siang,Along,,58.0,,
+2026-04-03 16:11:22,Arunachal Pradesh,West Siang,Along,,60.0,,
+2026-04-03 16:55:14,Arunachal Pradesh,West Siang,Along,,79.0,,
+2026-04-03 17:06:56,Arunachal Pradesh,West Siang,Along,,79.0,,
+2026-04-03 17:35:02,Arunachal Pradesh,West Siang,Along,24.6,84.0,Zone 4,Zone 5
+2026-04-03 18:28:27,Arunachal Pradesh,West Siang,Along,23.5,88.0,Zone 3,Zone 5
+2026-04-03 19:08:15,Arunachal Pradesh,West Siang,Along,22.8,91.0,Zone 3,Zone 5
+2026-04-03 19:33:37,Arunachal Pradesh,West Siang,Along,22.9,89.0,Zone 3,Zone 5
+2026-04-03 20:28:19,Arunachal Pradesh,West Siang,Along,22.0,92.0,Zone 3,Zone 5
+2026-04-03 21:08:36,Arunachal Pradesh,West Siang,Along,21.0,94.0,Zone 3,Zone 5
+2026-04-03 21:20:36,Arunachal Pradesh,West Siang,Along,21.0,94.0,Zone 3,Zone 5
+2026-04-03 22:08:26,Arunachal Pradesh,West Siang,Along,20.1,98.0,Zone 3,Zone 4
+2026-04-03 22:25:50,Arunachal Pradesh,West Siang,Along,20.0,98.0,Zone 3,Zone 4
+2026-04-03 23:03:18,Arunachal Pradesh,West Siang,Along,19.7,98.0,Zone 3,Zone 4
+2026-04-03 23:19:12,Arunachal Pradesh,West Siang,Along,19.7,98.0,Zone 3,Zone 4
+2026-04-04 00:13:43,Arunachal Pradesh,West Siang,Along,19.0,100.0,Zone 3,Zone 4
+2026-04-04 00:33:21,Arunachal Pradesh,West Siang,Along,18.9,100.0,Zone 3,Zone 4
+2026-04-04 01:08:33,Arunachal Pradesh,West Siang,Along,18.8,100.0,Zone 3,Zone 4
+2026-04-04 01:20:40,Arunachal Pradesh,West Siang,Along,18.8,100.0,Zone 3,Zone 4
+2026-04-04 02:03:49,Arunachal Pradesh,West Siang,Along,18.5,100.0,Zone 3,Zone 4
+2026-04-04 02:21:26,Arunachal Pradesh,West Siang,Along,18.6,100.0,Zone 3,Zone 4
+2026-04-04 03:02:14,Arunachal Pradesh,West Siang,Along,19.2,100.0,Zone 3,Zone 4
+2026-04-04 03:17:08,Arunachal Pradesh,West Siang,Along,19.0,100.0,Zone 3,Zone 4
+2026-04-04 04:00:55,Arunachal Pradesh,West Siang,Along,19.1,100.0,Zone 3,Zone 4
+2026-04-04 04:18:40,Arunachal Pradesh,West Siang,Along,19.0,100.0,Zone 3,Zone 4
+2026-04-04 05:01:47,Arunachal Pradesh,West Siang,Along,18.9,100.0,Zone 3,Zone 4
+2026-04-04 05:16:08,Arunachal Pradesh,West Siang,Along,19.1,100.0,Zone 3,Zone 4
+2026-04-04 07:24:58,Arunachal Pradesh,West Siang,Along,20.3,95.0,Zone 3,Zone 4
+2026-04-04 08:25:40,Arunachal Pradesh,West Siang,Along,21.5,92.0,Zone 3,Zone 5
+2026-04-04 09:47:07,Arunachal Pradesh,West Siang,Along,24.1,78.0,Zone 3,Zone 5
+2026-04-04 10:31:48,Arunachal Pradesh,West Siang,Along,22.4,80.0,Zone 3,Zone 4
+2026-04-04 11:26:18,Arunachal Pradesh,West Siang,Along,22.3,80.0,Zone 3,Zone 4
+2026-04-04 11:36:35,Arunachal Pradesh,West Siang,Along,22.3,80.0,Zone 3,Zone 4
+2026-04-04 12:28:08,Arunachal Pradesh,West Siang,Along,26.4,67.0,Zone 4,Zone 5
+2026-04-04 12:46:27,Arunachal Pradesh,West Siang,Along,25.7,71.0,Zone 4,Zone 5
+2026-04-04 13:19:21,Arunachal Pradesh,West Siang,Along,27.2,65.0,Zone 4,Zone 5
+2026-04-04 13:36:04,Arunachal Pradesh,West Siang,Along,27.2,65.0,Zone 4,Zone 5
+2026-04-04 14:08:55,Arunachal Pradesh,West Siang,Along,27.1,68.0,Zone 4,Zone 5
+2026-04-04 14:27:38,Arunachal Pradesh,West Siang,Along,27.1,67.0,Zone 4,Zone 5
+2026-04-04 15:06:00,Arunachal Pradesh,West Siang,Along,26.6,66.0,Zone 4,Zone 5
+2026-04-04 15:22:19,Arunachal Pradesh,West Siang,Along,26.6,69.0,Zone 4,Zone 5
+2026-04-04 16:01:12,Arunachal Pradesh,West Siang,Along,26.6,70.0,Zone 4,Zone 5
+2026-04-04 16:18:48,Arunachal Pradesh,West Siang,Along,26.2,74.0,Zone 4,Zone 5
+2026-04-04 16:57:38,Arunachal Pradesh,West Siang,Along,25.1,84.0,Zone 4,Zone 5
+2026-04-04 17:09:28,Arunachal Pradesh,West Siang,Along,24.4,89.0,Zone 4,Zone 5
+2026-04-04 18:18:26,Arunachal Pradesh,West Siang,Along,23.1,93.0,Zone 3,Zone 5
+2026-04-04 18:48:09,Arunachal Pradesh,West Siang,Along,22.8,95.0,Zone 3,Zone 5
+2026-04-04 19:22:25,Arunachal Pradesh,West Siang,Along,22.7,94.0,Zone 3,Zone 5
+2026-04-04 19:38:51,Arunachal Pradesh,West Siang,Along,22.5,95.0,Zone 3,Zone 5
+2026-04-04 20:02:47,Arunachal Pradesh,West Siang,Along,22.1,96.0,Zone 3,Zone 5
+2026-04-04 20:33:24,Arunachal Pradesh,West Siang,Along,22.2,97.0,Zone 3,Zone 5
+2026-04-04 20:59:21,Arunachal Pradesh,West Siang,Along,21.8,98.0,Zone 3,Zone 5
+2026-04-04 21:14:47,Arunachal Pradesh,West Siang,Along,21.7,98.0,Zone 3,Zone 5
+2026-04-04 22:02:59,Arunachal Pradesh,West Siang,Along,21.5,99.0,Zone 3,Zone 5
+2026-04-04 22:21:01,Arunachal Pradesh,West Siang,Along,21.3,99.0,Zone 3,Zone 5
+2026-04-04 22:58:16,Arunachal Pradesh,West Siang,Along,21.0,100.0,Zone 3,Zone 5
+2026-04-04 23:12:37,Arunachal Pradesh,West Siang,Along,20.8,100.0,Zone 3,Zone 5
+2026-04-05 00:08:41,Arunachal Pradesh,West Siang,Along,20.5,100.0,Zone 3,Zone 5
+2026-04-05 00:29:14,Arunachal Pradesh,West Siang,Along,21.5,100.0,Zone 3,Zone 5
+2026-04-05 01:00:05,Arunachal Pradesh,West Siang,Along,21.6,100.0,Zone 3,Zone 5
+2026-04-05 01:10:39,Arunachal Pradesh,West Siang,Along,21.6,100.0,Zone 3,Zone 5
+2026-04-05 01:58:29,Arunachal Pradesh,West Siang,Along,21.6,100.0,Zone 3,Zone 5
+2026-04-05 02:17:00,Arunachal Pradesh,West Siang,Along,21.6,100.0,Zone 3,Zone 5
+2026-04-05 02:59:53,Arunachal Pradesh,West Siang,Along,21.6,100.0,Zone 3,Zone 5
+2026-04-05 03:12:40,Arunachal Pradesh,West Siang,Along,21.5,100.0,Zone 3,Zone 5
+2026-04-05 03:57:50,Arunachal Pradesh,West Siang,Along,21.5,100.0,Zone 3,Zone 5
+2026-04-05 04:12:49,Arunachal Pradesh,West Siang,Along,21.4,100.0,Zone 3,Zone 5
+2026-04-05 04:59:42,Arunachal Pradesh,West Siang,Along,21.3,100.0,Zone 3,Zone 5
+2026-04-05 05:11:54,Arunachal Pradesh,West Siang,Along,21.4,100.0,Zone 3,Zone 5
+2026-04-05 07:37:48,Arunachal Pradesh,West Siang,Along,21.0,100.0,Zone 3,Zone 5
+2026-04-05 09:04:04,Arunachal Pradesh,West Siang,Along,21.3,100.0,Zone 3,Zone 5
+2026-04-05 10:40:30,Arunachal Pradesh,West Siang,Along,21.6,100.0,Zone 3,Zone 5
+2026-04-05 10:59:22,Arunachal Pradesh,West Siang,Along,21.6,100.0,Zone 3,Zone 5
+2026-04-05 12:17:57,Arunachal Pradesh,West Siang,Along,21.6,100.0,Zone 3,Zone 5
+2026-04-05 12:32:48,Arunachal Pradesh,West Siang,Along,21.6,100.0,Zone 3,Zone 5
+2026-04-08 12:29:31,Arunachal Pradesh,West Siang,Along,,68.0,,
+2026-04-08 12:45:17,Arunachal Pradesh,West Siang,Along,,65.0,,
+2026-04-08 13:49:30,Arunachal Pradesh,West Siang,Along,,56.0,,
+2026-04-08 14:29:01,Arunachal Pradesh,West Siang,Along,,47.0,,
+2026-04-08 15:20:01,Arunachal Pradesh,West Siang,Along,28.0,47.0,Zone 4,Zone 4
+2026-04-08 15:39:52,Arunachal Pradesh,West Siang,Along,26.4,58.0,Zone 4,Zone 4
+2026-04-08 16:43:44,Arunachal Pradesh,West Siang,Along,16.9,82.0,Zone 3,Zone 4
+2026-04-08 17:25:11,Arunachal Pradesh,West Siang,Along,7.3,86.0,Zone 2,Zone 3
+2026-04-08 17:42:33,Arunachal Pradesh,West Siang,Along,21.8,87.0,Zone 3,Zone 5
+2026-04-08 18:45:51,Arunachal Pradesh,West Siang,Along,,93.0,,
+2026-04-08 19:43:18,Arunachal Pradesh,West Siang,Along,,94.0,,
+2026-04-08 20:38:26,Arunachal Pradesh,West Siang,Along,,97.0,,
+2026-04-08 21:33:35,Arunachal Pradesh,West Siang,Along,,98.0,,
+2026-04-08 22:29:41,Arunachal Pradesh,West Siang,Along,,99.0,,
+2026-04-08 22:48:55,Arunachal Pradesh,West Siang,Along,,99.0,,
+2026-04-08 23:40:25,Arunachal Pradesh,West Siang,Along,,100.0,,
+2026-04-09 00:21:08,Arunachal Pradesh,West Siang,Along,,100.0,,
+2026-04-09 01:29:45,Arunachal Pradesh,West Siang,Along,19.0,100.0,Zone 3,Zone 4
+2026-04-09 01:34:23,Arunachal Pradesh,West Siang,Along,19.0,100.0,Zone 3,Zone 4
+2026-04-09 02:15:15,Arunachal Pradesh,West Siang,Along,18.9,100.0,Zone 3,Zone 4
+2026-04-09 02:29:38,Arunachal Pradesh,West Siang,Along,18.8,100.0,Zone 3,Zone 4
+2026-04-09 03:10:20,Arunachal Pradesh,West Siang,Along,18.8,100.0,Zone 3,Zone 4
+2026-04-09 03:26:58,Arunachal Pradesh,West Siang,Along,18.8,100.0,Zone 3,Zone 4
+2026-04-09 04:08:18,Arunachal Pradesh,West Siang,Along,18.9,100.0,Zone 3,Zone 4
+2026-04-09 04:26:37,Arunachal Pradesh,West Siang,Along,18.8,100.0,Zone 3,Zone 4
+2026-04-09 05:07:11,Arunachal Pradesh,West Siang,Along,19.0,100.0,Zone 3,Zone 4
+2026-04-09 05:21:59,Arunachal Pradesh,West Siang,Along,18.8,100.0,Zone 3,Zone 4
+2026-04-09 07:28:15,Arunachal Pradesh,West Siang,Along,19.2,100.0,Zone 3,Zone 4
+2026-04-09 08:53:07,Arunachal Pradesh,West Siang,Along,19.0,100.0,Zone 3,Zone 4
+2026-04-09 10:05:39,Arunachal Pradesh,West Siang,Along,19.2,98.0,Zone 3,Zone 4
+2026-04-09 11:02:28,Arunachal Pradesh,West Siang,Along,21.0,93.0,Zone 3,Zone 5
+2026-04-09 11:52:24,Arunachal Pradesh,West Siang,Along,20.6,95.0,Zone 3,Zone 4
+2026-04-09 12:34:23,Arunachal Pradesh,West Siang,Along,20.9,90.0,Zone 3,Zone 4
+2026-04-09 13:51:29,Arunachal Pradesh,West Siang,Along,20.4,88.0,Zone 3,Zone 4
+2026-04-09 13:56:58,Arunachal Pradesh,West Siang,Along,20.4,87.0,Zone 3,Zone 4
+2026-04-09 15:26:14,Arunachal Pradesh,West Siang,Along,20.4,92.0,Zone 3,Zone 4
+2026-04-09 15:42:02,Arunachal Pradesh,West Siang,Along,20.1,95.0,Zone 3,Zone 4
+2026-04-09 16:43:22,Arunachal Pradesh,West Siang,Along,19.3,98.0,Zone 3,Zone 4
+2026-04-09 17:25:12,Arunachal Pradesh,West Siang,Along,18.8,98.0,Zone 3,Zone 4
+2026-04-09 18:14:28,Arunachal Pradesh,West Siang,Along,18.6,100.0,Zone 3,Zone 4
+2026-04-09 18:51:32,Arunachal Pradesh,West Siang,Along,18.5,100.0,Zone 3,Zone 4
+2026-04-09 20:31:56,Arunachal Pradesh,West Siang,Along,18.3,100.0,Zone 3,Zone 4
+2026-04-09 20:52:13,Arunachal Pradesh,West Siang,Along,18.5,100.0,Zone 3,Zone 4
+2026-04-09 21:55:52,Arunachal Pradesh,West Siang,Along,,100.0,,
+2026-04-09 22:36:10,Arunachal Pradesh,West Siang,Along,,100.0,,
+2026-04-09 23:13:21,Arunachal Pradesh,West Siang,Along,,100.0,,
+2026-04-10 00:32:30,Arunachal Pradesh,West Siang,Along,,100.0,,
+2026-04-10 00:54:54,Arunachal Pradesh,West Siang,Along,,100.0,,
+2026-04-10 01:36:50,Arunachal Pradesh,West Siang,Along,,100.0,,
+2026-04-10 01:59:25,Arunachal Pradesh,West Siang,Along,,100.0,,
+2026-04-10 02:56:45,Arunachal Pradesh,West Siang,Along,,100.0,,
+2026-04-10 03:14:24,Arunachal Pradesh,West Siang,Along,,100.0,,
+2026-04-10 03:41:25,Arunachal Pradesh,West Siang,Along,,100.0,,
+2026-04-10 04:09:22,Arunachal Pradesh,West Siang,Along,,100.0,,
+2026-04-10 04:54:35,Arunachal Pradesh,West Siang,Along,,100.0,,
+2026-04-10 05:06:51,Arunachal Pradesh,West Siang,Along,,100.0,,
+2026-04-10 07:41:23,Arunachal Pradesh,West Siang,Along,,99.0,,
+2026-04-10 09:09:31,Arunachal Pradesh,West Siang,Along,,93.0,,
+2026-04-10 10:54:28,Arunachal Pradesh,West Siang,Along,,91.0,,
+2026-04-10 11:38:01,Arunachal Pradesh,West Siang,Along,,92.0,,
+2026-04-10 12:54:30,Arunachal Pradesh,West Siang,Along,,96.0,,
+2026-04-10 13:29:17,Arunachal Pradesh,West Siang,Along,,95.0,,
+2026-04-10 14:36:37,Arunachal Pradesh,West Siang,Along,,96.0,,
+2026-04-10 14:53:40,Arunachal Pradesh,West Siang,Along,,96.0,,
+2026-04-10 16:07:03,Arunachal Pradesh,West Siang,Along,,97.0,,
+2026-04-10 16:23:18,Arunachal Pradesh,West Siang,Along,,98.0,,
+2026-04-10 17:02:17,Arunachal Pradesh,West Siang,Along,,97.0,,
+2026-04-10 17:16:08,Arunachal Pradesh,West Siang,Along,,97.0,,
+2026-04-10 17:40:40,Arunachal Pradesh,West Siang,Along,,99.0,,
+2026-04-10 18:33:47,Arunachal Pradesh,West Siang,Along,,99.0,,
+2026-04-11 08:46:17,Arunachal Pradesh,West Siang,Along,,82.0,,
+2026-04-11 10:45:35,Arunachal Pradesh,West Siang,Along,25.7,53.0,Zone 4,Zone 4
+2026-04-11 11:29:55,Arunachal Pradesh,West Siang,Along,27.6,48.0,Zone 4,Zone 4
+2026-04-11 22:04:29,Arunachal Pradesh,West Siang,Along,19.1,99.0,Zone 3,Zone 4
+2026-04-11 22:22:37,Arunachal Pradesh,West Siang,Along,18.7,100.0,Zone 3,Zone 4
+2026-04-11 23:00:15,Arunachal Pradesh,West Siang,Along,18.8,100.0,Zone 3,Zone 4
+2026-04-11 23:13:16,Arunachal Pradesh,West Siang,Along,18.8,100.0,Zone 3,Zone 4
+2026-04-12 00:10:57,Arunachal Pradesh,West Siang,Along,18.7,100.0,Zone 3,Zone 4
+2026-04-12 00:32:44,Arunachal Pradesh,West Siang,Along,18.5,100.0,Zone 3,Zone 4
+2026-04-12 01:04:33,Arunachal Pradesh,West Siang,Along,18.5,100.0,Zone 3,Zone 4
+2026-04-12 01:13:24,Arunachal Pradesh,West Siang,Along,18.5,100.0,Zone 3,Zone 4
+2026-04-12 02:00:27,Arunachal Pradesh,West Siang,Along,18.4,100.0,Zone 3,Zone 4
+2026-04-12 02:19:42,Arunachal Pradesh,West Siang,Along,18.5,100.0,Zone 3,Zone 4
+2026-04-12 03:00:55,Arunachal Pradesh,West Siang,Along,18.8,100.0,Zone 3,Zone 4
+2026-04-12 03:15:34,Arunachal Pradesh,West Siang,Along,18.7,99.0,Zone 3,Zone 4
+2026-04-12 04:00:04,Arunachal Pradesh,West Siang,Along,18.7,99.0,Zone 3,Zone 4
+2026-04-12 04:16:27,Arunachal Pradesh,West Siang,Along,18.6,99.0,Zone 3,Zone 4
+2026-04-12 05:02:00,Arunachal Pradesh,West Siang,Along,18.4,100.0,Zone 3,Zone 4
+2026-04-12 05:19:12,Arunachal Pradesh,West Siang,Along,18.4,100.0,Zone 3,Zone 4
+2026-04-12 07:42:27,Arunachal Pradesh,West Siang,Along,19.1,97.0,Zone 3,Zone 4
+2026-04-12 09:10:43,Arunachal Pradesh,West Siang,Along,19.4,95.0,Zone 3,Zone 4
+2026-04-12 10:52:27,Arunachal Pradesh,West Siang,Along,19.9,94.0,Zone 3,Zone 4
+2026-04-12 11:32:40,Arunachal Pradesh,West Siang,Along,20.2,95.0,Zone 3,Zone 4
+2026-04-12 12:41:23,Arunachal Pradesh,West Siang,Along,23.5,79.0,Zone 3,Zone 5
+2026-04-12 13:10:27,Arunachal Pradesh,West Siang,Along,22.0,82.0,Zone 3,Zone 4
+2026-04-12 14:14:43,Arunachal Pradesh,West Siang,Along,21.5,83.0,Zone 3,Zone 4
+2026-04-12 14:33:16,Arunachal Pradesh,West Siang,Along,21.5,85.0,Zone 3,Zone 4
+2026-04-12 15:13:56,Arunachal Pradesh,West Siang,Along,20.9,86.0,Zone 3,Zone 4
+2026-04-12 15:26:41,Arunachal Pradesh,West Siang,Along,21.0,86.0,Zone 3,Zone 4
+2026-04-12 16:07:33,Arunachal Pradesh,West Siang,Along,20.1,95.0,Zone 3,Zone 4
+2026-04-12 16:24:45,Arunachal Pradesh,West Siang,Along,20.1,97.0,Zone 3,Zone 4
+2026-04-12 17:03:30,Arunachal Pradesh,West Siang,Along,19.9,98.0,Zone 3,Zone 4
+2026-04-12 17:14:34,Arunachal Pradesh,West Siang,Along,19.8,99.0,Zone 3,Zone 4
+2026-04-12 18:26:31,Arunachal Pradesh,West Siang,Along,19.2,98.0,Zone 3,Zone 4
+2026-04-12 18:52:49,Arunachal Pradesh,West Siang,Along,19.0,100.0,Zone 3,Zone 4
+2026-04-12 19:30:46,Arunachal Pradesh,West Siang,Along,18.7,100.0,Zone 3,Zone 4
+2026-04-12 19:53:20,Arunachal Pradesh,West Siang,Along,18.3,100.0,Zone 3,Zone 4
+2026-04-12 20:15:36,Arunachal Pradesh,West Siang,Along,18.1,100.0,Zone 3,Zone 4
+2026-04-12 20:40:26,Arunachal Pradesh,West Siang,Along,18.3,100.0,Zone 3,Zone 4
+2026-04-12 21:04:49,Arunachal Pradesh,West Siang,Along,18.1,100.0,Zone 3,Zone 4
+2026-04-12 21:35:31,Arunachal Pradesh,West Siang,Along,18.3,100.0,Zone 3,Zone 4
+2026-04-12 22:06:27,Arunachal Pradesh,West Siang,Along,18.4,100.0,Zone 3,Zone 4
+2026-04-12 22:26:22,Arunachal Pradesh,West Siang,Along,18.3,100.0,Zone 3,Zone 4
+2026-04-12 23:04:28,Arunachal Pradesh,West Siang,Along,18.3,100.0,Zone 3,Zone 4
+2026-04-12 23:18:36,Arunachal Pradesh,West Siang,Along,18.4,100.0,Zone 3,Zone 4
+2026-04-13 00:13:25,Arunachal Pradesh,West Siang,Along,18.1,100.0,Zone 3,Zone 4
+2026-04-13 00:35:23,Arunachal Pradesh,West Siang,Along,18.1,100.0,Zone 3,Zone 4
+2026-04-13 01:09:03,Arunachal Pradesh,West Siang,Along,17.9,100.0,Zone 3,Zone 4
+2026-04-13 01:20:38,Arunachal Pradesh,West Siang,Along,17.9,100.0,Zone 3,Zone 4
+2026-04-13 02:03:43,Arunachal Pradesh,West Siang,Along,17.8,100.0,Zone 3,Zone 4
+2026-04-13 02:20:56,Arunachal Pradesh,West Siang,Along,17.8,100.0,Zone 3,Zone 4
+2026-04-16 09:12:16,Arunachal Pradesh,West Siang,Along,23.6,74.0,Zone 3,Zone 4
+2026-04-16 10:59:47,Arunachal Pradesh,West Siang,Along,27.9,55.0,Zone 4,Zone 5
+2026-04-16 11:43:12,Arunachal Pradesh,West Siang,Along,28.1,53.0,Zone 4,Zone 5
+2026-04-16 12:58:30,Arunachal Pradesh,West Siang,Along,23.6,41.0,Zone 3,Zone 4
+2026-04-16 13:48:00,Arunachal Pradesh,West Siang,Along,36.0,35.0,Zone 4,Zone 5
+2026-04-16 14:47:21,Arunachal Pradesh,West Siang,Along,32.6,40.0,Zone 4,Zone 5
+2026-04-16 15:31:46,Arunachal Pradesh,West Siang,Along,30.9,46.0,Zone 4,Zone 5
+2026-04-16 16:32:44,Arunachal Pradesh,West Siang,Along,27.0,75.0,Zone 4,Zone 5
+2026-04-16 16:46:22,Arunachal Pradesh,West Siang,Along,26.8,76.0,Zone 4,Zone 5
+2026-04-16 17:34:57,Arunachal Pradesh,West Siang,Along,25.2,82.0,Zone 4,Zone 5
+2026-04-16 18:17:07,Arunachal Pradesh,West Siang,Along,23.8,86.0,Zone 3,Zone 5
+2026-04-16 20:24:07,Arunachal Pradesh,West Siang,Along,21.3,94.0,Zone 3,Zone 5
+2026-04-16 20:35:42,Arunachal Pradesh,West Siang,Along,21.2,95.0,Zone 3,Zone 5
+2026-04-16 21:51:46,Arunachal Pradesh,West Siang,Along,20.0,99.0,Zone 3,Zone 4
+2026-04-16 22:18:59,Arunachal Pradesh,West Siang,Along,19.9,99.0,Zone 3,Zone 4
+2026-04-16 23:37:50,Arunachal Pradesh,West Siang,Along,19.3,100.0,Zone 3,Zone 4
+2026-04-16 23:46:21,Arunachal Pradesh,West Siang,Along,19.3,,,
+2026-04-17 01:19:30,Arunachal Pradesh,West Siang,Along,19.6,100.0,Zone 3,Zone 4
+2026-04-17 02:26:58,Arunachal Pradesh,West Siang,Along,19.7,99.0,Zone 3,Zone 4
+2026-04-17 02:32:33,Arunachal Pradesh,West Siang,Along,19.7,99.0,Zone 3,Zone 4
+2026-04-17 03:12:38,Arunachal Pradesh,West Siang,Along,19.6,100.0,Zone 3,Zone 4
+2026-04-17 03:26:34,Arunachal Pradesh,West Siang,Along,19.5,100.0,Zone 3,Zone 4
+2026-04-17 04:08:22,Arunachal Pradesh,West Siang,Along,19.3,100.0,Zone 3,Zone 4
+2026-04-17 04:27:33,Arunachal Pradesh,West Siang,Along,19.4,100.0,Zone 3,Zone 4
+2026-04-17 05:10:34,Arunachal Pradesh,West Siang,Along,19.2,100.0,Zone 3,Zone 4
+2026-04-17 05:25:17,Arunachal Pradesh,West Siang,Along,19.1,100.0,Zone 3,Zone 4
+2026-04-17 07:42:50,Arunachal Pradesh,West Siang,Along,20.6,96.0,Zone 3,Zone 5
+2026-04-17 09:08:59,Arunachal Pradesh,West Siang,Along,24.1,75.0,Zone 3,Zone 5
+2026-04-17 10:56:53,Arunachal Pradesh,West Siang,Along,28.9,55.0,Zone 4,Zone 5
+2026-04-17 11:42:19,Arunachal Pradesh,West Siang,Along,31.8,43.0,Zone 4,Zone 5
+2026-04-17 12:59:18,Arunachal Pradesh,West Siang,Along,34.2,38.0,Zone 4,Zone 5
+2026-04-17 13:47:05,Arunachal Pradesh,West Siang,Along,35.7,32.0,Zone 4,Zone 5
+2026-04-17 14:45:52,Arunachal Pradesh,West Siang,Along,35.2,33.0,Zone 4,Zone 5
+2026-04-17 15:29:08,Arunachal Pradesh,West Siang,Along,33.1,43.0,Zone 4,Zone 5
+2026-04-17 16:23:55,Arunachal Pradesh,West Siang,Along,30.6,48.0,Zone 4,Zone 5
+2026-04-17 16:39:12,Arunachal Pradesh,West Siang,Along,29.9,51.0,Zone 4,Zone 5
+2026-04-17 17:21:26,Arunachal Pradesh,West Siang,Along,27.4,73.0,Zone 4,Zone 5
+2026-04-17 18:10:46,Arunachal Pradesh,West Siang,Along,25.4,81.0,Zone 4,Zone 5
+2026-04-17 18:43:17,Arunachal Pradesh,West Siang,Along,24.9,84.0,Zone 4,Zone 5
+2026-04-17 19:55:23,Arunachal Pradesh,West Siang,Along,23.6,88.0,Zone 3,Zone 5
+2026-04-17 20:24:35,Arunachal Pradesh,West Siang,Along,22.8,93.0,Zone 3,Zone 5
+2026-04-17 21:11:56,Arunachal Pradesh,West Siang,Along,22.1,94.0,Zone 3,Zone 5
+2026-04-17 21:29:20,Arunachal Pradesh,West Siang,Along,22.2,94.0,Zone 3,Zone 5
+2026-04-17 22:27:22,Arunachal Pradesh,West Siang,Along,22.0,96.0,Zone 3,Zone 5
+2026-04-17 22:35:26,Arunachal Pradesh,West Siang,Along,21.9,96.0,Zone 3,Zone 5
+2026-04-17 23:19:15,Arunachal Pradesh,West Siang,Along,21.7,98.0,Zone 3,Zone 5
+2026-04-17 23:31:04,Arunachal Pradesh,West Siang,Along,21.7,98.0,Zone 3,Zone 5
+2026-04-18 00:27:40,Arunachal Pradesh,West Siang,Along,21.6,98.0,Zone 3,Zone 5
+2026-04-18 00:47:12,Arunachal Pradesh,West Siang,Along,21.6,98.0,Zone 3,Zone 5
+2026-04-18 01:29:10,Arunachal Pradesh,West Siang,Along,21.1,100.0,Zone 3,Zone 5
+2026-04-18 01:42:25,Arunachal Pradesh,West Siang,Along,20.8,99.0,Zone 3,Zone 5
+2026-04-18 02:14:52,Arunachal Pradesh,West Siang,Along,20.7,100.0,Zone 3,Zone 5
+2026-04-18 02:55:38,Arunachal Pradesh,West Siang,Along,20.6,100.0,Zone 3,Zone 5
+2026-04-18 03:08:55,Arunachal Pradesh,West Siang,Along,20.5,100.0,Zone 3,Zone 5
+2026-04-18 03:40:50,Arunachal Pradesh,West Siang,Along,20.9,100.0,Zone 3,Zone 5
+2026-04-18 04:06:56,Arunachal Pradesh,West Siang,Along,20.9,100.0,Zone 3,Zone 5
+2026-04-18 04:42:40,Arunachal Pradesh,West Siang,Along,20.9,100.0,Zone 3,Zone 5
+2026-04-18 05:08:09,Arunachal Pradesh,West Siang,Along,21.1,100.0,Zone 3,Zone 5
+2026-04-18 07:33:33,Arunachal Pradesh,West Siang,Along,22.8,94.0,Zone 3,Zone 5
+2026-04-18 09:10:42,Arunachal Pradesh,West Siang,Along,27.2,71.0,Zone 4,Zone 5
+2026-04-18 23:06:03,Arunachal Pradesh,West Siang,Along,20.8,98.0,Zone 3,Zone 5
+2026-04-18 23:20:31,Arunachal Pradesh,West Siang,Along,20.7,98.0,Zone 3,Zone 5
+2026-04-19 00:14:15,Arunachal Pradesh,West Siang,Along,20.7,99.0,Zone 3,Zone 5
+2026-04-19 00:36:25,Arunachal Pradesh,West Siang,Along,20.6,99.0,Zone 3,Zone 5
+2026-04-19 01:10:29,Arunachal Pradesh,West Siang,Along,20.5,99.0,Zone 3,Zone 5
+2026-04-19 01:21:46,Arunachal Pradesh,West Siang,Along,20.5,99.0,Zone 3,Zone 5
+2026-04-19 02:04:40,Arunachal Pradesh,West Siang,Along,20.5,100.0,Zone 3,Zone 5
+2026-04-19 02:21:16,Arunachal Pradesh,West Siang,Along,20.4,100.0,Zone 3,Zone 5
+2026-04-19 03:03:02,Arunachal Pradesh,West Siang,Along,20.2,100.0,Zone 3,Zone 5
+2026-04-19 03:18:59,Arunachal Pradesh,West Siang,Along,20.1,100.0,Zone 3,Zone 5
+2026-04-19 04:02:37,Arunachal Pradesh,West Siang,Along,19.9,100.0,Zone 3,Zone 5
+2026-04-19 04:20:48,Arunachal Pradesh,West Siang,Along,19.9,100.0,Zone 3,Zone 5
+2026-04-19 05:03:16,Arunachal Pradesh,West Siang,Along,20.0,100.0,Zone 3,Zone 5
+2026-04-19 05:19:05,Arunachal Pradesh,West Siang,Along,19.9,99.0,Zone 3,Zone 4
+2026-04-19 07:54:26,Arunachal Pradesh,West Siang,Along,25.2,78.0,Zone 4,Zone 5
+2026-04-19 09:16:40,Arunachal Pradesh,West Siang,Along,27.8,65.0,Zone 4,Zone 5
+2026-04-19 18:26:45,Arunachal Pradesh,West Siang,Along,25.9,81.0,Zone 4,Zone 5
+2026-04-19 18:53:50,Arunachal Pradesh,West Siang,Along,25.4,84.0,Zone 4,Zone 5
+2026-04-19 19:30:50,Arunachal Pradesh,West Siang,Along,25.2,84.0,Zone 4,Zone 5
+2026-04-19 19:54:03,Arunachal Pradesh,West Siang,Along,24.7,89.0,Zone 4,Zone 5
+2026-04-19 20:16:57,Arunachal Pradesh,West Siang,Along,24.8,86.0,Zone 4,Zone 5
+2026-04-19 20:42:18,Arunachal Pradesh,West Siang,Along,24.4,89.0,Zone 4,Zone 5
+2026-04-19 21:07:01,Arunachal Pradesh,West Siang,Along,24.2,90.0,Zone 4,Zone 5
+2026-04-19 21:37:04,Arunachal Pradesh,West Siang,Along,24.3,92.0,Zone 4,Zone 5
+2026-04-19 22:08:00,Arunachal Pradesh,West Siang,Along,23.6,95.0,Zone 3,Zone 5
+2026-04-19 22:28:25,Arunachal Pradesh,West Siang,Along,23.3,96.0,Zone 3,Zone 5
+2026-04-19 23:05:11,Arunachal Pradesh,West Siang,Along,22.9,97.0,Zone 3,Zone 5
+2026-04-19 23:20:03,Arunachal Pradesh,West Siang,Along,22.8,97.0,Zone 3,Zone 5
+2026-04-20 00:14:59,Arunachal Pradesh,West Siang,Along,22.9,97.0,Zone 3,Zone 5
+2026-04-20 00:36:16,Arunachal Pradesh,West Siang,Along,22.8,98.0,Zone 3,Zone 5
+2026-04-20 01:10:48,Arunachal Pradesh,West Siang,Along,22.4,99.0,Zone 3,Zone 5
+2026-04-20 01:22:21,Arunachal Pradesh,West Siang,Along,22.4,99.0,Zone 3,Zone 5
+2026-04-20 02:05:45,Arunachal Pradesh,West Siang,Along,22.4,99.0,Zone 3,Zone 5
+2026-04-20 02:22:50,Arunachal Pradesh,West Siang,Along,22.4,99.0,Zone 3,Zone 5
+2026-04-20 03:04:36,Arunachal Pradesh,West Siang,Along,22.3,100.0,Zone 3,Zone 5
+2026-04-20 03:19:41,Arunachal Pradesh,West Siang,Along,22.2,100.0,Zone 3,Zone 5
+2026-04-20 04:03:38,Arunachal Pradesh,West Siang,Along,22.1,100.0,Zone 3,Zone 5
+2026-04-20 04:21:25,Arunachal Pradesh,West Siang,Along,22.1,100.0,Zone 3,Zone 5
+2026-04-20 05:04:23,Arunachal Pradesh,West Siang,Along,21.9,100.0,Zone 3,Zone 5
+2026-04-20 05:21:17,Arunachal Pradesh,West Siang,Along,21.9,100.0,Zone 3,Zone 5
+2026-04-20 07:55:52,Arunachal Pradesh,West Siang,Along,23.4,94.0,Zone 3,Zone 5
+2026-04-20 09:18:45,Arunachal Pradesh,West Siang,Along,23.5,98.0,Zone 3,Zone 5
+2026-04-20 11:09:22,Arunachal Pradesh,West Siang,Along,24.0,95.0,Zone 4,Zone 5
+2026-04-20 13:33:06,Arunachal Pradesh,West Siang,Along,24.8,93.0,Zone 4,Zone 5
+2026-04-20 14:09:18,Arunachal Pradesh,West Siang,Along,25.4,88.0,Zone 4,Zone 5
+2026-04-20 16:16:31,Arunachal Pradesh,West Siang,Along,24.3,97.0,Zone 4,Zone 5
+2026-04-20 16:28:13,Arunachal Pradesh,West Siang,Along,24.1,97.0,Zone 4,Zone 5
+2026-04-20 17:33:50,Arunachal Pradesh,West Siang,Along,22.7,100.0,Zone 3,Zone 5
+2026-04-20 19:53:52,Arunachal Pradesh,West Siang,Along,21.7,100.0,Zone 3,Zone 5
+2026-04-20 20:18:38,Arunachal Pradesh,West Siang,Along,21.7,100.0,Zone 3,Zone 5
+2026-04-20 21:27:05,Arunachal Pradesh,West Siang,Along,21.3,100.0,Zone 3,Zone 5
+2026-04-20 22:48:49,Arunachal Pradesh,West Siang,Along,21.5,100.0,Zone 3,Zone 5
+2026-04-20 23:26:31,Arunachal Pradesh,West Siang,Along,21.5,100.0,Zone 3,Zone 5
+2026-04-21 00:09:47,Arunachal Pradesh,West Siang,Along,21.4,100.0,Zone 3,Zone 5
+2026-04-21 00:32:14,Arunachal Pradesh,West Siang,Along,21.4,100.0,Zone 3,Zone 5
+2026-04-21 01:34:51,Arunachal Pradesh,West Siang,Along,21.3,100.0,Zone 3,Zone 5
+2026-04-21 01:36:46,Arunachal Pradesh,West Siang,Along,21.3,100.0,Zone 3,Zone 5
+2026-04-21 02:31:27,Arunachal Pradesh,West Siang,Along,21.3,100.0,Zone 3,Zone 5
+2026-04-21 03:14:48,Arunachal Pradesh,West Siang,Along,21.3,100.0,Zone 3,Zone 5
+2026-04-21 03:29:27,Arunachal Pradesh,West Siang,Along,21.3,100.0,Zone 3,Zone 5
+2026-04-21 04:11:55,Arunachal Pradesh,West Siang,Along,21.2,100.0,Zone 3,Zone 5
+2026-04-21 04:29:23,Arunachal Pradesh,West Siang,Along,21.2,100.0,Zone 3,Zone 5
+2026-04-21 05:11:32,Arunachal Pradesh,West Siang,Along,21.4,100.0,Zone 3,Zone 5
+2026-04-21 05:26:50,Arunachal Pradesh,West Siang,Along,21.4,100.0,Zone 3,Zone 5
+2026-04-21 07:43:44,Arunachal Pradesh,West Siang,Along,21.7,100.0,Zone 3,Zone 5
+2026-04-21 09:09:52,Arunachal Pradesh,West Siang,Along,22.1,100.0,Zone 3,Zone 5
+2026-04-21 10:56:16,Arunachal Pradesh,West Siang,Along,23.0,96.0,Zone 3,Zone 5
+2026-04-21 11:42:38,Arunachal Pradesh,West Siang,Along,24.1,93.0,Zone 4,Zone 5
+2026-04-21 13:16:01,Arunachal Pradesh,West Siang,Along,23.0,96.0,Zone 3,Zone 5
+2026-04-21 13:51:55,Arunachal Pradesh,West Siang,Along,22.1,99.0,Zone 3,Zone 5
+2026-04-21 14:54:09,Arunachal Pradesh,West Siang,Along,22.2,96.0,Zone 3,Zone 5
+2026-04-21 15:36:43,Arunachal Pradesh,West Siang,Along,22.0,98.0,Zone 3,Zone 5
+2026-04-21 16:35:17,Arunachal Pradesh,West Siang,Along,22.0,100.0,Zone 3,Zone 5
+2026-04-21 16:53:24,Arunachal Pradesh,West Siang,Along,21.7,100.0,Zone 3,Zone 5
+2026-04-21 18:15:35,Arunachal Pradesh,West Siang,Along,21.4,100.0,Zone 3,Zone 5
+2026-04-21 18:50:07,Arunachal Pradesh,West Siang,Along,21.3,100.0,Zone 3,Zone 5
+2026-04-21 20:24:13,Arunachal Pradesh,West Siang,Along,21.3,100.0,Zone 3,Zone 5
+2026-04-21 20:42:31,Arunachal Pradesh,West Siang,Along,21.3,100.0,Zone 3,Zone 5
+2026-04-21 21:51:12,Arunachal Pradesh,West Siang,Along,21.2,100.0,Zone 3,Zone 5
+2026-04-21 22:29:09,Arunachal Pradesh,West Siang,Along,21.2,100.0,Zone 3,Zone 5
+2026-04-21 23:09:21,Arunachal Pradesh,West Siang,Along,21.1,100.0,Zone 3,Zone 5
+2026-04-21 23:31:19,Arunachal Pradesh,West Siang,Along,21.2,100.0,Zone 3,Zone 5
+2026-04-22 00:51:57,Arunachal Pradesh,West Siang,Along,21.3,100.0,Zone 3,Zone 5
+2026-04-22 00:56:36,Arunachal Pradesh,West Siang,Along,21.2,100.0,Zone 3,Zone 5
+2026-04-22 02:00:43,Arunachal Pradesh,West Siang,Along,21.4,100.0,Zone 3,Zone 5
+2026-04-22 02:19:56,Arunachal Pradesh,West Siang,Along,21.2,100.0,Zone 3,Zone 5
+2026-04-22 02:56:33,Arunachal Pradesh,West Siang,Along,21.1,100.0,Zone 3,Zone 5
+2026-04-22 03:13:47,Arunachal Pradesh,West Siang,Along,21.1,100.0,Zone 3,Zone 5
+2026-04-22 03:55:25,Arunachal Pradesh,West Siang,Along,20.8,100.0,Zone 3,Zone 5
+2026-04-22 04:07:11,Arunachal Pradesh,West Siang,Along,20.8,100.0,Zone 3,Zone 5
+2026-04-22 04:43:09,Arunachal Pradesh,West Siang,Along,21.0,100.0,Zone 3,Zone 5
+2026-04-22 05:04:24,Arunachal Pradesh,West Siang,Along,20.7,100.0,Zone 3,Zone 5
+2026-04-22 07:41:24,Arunachal Pradesh,West Siang,Along,21.9,99.0,Zone 3,Zone 5
+2026-04-22 09:09:44,Arunachal Pradesh,West Siang,Along,24.8,92.0,Zone 4,Zone 5
+2026-04-22 10:54:36,Arunachal Pradesh,West Siang,Along,27.1,75.0,Zone 4,Zone 5
+2026-04-22 11:39:34,Arunachal Pradesh,West Siang,Along,29.2,66.0,Zone 4,Zone 5
+2026-04-22 12:59:40,Arunachal Pradesh,West Siang,Along,29.4,,,
+2026-04-22 16:33:54,Arunachal Pradesh,West Siang,Along,26.5,68.0,Zone 4,Zone 5
+2026-04-22 16:51:52,Arunachal Pradesh,West Siang,Along,26.4,72.0,Zone 4,Zone 5
+2026-04-22 18:13:58,Arunachal Pradesh,West Siang,Along,23.8,87.0,Zone 3,Zone 5
+2026-04-22 18:51:36,Arunachal Pradesh,West Siang,Along,23.2,91.0,Zone 3,Zone 5
+2026-04-22 20:24:36,Arunachal Pradesh,West Siang,Along,22.1,96.0,Zone 3,Zone 5
+2026-04-22 20:41:20,Arunachal Pradesh,West Siang,Along,22.2,95.0,Zone 3,Zone 5
+2026-04-22 21:49:20,Arunachal Pradesh,West Siang,Along,21.9,96.0,Zone 3,Zone 5
+2026-04-22 22:27:14,Arunachal Pradesh,West Siang,Along,21.3,98.0,Zone 3,Zone 5
+2026-04-22 23:07:53,Arunachal Pradesh,West Siang,Along,20.9,100.0,Zone 3,Zone 5
+2026-04-22 23:30:24,Arunachal Pradesh,West Siang,Along,20.9,100.0,Zone 3,Zone 5
+2026-04-23 00:15:54,Arunachal Pradesh,West Siang,Along,20.6,100.0,Zone 3,Zone 5
+2026-04-23 00:51:27,Arunachal Pradesh,West Siang,Along,20.3,100.0,Zone 3,Zone 5
+2026-04-23 01:45:06,Arunachal Pradesh,West Siang,Along,20.1,100.0,Zone 3,Zone 5
+2026-04-23 02:23:39,Arunachal Pradesh,West Siang,Along,20.3,100.0,Zone 3,Zone 5
+2026-04-23 03:01:46,Arunachal Pradesh,West Siang,Along,20.3,100.0,Zone 3,Zone 5
+2026-04-23 03:19:40,Arunachal Pradesh,West Siang,Along,20.4,100.0,Zone 3,Zone 5
+2026-04-23 03:57:55,Arunachal Pradesh,West Siang,Along,20.5,100.0,Zone 3,Zone 5
+2026-04-23 04:15:32,Arunachal Pradesh,West Siang,Along,20.7,100.0,Zone 3,Zone 5
+2026-04-23 05:00:44,Arunachal Pradesh,West Siang,Along,20.2,100.0,Zone 3,Zone 5
+2026-04-23 05:14:46,Arunachal Pradesh,West Siang,Along,20.1,100.0,Zone 3,Zone 5
+2026-04-23 06:42:48,Arunachal Pradesh,West Siang,Along,21.6,98.0,Zone 3,Zone 5
+2026-04-23 07:45:45,Arunachal Pradesh,West Siang,Along,24.7,80.0,Zone 4,Zone 5
+2026-04-23 10:09:37,Arunachal Pradesh,West Siang,Along,28.8,63.0,Zone 4,Zone 5
+2026-04-23 18:52:26,Arunachal Pradesh,West Siang,Along,25.2,83.0,Zone 4,Zone 5
+2026-04-23 19:40:01,Arunachal Pradesh,West Siang,Along,24.6,86.0,Zone 4,Zone 5
+2026-04-23 21:21:34,Arunachal Pradesh,West Siang,Along,23.4,93.0,Zone 3,Zone 5
+2026-04-23 21:51:22,Arunachal Pradesh,West Siang,Along,23.3,94.0,Zone 3,Zone 5
+2026-04-23 22:48:50,Arunachal Pradesh,West Siang,Along,22.7,97.0,Zone 3,Zone 5
+2026-04-23 23:27:19,Arunachal Pradesh,West Siang,Along,22.5,98.0,Zone 3,Zone 5
+2026-04-24 00:35:55,Arunachal Pradesh,West Siang,Along,21.9,100.0,Zone 3,Zone 5
+2026-04-24 00:59:13,Arunachal Pradesh,West Siang,Along,21.4,100.0,Zone 3,Zone 5
+2026-04-24 02:06:08,Arunachal Pradesh,West Siang,Along,21.0,100.0,Zone 3,Zone 5
+2026-04-24 02:20:45,Arunachal Pradesh,West Siang,Along,20.7,100.0,Zone 3,Zone 5
+2026-04-24 02:58:47,Arunachal Pradesh,West Siang,Along,20.9,100.0,Zone 3,Zone 5
+2026-04-24 03:14:10,Arunachal Pradesh,West Siang,Along,20.9,100.0,Zone 3,Zone 5
+2026-04-24 03:43:38,Arunachal Pradesh,West Siang,Along,20.8,100.0,Zone 3,Zone 5
+2026-04-24 04:12:47,Arunachal Pradesh,West Siang,Along,20.9,100.0,Zone 3,Zone 5
+2026-04-24 04:59:24,Arunachal Pradesh,West Siang,Along,20.8,100.0,Zone 3,Zone 5
+2026-04-24 05:13:23,Arunachal Pradesh,West Siang,Along,20.7,100.0,Zone 3,Zone 5
+2026-04-24 09:32:31,Arunachal Pradesh,West Siang,Along,29.1,67.0,Zone 4,Zone 5
+2026-04-24 18:47:56,Arunachal Pradesh,West Siang,Along,26.4,83.0,Zone 4,Zone 5
+2026-04-24 19:33:59,Arunachal Pradesh,West Siang,Along,25.5,87.0,Zone 4,Zone 5
+2026-04-24 20:37:39,Arunachal Pradesh,West Siang,Along,24.6,90.0,Zone 4,Zone 5
+2026-04-24 20:49:34,Arunachal Pradesh,West Siang,Along,24.6,90.0,Zone 4,Zone 5
+2026-04-24 22:06:51,Arunachal Pradesh,West Siang,Along,23.4,97.0,Zone 3,Zone 5
+2026-04-24 22:24:03,Arunachal Pradesh,West Siang,Along,23.0,97.0,Zone 3,Zone 5
+2026-04-24 23:05:55,Arunachal Pradesh,West Siang,Along,22.6,99.0,Zone 3,Zone 5
+2026-04-24 23:19:21,Arunachal Pradesh,West Siang,Along,22.6,99.0,Zone 3,Zone 5
+2026-04-24 23:41:37,Arunachal Pradesh,West Siang,Along,22.3,99.0,Zone 3,Zone 5
+2026-04-25 00:16:07,Arunachal Pradesh,West Siang,Along,22.1,99.0,Zone 3,Zone 5
+2026-04-25 01:05:42,Arunachal Pradesh,West Siang,Along,21.8,100.0,Zone 3,Zone 5
+2026-04-25 01:22:01,Arunachal Pradesh,West Siang,Along,21.5,100.0,Zone 3,Zone 5

@@ -1,0 +1,1989 @@
+logged_at_ist,state,district,station,Ta_C,RH_pct,zone_light,zone_hard
+2026-02-10 16:03:12,Sikkim,Gangtok,Tadong,,43.0,,
+2026-02-10 16:26:54,Sikkim,Gangtok,Tadong,,46.0,,
+2026-02-10 17:02:55,Sikkim,Gangtok,Tadong,,48.0,,
+2026-02-10 17:21:02,Sikkim,Gangtok,Tadong,,48.0,,
+2026-02-10 17:39:47,Sikkim,Gangtok,Tadong,35.7,52.0,Zone 4,Zone 5
+2026-02-10 18:35:49,Sikkim,Gangtok,Tadong,35.1,55.0,Zone 4,Zone 5
+2026-02-10 19:33:48,Sikkim,Gangtok,Tadong,33.4,59.0,Zone 4,Zone 5
+2026-02-10 20:25:54,Sikkim,Gangtok,Tadong,33.5,60.0,Zone 4,Zone 5
+2026-02-10 20:46:09,Sikkim,Gangtok,Tadong,33.6,60.0,Zone 4,Zone 5
+2026-02-10 21:34:37,Sikkim,Gangtok,Tadong,33.5,60.0,Zone 4,Zone 5
+2026-02-10 22:11:47,Sikkim,Gangtok,Tadong,32.6,62.0,Zone 4,Zone 5
+2026-02-10 23:29:09,Sikkim,Gangtok,Tadong,32.4,63.0,Zone 4,Zone 5
+2026-02-10 23:38:56,Sikkim,Gangtok,Tadong,31.9,62.0,Zone 4,Zone 5
+2026-02-11 00:47:32,Sikkim,Gangtok,Tadong,31.6,63.0,Zone 4,Zone 5
+2026-02-11 01:11:26,Sikkim,Gangtok,Tadong,31.1,64.0,Zone 4,Zone 5
+2026-02-11 02:10:31,Sikkim,Gangtok,Tadong,30.7,65.0,Zone 4,Zone 5
+2026-02-11 02:28:00,Sikkim,Gangtok,Tadong,30.8,63.0,Zone 4,Zone 5
+2026-02-11 03:09:43,Sikkim,Gangtok,Tadong,31.2,62.0,Zone 4,Zone 5
+2026-02-11 03:25:07,Sikkim,Gangtok,Tadong,31.3,63.0,Zone 4,Zone 5
+2026-02-11 04:07:01,Sikkim,Gangtok,Tadong,30.8,63.0,Zone 4,Zone 5
+2026-02-11 04:24:57,Sikkim,Gangtok,Tadong,30.4,64.0,Zone 4,Zone 5
+2026-02-11 05:05:32,Sikkim,Gangtok,Tadong,29.8,65.0,Zone 4,Zone 5
+2026-02-11 05:20:28,Sikkim,Gangtok,Tadong,29.8,66.0,Zone 4,Zone 5
+2026-02-11 07:32:03,Sikkim,Gangtok,Tadong,29.0,67.0,Zone 4,Zone 5
+2026-02-11 11:41:43,Sikkim,Gangtok,Tadong,,35.0,,
+2026-02-11 12:12:21,Sikkim,Gangtok,Tadong,,38.0,,
+2026-02-11 13:24:07,Sikkim,Gangtok,Tadong,,35.0,,
+2026-02-11 13:30:10,Sikkim,Gangtok,Tadong,,35.0,,
+2026-02-11 14:14:10,Sikkim,Gangtok,Tadong,,36.0,,
+2026-02-11 14:32:25,Sikkim,Gangtok,Tadong,,37.0,,
+2026-02-11 15:20:48,Sikkim,Gangtok,Tadong,,38.0,,
+2026-02-11 15:34:40,Sikkim,Gangtok,Tadong,,39.0,,
+2026-02-11 16:15:58,Sikkim,Gangtok,Tadong,,40.0,,
+2026-02-11 16:35:25,Sikkim,Gangtok,Tadong,,40.0,,
+2026-02-11 17:12:34,Sikkim,Gangtok,Tadong,,42.0,,
+2026-02-11 17:25:30,Sikkim,Gangtok,Tadong,,44.0,,
+2026-02-11 18:32:06,Sikkim,Gangtok,Tadong,,46.0,,
+2026-02-11 19:13:12,Sikkim,Gangtok,Tadong,34.8,49.0,Zone 4,Zone 5
+2026-02-11 20:20:06,Sikkim,Gangtok,Tadong,34.4,53.0,Zone 4,Zone 5
+2026-02-11 20:36:06,Sikkim,Gangtok,Tadong,34.4,53.0,Zone 4,Zone 5
+2026-02-11 21:28:36,Sikkim,Gangtok,Tadong,33.1,57.0,Zone 4,Zone 5
+2026-02-11 22:37:57,Sikkim,Gangtok,Tadong,31.5,61.0,Zone 4,Zone 5
+2026-02-11 23:35:15,Sikkim,Gangtok,Tadong,31.3,62.0,Zone 4,Zone 5
+2026-02-12 00:29:00,Sikkim,Gangtok,Tadong,30.6,64.0,Zone 4,Zone 5
+2026-02-12 00:48:45,Sikkim,Gangtok,Tadong,30.3,65.0,Zone 4,Zone 5
+2026-02-12 01:26:46,Sikkim,Gangtok,Tadong,30.9,64.0,Zone 4,Zone 5
+2026-02-12 01:34:48,Sikkim,Gangtok,Tadong,31.1,64.0,Zone 4,Zone 5
+2026-02-12 02:07:57,Sikkim,Gangtok,Tadong,31.0,63.0,Zone 4,Zone 5
+2026-02-12 02:24:01,Sikkim,Gangtok,Tadong,30.3,64.0,Zone 4,Zone 5
+2026-02-12 03:01:14,Sikkim,Gangtok,Tadong,29.6,68.0,Zone 4,Zone 5
+2026-02-12 03:12:26,Sikkim,Gangtok,Tadong,29.3,68.0,Zone 4,Zone 5
+2026-02-12 03:56:44,Sikkim,Gangtok,Tadong,29.1,67.0,Zone 4,Zone 5
+2026-02-12 04:11:33,Sikkim,Gangtok,Tadong,28.6,68.0,Zone 4,Zone 5
+2026-02-12 04:59:03,Sikkim,Gangtok,Tadong,29.0,68.0,Zone 4,Zone 5
+2026-02-12 05:12:26,Sikkim,Gangtok,Tadong,29.4,67.0,Zone 4,Zone 5
+2026-02-12 07:25:06,Sikkim,Gangtok,Tadong,29.5,67.0,Zone 4,Zone 5
+2026-02-12 08:46:33,Sikkim,Gangtok,Tadong,32.6,60.0,Zone 4,Zone 5
+2026-02-12 09:53:15,Sikkim,Gangtok,Tadong,,49.0,,
+2026-02-12 10:45:43,Sikkim,Gangtok,Tadong,,46.0,,
+2026-02-12 11:32:49,Sikkim,Gangtok,Tadong,,42.0,,
+2026-02-12 12:11:36,Sikkim,Gangtok,Tadong,,41.0,,
+2026-02-12 13:19:55,Sikkim,Gangtok,Tadong,,37.0,,
+2026-02-12 13:28:12,Sikkim,Gangtok,Tadong,,38.0,,
+2026-02-12 14:11:42,Sikkim,Gangtok,Tadong,,38.0,,
+2026-02-12 14:31:00,Sikkim,Gangtok,Tadong,,38.0,,
+2026-02-12 15:15:00,Sikkim,Gangtok,Tadong,,39.0,,
+2026-02-12 15:31:54,Sikkim,Gangtok,Tadong,,39.0,,
+2026-02-12 16:12:04,Sikkim,Gangtok,Tadong,,41.0,,
+2026-02-12 16:29:28,Sikkim,Gangtok,Tadong,,43.0,,
+2026-02-12 17:07:31,Sikkim,Gangtok,Tadong,,47.0,,
+2026-02-12 17:20:13,Sikkim,Gangtok,Tadong,,47.0,,
+2026-02-12 18:30:40,Sikkim,Gangtok,Tadong,35.4,52.0,Zone 4,Zone 5
+2026-02-12 19:11:01,Sikkim,Gangtok,Tadong,33.9,56.0,Zone 4,Zone 5
+2026-02-12 19:44:25,Sikkim,Gangtok,Tadong,33.8,56.0,Zone 4,Zone 5
+2026-02-12 20:29:42,Sikkim,Gangtok,Tadong,33.6,58.0,Zone 4,Zone 5
+2026-02-12 21:19:43,Sikkim,Gangtok,Tadong,34.2,58.0,Zone 4,Zone 5
+2026-02-12 21:33:33,Sikkim,Gangtok,Tadong,33.8,59.0,Zone 4,Zone 5
+2026-02-12 22:25:01,Sikkim,Gangtok,Tadong,34.1,59.0,Zone 4,Zone 5
+2026-02-12 22:43:11,Sikkim,Gangtok,Tadong,34.0,59.0,Zone 4,Zone 5
+2026-02-12 23:25:45,Sikkim,Gangtok,Tadong,33.8,59.0,Zone 4,Zone 5
+2026-02-13 00:02:40,Sikkim,Gangtok,Tadong,33.2,61.0,Zone 4,Zone 5
+2026-02-13 00:29:14,Sikkim,Gangtok,Tadong,32.6,62.0,Zone 4,Zone 5
+2026-02-13 01:06:21,Sikkim,Gangtok,Tadong,31.3,67.0,Zone 4,Zone 5
+2026-02-13 01:23:58,Sikkim,Gangtok,Tadong,31.1,67.0,Zone 4,Zone 5
+2026-02-13 02:01:59,Sikkim,Gangtok,Tadong,30.9,68.0,Zone 4,Zone 5
+2026-02-13 02:17:34,Sikkim,Gangtok,Tadong,30.8,68.0,Zone 4,Zone 5
+2026-02-13 03:00:20,Sikkim,Gangtok,Tadong,30.3,69.0,Zone 4,Zone 5
+2026-02-13 03:15:08,Sikkim,Gangtok,Tadong,30.2,69.0,Zone 4,Zone 5
+2026-02-13 03:59:25,Sikkim,Gangtok,Tadong,29.9,69.0,Zone 4,Zone 5
+2026-02-13 04:15:39,Sikkim,Gangtok,Tadong,29.9,68.0,Zone 4,Zone 5
+2026-02-13 04:55:51,Sikkim,Gangtok,Tadong,29.1,69.0,Zone 4,Zone 5
+2026-02-13 05:09:49,Sikkim,Gangtok,Tadong,29.3,69.0,Zone 4,Zone 5
+2026-02-13 07:27:30,Sikkim,Gangtok,Tadong,29.9,69.0,Zone 4,Zone 5
+2026-02-13 08:46:52,Sikkim,Gangtok,Tadong,31.5,66.0,Zone 4,Zone 5
+2026-02-13 09:52:59,Sikkim,Gangtok,Tadong,,47.0,,
+2026-02-13 10:41:13,Sikkim,Gangtok,Tadong,,44.0,,
+2026-02-13 12:08:04,Sikkim,Gangtok,Tadong,,41.0,,
+2026-02-13 12:32:05,Sikkim,Gangtok,Tadong,,41.0,,
+2026-02-13 13:26:18,Sikkim,Gangtok,Tadong,,36.0,,
+2026-02-13 14:08:49,Sikkim,Gangtok,Tadong,,36.0,,
+2026-02-13 14:26:50,Sikkim,Gangtok,Tadong,,39.0,,
+2026-02-13 15:10:12,Sikkim,Gangtok,Tadong,,35.0,,
+2026-02-13 15:27:51,Sikkim,Gangtok,Tadong,,35.0,,
+2026-02-13 16:06:48,Sikkim,Gangtok,Tadong,,42.0,,
+2026-02-13 16:24:44,Sikkim,Gangtok,Tadong,,43.0,,
+2026-02-13 16:59:32,Sikkim,Gangtok,Tadong,,45.0,,
+2026-02-13 17:09:50,Sikkim,Gangtok,Tadong,,47.0,,
+2026-02-13 18:22:45,Sikkim,Gangtok,Tadong,,53.0,,
+2026-02-13 18:52:10,Sikkim,Gangtok,Tadong,35.3,56.0,Zone 4,Zone 5
+2026-02-13 19:31:04,Sikkim,Gangtok,Tadong,34.9,57.0,Zone 4,Zone 5
+2026-02-13 19:56:07,Sikkim,Gangtok,Tadong,34.5,59.0,Zone 4,Zone 5
+2026-02-13 20:23:26,Sikkim,Gangtok,Tadong,33.7,60.0,Zone 4,Zone 5
+2026-02-13 20:54:02,Sikkim,Gangtok,Tadong,33.8,60.0,Zone 4,Zone 5
+2026-02-13 21:09:16,Sikkim,Gangtok,Tadong,33.7,61.0,Zone 4,Zone 5
+2026-02-13 21:40:56,Sikkim,Gangtok,Tadong,33.5,61.0,Zone 4,Zone 5
+2026-02-13 22:11:36,Sikkim,Gangtok,Tadong,33.0,62.0,Zone 4,Zone 5
+2026-02-13 22:56:58,Sikkim,Gangtok,Tadong,32.6,63.0,Zone 4,Zone 5
+2026-02-13 23:08:25,Sikkim,Gangtok,Tadong,32.8,63.0,Zone 4,Zone 5
+2026-02-13 23:37:06,Sikkim,Gangtok,Tadong,32.1,64.0,Zone 4,Zone 5
+2026-02-14 00:13:09,Sikkim,Gangtok,Tadong,32.0,65.0,Zone 4,Zone 5
+2026-02-14 00:57:34,Sikkim,Gangtok,Tadong,31.6,66.0,Zone 4,Zone 5
+2026-02-14 01:10:59,Sikkim,Gangtok,Tadong,31.0,67.0,Zone 4,Zone 5
+2026-02-14 01:33:14,Sikkim,Gangtok,Tadong,31.2,67.0,Zone 4,Zone 5
+2026-02-14 02:04:59,Sikkim,Gangtok,Tadong,31.4,67.0,Zone 4,Zone 5
+2026-02-14 02:23:36,Sikkim,Gangtok,Tadong,31.5,66.0,Zone 4,Zone 5
+2026-02-14 03:02:00,Sikkim,Gangtok,Tadong,31.1,67.0,Zone 4,Zone 5
+2026-02-14 03:18:22,Sikkim,Gangtok,Tadong,30.9,68.0,Zone 4,Zone 5
+2026-02-14 03:59:43,Sikkim,Gangtok,Tadong,30.4,68.0,Zone 4,Zone 5
+2026-02-14 04:14:50,Sikkim,Gangtok,Tadong,30.3,69.0,Zone 4,Zone 5
+2026-02-14 04:58:18,Sikkim,Gangtok,Tadong,30.1,69.0,Zone 4,Zone 5
+2026-02-14 05:10:05,Sikkim,Gangtok,Tadong,29.6,70.0,Zone 4,Zone 5
+2026-02-14 07:17:30,Sikkim,Gangtok,Tadong,30.1,70.0,Zone 4,Zone 5
+2026-02-14 08:18:09,Sikkim,Gangtok,Tadong,31.7,68.0,Zone 4,Zone 5
+2026-02-14 09:38:18,Sikkim,Gangtok,Tadong,,47.0,,
+2026-02-14 10:19:23,Sikkim,Gangtok,Tadong,,44.0,,
+2026-02-14 11:11:39,Sikkim,Gangtok,Tadong,,44.0,,
+2026-02-14 11:25:01,Sikkim,Gangtok,Tadong,,44.0,,
+2026-02-14 12:10:15,Sikkim,Gangtok,Tadong,,37.0,,
+2026-02-14 12:29:48,Sikkim,Gangtok,Tadong,,36.0,,
+2026-02-14 13:02:34,Sikkim,Gangtok,Tadong,,38.0,,
+2026-02-14 13:11:11,Sikkim,Gangtok,Tadong,,38.0,,
+2026-02-14 13:58:03,Sikkim,Gangtok,Tadong,,34.0,,
+2026-02-14 14:16:53,Sikkim,Gangtok,Tadong,,34.0,,
+2026-02-14 14:58:08,Sikkim,Gangtok,Tadong,,33.0,,
+2026-02-14 15:11:39,Sikkim,Gangtok,Tadong,,35.0,,
+2026-02-14 15:53:46,Sikkim,Gangtok,Tadong,,38.0,,
+2026-02-14 16:09:12,Sikkim,Gangtok,Tadong,,37.0,,
+2026-02-14 16:50:19,Sikkim,Gangtok,Tadong,,40.0,,
+2026-02-14 17:02:11,Sikkim,Gangtok,Tadong,,41.0,,
+2026-02-14 17:20:40,Sikkim,Gangtok,Tadong,,42.0,,
+2026-02-14 18:10:26,Sikkim,Gangtok,Tadong,,44.0,,
+2026-02-14 18:39:32,Sikkim,Gangtok,Tadong,,45.0,,
+2026-02-14 19:12:13,Sikkim,Gangtok,Tadong,,49.0,,
+2026-02-14 19:32:22,Sikkim,Gangtok,Tadong,35.7,49.0,Zone 4,Zone 5
+2026-02-14 19:53:51,Sikkim,Gangtok,Tadong,35.4,49.0,Zone 4,Zone 5
+2026-02-14 20:08:45,Sikkim,Gangtok,Tadong,35.1,52.0,Zone 4,Zone 5
+2026-02-14 20:52:23,Sikkim,Gangtok,Tadong,34.7,53.0,Zone 4,Zone 5
+2026-02-14 21:05:51,Sikkim,Gangtok,Tadong,34.7,53.0,Zone 4,Zone 5
+2026-02-14 21:24:27,Sikkim,Gangtok,Tadong,34.7,53.0,Zone 4,Zone 5
+2026-02-14 21:54:55,Sikkim,Gangtok,Tadong,34.5,55.0,Zone 4,Zone 5
+2026-02-14 22:13:14,Sikkim,Gangtok,Tadong,34.5,55.0,Zone 4,Zone 5
+2026-02-14 22:53:23,Sikkim,Gangtok,Tadong,33.9,57.0,Zone 4,Zone 5
+2026-02-14 23:05:21,Sikkim,Gangtok,Tadong,33.9,57.0,Zone 4,Zone 5
+2026-02-14 23:24:46,Sikkim,Gangtok,Tadong,33.5,58.0,Zone 4,Zone 5
+2026-02-15 00:00:07,Sikkim,Gangtok,Tadong,33.3,59.0,Zone 4,Zone 5
+2026-02-15 00:20:29,Sikkim,Gangtok,Tadong,33.3,59.0,Zone 4,Zone 5
+2026-02-15 00:51:48,Sikkim,Gangtok,Tadong,33.3,,,
+2026-02-15 01:03:48,Sikkim,Gangtok,Tadong,32.9,60.0,Zone 4,Zone 5
+2026-02-15 01:21:17,Sikkim,Gangtok,Tadong,32.9,60.0,Zone 4,Zone 5
+2026-02-15 01:52:09,Sikkim,Gangtok,Tadong,33.0,61.0,Zone 4,Zone 5
+2026-02-15 02:08:03,Sikkim,Gangtok,Tadong,32.8,61.0,Zone 4,Zone 5
+2026-02-15 02:51:15,Sikkim,Gangtok,Tadong,32.5,61.0,Zone 4,Zone 5
+2026-02-15 03:04:44,Sikkim,Gangtok,Tadong,32.6,61.0,Zone 4,Zone 5
+2026-02-15 03:23:39,Sikkim,Gangtok,Tadong,32.7,61.0,Zone 4,Zone 5
+2026-02-15 03:50:04,Sikkim,Gangtok,Tadong,32.5,61.0,Zone 4,Zone 5
+2026-02-15 04:06:17,Sikkim,Gangtok,Tadong,32.5,61.0,Zone 4,Zone 5
+2026-02-15 04:50:58,Sikkim,Gangtok,Tadong,32.3,63.0,Zone 4,Zone 5
+2026-02-15 05:04:43,Sikkim,Gangtok,Tadong,32.4,62.0,Zone 4,Zone 5
+2026-02-15 05:24:07,Sikkim,Gangtok,Tadong,32.3,62.0,Zone 4,Zone 5
+2026-02-15 07:26:59,Sikkim,Gangtok,Tadong,31.2,67.0,Zone 4,Zone 5
+2026-02-15 08:47:53,Sikkim,Gangtok,Tadong,33.7,61.0,Zone 4,Zone 5
+2026-02-15 09:53:09,Sikkim,Gangtok,Tadong,,49.0,,
+2026-02-15 10:40:38,Sikkim,Gangtok,Tadong,,45.0,,
+2026-02-15 11:24:28,Sikkim,Gangtok,Tadong,,38.0,,
+2026-02-15 11:59:25,Sikkim,Gangtok,Tadong,,37.0,,
+2026-02-15 12:17:18,Sikkim,Gangtok,Tadong,,36.0,,
+2026-02-15 12:54:20,Sikkim,Gangtok,Tadong,,38.0,,
+2026-02-15 13:06:32,Sikkim,Gangtok,Tadong,,38.0,,
+2026-02-15 13:29:32,Sikkim,Gangtok,Tadong,,32.0,,
+2026-02-15 13:59:33,Sikkim,Gangtok,Tadong,,33.0,,
+2026-02-15 14:17:30,Sikkim,Gangtok,Tadong,,35.0,,
+2026-02-15 14:59:11,Sikkim,Gangtok,Tadong,,37.0,,
+2026-02-15 15:12:06,Sikkim,Gangtok,Tadong,,37.0,,
+2026-02-15 15:52:42,Sikkim,Gangtok,Tadong,,38.0,,
+2026-02-15 16:09:23,Sikkim,Gangtok,Tadong,,40.0,,
+2026-02-15 16:50:17,Sikkim,Gangtok,Tadong,,42.0,,
+2026-02-15 17:02:25,Sikkim,Gangtok,Tadong,,45.0,,
+2026-02-15 17:20:46,Sikkim,Gangtok,Tadong,,45.0,,
+2026-02-15 18:12:24,Sikkim,Gangtok,Tadong,,50.0,,
+2026-02-15 18:41:31,Sikkim,Gangtok,Tadong,,49.0,,
+2026-02-15 19:12:54,Sikkim,Gangtok,Tadong,,48.0,,
+2026-02-15 19:33:11,Sikkim,Gangtok,Tadong,35.6,50.0,Zone 4,Zone 5
+2026-02-15 19:54:27,Sikkim,Gangtok,Tadong,35.0,52.0,Zone 4,Zone 5
+2026-02-15 20:10:45,Sikkim,Gangtok,Tadong,33.9,57.0,Zone 4,Zone 5
+2026-02-15 20:52:01,Sikkim,Gangtok,Tadong,33.3,58.0,Zone 4,Zone 5
+2026-02-15 21:05:29,Sikkim,Gangtok,Tadong,33.3,58.0,Zone 4,Zone 5
+2026-02-15 21:24:35,Sikkim,Gangtok,Tadong,33.3,59.0,Zone 4,Zone 5
+2026-02-15 21:55:51,Sikkim,Gangtok,Tadong,32.5,62.0,Zone 4,Zone 5
+2026-02-15 22:13:12,Sikkim,Gangtok,Tadong,32.7,61.0,Zone 4,Zone 5
+2026-02-15 22:53:34,Sikkim,Gangtok,Tadong,32.7,62.0,Zone 4,Zone 5
+2026-02-15 23:05:43,Sikkim,Gangtok,Tadong,32.7,62.0,Zone 4,Zone 5
+2026-02-15 23:26:21,Sikkim,Gangtok,Tadong,32.5,62.0,Zone 4,Zone 5
+2026-02-16 00:01:24,Sikkim,Gangtok,Tadong,32.5,63.0,Zone 4,Zone 5
+2026-02-16 00:21:26,Sikkim,Gangtok,Tadong,32.3,64.0,Zone 4,Zone 5
+2026-02-16 00:52:49,Sikkim,Gangtok,Tadong,31.5,67.0,Zone 4,Zone 5
+2026-02-16 01:05:24,Sikkim,Gangtok,Tadong,31.5,67.0,Zone 4,Zone 5
+2026-02-16 01:22:18,Sikkim,Gangtok,Tadong,31.2,67.0,Zone 4,Zone 5
+2026-02-16 01:52:27,Sikkim,Gangtok,Tadong,31.0,67.0,Zone 4,Zone 5
+2026-02-16 02:09:06,Sikkim,Gangtok,Tadong,30.1,69.0,Zone 4,Zone 5
+2026-02-16 02:51:35,Sikkim,Gangtok,Tadong,30.0,68.0,Zone 4,Zone 5
+2026-02-16 03:04:55,Sikkim,Gangtok,Tadong,29.7,70.0,Zone 4,Zone 5
+2026-02-16 03:24:20,Sikkim,Gangtok,Tadong,29.5,70.0,Zone 4,Zone 5
+2026-02-16 03:50:44,Sikkim,Gangtok,Tadong,29.1,71.0,Zone 4,Zone 5
+2026-02-16 04:06:53,Sikkim,Gangtok,Tadong,29.0,72.0,Zone 4,Zone 5
+2026-02-16 04:52:59,Sikkim,Gangtok,Tadong,29.5,71.0,Zone 4,Zone 5
+2026-02-16 05:07:04,Sikkim,Gangtok,Tadong,29.1,70.0,Zone 4,Zone 5
+2026-02-16 10:38:42,Sikkim,Gangtok,Tadong,,43.0,,
+2026-02-16 11:34:39,Sikkim,Gangtok,Tadong,,40.0,,
+2026-02-16 12:13:47,Sikkim,Gangtok,Tadong,,38.0,,
+2026-02-16 13:22:10,Sikkim,Gangtok,Tadong,,33.0,,
+2026-02-16 13:29:31,Sikkim,Gangtok,Tadong,,33.0,,
+2026-02-16 14:13:04,Sikkim,Gangtok,Tadong,,37.0,,
+2026-02-16 14:31:56,Sikkim,Gangtok,Tadong,,37.0,,
+2026-02-16 15:20:58,Sikkim,Gangtok,Tadong,,36.0,,
+2026-02-16 15:35:45,Sikkim,Gangtok,Tadong,,37.0,,
+2026-02-16 16:15:36,Sikkim,Gangtok,Tadong,,42.0,,
+2026-02-16 16:34:30,Sikkim,Gangtok,Tadong,,43.0,,
+2026-02-16 17:08:22,Sikkim,Gangtok,Tadong,,46.0,,
+2026-02-16 17:21:34,Sikkim,Gangtok,Tadong,,46.0,,
+2026-02-16 18:26:18,Sikkim,Gangtok,Tadong,,48.0,,
+2026-02-16 18:54:27,Sikkim,Gangtok,Tadong,35.9,53.0,Zone 4,Zone 5
+2026-02-16 19:35:04,Sikkim,Gangtok,Tadong,34.8,56.0,Zone 4,Zone 5
+2026-02-16 19:57:58,Sikkim,Gangtok,Tadong,33.8,58.0,Zone 4,Zone 5
+2026-02-16 20:42:15,Sikkim,Gangtok,Tadong,33.5,61.0,Zone 4,Zone 5
+2026-02-16 21:08:17,Sikkim,Gangtok,Tadong,33.3,62.0,Zone 4,Zone 5
+2026-02-16 21:39:29,Sikkim,Gangtok,Tadong,33.9,59.0,Zone 4,Zone 5
+2026-02-16 22:09:05,Sikkim,Gangtok,Tadong,33.8,59.0,Zone 4,Zone 5
+2026-02-16 22:52:42,Sikkim,Gangtok,Tadong,33.4,61.0,Zone 4,Zone 5
+2026-02-16 23:06:05,Sikkim,Gangtok,Tadong,33.2,62.0,Zone 4,Zone 5
+2026-02-16 23:35:30,Sikkim,Gangtok,Tadong,33.2,62.0,Zone 4,Zone 5
+2026-02-17 00:08:36,Sikkim,Gangtok,Tadong,32.5,63.0,Zone 4,Zone 5
+2026-02-17 00:31:22,Sikkim,Gangtok,Tadong,32.5,63.0,Zone 4,Zone 5
+2026-02-17 01:01:02,Sikkim,Gangtok,Tadong,32.6,64.0,Zone 4,Zone 5
+2026-02-17 01:09:45,Sikkim,Gangtok,Tadong,32.4,65.0,Zone 4,Zone 5
+2026-02-17 01:57:13,Sikkim,Gangtok,Tadong,32.0,66.0,Zone 4,Zone 5
+2026-02-17 02:12:27,Sikkim,Gangtok,Tadong,31.7,66.0,Zone 4,Zone 5
+2026-02-17 02:56:19,Sikkim,Gangtok,Tadong,30.9,67.0,Zone 4,Zone 5
+2026-02-17 03:09:05,Sikkim,Gangtok,Tadong,30.5,68.0,Zone 4,Zone 5
+2026-02-17 03:54:54,Sikkim,Gangtok,Tadong,30.8,66.0,Zone 4,Zone 5
+2026-02-17 04:10:59,Sikkim,Gangtok,Tadong,30.2,69.0,Zone 4,Zone 5
+2026-02-17 04:56:30,Sikkim,Gangtok,Tadong,30.0,69.0,Zone 4,Zone 5
+2026-02-17 05:09:39,Sikkim,Gangtok,Tadong,29.5,69.0,Zone 4,Zone 5
+2026-02-17 07:21:23,Sikkim,Gangtok,Tadong,29.7,67.0,Zone 4,Zone 5
+2026-02-17 08:23:20,Sikkim,Gangtok,Tadong,30.9,64.0,Zone 4,Zone 5
+2026-02-17 09:47:32,Sikkim,Gangtok,Tadong,,45.0,,
+2026-02-17 10:31:34,Sikkim,Gangtok,Tadong,,40.0,,
+2026-02-17 11:26:17,Sikkim,Gangtok,Tadong,,34.0,,
+2026-02-17 11:34:32,Sikkim,Gangtok,Tadong,,34.0,,
+2026-02-17 12:26:31,Sikkim,Gangtok,Tadong,,35.0,,
+2026-02-17 12:44:04,Sikkim,Gangtok,Tadong,,33.0,,
+2026-02-17 13:20:40,Sikkim,Gangtok,Tadong,,29.0,,
+2026-02-17 13:37:36,Sikkim,Gangtok,Tadong,,30.0,,
+2026-02-17 14:11:01,Sikkim,Gangtok,Tadong,,30.0,,
+2026-02-17 14:59:24,Sikkim,Gangtok,Tadong,,29.0,,
+2026-02-17 15:14:20,Sikkim,Gangtok,Tadong,,29.0,,
+2026-02-17 15:58:33,Sikkim,Gangtok,Tadong,,29.0,,
+2026-02-17 16:12:12,Sikkim,Gangtok,Tadong,,32.0,,
+2026-02-17 16:56:17,Sikkim,Gangtok,Tadong,,38.0,,
+2026-02-17 17:07:46,Sikkim,Gangtok,Tadong,,39.0,,
+2026-02-17 17:33:20,Sikkim,Gangtok,Tadong,,41.0,,
+2026-02-17 18:26:57,Sikkim,Gangtok,Tadong,,49.0,,
+2026-02-17 19:07:03,Sikkim,Gangtok,Tadong,,50.0,,
+2026-02-17 19:36:45,Sikkim,Gangtok,Tadong,35.6,53.0,Zone 4,Zone 5
+2026-02-17 20:28:42,Sikkim,Gangtok,Tadong,35.0,54.0,Zone 4,Zone 5
+2026-02-17 21:20:08,Sikkim,Gangtok,Tadong,34.4,56.0,Zone 4,Zone 5
+2026-02-17 21:32:44,Sikkim,Gangtok,Tadong,34.5,56.0,Zone 4,Zone 5
+2026-02-17 22:25:07,Sikkim,Gangtok,Tadong,33.9,57.0,Zone 4,Zone 5
+2026-02-17 22:41:25,Sikkim,Gangtok,Tadong,34.1,56.0,Zone 4,Zone 5
+2026-02-17 23:24:23,Sikkim,Gangtok,Tadong,33.5,57.0,Zone 4,Zone 5
+2026-02-18 00:01:38,Sikkim,Gangtok,Tadong,33.1,58.0,Zone 4,Zone 5
+2026-02-18 00:23:47,Sikkim,Gangtok,Tadong,33.2,59.0,Zone 4,Zone 5
+2026-02-18 01:01:23,Sikkim,Gangtok,Tadong,32.3,61.0,Zone 4,Zone 5
+2026-02-18 01:15:03,Sikkim,Gangtok,Tadong,32.6,60.0,Zone 4,Zone 5
+2026-02-18 01:33:01,Sikkim,Gangtok,Tadong,32.2,61.0,Zone 4,Zone 5
+2026-02-18 02:03:34,Sikkim,Gangtok,Tadong,32.2,60.0,Zone 4,Zone 5
+2026-02-18 02:22:39,Sikkim,Gangtok,Tadong,31.9,61.0,Zone 4,Zone 5
+2026-02-18 03:02:40,Sikkim,Gangtok,Tadong,31.5,61.0,Zone 4,Zone 5
+2026-02-18 03:15:08,Sikkim,Gangtok,Tadong,31.8,61.0,Zone 4,Zone 5
+2026-02-18 03:57:42,Sikkim,Gangtok,Tadong,31.8,61.0,Zone 4,Zone 5
+2026-02-18 04:14:56,Sikkim,Gangtok,Tadong,31.0,63.0,Zone 4,Zone 5
+2026-02-18 04:56:05,Sikkim,Gangtok,Tadong,30.9,64.0,Zone 4,Zone 5
+2026-02-18 05:09:44,Sikkim,Gangtok,Tadong,31.1,63.0,Zone 4,Zone 5
+2026-02-18 07:24:54,Sikkim,Gangtok,Tadong,31.1,64.0,Zone 4,Zone 5
+2026-02-18 08:25:53,Sikkim,Gangtok,Tadong,32.9,61.0,Zone 4,Zone 5
+2026-02-18 09:50:34,Sikkim,Gangtok,Tadong,,44.0,,
+2026-02-18 10:32:35,Sikkim,Gangtok,Tadong,,40.0,,
+2026-02-18 11:28:47,Sikkim,Gangtok,Tadong,,35.0,,
+2026-02-18 11:40:47,Sikkim,Gangtok,Tadong,,35.0,,
+2026-02-18 12:36:55,Sikkim,Gangtok,Tadong,,31.0,,
+2026-02-18 13:05:48,Sikkim,Gangtok,Tadong,,30.0,,
+2026-02-18 13:38:48,Sikkim,Gangtok,Tadong,,30.0,,
+2026-02-18 14:11:05,Sikkim,Gangtok,Tadong,,30.0,,
+2026-02-18 14:57:55,Sikkim,Gangtok,Tadong,,32.0,,
+2026-02-18 15:13:37,Sikkim,Gangtok,Tadong,,32.0,,
+2026-02-18 15:56:27,Sikkim,Gangtok,Tadong,,33.0,,
+2026-02-18 16:11:19,Sikkim,Gangtok,Tadong,,32.0,,
+2026-02-18 16:54:56,Sikkim,Gangtok,Tadong,,33.0,,
+2026-02-18 17:06:40,Sikkim,Gangtok,Tadong,,34.0,,
+2026-02-18 17:33:28,Sikkim,Gangtok,Tadong,,39.0,,
+2026-02-18 18:27:29,Sikkim,Gangtok,Tadong,,44.0,,
+2026-02-18 19:08:44,Sikkim,Gangtok,Tadong,,45.0,,
+2026-02-18 19:37:52,Sikkim,Gangtok,Tadong,35.6,48.0,Zone 4,Zone 5
+2026-02-18 20:27:20,Sikkim,Gangtok,Tadong,35.1,50.0,Zone 4,Zone 5
+2026-02-18 21:18:39,Sikkim,Gangtok,Tadong,34.8,50.0,Zone 4,Zone 5
+2026-02-18 21:32:37,Sikkim,Gangtok,Tadong,34.5,51.0,Zone 4,Zone 5
+2026-02-18 22:29:58,Sikkim,Gangtok,Tadong,34.1,52.0,Zone 4,Zone 5
+2026-02-18 22:45:58,Sikkim,Gangtok,Tadong,33.7,53.0,Zone 4,Zone 5
+2026-02-18 23:25:29,Sikkim,Gangtok,Tadong,33.7,52.0,Zone 4,Zone 5
+2026-02-18 23:39:38,Sikkim,Gangtok,Tadong,33.5,53.0,Zone 4,Zone 5
+2026-02-19 00:20:12,Sikkim,Gangtok,Tadong,33.2,54.0,Zone 4,Zone 5
+2026-02-19 01:02:01,Sikkim,Gangtok,Tadong,32.9,55.0,Zone 4,Zone 5
+2026-02-19 01:15:21,Sikkim,Gangtok,Tadong,32.6,56.0,Zone 4,Zone 5
+2026-02-19 01:36:35,Sikkim,Gangtok,Tadong,32.3,57.0,Zone 4,Zone 5
+2026-02-19 02:05:48,Sikkim,Gangtok,Tadong,32.2,57.0,Zone 4,Zone 5
+2026-02-19 02:38:35,Sikkim,Gangtok,Tadong,32.1,57.0,Zone 4,Zone 5
+2026-02-19 03:02:27,Sikkim,Gangtok,Tadong,31.7,58.0,Zone 4,Zone 5
+2026-02-19 03:30:59,Sikkim,Gangtok,Tadong,31.6,58.0,Zone 4,Zone 5
+2026-02-19 03:59:39,Sikkim,Gangtok,Tadong,31.4,59.0,Zone 4,Zone 5
+2026-02-19 04:15:33,Sikkim,Gangtok,Tadong,31.1,60.0,Zone 4,Zone 5
+2026-02-19 04:56:49,Sikkim,Gangtok,Tadong,31.1,59.0,Zone 4,Zone 5
+2026-02-19 05:10:00,Sikkim,Gangtok,Tadong,31.0,60.0,Zone 4,Zone 5
+2026-02-19 07:23:49,Sikkim,Gangtok,Tadong,31.1,62.0,Zone 4,Zone 5
+2026-02-19 08:24:58,Sikkim,Gangtok,Tadong,33.4,56.0,Zone 4,Zone 5
+2026-02-19 09:48:48,Sikkim,Gangtok,Tadong,,41.0,,
+2026-02-19 10:32:17,Sikkim,Gangtok,Tadong,,35.0,,
+2026-02-19 11:27:17,Sikkim,Gangtok,Tadong,,36.0,,
+2026-02-19 11:39:20,Sikkim,Gangtok,Tadong,,35.0,,
+2026-02-19 12:31:02,Sikkim,Gangtok,Tadong,,32.0,,
+2026-02-19 13:04:44,Sikkim,Gangtok,Tadong,,30.0,,
+2026-02-19 13:25:12,Sikkim,Gangtok,Tadong,,31.0,,
+2026-02-19 13:37:30,Sikkim,Gangtok,Tadong,,28.0,,
+2026-02-19 14:09:45,Sikkim,Gangtok,Tadong,,29.0,,
+2026-02-19 14:56:32,Sikkim,Gangtok,Tadong,,28.0,,
+2026-02-19 15:12:07,Sikkim,Gangtok,Tadong,,27.0,,
+2026-02-19 15:55:42,Sikkim,Gangtok,Tadong,,27.0,,
+2026-02-19 16:09:53,Sikkim,Gangtok,Tadong,,28.0,,
+2026-02-19 16:54:52,Sikkim,Gangtok,Tadong,,30.0,,
+2026-02-19 17:06:40,Sikkim,Gangtok,Tadong,,30.0,,
+2026-02-19 17:33:35,Sikkim,Gangtok,Tadong,,38.0,,
+2026-02-19 18:28:18,Sikkim,Gangtok,Tadong,,41.0,,
+2026-02-19 19:10:35,Sikkim,Gangtok,Tadong,,44.0,,
+2026-02-19 19:40:28,Sikkim,Gangtok,Tadong,35.8,46.0,Zone 4,Zone 5
+2026-02-19 20:29:40,Sikkim,Gangtok,Tadong,35.1,47.0,Zone 4,Zone 5
+2026-02-19 21:14:46,Sikkim,Gangtok,Tadong,34.7,47.0,Zone 4,Zone 5
+2026-02-19 21:29:30,Sikkim,Gangtok,Tadong,34.7,47.0,Zone 4,Zone 5
+2026-02-19 22:18:10,Sikkim,Gangtok,Tadong,34.0,48.0,Zone 4,Zone 5
+2026-02-19 22:36:16,Sikkim,Gangtok,Tadong,34.2,48.0,Zone 4,Zone 5
+2026-02-19 23:18:11,Sikkim,Gangtok,Tadong,33.9,49.0,Zone 4,Zone 5
+2026-02-20 00:00:38,Sikkim,Gangtok,Tadong,34.0,48.0,Zone 4,Zone 5
+2026-02-20 00:16:07,Sikkim,Gangtok,Tadong,34.0,49.0,Zone 4,Zone 5
+2026-02-20 00:56:23,Sikkim,Gangtok,Tadong,33.1,50.0,Zone 4,Zone 5
+2026-02-20 01:07:48,Sikkim,Gangtok,Tadong,32.8,52.0,Zone 4,Zone 5
+2026-02-20 01:31:40,Sikkim,Gangtok,Tadong,32.8,53.0,Zone 4,Zone 5
+2026-02-20 01:59:11,Sikkim,Gangtok,Tadong,32.0,54.0,Zone 4,Zone 5
+2026-02-20 02:15:35,Sikkim,Gangtok,Tadong,32.1,54.0,Zone 4,Zone 5
+2026-02-20 02:59:28,Sikkim,Gangtok,Tadong,32.1,54.0,Zone 4,Zone 5
+2026-02-20 03:13:31,Sikkim,Gangtok,Tadong,31.8,54.0,Zone 4,Zone 5
+2026-02-20 03:58:37,Sikkim,Gangtok,Tadong,31.8,55.0,Zone 4,Zone 5
+2026-02-20 04:13:54,Sikkim,Gangtok,Tadong,31.6,55.0,Zone 4,Zone 5
+2026-02-20 04:57:05,Sikkim,Gangtok,Tadong,31.2,56.0,Zone 4,Zone 5
+2026-02-20 05:10:34,Sikkim,Gangtok,Tadong,31.4,55.0,Zone 4,Zone 5
+2026-02-20 07:19:55,Sikkim,Gangtok,Tadong,31.6,57.0,Zone 4,Zone 5
+2026-02-20 08:20:03,Sikkim,Gangtok,Tadong,33.4,54.0,Zone 4,Zone 5
+2026-02-20 09:43:02,Sikkim,Gangtok,Tadong,,37.0,,
+2026-02-20 10:25:36,Sikkim,Gangtok,Tadong,,38.0,,
+2026-02-20 11:21:59,Sikkim,Gangtok,Tadong,,35.0,,
+2026-02-20 11:33:01,Sikkim,Gangtok,Tadong,,35.0,,
+2026-02-20 12:22:38,Sikkim,Gangtok,Tadong,,30.0,,
+2026-02-20 12:40:44,Sikkim,Gangtok,Tadong,,33.0,,
+2026-02-20 13:15:48,Sikkim,Gangtok,Tadong,,28.0,,
+2026-02-20 13:35:41,Sikkim,Gangtok,Tadong,,27.0,,
+2026-02-20 14:07:20,Sikkim,Gangtok,Tadong,,26.0,,
+2026-02-20 14:27:28,Sikkim,Gangtok,Tadong,,27.0,,
+2026-02-20 15:07:42,Sikkim,Gangtok,Tadong,,27.0,,
+2026-02-20 15:24:16,Sikkim,Gangtok,Tadong,,27.0,,
+2026-02-20 16:04:33,Sikkim,Gangtok,Tadong,,29.0,,
+2026-02-20 16:22:02,Sikkim,Gangtok,Tadong,,32.0,,
+2026-02-20 17:00:05,Sikkim,Gangtok,Tadong,,38.0,,
+2026-02-20 17:10:45,Sikkim,Gangtok,Tadong,,41.0,,
+2026-02-20 18:22:21,Sikkim,Gangtok,Tadong,,43.0,,
+2026-02-20 18:50:20,Sikkim,Gangtok,Tadong,,45.0,,
+2026-02-20 19:29:25,Sikkim,Gangtok,Tadong,,46.0,,
+2026-02-20 19:54:18,Sikkim,Gangtok,Tadong,,48.0,,
+2026-02-20 20:15:07,Sikkim,Gangtok,Tadong,35.2,50.0,Zone 4,Zone 5
+2026-02-20 20:41:27,Sikkim,Gangtok,Tadong,35.3,50.0,Zone 4,Zone 5
+2026-02-20 21:05:30,Sikkim,Gangtok,Tadong,34.8,51.0,Zone 4,Zone 5
+2026-02-20 21:36:06,Sikkim,Gangtok,Tadong,34.9,51.0,Zone 4,Zone 5
+2026-02-20 22:04:24,Sikkim,Gangtok,Tadong,34.2,52.0,Zone 4,Zone 5
+2026-02-20 22:26:56,Sikkim,Gangtok,Tadong,34.1,51.0,Zone 4,Zone 5
+2026-02-20 23:05:19,Sikkim,Gangtok,Tadong,33.8,52.0,Zone 4,Zone 5
+2026-02-20 23:19:34,Sikkim,Gangtok,Tadong,33.8,53.0,Zone 4,Zone 5
+2026-02-21 00:11:42,Sikkim,Gangtok,Tadong,32.8,56.0,Zone 4,Zone 5
+2026-02-21 00:32:00,Sikkim,Gangtok,Tadong,32.8,56.0,Zone 4,Zone 5
+2026-02-21 01:05:31,Sikkim,Gangtok,Tadong,32.1,57.0,Zone 4,Zone 5
+2026-02-21 01:11:48,Sikkim,Gangtok,Tadong,32.3,56.0,Zone 4,Zone 5
+2026-02-21 01:57:58,Sikkim,Gangtok,Tadong,32.1,56.0,Zone 4,Zone 5
+2026-02-21 02:14:48,Sikkim,Gangtok,Tadong,31.9,57.0,Zone 4,Zone 5
+2026-02-21 02:51:34,Sikkim,Gangtok,Tadong,32.0,57.0,Zone 4,Zone 5
+2026-02-21 03:05:44,Sikkim,Gangtok,Tadong,31.9,56.0,Zone 4,Zone 5
+2026-02-21 03:25:17,Sikkim,Gangtok,Tadong,32.1,56.0,Zone 4,Zone 5
+2026-02-21 03:52:23,Sikkim,Gangtok,Tadong,32.5,55.0,Zone 4,Zone 5
+2026-02-21 04:09:16,Sikkim,Gangtok,Tadong,31.7,54.0,Zone 4,Zone 5
+2026-02-21 04:56:05,Sikkim,Gangtok,Tadong,30.8,58.0,Zone 4,Zone 5
+2026-02-21 05:08:12,Sikkim,Gangtok,Tadong,30.7,58.0,Zone 4,Zone 5
+2026-02-21 07:15:02,Sikkim,Gangtok,Tadong,31.3,58.0,Zone 4,Zone 5
+2026-02-21 08:14:09,Sikkim,Gangtok,Tadong,33.3,54.0,Zone 4,Zone 5
+2026-02-21 09:34:56,Sikkim,Gangtok,Tadong,,40.0,,
+2026-02-21 10:14:46,Sikkim,Gangtok,Tadong,,35.0,,
+2026-02-21 11:09:40,Sikkim,Gangtok,Tadong,,30.0,,
+2026-02-21 11:22:14,Sikkim,Gangtok,Tadong,,29.0,,
+2026-02-21 12:07:44,Sikkim,Gangtok,Tadong,,26.0,,
+2026-02-21 12:27:08,Sikkim,Gangtok,Tadong,,27.0,,
+2026-02-21 13:00:39,Sikkim,Gangtok,Tadong,,28.0,,
+2026-02-21 13:10:21,Sikkim,Gangtok,Tadong,,29.0,,
+2026-02-21 13:56:37,Sikkim,Gangtok,Tadong,,28.0,,
+2026-02-21 14:13:34,Sikkim,Gangtok,Tadong,,28.0,,
+2026-02-21 14:57:08,Sikkim,Gangtok,Tadong,,33.0,,
+2026-02-21 15:10:17,Sikkim,Gangtok,Tadong,,32.0,,
+2026-02-21 15:52:31,Sikkim,Gangtok,Tadong,,32.0,,
+2026-02-21 16:07:50,Sikkim,Gangtok,Tadong,,32.0,,
+2026-02-21 16:50:05,Sikkim,Gangtok,Tadong,,36.0,,
+2026-02-21 17:01:59,Sikkim,Gangtok,Tadong,,37.0,,
+2026-02-21 17:20:04,Sikkim,Gangtok,Tadong,,38.0,,
+2026-02-21 18:09:40,Sikkim,Gangtok,Tadong,,45.0,,
+2026-02-21 18:38:32,Sikkim,Gangtok,Tadong,,47.0,,
+2026-02-21 19:10:29,Sikkim,Gangtok,Tadong,,49.0,,
+2026-02-21 19:31:31,Sikkim,Gangtok,Tadong,,51.0,,
+2026-02-21 19:53:28,Sikkim,Gangtok,Tadong,35.4,52.0,Zone 4,Zone 5
+2026-02-21 20:07:20,Sikkim,Gangtok,Tadong,35.3,53.0,Zone 4,Zone 5
+2026-02-21 20:51:54,Sikkim,Gangtok,Tadong,34.9,53.0,Zone 4,Zone 5
+2026-02-21 21:06:02,Sikkim,Gangtok,Tadong,35.1,53.0,Zone 4,Zone 5
+2026-02-21 21:54:36,Sikkim,Gangtok,Tadong,34.2,56.0,Zone 4,Zone 5
+2026-02-21 22:12:18,Sikkim,Gangtok,Tadong,34.7,55.0,Zone 4,Zone 5
+2026-02-21 22:52:23,Sikkim,Gangtok,Tadong,35.4,54.0,Zone 4,Zone 5
+2026-02-21 23:05:50,Sikkim,Gangtok,Tadong,35.1,54.0,Zone 4,Zone 5
+2026-02-21 23:25:30,Sikkim,Gangtok,Tadong,35.2,55.0,Zone 4,Zone 5
+2026-02-22 00:00:11,Sikkim,Gangtok,Tadong,34.6,56.0,Zone 4,Zone 5
+2026-02-22 00:20:57,Sikkim,Gangtok,Tadong,34.8,56.0,Zone 4,Zone 5
+2026-02-22 00:51:46,Sikkim,Gangtok,Tadong,34.8,,,
+2026-02-22 01:51:05,Sikkim,Gangtok,Tadong,34.0,58.0,Zone 4,Zone 5
+2026-02-22 02:06:46,Sikkim,Gangtok,Tadong,33.6,59.0,Zone 4,Zone 5
+2026-02-22 02:50:14,Sikkim,Gangtok,Tadong,33.7,59.0,Zone 4,Zone 5
+2026-02-22 03:04:06,Sikkim,Gangtok,Tadong,33.5,59.0,Zone 4,Zone 5
+2026-02-22 03:22:11,Sikkim,Gangtok,Tadong,33.1,61.0,Zone 4,Zone 5
+2026-02-22 03:50:09,Sikkim,Gangtok,Tadong,32.8,62.0,Zone 4,Zone 5
+2026-02-22 04:05:40,Sikkim,Gangtok,Tadong,32.3,63.0,Zone 4,Zone 5
+2026-02-22 04:26:40,Sikkim,Gangtok,Tadong,32.1,64.0,Zone 4,Zone 5
+2026-02-22 04:50:58,Sikkim,Gangtok,Tadong,31.7,64.0,Zone 4,Zone 5
+2026-02-22 05:04:44,Sikkim,Gangtok,Tadong,31.4,64.0,Zone 4,Zone 5
+2026-02-22 05:23:35,Sikkim,Gangtok,Tadong,31.4,64.0,Zone 4,Zone 5
+2026-02-22 07:22:41,Sikkim,Gangtok,Tadong,33.0,62.0,Zone 4,Zone 5
+2026-02-22 08:26:48,Sikkim,Gangtok,Tadong,34.0,60.0,Zone 4,Zone 5
+2026-02-22 09:44:50,Sikkim,Gangtok,Tadong,,43.0,,
+2026-02-22 10:28:06,Sikkim,Gangtok,Tadong,,43.0,,
+2026-02-22 11:19:06,Sikkim,Gangtok,Tadong,,42.0,,
+2026-02-22 11:30:25,Sikkim,Gangtok,Tadong,,36.0,,
+2026-02-22 12:12:45,Sikkim,Gangtok,Tadong,,34.0,,
+2026-02-22 12:31:30,Sikkim,Gangtok,Tadong,,35.0,,
+2026-02-22 13:04:03,Sikkim,Gangtok,Tadong,,41.0,,
+2026-02-22 13:12:24,Sikkim,Gangtok,Tadong,,42.0,,
+2026-02-22 13:58:35,Sikkim,Gangtok,Tadong,,44.0,,
+2026-02-22 14:15:53,Sikkim,Gangtok,Tadong,,44.0,,
+2026-02-22 14:57:58,Sikkim,Gangtok,Tadong,34.8,56.0,Zone 4,Zone 5
+2026-02-22 15:11:24,Sikkim,Gangtok,Tadong,34.5,56.0,Zone 4,Zone 5
+2026-02-22 15:51:54,Sikkim,Gangtok,Tadong,34.3,54.0,Zone 4,Zone 5
+2026-02-22 16:07:35,Sikkim,Gangtok,Tadong,34.8,51.0,Zone 4,Zone 5
+2026-02-22 16:49:15,Sikkim,Gangtok,Tadong,35.0,51.0,Zone 4,Zone 5
+2026-02-22 17:01:38,Sikkim,Gangtok,Tadong,34.6,56.0,Zone 4,Zone 5
+2026-02-22 17:18:56,Sikkim,Gangtok,Tadong,34.5,58.0,Zone 4,Zone 5
+2026-02-22 18:11:33,Sikkim,Gangtok,Tadong,32.7,71.0,Zone 4,Zone 5
+2026-02-22 18:40:37,Sikkim,Gangtok,Tadong,32.5,70.0,Zone 4,Zone 5
+2026-02-22 19:11:45,Sikkim,Gangtok,Tadong,32.2,71.0,Zone 4,Zone 5
+2026-02-22 19:31:44,Sikkim,Gangtok,Tadong,31.9,72.0,Zone 4,Zone 5
+2026-02-22 19:53:18,Sikkim,Gangtok,Tadong,32.2,72.0,Zone 4,Zone 5
+2026-02-22 20:07:28,Sikkim,Gangtok,Tadong,31.8,73.0,Zone 4,Zone 5
+2026-02-22 20:52:04,Sikkim,Gangtok,Tadong,32.0,72.0,Zone 4,Zone 5
+2026-02-22 21:06:19,Sikkim,Gangtok,Tadong,32.0,72.0,Zone 4,Zone 5
+2026-02-22 21:56:09,Sikkim,Gangtok,Tadong,32.3,67.0,Zone 4,Zone 5
+2026-02-22 22:12:57,Sikkim,Gangtok,Tadong,32.2,66.0,Zone 4,Zone 5
+2026-02-22 22:53:32,Sikkim,Gangtok,Tadong,32.3,68.0,Zone 4,Zone 5
+2026-02-22 23:05:24,Sikkim,Gangtok,Tadong,32.1,67.0,Zone 4,Zone 5
+2026-02-22 23:25:52,Sikkim,Gangtok,Tadong,32.6,64.0,Zone 4,Zone 5
+2026-02-23 00:00:52,Sikkim,Gangtok,Tadong,32.5,63.0,Zone 4,Zone 5
+2026-02-23 00:21:11,Sikkim,Gangtok,Tadong,32.4,63.0,Zone 4,Zone 5
+2026-02-23 00:52:01,Sikkim,Gangtok,Tadong,32.0,66.0,Zone 4,Zone 5
+2026-02-23 01:04:36,Sikkim,Gangtok,Tadong,31.8,66.0,Zone 4,Zone 5
+2026-02-23 01:22:01,Sikkim,Gangtok,Tadong,32.3,65.0,Zone 4,Zone 5
+2026-02-23 01:52:55,Sikkim,Gangtok,Tadong,32.1,67.0,Zone 4,Zone 5
+2026-02-23 02:08:48,Sikkim,Gangtok,Tadong,31.8,68.0,Zone 4,Zone 5
+2026-02-23 02:51:32,Sikkim,Gangtok,Tadong,31.9,67.0,Zone 4,Zone 5
+2026-02-23 03:04:30,Sikkim,Gangtok,Tadong,31.9,67.0,Zone 4,Zone 5
+2026-02-23 03:23:41,Sikkim,Gangtok,Tadong,31.8,67.0,Zone 4,Zone 5
+2026-02-23 03:50:31,Sikkim,Gangtok,Tadong,31.7,68.0,Zone 4,Zone 5
+2026-02-23 04:07:26,Sikkim,Gangtok,Tadong,31.6,69.0,Zone 4,Zone 5
+2026-02-23 04:52:31,Sikkim,Gangtok,Tadong,31.8,68.0,Zone 4,Zone 5
+2026-02-23 05:06:27,Sikkim,Gangtok,Tadong,32.5,64.0,Zone 4,Zone 5
+2026-02-23 07:23:31,Sikkim,Gangtok,Tadong,31.9,67.0,Zone 4,Zone 5
+2026-02-23 08:26:59,Sikkim,Gangtok,Tadong,34.0,64.0,Zone 4,Zone 5
+2026-02-23 09:52:46,Sikkim,Gangtok,Tadong,,50.0,,
+2026-02-23 10:38:10,Sikkim,Gangtok,Tadong,,44.0,,
+2026-02-23 11:34:11,Sikkim,Gangtok,Tadong,,42.0,,
+2026-02-23 12:14:22,Sikkim,Gangtok,Tadong,,41.0,,
+2026-02-23 13:23:03,Sikkim,Gangtok,Tadong,,45.0,,
+2026-02-23 13:30:54,Sikkim,Gangtok,Tadong,,45.0,,
+2026-02-23 14:14:55,Sikkim,Gangtok,Tadong,,43.0,,
+2026-02-23 14:32:41,Sikkim,Gangtok,Tadong,,42.0,,
+2026-02-23 15:22:33,Sikkim,Gangtok,Tadong,,41.0,,
+2026-02-23 15:37:21,Sikkim,Gangtok,Tadong,,43.0,,
+2026-02-23 16:16:54,Sikkim,Gangtok,Tadong,,46.0,,
+2026-02-23 16:54:29,Sikkim,Gangtok,Tadong,,48.0,,
+2026-02-23 17:08:32,Sikkim,Gangtok,Tadong,,52.0,,
+2026-02-23 17:33:56,Sikkim,Gangtok,Tadong,,51.0,,
+2026-02-23 18:27:31,Sikkim,Gangtok,Tadong,,55.0,,
+2026-02-23 19:09:44,Sikkim,Gangtok,Tadong,,57.0,,
+2026-02-23 19:38:32,Sikkim,Gangtok,Tadong,,59.0,,
+2026-02-23 20:29:51,Sikkim,Gangtok,Tadong,35.4,61.0,Zone 5,Zone 5
+2026-02-23 21:12:27,Sikkim,Gangtok,Tadong,35.0,63.0,Zone 5,Zone 5
+2026-02-23 21:27:38,Sikkim,Gangtok,Tadong,34.8,64.0,Zone 5,Zone 5
+2026-02-23 22:23:51,Sikkim,Gangtok,Tadong,34.8,64.0,Zone 5,Zone 5
+2026-02-23 22:42:18,Sikkim,Gangtok,Tadong,34.9,64.0,Zone 5,Zone 5
+2026-02-23 23:30:28,Sikkim,Gangtok,Tadong,34.8,64.0,Zone 5,Zone 5
+2026-02-24 00:07:56,Sikkim,Gangtok,Tadong,34.7,64.0,Zone 5,Zone 5
+2026-02-24 00:42:35,Sikkim,Gangtok,Tadong,34.7,65.0,Zone 5,Zone 5
+2026-02-24 01:31:47,Sikkim,Gangtok,Tadong,34.6,65.0,Zone 5,Zone 5
+2026-02-24 02:11:48,Sikkim,Gangtok,Tadong,34.4,66.0,Zone 5,Zone 5
+2026-02-24 02:28:13,Sikkim,Gangtok,Tadong,34.5,66.0,Zone 5,Zone 5
+2026-02-24 03:11:52,Sikkim,Gangtok,Tadong,34.0,68.0,Zone 5,Zone 5
+2026-02-24 03:27:12,Sikkim,Gangtok,Tadong,33.9,68.0,Zone 5,Zone 5
+2026-02-24 04:08:13,Sikkim,Gangtok,Tadong,33.7,69.0,Zone 5,Zone 5
+2026-02-24 04:25:00,Sikkim,Gangtok,Tadong,33.6,69.0,Zone 5,Zone 5
+2026-02-24 05:02:56,Sikkim,Gangtok,Tadong,33.5,69.0,Zone 5,Zone 5
+2026-02-24 05:11:56,Sikkim,Gangtok,Tadong,33.5,70.0,Zone 5,Zone 5
+2026-02-24 07:20:59,Sikkim,Gangtok,Tadong,33.7,70.0,Zone 5,Zone 5
+2026-02-24 08:23:55,Sikkim,Gangtok,Tadong,34.4,69.0,Zone 5,Zone 5
+2026-02-24 09:46:33,Sikkim,Gangtok,Tadong,,56.0,,
+2026-02-24 10:31:02,Sikkim,Gangtok,Tadong,,55.0,,
+2026-02-24 11:27:08,Sikkim,Gangtok,Tadong,,44.0,,
+2026-02-24 11:37:20,Sikkim,Gangtok,Tadong,,45.0,,
+2026-02-24 12:29:57,Sikkim,Gangtok,Tadong,,38.0,,
+2026-02-24 13:05:01,Sikkim,Gangtok,Tadong,,45.0,,
+2026-02-24 13:25:56,Sikkim,Gangtok,Tadong,,43.0,,
+2026-02-24 13:39:38,Sikkim,Gangtok,Tadong,,44.0,,
+2026-02-24 14:12:28,Sikkim,Gangtok,Tadong,,48.0,,
+2026-02-24 15:02:34,Sikkim,Gangtok,Tadong,,55.0,,
+2026-02-24 15:19:18,Sikkim,Gangtok,Tadong,34.8,68.0,Zone 5,Zone 5
+2026-02-24 15:59:43,Sikkim,Gangtok,Tadong,34.1,71.0,Zone 5,Zone 5
+2026-02-24 16:14:55,Sikkim,Gangtok,Tadong,33.6,70.0,Zone 5,Zone 5
+2026-02-24 16:55:41,Sikkim,Gangtok,Tadong,31.5,74.0,Zone 4,Zone 5
+2026-02-24 17:08:36,Sikkim,Gangtok,Tadong,30.8,74.0,Zone 4,Zone 5
+2026-02-24 17:35:15,Sikkim,Gangtok,Tadong,31.1,74.0,Zone 4,Zone 5
+2026-02-24 18:28:38,Sikkim,Gangtok,Tadong,30.7,77.0,Zone 4,Zone 5
+2026-02-24 19:12:22,Sikkim,Gangtok,Tadong,30.4,78.0,Zone 4,Zone 5
+2026-02-24 19:43:15,Sikkim,Gangtok,Tadong,30.4,79.0,Zone 4,Zone 5
+2026-02-24 21:24:50,Sikkim,Gangtok,Tadong,30.0,80.0,Zone 4,Zone 5
+2026-02-24 21:40:48,Sikkim,Gangtok,Tadong,29.9,80.0,Zone 4,Zone 5
+2026-02-24 22:32:56,Sikkim,Gangtok,Tadong,29.5,80.0,Zone 4,Zone 5
+2026-02-24 23:07:41,Sikkim,Gangtok,Tadong,29.2,78.0,Zone 4,Zone 5
+2026-02-25 00:27:36,Sikkim,Gangtok,Tadong,28.8,78.0,Zone 4,Zone 5
+2026-02-25 00:45:23,Sikkim,Gangtok,Tadong,29.0,78.0,Zone 4,Zone 5
+2026-02-25 01:19:35,Sikkim,Gangtok,Tadong,29.1,77.0,Zone 4,Zone 5
+2026-02-25 01:31:26,Sikkim,Gangtok,Tadong,29.1,76.0,Zone 4,Zone 5
+2026-02-25 02:01:38,Sikkim,Gangtok,Tadong,28.9,76.0,Zone 4,Zone 5
+2026-02-25 02:20:00,Sikkim,Gangtok,Tadong,28.6,77.0,Zone 4,Zone 5
+2026-02-25 03:01:43,Sikkim,Gangtok,Tadong,29.1,76.0,Zone 4,Zone 5
+2026-02-25 03:17:44,Sikkim,Gangtok,Tadong,29.2,76.0,Zone 4,Zone 5
+2026-02-25 04:00:07,Sikkim,Gangtok,Tadong,28.4,76.0,Zone 4,Zone 5
+2026-02-25 04:15:46,Sikkim,Gangtok,Tadong,28.3,76.0,Zone 4,Zone 5
+2026-02-25 04:58:57,Sikkim,Gangtok,Tadong,28.1,76.0,Zone 4,Zone 5
+2026-02-25 05:11:56,Sikkim,Gangtok,Tadong,28.1,76.0,Zone 4,Zone 5
+2026-02-25 09:49:03,Sikkim,Gangtok,Tadong,,53.0,,
+2026-02-25 10:32:40,Sikkim,Gangtok,Tadong,,52.0,,
+2026-02-25 11:29:19,Sikkim,Gangtok,Tadong,,39.0,,
+2026-02-25 11:41:43,Sikkim,Gangtok,Tadong,,43.0,,
+2026-02-25 12:38:57,Sikkim,Gangtok,Tadong,,35.0,,
+2026-02-25 13:06:40,Sikkim,Gangtok,Tadong,,37.0,,
+2026-02-25 14:13:58,Sikkim,Gangtok,Tadong,,41.0,,
+2026-02-25 14:32:19,Sikkim,Gangtok,Tadong,,37.0,,
+2026-02-25 15:22:06,Sikkim,Gangtok,Tadong,,42.0,,
+2026-02-25 15:35:32,Sikkim,Gangtok,Tadong,,42.0,,
+2026-02-25 16:17:25,Sikkim,Gangtok,Tadong,,43.0,,
+2026-02-25 16:36:47,Sikkim,Gangtok,Tadong,,38.0,,
+2026-02-25 17:08:55,Sikkim,Gangtok,Tadong,,51.0,,
+2026-02-25 17:21:33,Sikkim,Gangtok,Tadong,,51.0,,
+2026-02-25 18:27:47,Sikkim,Gangtok,Tadong,33.7,65.0,Zone 4,Zone 5
+2026-02-25 19:09:17,Sikkim,Gangtok,Tadong,34.2,63.0,Zone 4,Zone 5
+2026-02-25 19:41:01,Sikkim,Gangtok,Tadong,34.0,63.0,Zone 4,Zone 5
+2026-02-25 20:32:44,Sikkim,Gangtok,Tadong,33.8,61.0,Zone 4,Zone 5
+2026-02-25 21:29:44,Sikkim,Gangtok,Tadong,33.5,63.0,Zone 4,Zone 5
+2026-02-25 21:46:07,Sikkim,Gangtok,Tadong,33.8,61.0,Zone 4,Zone 5
+2026-02-25 22:43:16,Sikkim,Gangtok,Tadong,32.9,64.0,Zone 4,Zone 5
+2026-02-25 23:09:36,Sikkim,Gangtok,Tadong,32.2,66.0,Zone 4,Zone 5
+2026-02-26 00:31:50,Sikkim,Gangtok,Tadong,32.0,65.0,Zone 4,Zone 5
+2026-02-26 00:48:22,Sikkim,Gangtok,Tadong,31.5,66.0,Zone 4,Zone 5
+2026-02-26 01:32:06,Sikkim,Gangtok,Tadong,31.2,67.0,Zone 4,Zone 5
+2026-02-26 02:02:23,Sikkim,Gangtok,Tadong,30.9,68.0,Zone 4,Zone 5
+2026-02-26 02:20:12,Sikkim,Gangtok,Tadong,30.7,69.0,Zone 4,Zone 5
+2026-02-26 03:02:51,Sikkim,Gangtok,Tadong,30.2,69.0,Zone 4,Zone 5
+2026-02-26 03:14:58,Sikkim,Gangtok,Tadong,30.5,68.0,Zone 4,Zone 5
+2026-02-26 04:00:06,Sikkim,Gangtok,Tadong,29.9,70.0,Zone 4,Zone 5
+2026-02-26 04:16:24,Sikkim,Gangtok,Tadong,29.9,69.0,Zone 4,Zone 5
+2026-02-26 04:55:55,Sikkim,Gangtok,Tadong,29.8,70.0,Zone 4,Zone 5
+2026-02-26 05:09:11,Sikkim,Gangtok,Tadong,30.2,70.0,Zone 4,Zone 5
+2026-02-26 07:19:19,Sikkim,Gangtok,Tadong,30.3,71.0,Zone 4,Zone 5
+2026-02-26 08:20:30,Sikkim,Gangtok,Tadong,32.4,66.0,Zone 4,Zone 5
+2026-02-26 09:44:44,Sikkim,Gangtok,Tadong,,49.0,,
+2026-02-26 10:29:38,Sikkim,Gangtok,Tadong,,49.0,,
+2026-02-26 11:25:54,Sikkim,Gangtok,Tadong,,41.0,,
+2026-02-26 11:36:23,Sikkim,Gangtok,Tadong,,41.0,,
+2026-02-26 12:27:04,Sikkim,Gangtok,Tadong,,43.0,,
+2026-02-26 13:05:07,Sikkim,Gangtok,Tadong,,40.0,,
+2026-02-26 13:21:50,Sikkim,Gangtok,Tadong,,41.0,,
+2026-02-26 13:39:02,Sikkim,Gangtok,Tadong,,44.0,,
+2026-02-26 14:12:24,Sikkim,Gangtok,Tadong,,45.0,,
+2026-02-26 14:59:31,Sikkim,Gangtok,Tadong,,51.0,,
+2026-02-26 15:15:25,Sikkim,Gangtok,Tadong,,52.0,,
+2026-02-26 15:57:39,Sikkim,Gangtok,Tadong,,57.0,,
+2026-02-26 16:12:19,Sikkim,Gangtok,Tadong,,55.0,,
+2026-02-26 16:56:07,Sikkim,Gangtok,Tadong,,58.0,,
+2026-02-26 17:08:34,Sikkim,Gangtok,Tadong,,58.0,,
+2026-02-26 17:35:18,Sikkim,Gangtok,Tadong,35.8,60.0,Zone 5,Zone 5
+2026-02-26 18:28:50,Sikkim,Gangtok,Tadong,34.8,62.0,Zone 5,Zone 5
+2026-02-26 19:11:58,Sikkim,Gangtok,Tadong,34.5,64.0,Zone 5,Zone 5
+2026-02-26 19:42:06,Sikkim,Gangtok,Tadong,34.1,65.0,Zone 5,Zone 5
+2026-02-26 20:28:14,Sikkim,Gangtok,Tadong,33.9,66.0,Zone 5,Zone 5
+2026-02-26 21:21:47,Sikkim,Gangtok,Tadong,33.9,65.0,Zone 4,Zone 5
+2026-02-26 21:32:35,Sikkim,Gangtok,Tadong,34.0,65.0,Zone 5,Zone 5
+2026-02-26 22:25:11,Sikkim,Gangtok,Tadong,33.8,65.0,Zone 4,Zone 5
+2026-02-26 22:43:05,Sikkim,Gangtok,Tadong,33.7,65.0,Zone 4,Zone 5
+2026-02-26 23:25:50,Sikkim,Gangtok,Tadong,33.5,66.0,Zone 4,Zone 5
+2026-02-26 23:41:27,Sikkim,Gangtok,Tadong,33.5,69.0,Zone 5,Zone 5
+2026-02-27 00:18:50,Sikkim,Gangtok,Tadong,32.8,69.0,Zone 4,Zone 5
+2026-02-27 00:58:14,Sikkim,Gangtok,Tadong,32.6,70.0,Zone 4,Zone 5
+2026-02-27 01:12:08,Sikkim,Gangtok,Tadong,32.6,70.0,Zone 4,Zone 5
+2026-02-27 01:35:35,Sikkim,Gangtok,Tadong,32.7,70.0,Zone 4,Zone 5
+2026-02-27 02:03:50,Sikkim,Gangtok,Tadong,32.5,70.0,Zone 4,Zone 5
+2026-02-27 02:23:38,Sikkim,Gangtok,Tadong,32.6,69.0,Zone 4,Zone 5
+2026-02-27 03:00:04,Sikkim,Gangtok,Tadong,32.2,71.0,Zone 4,Zone 5
+2026-02-27 03:11:43,Sikkim,Gangtok,Tadong,32.2,71.0,Zone 4,Zone 5
+2026-02-27 04:00:31,Sikkim,Gangtok,Tadong,32.2,72.0,Zone 4,Zone 5
+2026-02-27 04:15:54,Sikkim,Gangtok,Tadong,32.1,73.0,Zone 4,Zone 5
+2026-02-27 04:56:41,Sikkim,Gangtok,Tadong,31.8,74.0,Zone 4,Zone 5
+2026-02-27 05:10:32,Sikkim,Gangtok,Tadong,31.8,73.0,Zone 4,Zone 5
+2026-02-27 07:18:05,Sikkim,Gangtok,Tadong,31.9,72.0,Zone 4,Zone 5
+2026-02-27 08:18:36,Sikkim,Gangtok,Tadong,32.3,73.0,Zone 4,Zone 5
+2026-02-27 09:41:06,Sikkim,Gangtok,Tadong,32.2,73.0,Zone 4,Zone 5
+2026-02-27 10:23:47,Sikkim,Gangtok,Tadong,32.5,73.0,Zone 5,Zone 5
+2026-02-27 11:20:01,Sikkim,Gangtok,Tadong,33.2,71.0,Zone 5,Zone 5
+2026-02-27 11:31:20,Sikkim,Gangtok,Tadong,33.6,69.0,Zone 5,Zone 5
+2026-02-27 12:19:05,Sikkim,Gangtok,Tadong,33.3,72.0,Zone 5,Zone 5
+2026-02-27 12:37:42,Sikkim,Gangtok,Tadong,34.3,65.0,Zone 5,Zone 5
+2026-02-27 13:13:43,Sikkim,Gangtok,Tadong,35.4,49.0,Zone 4,Zone 5
+2026-02-27 13:34:59,Sikkim,Gangtok,Tadong,35.6,52.0,Zone 4,Zone 5
+2026-02-27 14:07:42,Sikkim,Gangtok,Tadong,34.8,65.0,Zone 5,Zone 5
+2026-02-27 14:27:53,Sikkim,Gangtok,Tadong,34.4,67.0,Zone 5,Zone 5
+2026-02-27 15:07:39,Sikkim,Gangtok,Tadong,33.3,72.0,Zone 5,Zone 5
+2026-02-27 15:26:03,Sikkim,Gangtok,Tadong,33.3,72.0,Zone 5,Zone 5
+2026-02-28 12:04:15,Sikkim,Gangtok,Tadong,34.8,63.0,Zone 5,Zone 5
+2026-02-28 12:24:11,Sikkim,Gangtok,Tadong,,55.0,,
+2026-02-28 12:54:15,Sikkim,Gangtok,Tadong,35.0,60.0,Zone 4,Zone 5
+2026-02-28 13:05:58,Sikkim,Gangtok,Tadong,35.0,60.0,Zone 4,Zone 5
+2026-02-28 13:22:01,Sikkim,Gangtok,Tadong,35.2,64.0,Zone 5,Zone 5
+2026-02-28 13:55:20,Sikkim,Gangtok,Tadong,34.7,67.0,Zone 5,Zone 5
+2026-02-28 14:11:27,Sikkim,Gangtok,Tadong,33.6,71.0,Zone 5,Zone 5
+2026-02-28 14:53:33,Sikkim,Gangtok,Tadong,32.7,75.0,Zone 5,Zone 5
+2026-02-28 15:06:30,Sikkim,Gangtok,Tadong,32.6,78.0,Zone 5,Zone 5
+2026-02-28 15:50:33,Sikkim,Gangtok,Tadong,31.9,80.0,Zone 5,Zone 5
+2026-02-28 16:05:50,Sikkim,Gangtok,Tadong,32.0,81.0,Zone 5,Zone 5
+2026-02-28 16:24:02,Sikkim,Gangtok,Tadong,31.5,81.0,Zone 5,Zone 5
+2026-02-28 16:47:25,Sikkim,Gangtok,Tadong,31.2,81.0,Zone 5,Zone 5
+2026-02-28 16:58:47,Sikkim,Gangtok,Tadong,31.3,82.0,Zone 5,Zone 5
+2026-02-28 17:16:20,Sikkim,Gangtok,Tadong,31.4,82.0,Zone 5,Zone 5
+2026-02-28 18:08:34,Sikkim,Gangtok,Tadong,31.5,82.0,Zone 5,Zone 5
+2026-02-28 18:34:40,Sikkim,Gangtok,Tadong,,82.0,,
+2026-03-01 11:39:49,Sikkim,Gangtok,Tadong,36.5,67.0,Zone 5,Zone 6
+2026-03-01 12:11:55,Sikkim,Gangtok,Tadong,36.4,69.0,Zone 5,Zone 6
+2026-03-01 12:42:15,Sikkim,Gangtok,Tadong,36.8,66.0,Zone 5,Zone 6
+2026-03-01 13:01:44,Sikkim,Gangtok,Tadong,36.6,66.0,Zone 5,Zone 6
+2026-03-01 13:24:26,Sikkim,Gangtok,Tadong,37.0,67.0,Zone 5,Zone 6
+2026-03-01 13:57:59,Sikkim,Gangtok,Tadong,36.5,67.0,Zone 5,Zone 6
+2026-03-01 14:13:31,Sikkim,Gangtok,Tadong,37.1,67.0,Zone 5,Zone 6
+2026-03-01 14:57:15,Sikkim,Gangtok,Tadong,36.1,69.0,Zone 5,Zone 6
+2026-03-01 15:10:01,Sikkim,Gangtok,Tadong,36.3,69.0,Zone 5,Zone 6
+2026-03-01 15:52:17,Sikkim,Gangtok,Tadong,35.9,70.0,Zone 5,Zone 6
+2026-03-01 16:07:08,Sikkim,Gangtok,Tadong,35.1,72.0,Zone 5,Zone 6
+2026-03-01 16:48:28,Sikkim,Gangtok,Tadong,34.3,75.0,Zone 5,Zone 6
+2026-03-01 17:00:10,Sikkim,Gangtok,Tadong,34.3,77.0,Zone 5,Zone 6
+2026-03-01 17:17:31,Sikkim,Gangtok,Tadong,33.9,77.0,Zone 5,Zone 6
+2026-03-01 18:11:07,Sikkim,Gangtok,Tadong,33.2,79.0,Zone 5,Zone 5
+2026-03-01 18:38:13,Sikkim,Gangtok,Tadong,33.1,79.0,Zone 5,Zone 5
+2026-03-01 19:07:34,Sikkim,Gangtok,Tadong,32.9,80.0,Zone 5,Zone 5
+2026-03-01 19:28:34,Sikkim,Gangtok,Tadong,33.0,80.0,Zone 5,Zone 5
+2026-03-01 19:52:13,Sikkim,Gangtok,Tadong,32.4,80.0,Zone 5,Zone 5
+2026-03-01 20:05:16,Sikkim,Gangtok,Tadong,32.4,80.0,Zone 5,Zone 5
+2026-03-01 20:25:03,Sikkim,Gangtok,Tadong,32.4,80.0,Zone 5,Zone 5
+2026-03-01 20:50:56,Sikkim,Gangtok,Tadong,32.4,82.0,Zone 5,Zone 5
+2026-03-01 21:04:01,Sikkim,Gangtok,Tadong,32.2,82.0,Zone 5,Zone 5
+2026-03-01 21:21:42,Sikkim,Gangtok,Tadong,32.2,82.0,Zone 5,Zone 5
+2026-03-01 21:53:58,Sikkim,Gangtok,Tadong,32.2,82.0,Zone 5,Zone 5
+2026-03-01 22:11:15,Sikkim,Gangtok,Tadong,32.2,82.0,Zone 5,Zone 5
+2026-03-02 12:24:09,Sikkim,Gangtok,Tadong,36.8,63.0,Zone 5,Zone 6
+2026-03-02 12:42:08,Sikkim,Gangtok,Tadong,37.9,61.0,Zone 5,Zone 6
+2026-03-02 13:17:54,Sikkim,Gangtok,Tadong,37.9,62.0,Zone 5,Zone 6
+2026-03-02 13:34:40,Sikkim,Gangtok,Tadong,,57.0,,
+2026-03-02 14:11:10,Sikkim,Gangtok,Tadong,38.2,62.0,Zone 5,Zone 6
+2026-03-02 14:30:37,Sikkim,Gangtok,Tadong,38.2,62.0,Zone 5,Zone 6
+2026-03-02 15:14:45,Sikkim,Gangtok,Tadong,,56.0,,
+2026-03-02 15:33:02,Sikkim,Gangtok,Tadong,,57.0,,
+2026-03-02 16:11:16,Sikkim,Gangtok,Tadong,37.9,62.0,Zone 5,Zone 6
+2026-03-02 16:27:49,Sikkim,Gangtok,Tadong,37.4,62.0,Zone 5,Zone 6
+2026-03-02 17:00:37,Sikkim,Gangtok,Tadong,36.6,64.0,Zone 5,Zone 6
+2026-03-02 17:08:13,Sikkim,Gangtok,Tadong,36.3,66.0,Zone 5,Zone 6
+2026-03-02 18:22:49,Sikkim,Gangtok,Tadong,35.1,72.0,Zone 5,Zone 6
+2026-03-02 18:51:32,Sikkim,Gangtok,Tadong,34.8,72.0,Zone 5,Zone 6
+2026-03-02 19:29:20,Sikkim,Gangtok,Tadong,34.5,74.0,Zone 5,Zone 6
+2026-03-02 19:56:58,Sikkim,Gangtok,Tadong,34.5,75.0,Zone 5,Zone 6
+2026-03-02 20:19:23,Sikkim,Gangtok,Tadong,34.5,75.0,Zone 5,Zone 6
+2026-03-02 20:41:03,Sikkim,Gangtok,Tadong,34.5,75.0,Zone 5,Zone 6
+2026-03-02 21:09:50,Sikkim,Gangtok,Tadong,34.2,74.0,Zone 5,Zone 5
+2026-03-02 21:36:35,Sikkim,Gangtok,Tadong,34.0,75.0,Zone 5,Zone 5
+2026-03-02 22:11:39,Sikkim,Gangtok,Tadong,34.0,76.0,Zone 5,Zone 6
+2026-03-02 22:56:51,Sikkim,Gangtok,Tadong,33.9,77.0,Zone 5,Zone 6
+2026-03-02 23:12:35,Sikkim,Gangtok,Tadong,33.6,78.0,Zone 5,Zone 5
+2026-03-02 23:37:45,Sikkim,Gangtok,Tadong,33.5,79.0,Zone 5,Zone 6
+2026-03-03 00:11:35,Sikkim,Gangtok,Tadong,33.3,80.0,Zone 5,Zone 6
+2026-03-03 00:54:00,Sikkim,Gangtok,Tadong,33.4,80.0,Zone 5,Zone 6
+2026-03-03 01:07:45,Sikkim,Gangtok,Tadong,33.4,80.0,Zone 5,Zone 6
+2026-03-03 01:31:41,Sikkim,Gangtok,Tadong,,80.0,,
+2026-03-03 11:16:39,Sikkim,Gangtok,Tadong,39.0,63.0,Zone 5,Zone 6
+2026-03-03 11:29:14,Sikkim,Gangtok,Tadong,38.7,59.0,Zone 5,Zone 6
+2026-03-03 12:16:04,Sikkim,Gangtok,Tadong,38.2,61.0,Zone 5,Zone 6
+2026-03-03 12:36:25,Sikkim,Gangtok,Tadong,38.2,62.0,Zone 5,Zone 6
+2026-03-03 13:11:15,Sikkim,Gangtok,Tadong,37.1,65.0,Zone 5,Zone 6
+2026-03-03 13:34:21,Sikkim,Gangtok,Tadong,36.7,64.0,Zone 5,Zone 6
+2026-03-03 14:07:29,Sikkim,Gangtok,Tadong,37.8,64.0,Zone 5,Zone 6
+2026-03-03 14:27:58,Sikkim,Gangtok,Tadong,37.8,63.0,Zone 5,Zone 6
+2026-03-03 15:08:39,Sikkim,Gangtok,Tadong,38.0,63.0,Zone 5,Zone 6
+2026-03-03 15:27:18,Sikkim,Gangtok,Tadong,37.9,61.0,Zone 5,Zone 6
+2026-03-03 16:05:53,Sikkim,Gangtok,Tadong,38.0,63.0,Zone 5,Zone 6
+2026-03-03 16:25:17,Sikkim,Gangtok,Tadong,37.8,64.0,Zone 5,Zone 6
+2026-03-03 17:00:24,Sikkim,Gangtok,Tadong,37.1,66.0,Zone 5,Zone 6
+2026-03-03 17:12:14,Sikkim,Gangtok,Tadong,37.0,68.0,Zone 5,Zone 6
+2026-03-03 18:21:02,Sikkim,Gangtok,Tadong,35.5,72.0,Zone 5,Zone 6
+2026-03-03 18:49:50,Sikkim,Gangtok,Tadong,35.1,73.0,Zone 5,Zone 6
+2026-03-03 19:28:39,Sikkim,Gangtok,Tadong,35.2,73.0,Zone 5,Zone 6
+2026-03-03 19:55:47,Sikkim,Gangtok,Tadong,34.8,74.0,Zone 5,Zone 6
+2026-03-03 20:16:29,Sikkim,Gangtok,Tadong,34.7,75.0,Zone 5,Zone 6
+2026-03-03 20:59:59,Sikkim,Gangtok,Tadong,34.5,76.0,Zone 5,Zone 6
+2026-03-03 21:14:24,Sikkim,Gangtok,Tadong,34.5,76.0,Zone 5,Zone 6
+2026-03-03 21:41:13,Sikkim,Gangtok,Tadong,34.4,76.0,Zone 5,Zone 6
+2026-03-03 22:15:29,Sikkim,Gangtok,Tadong,34.3,76.0,Zone 5,Zone 6
+2026-03-03 22:56:19,Sikkim,Gangtok,Tadong,34.4,76.0,Zone 5,Zone 6
+2026-03-03 23:11:56,Sikkim,Gangtok,Tadong,34.4,76.0,Zone 5,Zone 6
+2026-03-03 23:39:59,Sikkim,Gangtok,Tadong,,76.0,,
+2026-03-04 09:37:21,Sikkim,Gangtok,Tadong,,54.0,,
+2026-03-04 10:19:23,Sikkim,Gangtok,Tadong,,50.0,,
+2026-03-04 11:11:24,Sikkim,Gangtok,Tadong,,46.0,,
+2026-03-04 11:25:38,Sikkim,Gangtok,Tadong,,46.0,,
+2026-03-04 12:12:33,Sikkim,Gangtok,Tadong,,42.0,,
+2026-03-04 12:33:31,Sikkim,Gangtok,Tadong,,41.0,,
+2026-03-04 13:06:42,Sikkim,Gangtok,Tadong,,37.0,,
+2026-03-04 13:18:27,Sikkim,Gangtok,Tadong,,41.0,,
+2026-03-04 14:05:56,Sikkim,Gangtok,Tadong,,37.0,,
+2026-03-04 14:24:07,Sikkim,Gangtok,Tadong,,44.0,,
+2026-03-04 15:07:32,Sikkim,Gangtok,Tadong,,42.0,,
+2026-03-04 15:24:54,Sikkim,Gangtok,Tadong,,42.0,,
+2026-03-04 16:03:52,Sikkim,Gangtok,Tadong,,43.0,,
+2026-03-04 16:21:39,Sikkim,Gangtok,Tadong,,41.0,,
+2026-03-04 16:58:45,Sikkim,Gangtok,Tadong,,47.0,,
+2026-03-04 17:10:17,Sikkim,Gangtok,Tadong,,51.0,,
+2026-03-04 18:19:36,Sikkim,Gangtok,Tadong,39.0,59.0,Zone 5,Zone 6
+2026-03-04 18:48:47,Sikkim,Gangtok,Tadong,38.3,61.0,Zone 5,Zone 6
+2026-03-04 19:26:27,Sikkim,Gangtok,Tadong,38.0,61.0,Zone 5,Zone 6
+2026-03-04 19:42:05,Sikkim,Gangtok,Tadong,37.9,62.0,Zone 5,Zone 6
+2026-03-04 20:07:27,Sikkim,Gangtok,Tadong,37.4,63.0,Zone 5,Zone 6
+2026-03-04 20:38:51,Sikkim,Gangtok,Tadong,37.1,64.0,Zone 5,Zone 6
+2026-03-04 21:07:45,Sikkim,Gangtok,Tadong,37.0,64.0,Zone 5,Zone 6
+2026-03-04 21:37:53,Sikkim,Gangtok,Tadong,37.0,65.0,Zone 5,Zone 6
+2026-03-04 22:10:19,Sikkim,Gangtok,Tadong,37.1,64.0,Zone 5,Zone 6
+2026-03-04 22:43:08,Sikkim,Gangtok,Tadong,37.1,64.0,Zone 5,Zone 6
+2026-03-04 23:06:50,Sikkim,Gangtok,Tadong,37.3,64.0,Zone 5,Zone 6
+2026-03-04 23:37:04,Sikkim,Gangtok,Tadong,37.2,65.0,Zone 5,Zone 6
+2026-03-05 00:13:56,Sikkim,Gangtok,Tadong,36.2,67.0,Zone 5,Zone 6
+2026-03-05 00:54:45,Sikkim,Gangtok,Tadong,36.2,67.0,Zone 5,Zone 6
+2026-03-05 01:06:53,Sikkim,Gangtok,Tadong,36.2,67.0,Zone 5,Zone 6
+2026-03-05 01:32:22,Sikkim,Gangtok,Tadong,36.1,67.0,Zone 5,Zone 6
+2026-03-05 01:59:34,Sikkim,Gangtok,Tadong,36.1,66.0,Zone 5,Zone 5
+2026-03-05 02:13:58,Sikkim,Gangtok,Tadong,35.7,67.0,Zone 5,Zone 5
+2026-03-05 03:01:41,Sikkim,Gangtok,Tadong,35.9,66.0,Zone 5,Zone 5
+2026-03-05 03:15:50,Sikkim,Gangtok,Tadong,35.8,68.0,Zone 5,Zone 6
+2026-03-05 03:58:30,Sikkim,Gangtok,Tadong,35.4,67.0,Zone 5,Zone 5
+2026-03-05 04:13:45,Sikkim,Gangtok,Tadong,35.0,69.0,Zone 5,Zone 5
+2026-03-05 04:57:39,Sikkim,Gangtok,Tadong,34.5,70.0,Zone 5,Zone 5
+2026-03-05 05:10:24,Sikkim,Gangtok,Tadong,34.3,70.0,Zone 5,Zone 5
+2026-03-05 07:20:27,Sikkim,Gangtok,Tadong,34.9,69.0,Zone 5,Zone 5
+2026-03-05 08:19:47,Sikkim,Gangtok,Tadong,36.5,66.0,Zone 5,Zone 6
+2026-03-05 09:40:27,Sikkim,Gangtok,Tadong,,45.0,,
+2026-03-05 10:23:50,Sikkim,Gangtok,Tadong,,45.0,,
+2026-03-05 11:15:33,Sikkim,Gangtok,Tadong,,39.0,,
+2026-03-05 11:28:21,Sikkim,Gangtok,Tadong,,39.0,,
+2026-03-05 12:17:08,Sikkim,Gangtok,Tadong,,37.0,,
+2026-03-05 12:36:20,Sikkim,Gangtok,Tadong,,38.0,,
+2026-03-05 13:10:36,Sikkim,Gangtok,Tadong,,34.0,,
+2026-03-05 13:22:46,Sikkim,Gangtok,Tadong,,36.0,,
+2026-03-05 14:07:14,Sikkim,Gangtok,Tadong,,37.0,,
+2026-03-05 14:27:30,Sikkim,Gangtok,Tadong,,38.0,,
+2026-03-05 15:09:52,Sikkim,Gangtok,Tadong,,38.0,,
+2026-03-05 15:28:32,Sikkim,Gangtok,Tadong,,42.0,,
+2026-03-05 16:06:11,Sikkim,Gangtok,Tadong,,43.0,,
+2026-03-05 16:25:44,Sikkim,Gangtok,Tadong,,45.0,,
+2026-03-05 17:02:17,Sikkim,Gangtok,Tadong,,48.0,,
+2026-03-05 17:12:58,Sikkim,Gangtok,Tadong,,51.0,,
+2026-03-05 18:24:03,Sikkim,Gangtok,Tadong,,55.0,,
+2026-03-05 18:52:11,Sikkim,Gangtok,Tadong,,55.0,,
+2026-03-05 19:30:46,Sikkim,Gangtok,Tadong,,58.0,,
+2026-03-05 19:57:26,Sikkim,Gangtok,Tadong,,60.0,,
+2026-03-05 20:25:49,Sikkim,Gangtok,Tadong,,60.0,,
+2026-03-05 21:01:10,Sikkim,Gangtok,Tadong,,62.0,,
+2026-03-05 21:18:23,Sikkim,Gangtok,Tadong,,62.0,,
+2026-03-05 23:18:44,Sikkim,Gangtok,Tadong,39.3,63.0,Zone 5,Zone 6
+2026-03-05 23:31:22,Sikkim,Gangtok,Tadong,39.0,63.0,Zone 5,Zone 6
+2026-03-06 00:59:40,Sikkim,Gangtok,Tadong,38.8,64.0,Zone 5,Zone 6
+2026-03-06 01:37:04,Sikkim,Gangtok,Tadong,38.5,65.0,Zone 5,Zone 6
+2026-03-06 02:04:52,Sikkim,Gangtok,Tadong,38.5,65.0,Zone 5,Zone 6
+2026-03-06 02:35:15,Sikkim,Gangtok,Tadong,37.8,65.0,Zone 5,Zone 6
+2026-03-06 03:02:49,Sikkim,Gangtok,Tadong,37.9,65.0,Zone 5,Zone 6
+2026-03-06 03:20:31,Sikkim,Gangtok,Tadong,37.8,66.0,Zone 5,Zone 6
+2026-03-06 03:58:41,Sikkim,Gangtok,Tadong,37.6,66.0,Zone 5,Zone 6
+2026-03-06 04:43:14,Sikkim,Gangtok,Tadong,37.1,66.0,Zone 5,Zone 6
+2026-03-06 05:19:08,Sikkim,Gangtok,Tadong,37.4,67.0,Zone 5,Zone 6
+2026-03-06 07:21:27,Sikkim,Gangtok,Tadong,38.0,66.0,Zone 5,Zone 6
+2026-03-06 08:20:10,Sikkim,Gangtok,Tadong,,59.0,,
+2026-03-06 09:38:15,Sikkim,Gangtok,Tadong,,55.0,,
+2026-03-06 10:20:11,Sikkim,Gangtok,Tadong,,52.0,,
+2026-03-06 11:13:14,Sikkim,Gangtok,Tadong,,50.0,,
+2026-03-06 11:26:02,Sikkim,Gangtok,Tadong,,50.0,,
+2026-03-06 12:13:05,Sikkim,Gangtok,Tadong,,51.0,,
+2026-03-06 12:34:29,Sikkim,Gangtok,Tadong,,50.0,,
+2026-03-06 13:07:20,Sikkim,Gangtok,Tadong,,48.0,,
+2026-03-06 13:19:38,Sikkim,Gangtok,Tadong,,48.0,,
+2026-03-06 14:04:45,Sikkim,Gangtok,Tadong,,45.0,,
+2026-03-06 14:23:25,Sikkim,Gangtok,Tadong,,47.0,,
+2026-03-06 15:05:43,Sikkim,Gangtok,Tadong,,50.0,,
+2026-03-06 15:23:50,Sikkim,Gangtok,Tadong,,48.0,,
+2026-03-06 16:02:07,Sikkim,Gangtok,Tadong,,49.0,,
+2026-03-06 16:20:48,Sikkim,Gangtok,Tadong,,48.0,,
+2026-03-06 16:56:44,Sikkim,Gangtok,Tadong,,54.0,,
+2026-03-06 17:09:11,Sikkim,Gangtok,Tadong,,57.0,,
+2026-03-06 18:18:13,Sikkim,Gangtok,Tadong,38.8,61.0,Zone 5,Zone 6
+2026-03-06 18:48:04,Sikkim,Gangtok,Tadong,38.4,62.0,Zone 5,Zone 6
+2026-03-06 19:23:34,Sikkim,Gangtok,Tadong,37.9,63.0,Zone 5,Zone 6
+2026-03-06 19:39:21,Sikkim,Gangtok,Tadong,37.8,63.0,Zone 5,Zone 6
+2026-03-06 20:05:31,Sikkim,Gangtok,Tadong,38.0,61.0,Zone 5,Zone 6
+2026-03-06 20:38:12,Sikkim,Gangtok,Tadong,37.5,64.0,Zone 5,Zone 6
+2026-03-06 21:05:20,Sikkim,Gangtok,Tadong,37.4,63.0,Zone 5,Zone 6
+2026-03-06 21:35:05,Sikkim,Gangtok,Tadong,37.6,63.0,Zone 5,Zone 6
+2026-03-06 22:07:12,Sikkim,Gangtok,Tadong,37.4,62.0,Zone 5,Zone 6
+2026-03-06 22:28:17,Sikkim,Gangtok,Tadong,37.2,62.0,Zone 5,Zone 6
+2026-03-06 23:02:48,Sikkim,Gangtok,Tadong,37.4,62.0,Zone 5,Zone 6
+2026-03-06 23:17:39,Sikkim,Gangtok,Tadong,37.4,63.0,Zone 5,Zone 6
+2026-03-07 00:09:50,Sikkim,Gangtok,Tadong,37.0,64.0,Zone 5,Zone 6
+2026-03-07 00:30:36,Sikkim,Gangtok,Tadong,37.0,64.0,Zone 5,Zone 6
+2026-03-07 01:02:35,Sikkim,Gangtok,Tadong,36.7,65.0,Zone 5,Zone 6
+2026-03-07 01:11:15,Sikkim,Gangtok,Tadong,36.7,64.0,Zone 5,Zone 5
+2026-03-07 01:58:59,Sikkim,Gangtok,Tadong,36.6,65.0,Zone 5,Zone 6
+2026-03-07 02:14:36,Sikkim,Gangtok,Tadong,36.8,64.0,Zone 5,Zone 6
+2026-03-07 02:57:08,Sikkim,Gangtok,Tadong,36.3,,,
+2026-03-07 03:09:19,Sikkim,Gangtok,Tadong,36.3,,,
+2026-03-09 10:31:49,Sikkim,Gangtok,Tadong,,48.0,,
+2026-03-09 11:26:07,Sikkim,Gangtok,Tadong,,44.0,,
+2026-03-09 11:36:43,Sikkim,Gangtok,Tadong,,44.0,,
+2026-03-09 12:28:33,Sikkim,Gangtok,Tadong,,44.0,,
+2026-03-09 13:06:33,Sikkim,Gangtok,Tadong,,42.0,,
+2026-03-09 13:22:04,Sikkim,Gangtok,Tadong,,42.0,,
+2026-03-09 13:36:38,Sikkim,Gangtok,Tadong,,43.0,,
+2026-03-09 14:10:55,Sikkim,Gangtok,Tadong,,45.0,,
+2026-03-09 14:59:37,Sikkim,Gangtok,Tadong,,45.0,,
+2026-03-09 15:16:20,Sikkim,Gangtok,Tadong,,48.0,,
+2026-03-09 15:57:37,Sikkim,Gangtok,Tadong,,48.0,,
+2026-03-09 16:12:20,Sikkim,Gangtok,Tadong,,48.0,,
+2026-03-09 16:42:36,Sikkim,Gangtok,Tadong,,50.0,,
+2026-03-09 17:03:37,Sikkim,Gangtok,Tadong,,49.0,,
+2026-03-09 17:29:53,Sikkim,Gangtok,Tadong,,55.0,,
+2026-03-09 18:26:18,Sikkim,Gangtok,Tadong,,58.0,,
+2026-03-09 18:56:00,Sikkim,Gangtok,Tadong,38.9,61.0,Zone 5,Zone 6
+2026-03-09 19:35:57,Sikkim,Gangtok,Tadong,38.0,62.0,Zone 5,Zone 6
+2026-03-09 20:03:56,Sikkim,Gangtok,Tadong,37.7,63.0,Zone 5,Zone 6
+2026-03-09 21:06:26,Sikkim,Gangtok,Tadong,37.9,64.0,Zone 5,Zone 6
+2026-03-09 21:26:45,Sikkim,Gangtok,Tadong,38.0,62.0,Zone 5,Zone 6
+2026-03-09 22:07:32,Sikkim,Gangtok,Tadong,38.0,62.0,Zone 5,Zone 6
+2026-03-09 22:26:22,Sikkim,Gangtok,Tadong,38.0,62.0,Zone 5,Zone 6
+2026-03-09 23:15:02,Sikkim,Gangtok,Tadong,37.6,64.0,Zone 5,Zone 6
+2026-03-09 23:26:59,Sikkim,Gangtok,Tadong,37.1,69.0,Zone 5,Zone 6
+2026-03-10 00:17:58,Sikkim,Gangtok,Tadong,35.8,78.0,Zone 5,Zone 6
+2026-03-10 00:35:59,Sikkim,Gangtok,Tadong,35.8,78.0,Zone 5,Zone 6
+2026-03-10 01:09:38,Sikkim,Gangtok,Tadong,35.4,80.0,Zone 5,Zone 6
+2026-03-10 01:19:24,Sikkim,Gangtok,Tadong,35.4,80.0,Zone 5,Zone 6
+2026-03-10 02:01:01,Sikkim,Gangtok,Tadong,34.8,77.0,Zone 5,Zone 6
+2026-03-10 02:17:29,Sikkim,Gangtok,Tadong,35.0,77.0,Zone 5,Zone 6
+2026-03-10 03:00:38,Sikkim,Gangtok,Tadong,34.6,76.0,Zone 5,Zone 6
+2026-03-10 03:13:24,Sikkim,Gangtok,Tadong,34.3,78.0,Zone 5,Zone 6
+2026-03-10 03:56:17,Sikkim,Gangtok,Tadong,33.7,78.0,Zone 5,Zone 5
+2026-03-10 04:11:11,Sikkim,Gangtok,Tadong,33.7,78.0,Zone 5,Zone 5
+2026-03-10 04:55:44,Sikkim,Gangtok,Tadong,34.5,77.0,Zone 5,Zone 6
+2026-03-10 05:08:16,Sikkim,Gangtok,Tadong,34.5,77.0,Zone 5,Zone 6
+2026-03-10 07:16:01,Sikkim,Gangtok,Tadong,34.4,75.0,Zone 5,Zone 6
+2026-03-10 08:16:46,Sikkim,Gangtok,Tadong,36.4,70.0,Zone 5,Zone 6
+2026-03-10 09:37:41,Sikkim,Gangtok,Tadong,,49.0,,
+2026-03-10 10:21:11,Sikkim,Gangtok,Tadong,,50.0,,
+2026-03-10 11:13:52,Sikkim,Gangtok,Tadong,,44.0,,
+2026-03-10 11:26:29,Sikkim,Gangtok,Tadong,,45.0,,
+2026-03-10 12:14:02,Sikkim,Gangtok,Tadong,,37.0,,
+2026-03-10 12:34:39,Sikkim,Gangtok,Tadong,,41.0,,
+2026-03-10 13:09:42,Sikkim,Gangtok,Tadong,,35.0,,
+2026-03-10 13:22:04,Sikkim,Gangtok,Tadong,,40.0,,
+2026-03-10 14:08:09,Sikkim,Gangtok,Tadong,,37.0,,
+2026-03-10 14:28:01,Sikkim,Gangtok,Tadong,,38.0,,
+2026-03-10 15:11:10,Sikkim,Gangtok,Tadong,,41.0,,
+2026-03-10 15:27:24,Sikkim,Gangtok,Tadong,,42.0,,
+2026-03-11 11:29:24,Sikkim,Gangtok,Tadong,,42.0,,
+2026-03-11 12:18:10,Sikkim,Gangtok,Tadong,,43.0,,
+2026-03-11 13:12:26,Sikkim,Gangtok,Tadong,,46.0,,
+2026-03-11 13:34:31,Sikkim,Gangtok,Tadong,,46.0,,
+2026-03-11 14:07:23,Sikkim,Gangtok,Tadong,,42.0,,
+2026-03-11 14:28:45,Sikkim,Gangtok,Tadong,,41.0,,
+2026-03-11 15:09:49,Sikkim,Gangtok,Tadong,,46.0,,
+2026-03-11 15:26:59,Sikkim,Gangtok,Tadong,,47.0,,
+2026-03-11 16:06:54,Sikkim,Gangtok,Tadong,,51.0,,
+2026-03-11 16:25:55,Sikkim,Gangtok,Tadong,,51.0,,
+2026-03-11 17:01:22,Sikkim,Gangtok,Tadong,,56.0,,
+2026-03-11 17:12:30,Sikkim,Gangtok,Tadong,,56.0,,
+2026-03-11 18:24:41,Sikkim,Gangtok,Tadong,,62.0,,
+2026-03-11 18:53:44,Sikkim,Gangtok,Tadong,,64.0,,
+2026-03-11 19:35:41,Sikkim,Gangtok,Tadong,,66.0,,
+2026-03-11 20:00:30,Sikkim,Gangtok,Tadong,39.1,77.0,Zone 6,Zone 6
+2026-03-11 20:57:17,Sikkim,Gangtok,Tadong,38.5,80.0,Zone 6,Zone 6
+2026-03-11 21:14:45,Sikkim,Gangtok,Tadong,38.4,80.0,Zone 6,Zone 6
+2026-03-11 22:01:03,Sikkim,Gangtok,Tadong,38.4,80.0,Zone 6,Zone 6
+2026-03-11 22:18:01,Sikkim,Gangtok,Tadong,38.3,80.0,Zone 6,Zone 6
+2026-03-11 23:00:58,Sikkim,Gangtok,Tadong,38.0,82.0,Zone 6,Zone 6
+2026-03-11 23:16:53,Sikkim,Gangtok,Tadong,38.1,82.0,Zone 6,Zone 6
+2026-03-12 00:00:45,Sikkim,Gangtok,Tadong,37.7,83.0,Zone 6,Zone 6
+2026-03-12 00:21:06,Sikkim,Gangtok,Tadong,37.8,83.0,Zone 6,Zone 6
+2026-03-12 00:58:11,Sikkim,Gangtok,Tadong,37.8,,,
+2026-03-12 01:32:22,Sikkim,Gangtok,Tadong,36.9,83.0,Zone 6,Zone 6
+2026-03-12 02:01:56,Sikkim,Gangtok,Tadong,37.1,83.0,Zone 6,Zone 6
+2026-03-12 02:16:14,Sikkim,Gangtok,Tadong,37.0,83.0,Zone 6,Zone 6
+2026-03-12 03:00:35,Sikkim,Gangtok,Tadong,37.1,83.0,Zone 6,Zone 6
+2026-03-12 03:13:41,Sikkim,Gangtok,Tadong,36.7,83.0,Zone 6,Zone 6
+2026-03-12 03:54:52,Sikkim,Gangtok,Tadong,36.4,,,
+2026-03-12 04:07:41,Sikkim,Gangtok,Tadong,36.4,,,
+2026-03-12 09:42:27,Sikkim,Gangtok,Tadong,38.4,79.0,Zone 6,Zone 6
+2026-03-12 10:26:40,Sikkim,Gangtok,Tadong,38.7,74.0,Zone 6,Zone 6
+2026-03-12 11:19:15,Sikkim,Gangtok,Tadong,,67.0,,
+2026-03-12 11:31:11,Sikkim,Gangtok,Tadong,,67.0,,
+2026-03-12 12:21:21,Sikkim,Gangtok,Tadong,,61.0,,
+2026-03-12 12:39:55,Sikkim,Gangtok,Tadong,,58.0,,
+2026-03-12 13:14:38,Sikkim,Gangtok,Tadong,,57.0,,
+2026-03-12 13:34:50,Sikkim,Gangtok,Tadong,,57.0,,
+2026-03-12 14:09:16,Sikkim,Gangtok,Tadong,,59.0,,
+2026-03-12 14:29:38,Sikkim,Gangtok,Tadong,,58.0,,
+2026-03-12 15:10:26,Sikkim,Gangtok,Tadong,,50.0,,
+2026-03-12 15:27:56,Sikkim,Gangtok,Tadong,,56.0,,
+2026-03-12 16:06:49,Sikkim,Gangtok,Tadong,,60.0,,
+2026-03-12 16:24:56,Sikkim,Gangtok,Tadong,,61.0,,
+2026-03-12 17:00:26,Sikkim,Gangtok,Tadong,,65.0,,
+2026-03-12 17:09:45,Sikkim,Gangtok,Tadong,,65.0,,
+2026-03-14 09:38:57,Sikkim,Gangtok,Tadong,38.8,80.0,Zone 6,Zone 6
+2026-03-14 10:21:13,Sikkim,Gangtok,Tadong,,74.0,,
+2026-03-14 11:13:36,Sikkim,Gangtok,Tadong,,62.0,,
+2026-03-14 11:26:47,Sikkim,Gangtok,Tadong,,55.0,,
+2026-03-14 12:11:43,Sikkim,Gangtok,Tadong,,54.0,,
+2026-03-14 12:33:27,Sikkim,Gangtok,Tadong,,49.0,,
+2026-03-14 13:03:54,Sikkim,Gangtok,Tadong,,50.0,,
+2026-03-14 13:14:26,Sikkim,Gangtok,Tadong,,52.0,,
+2026-03-14 14:02:04,Sikkim,Gangtok,Tadong,,52.0,,
+2026-03-14 15:00:35,Sikkim,Gangtok,Tadong,,63.0,,
+2026-03-14 15:16:18,Sikkim,Gangtok,Tadong,,64.0,,
+2026-03-14 15:55:53,Sikkim,Gangtok,Tadong,,61.0,,
+2026-03-14 16:11:09,Sikkim,Gangtok,Tadong,,62.0,,
+2026-03-14 16:51:56,Sikkim,Gangtok,Tadong,,61.0,,
+2026-03-14 17:05:00,Sikkim,Gangtok,Tadong,,61.0,,
+2026-03-14 17:23:53,Sikkim,Gangtok,Tadong,,63.0,,
+2026-03-14 18:13:32,Sikkim,Gangtok,Tadong,39.4,66.0,Zone 6,Zone 6
+2026-03-14 18:43:16,Sikkim,Gangtok,Tadong,,62.0,,
+2026-03-14 19:13:54,Sikkim,Gangtok,Tadong,39.2,66.0,Zone 6,Zone 6
+2026-03-14 19:33:47,Sikkim,Gangtok,Tadong,38.8,66.0,Zone 6,Zone 6
+2026-03-14 19:56:14,Sikkim,Gangtok,Tadong,39.0,64.0,Zone 5,Zone 6
+2026-03-14 20:12:41,Sikkim,Gangtok,Tadong,39.0,64.0,Zone 5,Zone 6
+2026-03-14 20:55:03,Sikkim,Gangtok,Tadong,38.5,64.0,Zone 5,Zone 6
+2026-03-14 21:08:28,Sikkim,Gangtok,Tadong,37.8,67.0,Zone 5,Zone 6
+2026-03-14 21:57:57,Sikkim,Gangtok,Tadong,37.1,70.0,Zone 5,Zone 6
+2026-03-14 22:15:09,Sikkim,Gangtok,Tadong,36.8,71.0,Zone 5,Zone 6
+2026-03-14 22:54:45,Sikkim,Gangtok,Tadong,36.2,73.0,Zone 5,Zone 6
+2026-03-14 23:08:20,Sikkim,Gangtok,Tadong,36.0,71.0,Zone 5,Zone 6
+2026-03-15 00:04:04,Sikkim,Gangtok,Tadong,35.9,,,
+2026-03-15 08:57:31,Sikkim,Gangtok,Tadong,39.2,65.0,Zone 6,Zone 6
+2026-03-15 10:33:48,Sikkim,Gangtok,Tadong,,51.0,,
+2026-03-15 12:06:36,Sikkim,Gangtok,Tadong,,46.0,,
+2026-03-15 12:23:18,Sikkim,Gangtok,Tadong,,49.0,,
+2026-03-15 13:01:48,Sikkim,Gangtok,Tadong,,49.0,,
+2026-03-15 13:13:37,Sikkim,Gangtok,Tadong,,48.0,,
+2026-03-15 13:32:39,Sikkim,Gangtok,Tadong,,51.0,,
+2026-03-15 14:03:42,Sikkim,Gangtok,Tadong,,48.0,,
+2026-03-15 14:22:49,Sikkim,Gangtok,Tadong,,51.0,,
+2026-03-15 15:01:49,Sikkim,Gangtok,Tadong,,49.0,,
+2026-03-15 15:16:57,Sikkim,Gangtok,Tadong,,50.0,,
+2026-03-15 15:56:31,Sikkim,Gangtok,Tadong,,54.0,,
+2026-03-15 16:12:54,Sikkim,Gangtok,Tadong,,54.0,,
+2026-03-15 16:54:26,Sikkim,Gangtok,Tadong,,61.0,,
+2026-03-15 17:06:15,Sikkim,Gangtok,Tadong,31.8,73.0,Zone 4,Zone 5
+2026-03-15 17:24:49,Sikkim,Gangtok,Tadong,32.6,72.0,Zone 5,Zone 5
+2026-03-15 18:14:30,Sikkim,Gangtok,Tadong,33.0,75.0,Zone 5,Zone 5
+2026-03-15 18:44:41,Sikkim,Gangtok,Tadong,33.0,73.0,Zone 5,Zone 5
+2026-03-15 19:15:09,Sikkim,Gangtok,Tadong,33.0,73.0,Zone 5,Zone 5
+2026-03-15 19:35:29,Sikkim,Gangtok,Tadong,33.1,71.0,Zone 5,Zone 5
+2026-03-15 19:58:37,Sikkim,Gangtok,Tadong,32.2,76.0,Zone 5,Zone 5
+2026-03-15 20:18:06,Sikkim,Gangtok,Tadong,32.4,74.0,Zone 5,Zone 5
+2026-03-15 21:09:49,Sikkim,Gangtok,Tadong,32.6,72.0,Zone 5,Zone 5
+2026-03-15 22:55:39,Sikkim,Gangtok,Tadong,31.7,73.0,Zone 4,Zone 5
+2026-03-15 23:09:47,Sikkim,Gangtok,Tadong,31.6,74.0,Zone 4,Zone 5
+2026-03-16 00:05:01,Sikkim,Gangtok,Tadong,32.4,,,
+2026-03-16 10:43:54,Sikkim,Gangtok,Tadong,,45.0,,
+2026-03-16 11:02:36,Sikkim,Gangtok,Tadong,,46.0,,
+2026-03-16 12:26:27,Sikkim,Gangtok,Tadong,,43.0,,
+2026-03-16 12:42:45,Sikkim,Gangtok,Tadong,,43.0,,
+2026-03-16 13:43:58,Sikkim,Gangtok,Tadong,,43.0,,
+2026-03-16 14:23:51,Sikkim,Gangtok,Tadong,,47.0,,
+2026-03-16 15:15:40,Sikkim,Gangtok,Tadong,,51.0,,
+2026-03-16 15:34:16,Sikkim,Gangtok,Tadong,,53.0,,
+2026-03-16 16:37:22,Sikkim,Gangtok,Tadong,,58.0,,
+2026-03-16 17:14:24,Sikkim,Gangtok,Tadong,,54.0,,
+2026-03-16 17:38:26,Sikkim,Gangtok,Tadong,39.3,46.0,Zone 5,Zone 5
+2026-03-16 18:34:28,Sikkim,Gangtok,Tadong,37.8,42.0,Zone 4,Zone 5
+2026-03-16 19:33:13,Sikkim,Gangtok,Tadong,36.4,45.0,Zone 4,Zone 5
+2026-03-16 20:27:57,Sikkim,Gangtok,Tadong,35.1,48.0,Zone 4,Zone 5
+2026-03-16 20:45:48,Sikkim,Gangtok,Tadong,36.6,41.0,Zone 4,Zone 5
+2026-03-16 21:34:59,Sikkim,Gangtok,Tadong,36.9,42.0,Zone 4,Zone 5
+2026-03-16 22:11:37,Sikkim,Gangtok,Tadong,35.4,47.0,Zone 4,Zone 5
+2026-03-16 23:28:53,Sikkim,Gangtok,Tadong,32.1,62.0,Zone 4,Zone 5
+2026-03-16 23:36:27,Sikkim,Gangtok,Tadong,32.1,62.0,Zone 4,Zone 5
+2026-03-17 00:36:50,Sikkim,Gangtok,Tadong,31.1,67.0,Zone 4,Zone 5
+2026-03-17 00:50:02,Sikkim,Gangtok,Tadong,31.1,,,
+2026-03-17 01:33:05,Sikkim,Gangtok,Tadong,30.9,66.0,Zone 4,Zone 5
+2026-03-17 02:06:56,Sikkim,Gangtok,Tadong,30.8,67.0,Zone 4,Zone 5
+2026-03-17 02:23:56,Sikkim,Gangtok,Tadong,30.1,67.0,Zone 4,Zone 5
+2026-03-17 03:07:23,Sikkim,Gangtok,Tadong,30.1,,,
+2026-03-17 09:47:07,Sikkim,Gangtok,Tadong,,41.0,,
+2026-03-17 10:32:10,Sikkim,Gangtok,Tadong,,43.0,,
+2026-03-17 11:28:07,Sikkim,Gangtok,Tadong,,36.0,,
+2026-03-17 11:38:28,Sikkim,Gangtok,Tadong,,35.0,,
+2026-03-17 12:36:04,Sikkim,Gangtok,Tadong,,32.0,,
+2026-03-17 13:09:00,Sikkim,Gangtok,Tadong,,29.0,,
+2026-03-17 14:20:44,Sikkim,Gangtok,Tadong,,40.0,,
+2026-03-17 14:34:19,Sikkim,Gangtok,Tadong,,45.0,,
+2026-03-17 15:24:49,Sikkim,Gangtok,Tadong,,41.0,,
+2026-03-17 15:37:08,Sikkim,Gangtok,Tadong,,43.0,,
+2026-03-17 16:18:49,Sikkim,Gangtok,Tadong,38.5,52.0,Zone 5,Zone 5
+2026-03-17 16:36:44,Sikkim,Gangtok,Tadong,38.5,53.0,Zone 5,Zone 5
+2026-03-17 17:12:41,Sikkim,Gangtok,Tadong,36.7,58.0,Zone 5,Zone 5
+2026-03-17 17:24:06,Sikkim,Gangtok,Tadong,37.4,58.0,Zone 5,Zone 5
+2026-03-17 18:34:56,Sikkim,Gangtok,Tadong,36.6,60.0,Zone 5,Zone 5
+2026-03-17 19:16:45,Sikkim,Gangtok,Tadong,36.2,62.0,Zone 5,Zone 5
+2026-03-17 20:24:20,Sikkim,Gangtok,Tadong,35.7,64.0,Zone 5,Zone 5
+2026-03-17 20:40:58,Sikkim,Gangtok,Tadong,34.9,71.0,Zone 5,Zone 5
+2026-03-17 21:34:32,Sikkim,Gangtok,Tadong,34.9,67.0,Zone 5,Zone 5
+2026-03-17 22:14:16,Sikkim,Gangtok,Tadong,34.4,70.0,Zone 5,Zone 5
+2026-03-17 23:28:08,Sikkim,Gangtok,Tadong,34.0,69.0,Zone 5,Zone 5
+2026-03-17 23:35:27,Sikkim,Gangtok,Tadong,34.0,69.0,Zone 5,Zone 5
+2026-03-18 00:30:45,Sikkim,Gangtok,Tadong,34.0,70.0,Zone 5,Zone 5
+2026-03-18 00:50:09,Sikkim,Gangtok,Tadong,34.0,,,
+2026-03-18 01:26:33,Sikkim,Gangtok,Tadong,33.4,71.0,Zone 5,Zone 5
+2026-03-18 01:36:06,Sikkim,Gangtok,Tadong,33.4,71.0,Zone 5,Zone 5
+2026-03-18 09:54:10,Sikkim,Gangtok,Tadong,,51.0,,
+2026-03-18 11:32:31,Sikkim,Gangtok,Tadong,,36.0,,
+2026-03-18 14:14:24,Sikkim,Gangtok,Tadong,,32.0,,
+2026-03-18 14:33:33,Sikkim,Gangtok,Tadong,,27.0,,
+2026-03-18 15:23:09,Sikkim,Gangtok,Tadong,,35.0,,
+2026-03-18 15:37:34,Sikkim,Gangtok,Tadong,,37.0,,
+2026-03-18 16:20:23,Sikkim,Gangtok,Tadong,,43.0,,
+2026-03-18 16:58:44,Sikkim,Gangtok,Tadong,,48.0,,
+2026-03-18 17:13:51,Sikkim,Gangtok,Tadong,,48.0,,
+2026-03-18 17:38:52,Sikkim,Gangtok,Tadong,,47.0,,
+2026-03-18 18:34:15,Sikkim,Gangtok,Tadong,,56.0,,
+2026-03-18 19:33:40,Sikkim,Gangtok,Tadong,39.4,60.0,Zone 5,Zone 6
+2026-03-18 20:31:01,Sikkim,Gangtok,Tadong,38.9,62.0,Zone 5,Zone 6
+2026-03-18 20:50:45,Sikkim,Gangtok,Tadong,38.5,62.0,Zone 5,Zone 6
+2026-03-18 21:43:01,Sikkim,Gangtok,Tadong,37.6,65.0,Zone 5,Zone 6
+2026-03-18 22:11:20,Sikkim,Gangtok,Tadong,37.1,66.0,Zone 5,Zone 6
+2026-03-18 23:30:26,Sikkim,Gangtok,Tadong,36.9,68.0,Zone 5,Zone 6
+2026-03-18 23:37:20,Sikkim,Gangtok,Tadong,37.1,68.0,Zone 5,Zone 6
+2026-03-19 00:39:27,Sikkim,Gangtok,Tadong,37.1,68.0,Zone 5,Zone 6
+2026-03-19 01:32:51,Sikkim,Gangtok,Tadong,36.4,66.0,Zone 5,Zone 6
+2026-03-19 02:03:47,Sikkim,Gangtok,Tadong,36.6,67.0,Zone 5,Zone 6
+2026-03-19 02:23:20,Sikkim,Gangtok,Tadong,35.7,75.0,Zone 5,Zone 6
+2026-03-19 03:01:59,Sikkim,Gangtok,Tadong,32.9,80.0,Zone 5,Zone 5
+2026-03-19 03:18:05,Sikkim,Gangtok,Tadong,33.8,80.0,Zone 5,Zone 6
+2026-03-19 04:00:37,Sikkim,Gangtok,Tadong,32.5,81.0,Zone 5,Zone 5
+2026-03-19 04:12:55,Sikkim,Gangtok,Tadong,32.5,80.0,Zone 5,Zone 5
+2026-03-19 04:59:06,Sikkim,Gangtok,Tadong,32.0,79.0,Zone 5,Zone 5
+2026-03-19 05:10:06,Sikkim,Gangtok,Tadong,31.9,80.0,Zone 5,Zone 5
+2026-03-19 07:27:36,Sikkim,Gangtok,Tadong,32.6,82.0,Zone 5,Zone 5
+2026-03-19 08:47:47,Sikkim,Gangtok,Tadong,35.9,73.0,Zone 5,Zone 6
+2026-03-19 09:54:30,Sikkim,Gangtok,Tadong,,54.0,,
+2026-03-19 10:43:27,Sikkim,Gangtok,Tadong,,48.0,,
+2026-03-19 11:27:15,Sikkim,Gangtok,Tadong,,41.0,,
+2026-03-19 12:08:05,Sikkim,Gangtok,Tadong,,39.0,,
+2026-03-19 12:26:13,Sikkim,Gangtok,Tadong,,38.0,,
+2026-03-19 13:16:06,Sikkim,Gangtok,Tadong,,36.0,,
+2026-03-19 13:24:54,Sikkim,Gangtok,Tadong,,37.0,,
+2026-03-19 14:09:37,Sikkim,Gangtok,Tadong,,44.0,,
+2026-03-19 14:28:26,Sikkim,Gangtok,Tadong,,41.0,,
+2026-03-19 15:11:34,Sikkim,Gangtok,Tadong,,50.0,,
+2026-03-19 15:29:07,Sikkim,Gangtok,Tadong,,54.0,,
+2026-03-19 16:08:17,Sikkim,Gangtok,Tadong,,54.0,,
+2026-03-19 16:27:00,Sikkim,Gangtok,Tadong,,55.0,,
+2026-03-19 17:04:43,Sikkim,Gangtok,Tadong,,58.0,,
+2026-03-19 17:16:14,Sikkim,Gangtok,Tadong,,58.0,,
+2026-03-19 18:28:17,Sikkim,Gangtok,Tadong,38.9,65.0,Zone 5,Zone 6
+2026-03-19 19:09:55,Sikkim,Gangtok,Tadong,38.4,65.0,Zone 5,Zone 6
+2026-03-19 19:39:31,Sikkim,Gangtok,Tadong,38.5,67.0,Zone 5,Zone 6
+2026-03-19 20:31:13,Sikkim,Gangtok,Tadong,38.3,68.0,Zone 5,Zone 6
+2026-03-19 21:23:18,Sikkim,Gangtok,Tadong,37.2,72.0,Zone 5,Zone 6
+2026-03-19 21:34:11,Sikkim,Gangtok,Tadong,37.2,72.0,Zone 5,Zone 6
+2026-03-19 22:26:36,Sikkim,Gangtok,Tadong,37.2,71.0,Zone 5,Zone 6
+2026-03-19 22:41:51,Sikkim,Gangtok,Tadong,37.1,72.0,Zone 5,Zone 6
+2026-03-19 23:22:53,Sikkim,Gangtok,Tadong,36.5,76.0,Zone 5,Zone 6
+2026-03-19 23:42:33,Sikkim,Gangtok,Tadong,36.0,79.0,Zone 5,Zone 6
+2026-03-20 00:25:17,Sikkim,Gangtok,Tadong,35.7,81.0,Zone 5,Zone 6
+2026-03-20 01:01:11,Sikkim,Gangtok,Tadong,35.6,82.0,Zone 5,Zone 6
+2026-03-20 01:15:04,Sikkim,Gangtok,Tadong,35.6,82.0,Zone 5,Zone 6
+2026-03-20 01:34:09,Sikkim,Gangtok,Tadong,35.6,82.0,Zone 5,Zone 6
+2026-03-20 02:04:43,Sikkim,Gangtok,Tadong,35.7,83.0,Zone 6,Zone 6
+2026-03-20 02:24:01,Sikkim,Gangtok,Tadong,35.4,83.0,Zone 5,Zone 6
+2026-03-20 03:03:12,Sikkim,Gangtok,Tadong,35.4,83.0,Zone 5,Zone 6
+2026-03-20 03:17:40,Sikkim,Gangtok,Tadong,35.1,83.0,Zone 5,Zone 6
+2026-03-20 03:55:52,Sikkim,Gangtok,Tadong,35.3,84.0,Zone 5,Zone 6
+2026-03-20 04:11:32,Sikkim,Gangtok,Tadong,34.7,84.0,Zone 5,Zone 6
+2026-03-20 04:58:15,Sikkim,Gangtok,Tadong,34.6,84.0,Zone 5,Zone 6
+2026-03-20 05:10:44,Sikkim,Gangtok,Tadong,34.8,84.0,Zone 5,Zone 6
+2026-03-20 07:21:50,Sikkim,Gangtok,Tadong,34.6,84.0,Zone 5,Zone 6
+2026-03-20 08:21:12,Sikkim,Gangtok,Tadong,36.2,83.0,Zone 6,Zone 6
+2026-03-20 09:42:47,Sikkim,Gangtok,Tadong,,61.0,,
+2026-03-20 10:27:19,Sikkim,Gangtok,Tadong,,55.0,,
+2026-03-20 11:20:30,Sikkim,Gangtok,Tadong,,56.0,,
+2026-03-20 11:32:32,Sikkim,Gangtok,Tadong,,50.0,,
+2026-03-20 12:22:06,Sikkim,Gangtok,Tadong,,51.0,,
+2026-03-20 12:39:57,Sikkim,Gangtok,Tadong,,51.0,,
+2026-03-20 13:14:24,Sikkim,Gangtok,Tadong,,45.0,,
+2026-03-20 13:35:03,Sikkim,Gangtok,Tadong,,49.0,,
+2026-03-20 14:07:43,Sikkim,Gangtok,Tadong,,61.0,,
+2026-03-20 14:28:08,Sikkim,Gangtok,Tadong,,57.0,,
+2026-03-20 15:08:42,Sikkim,Gangtok,Tadong,,50.0,,
+2026-03-20 15:26:33,Sikkim,Gangtok,Tadong,,58.0,,
+2026-03-20 16:06:16,Sikkim,Gangtok,Tadong,,57.0,,
+2026-03-20 16:23:12,Sikkim,Gangtok,Tadong,,58.0,,
+2026-03-20 17:00:22,Sikkim,Gangtok,Tadong,,63.0,,
+2026-03-20 17:12:03,Sikkim,Gangtok,Tadong,,63.0,,
+2026-03-20 18:24:10,Sikkim,Gangtok,Tadong,38.3,70.0,Zone 6,Zone 6
+2026-03-20 18:51:43,Sikkim,Gangtok,Tadong,38.2,71.0,Zone 6,Zone 6
+2026-03-20 19:31:23,Sikkim,Gangtok,Tadong,37.6,72.0,Zone 5,Zone 6
+2026-03-20 19:57:50,Sikkim,Gangtok,Tadong,37.5,72.0,Zone 5,Zone 6
+2026-03-20 20:22:50,Sikkim,Gangtok,Tadong,37.5,71.0,Zone 5,Zone 6
+2026-03-20 20:55:28,Sikkim,Gangtok,Tadong,36.4,65.0,Zone 5,Zone 6
+2026-03-20 21:09:22,Sikkim,Gangtok,Tadong,36.6,70.0,Zone 5,Zone 6
+2026-03-20 21:40:48,Sikkim,Gangtok,Tadong,36.7,73.0,Zone 5,Zone 6
+2026-03-20 22:10:26,Sikkim,Gangtok,Tadong,36.8,74.0,Zone 5,Zone 6
+2026-03-20 22:52:48,Sikkim,Gangtok,Tadong,31.5,78.0,Zone 5,Zone 5
+2026-03-20 23:35:00,Sikkim,Gangtok,Tadong,30.4,71.0,Zone 4,Zone 5
+2026-03-21 00:13:59,Sikkim,Gangtok,Tadong,32.2,79.0,Zone 5,Zone 5
+2026-03-21 00:36:14,Sikkim,Gangtok,Tadong,32.2,79.0,Zone 5,Zone 5
+2026-03-21 01:06:49,Sikkim,Gangtok,Tadong,32.3,77.0,Zone 5,Zone 5
+2026-03-21 01:18:42,Sikkim,Gangtok,Tadong,32.3,77.0,Zone 5,Zone 5
+2026-03-21 01:59:25,Sikkim,Gangtok,Tadong,32.2,80.0,Zone 5,Zone 5
+2026-03-21 02:17:34,Sikkim,Gangtok,Tadong,32.4,81.0,Zone 5,Zone 5
+2026-03-21 02:58:19,Sikkim,Gangtok,Tadong,32.0,82.0,Zone 5,Zone 5
+2026-03-21 03:10:41,Sikkim,Gangtok,Tadong,32.0,82.0,Zone 5,Zone 5
+2026-03-21 03:56:21,Sikkim,Gangtok,Tadong,31.5,82.0,Zone 5,Zone 5
+2026-03-21 04:11:00,Sikkim,Gangtok,Tadong,31.6,82.0,Zone 5,Zone 5
+2026-03-21 04:56:52,Sikkim,Gangtok,Tadong,31.7,83.0,Zone 5,Zone 5
+2026-03-21 05:10:06,Sikkim,Gangtok,Tadong,31.5,83.0,Zone 5,Zone 5
+2026-03-21 07:16:01,Sikkim,Gangtok,Tadong,31.6,,,
+2026-03-22 08:47:53,Sikkim,Gangtok,Tadong,37.9,60.0,Zone 5,Zone 6
+2026-03-22 09:49:30,Sikkim,Gangtok,Tadong,,61.0,,
+2026-03-22 10:41:00,Sikkim,Gangtok,Tadong,,53.0,,
+2026-03-22 11:22:34,Sikkim,Gangtok,Tadong,,48.0,,
+2026-03-22 12:00:03,Sikkim,Gangtok,Tadong,,49.0,,
+2026-03-22 12:16:53,Sikkim,Gangtok,Tadong,,46.0,,
+2026-03-22 12:56:15,Sikkim,Gangtok,Tadong,,44.0,,
+2026-03-22 13:07:33,Sikkim,Gangtok,Tadong,,44.0,,
+2026-03-22 13:30:48,Sikkim,Gangtok,Tadong,,44.0,,
+2026-03-22 14:01:54,Sikkim,Gangtok,Tadong,,44.0,,
+2026-03-22 14:20:13,Sikkim,Gangtok,Tadong,,42.0,,
+2026-03-22 15:00:04,Sikkim,Gangtok,Tadong,,46.0,,
+2026-03-22 15:14:16,Sikkim,Gangtok,Tadong,,45.0,,
+2026-03-22 15:55:21,Sikkim,Gangtok,Tadong,,48.0,,
+2026-03-22 16:10:42,Sikkim,Gangtok,Tadong,,53.0,,
+2026-03-22 16:51:59,Sikkim,Gangtok,Tadong,,51.0,,
+2026-03-22 17:04:20,Sikkim,Gangtok,Tadong,39.1,53.0,Zone 5,Zone 5
+2026-03-22 17:23:02,Sikkim,Gangtok,Tadong,37.7,58.0,Zone 5,Zone 5
+2026-03-22 18:14:10,Sikkim,Gangtok,Tadong,37.1,62.0,Zone 5,Zone 6
+2026-03-22 18:43:03,Sikkim,Gangtok,Tadong,36.8,64.0,Zone 5,Zone 6
+2026-03-22 19:13:04,Sikkim,Gangtok,Tadong,36.8,66.0,Zone 5,Zone 6
+2026-03-22 19:33:14,Sikkim,Gangtok,Tadong,36.6,67.0,Zone 5,Zone 6
+2026-03-22 19:55:52,Sikkim,Gangtok,Tadong,36.5,68.0,Zone 5,Zone 6
+2026-03-22 20:10:48,Sikkim,Gangtok,Tadong,36.2,70.0,Zone 5,Zone 6
+2026-03-22 20:53:52,Sikkim,Gangtok,Tadong,35.9,69.0,Zone 5,Zone 6
+2026-03-22 21:06:49,Sikkim,Gangtok,Tadong,35.9,69.0,Zone 5,Zone 6
+2026-03-22 21:25:58,Sikkim,Gangtok,Tadong,35.7,70.0,Zone 5,Zone 6
+2026-03-22 21:57:35,Sikkim,Gangtok,Tadong,35.2,74.0,Zone 5,Zone 6
+2026-03-22 22:13:16,Sikkim,Gangtok,Tadong,35.1,74.0,Zone 5,Zone 6
+2026-03-22 22:53:16,Sikkim,Gangtok,Tadong,34.9,76.0,Zone 5,Zone 6
+2026-03-22 23:06:14,Sikkim,Gangtok,Tadong,34.8,78.0,Zone 5,Zone 6
+2026-03-22 23:26:48,Sikkim,Gangtok,Tadong,34.7,78.0,Zone 5,Zone 6
+2026-03-23 00:03:13,Sikkim,Gangtok,Tadong,34.5,80.0,Zone 5,Zone 6
+2026-03-23 00:23:08,Sikkim,Gangtok,Tadong,34.7,80.0,Zone 5,Zone 6
+2026-03-23 00:53:54,Sikkim,Gangtok,Tadong,34.1,76.0,Zone 5,Zone 5
+2026-03-23 01:06:19,Sikkim,Gangtok,Tadong,34.1,76.0,Zone 5,Zone 5
+2026-03-23 01:23:08,Sikkim,Gangtok,Tadong,32.6,79.0,Zone 5,Zone 5
+2026-03-23 01:53:53,Sikkim,Gangtok,Tadong,31.9,82.0,Zone 5,Zone 5
+2026-03-23 02:10:50,Sikkim,Gangtok,Tadong,31.9,82.0,Zone 5,Zone 5
+2026-03-23 02:54:14,Sikkim,Gangtok,Tadong,31.9,82.0,Zone 5,Zone 5
+2026-03-23 03:06:37,Sikkim,Gangtok,Tadong,31.8,82.0,Zone 5,Zone 5
+2026-03-23 03:26:42,Sikkim,Gangtok,Tadong,32.0,83.0,Zone 5,Zone 5
+2026-03-23 03:53:12,Sikkim,Gangtok,Tadong,31.9,83.0,Zone 5,Zone 5
+2026-03-23 04:08:34,Sikkim,Gangtok,Tadong,31.9,83.0,Zone 5,Zone 5
+2026-03-23 04:55:30,Sikkim,Gangtok,Tadong,32.2,84.0,Zone 5,Zone 5
+2026-03-23 05:09:16,Sikkim,Gangtok,Tadong,32.2,84.0,Zone 5,Zone 5
+2026-03-23 07:28:26,Sikkim,Gangtok,Tadong,32.9,84.0,Zone 5,Zone 6
+2026-03-23 08:49:55,Sikkim,Gangtok,Tadong,37.3,,,
+2026-03-23 10:00:22,Sikkim,Gangtok,Tadong,,55.0,,
+2026-03-23 10:53:45,Sikkim,Gangtok,Tadong,,45.0,,
+2026-03-23 11:39:59,Sikkim,Gangtok,Tadong,,43.0,,
+2026-03-23 12:21:08,Sikkim,Gangtok,Tadong,,48.0,,
+2026-03-23 13:31:57,Sikkim,Gangtok,Tadong,,49.0,,
+2026-03-23 13:37:53,Sikkim,Gangtok,Tadong,,51.0,,
+2026-03-23 14:41:12,Sikkim,Gangtok,Tadong,,52.0,,
+2026-03-23 15:11:56,Sikkim,Gangtok,Tadong,,53.0,,
+2026-03-23 16:21:54,Sikkim,Gangtok,Tadong,,54.0,,
+2026-03-23 16:35:46,Sikkim,Gangtok,Tadong,,56.0,,
+2026-03-23 17:13:20,Sikkim,Gangtok,Tadong,39.0,61.0,Zone 5,Zone 6
+2026-03-23 17:23:54,Sikkim,Gangtok,Tadong,38.6,62.0,Zone 5,Zone 6
+2026-03-23 18:30:57,Sikkim,Gangtok,Tadong,37.2,64.0,Zone 5,Zone 6
+2026-03-23 19:13:47,Sikkim,Gangtok,Tadong,37.0,66.0,Zone 5,Zone 6
+2026-03-23 19:49:36,Sikkim,Gangtok,Tadong,36.3,68.0,Zone 5,Zone 6
+2026-03-23 20:39:22,Sikkim,Gangtok,Tadong,35.3,75.0,Zone 5,
+2026-03-23 21:23:25,Sikkim,Gangtok,Tadong,35.1,80.0,Zone 5,Zone 6
+2026-03-23 22:02:57,Sikkim,Gangtok,Tadong,34.8,81.0,Zone 5,Zone 6
+2026-03-23 22:29:22,Sikkim,Gangtok,Tadong,34.5,82.0,Zone 5,Zone 6
+2026-03-23 23:00:19,Sikkim,Gangtok,Tadong,34.5,82.0,Zone 5,Zone 6
+2026-03-23 23:23:53,Sikkim,Gangtok,Tadong,34.5,82.0,Zone 5,Zone 6
+2026-03-23 23:59:07,Sikkim,Gangtok,Tadong,34.7,82.0,Zone 5,Zone 6
+2026-03-24 00:20:24,Sikkim,Gangtok,Tadong,34.5,82.0,Zone 5,Zone 6
+2026-03-24 01:02:32,Sikkim,Gangtok,Tadong,34.5,82.0,Zone 5,Zone 6
+2026-03-24 01:17:06,Sikkim,Gangtok,Tadong,34.5,82.0,Zone 5,Zone 6
+2026-03-24 01:36:45,Sikkim,Gangtok,Tadong,34.4,82.0,Zone 5,Zone 6
+2026-03-24 02:06:18,Sikkim,Gangtok,Tadong,34.3,83.0,Zone 5,Zone 6
+2026-03-24 02:23:58,Sikkim,Gangtok,Tadong,34.3,83.0,Zone 5,Zone 6
+2026-03-24 03:04:33,Sikkim,Gangtok,Tadong,34.2,83.0,Zone 5,Zone 6
+2026-03-24 03:19:32,Sikkim,Gangtok,Tadong,34.3,83.0,Zone 5,Zone 6
+2026-03-24 04:00:08,Sikkim,Gangtok,Tadong,34.3,82.0,Zone 5,Zone 6
+2026-03-24 04:16:27,Sikkim,Gangtok,Tadong,34.1,80.0,Zone 5,Zone 6
+2026-03-24 05:00:43,Sikkim,Gangtok,Tadong,34.0,82.0,Zone 5,Zone 6
+2026-03-24 05:13:45,Sikkim,Gangtok,Tadong,33.9,81.0,Zone 5,Zone 6
+2026-03-24 07:20:02,Sikkim,Gangtok,Tadong,34.2,79.0,Zone 5,Zone 6
+2026-03-24 08:22:53,Sikkim,Gangtok,Tadong,34.3,78.0,Zone 5,Zone 6
+2026-03-24 10:33:44,Sikkim,Gangtok,Tadong,34.4,80.0,Zone 5,Zone 6
+2026-03-24 11:28:53,Sikkim,Gangtok,Tadong,36.3,78.0,Zone 5,Zone 6
+2026-03-24 11:40:31,Sikkim,Gangtok,Tadong,36.2,75.0,Zone 5,Zone 6
+2026-03-24 12:37:39,Sikkim,Gangtok,Tadong,38.0,64.0,Zone 5,Zone 6
+2026-03-24 13:09:37,Sikkim,Gangtok,Tadong,38.6,67.0,Zone 6,Zone 6
+2026-03-24 14:19:27,Sikkim,Gangtok,Tadong,37.5,72.0,Zone 5,Zone 6
+2026-03-24 14:35:07,Sikkim,Gangtok,Tadong,38.1,69.0,Zone 5,Zone 6
+2026-03-24 15:25:00,Sikkim,Gangtok,Tadong,37.7,65.0,Zone 5,Zone 6
+2026-03-24 15:37:00,Sikkim,Gangtok,Tadong,37.7,65.0,Zone 5,Zone 6
+2026-03-24 16:20:30,Sikkim,Gangtok,Tadong,37.3,69.0,Zone 5,Zone 6
+2026-03-24 16:38:02,Sikkim,Gangtok,Tadong,36.6,71.0,Zone 5,Zone 6
+2026-03-24 17:14:14,Sikkim,Gangtok,Tadong,36.2,74.0,Zone 5,Zone 6
+2026-03-24 17:38:18,Sikkim,Gangtok,Tadong,35.6,77.0,Zone 5,Zone 6
+2026-03-24 18:35:31,Sikkim,Gangtok,Tadong,33.3,77.0,Zone 5,Zone 5
+2026-03-24 19:30:51,Sikkim,Gangtok,Tadong,33.0,80.0,Zone 5,Zone 5
+2026-03-24 20:26:05,Sikkim,Gangtok,Tadong,33.0,80.0,Zone 5,Zone 5
+2026-03-25 09:50:14,Sikkim,Gangtok,Tadong,38.3,65.0,Zone 5,Zone 6
+2026-03-25 10:35:00,Sikkim,Gangtok,Tadong,,56.0,,
+2026-03-25 11:29:51,Sikkim,Gangtok,Tadong,,50.0,,
+2026-03-25 11:42:41,Sikkim,Gangtok,Tadong,,46.0,,
+2026-03-25 12:39:12,Sikkim,Gangtok,Tadong,,48.0,,
+2026-03-25 13:08:43,Sikkim,Gangtok,Tadong,,45.0,,
+2026-03-25 14:16:01,Sikkim,Gangtok,Tadong,,49.0,,
+2026-03-25 14:34:44,Sikkim,Gangtok,Tadong,,47.0,,
+2026-03-25 15:23:08,Sikkim,Gangtok,Tadong,,52.0,,
+2026-03-25 15:35:56,Sikkim,Gangtok,Tadong,,52.0,,
+2026-03-25 16:16:06,Sikkim,Gangtok,Tadong,,55.0,,
+2026-03-25 16:34:43,Sikkim,Gangtok,Tadong,,56.0,,
+2026-03-25 17:11:06,Sikkim,Gangtok,Tadong,,59.0,,
+2026-03-25 17:24:09,Sikkim,Gangtok,Tadong,39.4,62.0,Zone 5,Zone 6
+2026-03-25 18:32:49,Sikkim,Gangtok,Tadong,38.2,67.0,Zone 5,Zone 6
+2026-03-25 19:15:28,Sikkim,Gangtok,Tadong,36.7,77.0,Zone 6,Zone 6
+2026-03-25 20:27:15,Sikkim,Gangtok,Tadong,36.3,79.0,Zone 5,Zone 6
+2026-03-25 20:45:29,Sikkim,Gangtok,Tadong,36.5,80.0,Zone 6,Zone 6
+2026-03-25 21:39:19,Sikkim,Gangtok,Tadong,36.2,83.0,Zone 6,Zone 6
+2026-03-25 22:15:41,Sikkim,Gangtok,Tadong,36.1,83.0,Zone 6,Zone 6
+2026-03-25 23:27:20,Sikkim,Gangtok,Tadong,35.6,83.0,Zone 5,Zone 6
+2026-03-25 23:36:07,Sikkim,Gangtok,Tadong,35.6,83.0,Zone 5,Zone 6
+2026-03-26 00:23:54,Sikkim,Gangtok,Tadong,35.6,83.0,Zone 5,Zone 6
+2026-03-26 00:41:08,Sikkim,Gangtok,Tadong,35.6,83.0,Zone 5,Zone 6
+2026-03-26 01:15:48,Sikkim,Gangtok,Tadong,35.4,83.0,Zone 5,Zone 6
+2026-03-26 01:35:30,Sikkim,Gangtok,Tadong,35.4,83.0,Zone 5,Zone 6
+2026-03-26 02:06:37,Sikkim,Gangtok,Tadong,35.2,84.0,Zone 5,Zone 6
+2026-03-26 02:25:03,Sikkim,Gangtok,Tadong,35.1,84.0,Zone 5,Zone 6
+2026-03-26 03:07:05,Sikkim,Gangtok,Tadong,35.1,84.0,Zone 5,Zone 6
+2026-03-26 03:22:03,Sikkim,Gangtok,Tadong,35.1,84.0,Zone 5,Zone 6
+2026-03-26 04:03:48,Sikkim,Gangtok,Tadong,34.8,84.0,Zone 5,Zone 6
+2026-03-26 04:21:50,Sikkim,Gangtok,Tadong,34.6,84.0,Zone 5,Zone 6
+2026-03-26 05:02:45,Sikkim,Gangtok,Tadong,34.4,84.0,Zone 5,Zone 6
+2026-03-26 05:17:22,Sikkim,Gangtok,Tadong,34.5,84.0,Zone 5,Zone 6
+2026-03-26 07:32:33,Sikkim,Gangtok,Tadong,34.2,84.0,Zone 5,Zone 6
+2026-03-26 10:34:12,Sikkim,Gangtok,Tadong,35.5,81.0,Zone 5,Zone 6
+2026-03-26 10:55:48,Sikkim,Gangtok,Tadong,36.9,78.0,Zone 6,Zone 6
+2026-03-26 12:19:13,Sikkim,Gangtok,Tadong,,64.0,,
+2026-03-26 12:34:24,Sikkim,Gangtok,Tadong,,64.0,,
+2026-03-26 13:38:47,Sikkim,Gangtok,Tadong,,65.0,,
+2026-03-26 14:21:38,Sikkim,Gangtok,Tadong,,64.0,,
+2026-03-26 15:10:06,Sikkim,Gangtok,Tadong,,66.0,,
+2026-03-26 15:29:29,Sikkim,Gangtok,Tadong,,68.0,,
+2026-03-26 16:26:38,Sikkim,Gangtok,Tadong,38.4,73.0,Zone 6,Zone 6
+2026-03-26 16:38:20,Sikkim,Gangtok,Tadong,38.4,73.0,Zone 6,Zone 6
+2026-03-26 17:19:23,Sikkim,Gangtok,Tadong,37.7,76.0,Zone 6,Zone 6
+2026-03-26 17:41:51,Sikkim,Gangtok,Tadong,37.1,80.0,Zone 6,Zone 6
+2026-03-26 18:37:59,Sikkim,Gangtok,Tadong,36.8,81.0,Zone 6,Zone 6
+2026-03-26 19:38:55,Sikkim,Gangtok,Tadong,36.4,81.0,Zone 6,Zone 6
+2026-03-26 20:32:08,Sikkim,Gangtok,Tadong,36.2,81.0,Zone 6,Zone 6
+2026-03-26 21:24:37,Sikkim,Gangtok,Tadong,36.2,82.0,Zone 6,Zone 6
+2026-03-26 21:50:14,Sikkim,Gangtok,Tadong,36.1,82.0,Zone 6,Zone 6
+2026-03-26 22:46:55,Sikkim,Gangtok,Tadong,35.7,82.0,Zone 5,Zone 6
+2026-03-26 23:31:04,Sikkim,Gangtok,Tadong,35.7,82.0,Zone 5,Zone 6
+2026-03-27 08:56:34,Sikkim,Gangtok,Tadong,38.7,73.0,Zone 6,Zone 6
+2026-03-27 10:36:40,Sikkim,Gangtok,Tadong,38.7,71.0,Zone 6,Zone 6
+2026-03-27 10:57:12,Sikkim,Gangtok,Tadong,,64.0,,
+2026-03-27 12:19:30,Sikkim,Gangtok,Tadong,,56.0,,
+2026-03-27 12:34:08,Sikkim,Gangtok,Tadong,,51.0,,
+2026-03-27 13:34:55,Sikkim,Gangtok,Tadong,,52.0,,
+2026-03-27 14:17:32,Sikkim,Gangtok,Tadong,,64.0,,
+2026-03-27 14:37:08,Sikkim,Gangtok,Tadong,,62.0,,
+2026-03-27 15:23:33,Sikkim,Gangtok,Tadong,,63.0,,
+2026-03-27 15:35:53,Sikkim,Gangtok,Tadong,,63.0,,
+2026-03-27 16:14:51,Sikkim,Gangtok,Tadong,38.6,72.0,Zone 6,Zone 6
+2026-03-27 16:34:07,Sikkim,Gangtok,Tadong,38.2,75.0,Zone 6,Zone 6
+2026-03-27 17:10:45,Sikkim,Gangtok,Tadong,37.9,78.0,Zone 6,Zone 6
+2026-03-27 17:23:20,Sikkim,Gangtok,Tadong,37.7,75.0,Zone 6,Zone 6
+2026-03-27 18:29:51,Sikkim,Gangtok,Tadong,37.2,82.0,Zone 6,Zone 6
+2026-03-27 18:58:21,Sikkim,Gangtok,Tadong,37.0,83.0,Zone 6,Zone 6
+2026-03-27 19:45:14,Sikkim,Gangtok,Tadong,36.8,83.0,Zone 6,Zone 6
+2026-03-27 20:03:59,Sikkim,Gangtok,Tadong,36.8,84.0,Zone 6,Zone 6
+2026-03-27 20:59:41,Sikkim,Gangtok,Tadong,35.3,83.0,Zone 5,Zone 6
+2026-03-27 21:21:31,Sikkim,Gangtok,Tadong,35.2,85.0,Zone 5,Zone 6
+2026-03-27 22:01:51,Sikkim,Gangtok,Tadong,35.0,85.0,Zone 5,Zone 6
+2026-03-27 22:22:46,Sikkim,Gangtok,Tadong,35.1,85.0,Zone 5,Zone 6
+2026-03-27 23:01:24,Sikkim,Gangtok,Tadong,34.9,85.0,Zone 5,Zone 6
+2026-03-27 23:18:25,Sikkim,Gangtok,Tadong,34.6,85.0,Zone 5,Zone 6
+2026-03-28 00:02:52,Sikkim,Gangtok,Tadong,34.8,86.0,Zone 5,Zone 6
+2026-03-28 00:23:02,Sikkim,Gangtok,Tadong,34.8,86.0,Zone 5,Zone 6
+2026-03-28 00:56:31,Sikkim,Gangtok,Tadong,34.8,,,
+2026-03-28 01:11:36,Sikkim,Gangtok,Tadong,34.2,85.0,Zone 5,Zone 6
+2026-03-28 01:33:50,Sikkim,Gangtok,Tadong,34.2,85.0,Zone 5,Zone 6
+2026-03-28 02:06:24,Sikkim,Gangtok,Tadong,33.7,85.0,Zone 5,Zone 6
+2026-03-28 02:24:01,Sikkim,Gangtok,Tadong,33.9,86.0,Zone 5,Zone 6
+2026-03-28 03:01:55,Sikkim,Gangtok,Tadong,33.9,,,
+2026-03-28 11:25:46,Sikkim,Gangtok,Tadong,37.1,68.0,Zone 5,Zone 6
+2026-03-28 11:37:13,Sikkim,Gangtok,Tadong,38.0,71.0,Zone 6,Zone 6
+2026-03-28 12:26:15,Sikkim,Gangtok,Tadong,37.1,73.0,Zone 5,Zone 6
+2026-03-28 13:01:35,Sikkim,Gangtok,Tadong,38.2,67.0,Zone 5,Zone 6
+2026-03-28 13:14:15,Sikkim,Gangtok,Tadong,38.3,64.0,Zone 5,Zone 6
+2026-03-28 13:34:29,Sikkim,Gangtok,Tadong,37.5,65.0,Zone 5,Zone 6
+2026-03-28 14:06:40,Sikkim,Gangtok,Tadong,36.7,69.0,Zone 5,Zone 6
+2026-03-28 14:26:29,Sikkim,Gangtok,Tadong,35.8,76.0,Zone 5,Zone 6
+2026-03-28 15:05:15,Sikkim,Gangtok,Tadong,35.4,83.0,Zone 5,Zone 6
+2026-03-28 15:20:27,Sikkim,Gangtok,Tadong,35.4,83.0,Zone 5,Zone 6
+2026-03-28 16:00:00,Sikkim,Gangtok,Tadong,33.9,87.0,Zone 5,Zone 6
+2026-03-28 16:14:29,Sikkim,Gangtok,Tadong,33.9,87.0,Zone 5,Zone 6
+2026-03-28 16:56:47,Sikkim,Gangtok,Tadong,33.9,88.0,Zone 5,Zone 6
+2026-03-28 17:08:35,Sikkim,Gangtok,Tadong,33.7,89.0,Zone 5,Zone 6
+2026-03-28 18:18:32,Sikkim,Gangtok,Tadong,33.5,88.0,Zone 5,Zone 6
+2026-03-28 18:46:59,Sikkim,Gangtok,Tadong,33.5,89.0,Zone 5,Zone 6
+2026-03-28 19:20:03,Sikkim,Gangtok,Tadong,33.4,89.0,Zone 5,Zone 6
+2026-03-28 19:37:25,Sikkim,Gangtok,Tadong,32.6,88.0,Zone 5,Zone 6
+2026-03-28 20:00:33,Sikkim,Gangtok,Tadong,32.6,,,
+2026-03-29 10:40:10,Sikkim,Gangtok,Tadong,,58.0,,
+2026-03-29 10:57:34,Sikkim,Gangtok,Tadong,,57.0,,
+2026-03-29 12:16:32,Sikkim,Gangtok,Tadong,,55.0,,
+2026-03-29 12:30:45,Sikkim,Gangtok,Tadong,,55.0,,
+2026-03-29 13:25:50,Sikkim,Gangtok,Tadong,,49.0,,
+2026-03-29 13:28:17,Sikkim,Gangtok,Tadong,,47.0,,
+2026-03-29 14:07:38,Sikkim,Gangtok,Tadong,,47.0,,
+2026-03-29 14:25:15,Sikkim,Gangtok,Tadong,,46.0,,
+2026-03-29 15:05:04,Sikkim,Gangtok,Tadong,,47.0,,
+2026-03-29 15:20:57,Sikkim,Gangtok,Tadong,,48.0,,
+2026-03-29 16:00:52,Sikkim,Gangtok,Tadong,,42.0,,
+2026-03-29 16:19:24,Sikkim,Gangtok,Tadong,,44.0,,
+2026-03-29 16:57:12,Sikkim,Gangtok,Tadong,,50.0,,
+2026-03-29 17:09:33,Sikkim,Gangtok,Tadong,,52.0,,
+2026-03-29 18:19:18,Sikkim,Gangtok,Tadong,,58.0,,
+2026-03-29 18:47:49,Sikkim,Gangtok,Tadong,,61.0,,
+2026-03-29 19:22:33,Sikkim,Gangtok,Tadong,39.3,68.0,Zone 6,Zone 6
+2026-03-29 19:38:37,Sikkim,Gangtok,Tadong,38.9,69.0,Zone 6,Zone 6
+2026-03-29 20:02:43,Sikkim,Gangtok,Tadong,38.5,71.0,Zone 6,Zone 6
+2026-03-29 20:34:28,Sikkim,Gangtok,Tadong,38.0,71.0,Zone 6,Zone 6
+2026-03-29 20:59:43,Sikkim,Gangtok,Tadong,37.2,73.0,Zone 5,Zone 6
+2026-03-29 21:14:53,Sikkim,Gangtok,Tadong,37.2,74.0,Zone 5,Zone 6
+2026-03-29 22:02:38,Sikkim,Gangtok,Tadong,36.7,78.0,Zone 6,Zone 6
+2026-03-29 22:19:24,Sikkim,Gangtok,Tadong,36.7,79.0,Zone 6,Zone 6
+2026-03-29 22:58:30,Sikkim,Gangtok,Tadong,37.1,78.0,Zone 6,Zone 6
+2026-03-29 23:12:51,Sikkim,Gangtok,Tadong,36.7,78.0,Zone 6,Zone 6
+2026-03-30 00:09:10,Sikkim,Gangtok,Tadong,36.3,80.0,Zone 6,Zone 6
+2026-03-30 00:29:59,Sikkim,Gangtok,Tadong,36.3,80.0,Zone 6,Zone 6
+2026-03-30 01:01:31,Sikkim,Gangtok,Tadong,36.3,82.0,Zone 6,Zone 6
+2026-03-30 01:11:13,Sikkim,Gangtok,Tadong,36.2,82.0,Zone 6,Zone 6
+2026-03-30 01:59:16,Sikkim,Gangtok,Tadong,36.0,85.0,Zone 6,Zone 6
+2026-03-30 02:17:40,Sikkim,Gangtok,Tadong,36.0,85.0,Zone 6,Zone 6
+2026-03-30 03:00:10,Sikkim,Gangtok,Tadong,35.6,87.0,Zone 6,Zone 6
+2026-03-30 03:13:24,Sikkim,Gangtok,Tadong,35.6,88.0,Zone 6,Zone 6
+2026-03-30 03:59:06,Sikkim,Gangtok,Tadong,35.5,89.0,Zone 6,Zone 6
+2026-03-30 04:15:03,Sikkim,Gangtok,Tadong,35.2,90.0,Zone 6,Zone 6
+2026-03-30 05:00:12,Sikkim,Gangtok,Tadong,34.5,90.0,Zone 5,Zone 6
+2026-03-30 05:14:42,Sikkim,Gangtok,Tadong,35.0,89.0,Zone 6,Zone 6
+2026-03-30 07:38:20,Sikkim,Gangtok,Tadong,37.6,77.0,Zone 6,Zone 6
+2026-03-30 09:04:17,Sikkim,Gangtok,Tadong,39.1,,,
+2026-03-30 10:52:43,Sikkim,Gangtok,Tadong,,55.0,,
+2026-03-30 11:11:07,Sikkim,Gangtok,Tadong,,53.0,,
+2026-03-30 12:54:16,Sikkim,Gangtok,Tadong,,50.0,,
+2026-03-30 13:28:56,Sikkim,Gangtok,Tadong,,50.0,,
+2026-03-30 14:39:25,Sikkim,Gangtok,Tadong,,50.0,,
+2026-03-30 14:56:14,Sikkim,Gangtok,Tadong,,49.0,,
+2026-03-30 16:19:01,Sikkim,Gangtok,Tadong,,51.0,,
+2026-03-30 16:30:49,Sikkim,Gangtok,Tadong,,50.0,,
+2026-03-30 17:28:16,Sikkim,Gangtok,Tadong,,54.0,,
+2026-03-30 17:33:58,Sikkim,Gangtok,Tadong,,54.0,,
+2026-03-30 18:45:25,Sikkim,Gangtok,Tadong,,65.0,,
+2026-03-30 19:30:10,Sikkim,Gangtok,Tadong,,69.0,,
+2026-03-30 20:32:50,Sikkim,Gangtok,Tadong,,75.0,,
+2026-03-30 20:47:25,Sikkim,Gangtok,Tadong,,75.0,,
+2026-03-30 22:07:33,Sikkim,Gangtok,Tadong,39.1,78.0,Zone 6,Zone 6
+2026-03-30 22:24:21,Sikkim,Gangtok,Tadong,38.8,80.0,Zone 6,Zone 6
+2026-03-30 23:04:44,Sikkim,Gangtok,Tadong,38.5,81.0,Zone 6,Zone 6
+2026-03-30 23:23:57,Sikkim,Gangtok,Tadong,38.2,84.0,Zone 6,Zone 6
+2026-03-31 00:06:25,Sikkim,Gangtok,Tadong,38.5,85.0,Zone 6,Zone 6
+2026-03-31 00:27:14,Sikkim,Gangtok,Tadong,38.5,84.0,Zone 6,Zone 6
+2026-03-31 01:26:21,Sikkim,Gangtok,Tadong,38.8,84.0,Zone 6,Zone 6
+2026-03-31 02:13:18,Sikkim,Gangtok,Tadong,38.2,86.0,Zone 6,Zone 6
+2026-03-31 02:29:13,Sikkim,Gangtok,Tadong,38.0,87.0,Zone 6,Zone 6
+2026-03-31 03:10:24,Sikkim,Gangtok,Tadong,38.0,88.0,Zone 6,Zone 6
+2026-03-31 03:24:57,Sikkim,Gangtok,Tadong,38.0,89.0,Zone 6,Zone 6
+2026-03-31 04:04:00,Sikkim,Gangtok,Tadong,37.9,89.0,Zone 6,Zone 6
+2026-03-31 04:22:07,Sikkim,Gangtok,Tadong,37.8,89.0,Zone 6,Zone 6
+2026-03-31 05:03:43,Sikkim,Gangtok,Tadong,37.8,89.0,Zone 6,Zone 6
+2026-03-31 05:18:56,Sikkim,Gangtok,Tadong,37.6,89.0,Zone 6,Zone 6
+2026-03-31 07:34:24,Sikkim,Gangtok,Tadong,37.5,90.0,Zone 6,Zone 6
+2026-03-31 08:56:04,Sikkim,Gangtok,Tadong,,65.0,,
+2026-03-31 10:38:02,Sikkim,Gangtok,Tadong,,61.0,,
+2026-03-31 10:59:12,Sikkim,Gangtok,Tadong,,55.0,,
+2026-03-31 12:23:42,Sikkim,Gangtok,Tadong,,52.0,,
+2026-03-31 12:39:25,Sikkim,Gangtok,Tadong,,51.0,,
+2026-03-31 13:46:08,Sikkim,Gangtok,Tadong,,47.0,,
+2026-03-31 14:25:54,Sikkim,Gangtok,Tadong,,52.0,,
+2026-03-31 15:15:28,Sikkim,Gangtok,Tadong,,51.0,,
+2026-03-31 15:35:23,Sikkim,Gangtok,Tadong,,53.0,,
+2026-03-31 16:37:19,Sikkim,Gangtok,Tadong,,59.0,,
+2026-03-31 17:16:26,Sikkim,Gangtok,Tadong,,64.0,,
+2026-03-31 17:30:22,Sikkim,Gangtok,Tadong,,64.0,,
+2026-03-31 19:27:59,Sikkim,Gangtok,Tadong,,72.0,,
+2026-03-31 20:31:03,Sikkim,Gangtok,Tadong,,69.0,,
+2026-03-31 20:46:11,Sikkim,Gangtok,Tadong,,70.0,,
+2026-03-31 21:41:25,Sikkim,Gangtok,Tadong,,74.0,,
+2026-03-31 22:07:37,Sikkim,Gangtok,Tadong,,72.0,,
+2026-03-31 23:25:37,Sikkim,Gangtok,Tadong,,78.0,,
+2026-03-31 23:33:27,Sikkim,Gangtok,Tadong,,78.0,,
+2026-04-01 00:28:57,Sikkim,Gangtok,Tadong,,74.0,,
+2026-04-01 00:47:44,Sikkim,Gangtok,Tadong,39.5,82.0,Zone 6,Zone 6
+2026-04-01 01:27:07,Sikkim,Gangtok,Tadong,39.2,83.0,Zone 6,Zone 6
+2026-04-01 01:38:56,Sikkim,Gangtok,Tadong,39.1,84.0,Zone 6,Zone 6
+2026-04-01 02:11:24,Sikkim,Gangtok,Tadong,38.7,88.0,Zone 6,Zone 6
+2026-04-01 02:38:27,Sikkim,Gangtok,Tadong,38.6,89.0,Zone 6,Zone 6
+2026-04-01 03:07:22,Sikkim,Gangtok,Tadong,38.5,89.0,Zone 6,Zone 6
+2026-04-01 03:37:41,Sikkim,Gangtok,Tadong,38.0,90.0,Zone 6,Zone 6
+2026-04-01 04:02:41,Sikkim,Gangtok,Tadong,38.0,90.0,Zone 6,Zone 6
+2026-04-01 04:21:43,Sikkim,Gangtok,Tadong,38.0,90.0,Zone 6,Zone 6
+2026-04-01 05:03:00,Sikkim,Gangtok,Tadong,36.5,91.0,Zone 6,Zone 6
+2026-04-01 05:15:16,Sikkim,Gangtok,Tadong,36.5,91.0,Zone 6,Zone 6
+2026-04-01 07:42:41,Sikkim,Gangtok,Tadong,38.8,84.0,Zone 6,Zone 6
+2026-04-01 09:08:46,Sikkim,Gangtok,Tadong,,61.0,,
+2026-04-01 10:53:17,Sikkim,Gangtok,Tadong,,49.0,,
+2026-04-01 11:33:27,Sikkim,Gangtok,Tadong,,47.0,,
+2026-04-02 12:23:41,Sikkim,Gangtok,Tadong,,43.0,,
+2026-04-02 13:35:48,Sikkim,Gangtok,Tadong,,45.0,,
+2026-04-02 13:44:01,Sikkim,Gangtok,Tadong,,49.0,,
+2026-04-02 15:10:34,Sikkim,Gangtok,Tadong,,42.0,,
+2026-04-02 15:31:23,Sikkim,Gangtok,Tadong,,42.0,,
+2026-04-02 16:27:30,Sikkim,Gangtok,Tadong,,51.0,,
+2026-04-02 16:35:35,Sikkim,Gangtok,Tadong,,51.0,,
+2026-04-02 17:14:50,Sikkim,Gangtok,Tadong,,55.0,,
+2026-04-02 17:26:42,Sikkim,Gangtok,Tadong,,61.0,,
+2026-04-02 18:36:38,Sikkim,Gangtok,Tadong,,69.0,,
+2026-04-02 19:20:32,Sikkim,Gangtok,Tadong,,71.0,,
+2026-04-02 20:25:00,Sikkim,Gangtok,Tadong,,77.0,,
+2026-04-02 20:41:25,Sikkim,Gangtok,Tadong,,77.0,,
+2026-04-02 21:30:05,Sikkim,Gangtok,Tadong,,79.0,,
+2026-04-02 22:04:49,Sikkim,Gangtok,Tadong,,81.0,,
+2026-04-02 22:31:05,Sikkim,Gangtok,Tadong,,84.0,,
+2026-04-02 22:59:47,Sikkim,Gangtok,Tadong,41.3,87.0,Zone 6,Zone 6
+2026-04-02 23:24:50,Sikkim,Gangtok,Tadong,41.3,87.0,Zone 6,Zone 6
+2026-04-02 23:43:16,Sikkim,Gangtok,Tadong,40.8,87.0,Zone 6,Zone 6
+2026-04-03 00:24:38,Sikkim,Gangtok,Tadong,40.9,87.0,Zone 6,Zone 6
+2026-04-03 01:03:50,Sikkim,Gangtok,Tadong,40.8,87.0,Zone 6,Zone 6
+2026-04-03 01:19:52,Sikkim,Gangtok,Tadong,40.8,87.0,Zone 6,Zone 6
+2026-04-03 01:36:25,Sikkim,Gangtok,Tadong,40.8,87.0,Zone 6,Zone 6
+2026-04-03 02:04:37,Sikkim,Gangtok,Tadong,40.8,87.0,Zone 6,Zone 6
+2026-04-03 02:22:37,Sikkim,Gangtok,Tadong,40.4,87.0,Zone 6,Zone 6
+2026-04-03 03:05:44,Sikkim,Gangtok,Tadong,40.0,88.0,Zone 6,Zone 6
+2026-04-03 03:21:14,Sikkim,Gangtok,Tadong,39.9,88.0,Zone 6,Zone 6
+2026-04-03 03:59:42,Sikkim,Gangtok,Tadong,39.9,88.0,Zone 6,Zone 6
+2026-04-03 04:15:34,Sikkim,Gangtok,Tadong,39.6,88.0,Zone 6,Zone 6
+2026-04-03 05:03:41,Sikkim,Gangtok,Tadong,40.0,87.0,Zone 6,Zone 6
+2026-04-03 05:17:45,Sikkim,Gangtok,Tadong,40.0,87.0,Zone 6,Zone 6
+2026-04-03 07:32:01,Sikkim,Gangtok,Tadong,41.3,85.0,Zone 6,Zone 6
+2026-04-03 08:53:16,Sikkim,Gangtok,Tadong,,64.0,,
+2026-04-03 10:08:15,Sikkim,Gangtok,Tadong,,54.0,,
+2026-04-03 10:55:40,Sikkim,Gangtok,Tadong,,44.0,,
+2026-04-03 11:42:25,Sikkim,Gangtok,Tadong,,46.0,,
+2026-04-03 12:21:13,Sikkim,Gangtok,Tadong,,42.0,,
+2026-04-03 13:32:27,Sikkim,Gangtok,Tadong,,43.0,,
+2026-04-03 13:38:21,Sikkim,Gangtok,Tadong,,41.0,,
+2026-04-03 14:38:07,Sikkim,Gangtok,Tadong,,44.0,,
+2026-04-03 15:04:16,Sikkim,Gangtok,Tadong,,44.0,,
+2026-04-03 15:54:35,Sikkim,Gangtok,Tadong,,50.0,,
+2026-04-03 16:11:22,Sikkim,Gangtok,Tadong,,50.0,,
+2026-04-03 16:55:14,Sikkim,Gangtok,Tadong,,54.0,,
+2026-04-03 17:06:56,Sikkim,Gangtok,Tadong,,54.0,,
+2026-04-03 17:35:02,Sikkim,Gangtok,Tadong,,61.0,,
+2026-04-03 18:28:27,Sikkim,Gangtok,Tadong,,68.0,,
+2026-04-03 19:08:15,Sikkim,Gangtok,Tadong,,73.0,,
+2026-04-03 19:33:37,Sikkim,Gangtok,Tadong,,76.0,,
+2026-04-03 20:28:19,Sikkim,Gangtok,Tadong,,79.0,,
+2026-04-03 21:08:36,Sikkim,Gangtok,Tadong,,81.0,,
+2026-04-03 21:20:36,Sikkim,Gangtok,Tadong,,81.0,,
+2026-04-03 22:08:26,Sikkim,Gangtok,Tadong,,83.0,,
+2026-04-03 22:25:50,Sikkim,Gangtok,Tadong,,82.0,,
+2026-04-03 23:03:18,Sikkim,Gangtok,Tadong,,82.0,,
+2026-04-03 23:19:12,Sikkim,Gangtok,Tadong,,82.0,,
+2026-04-04 00:13:43,Sikkim,Gangtok,Tadong,,86.0,,
+2026-04-04 00:33:21,Sikkim,Gangtok,Tadong,,86.0,,
+2026-04-04 01:08:33,Sikkim,Gangtok,Tadong,41.1,86.0,Zone 6,Zone 6
+2026-04-04 01:20:40,Sikkim,Gangtok,Tadong,41.1,86.0,Zone 6,Zone 6
+2026-04-04 02:03:49,Sikkim,Gangtok,Tadong,41.1,86.0,Zone 6,Zone 6
+2026-04-04 02:21:26,Sikkim,Gangtok,Tadong,40.8,86.0,Zone 6,Zone 6
+2026-04-04 03:02:14,Sikkim,Gangtok,Tadong,40.0,88.0,Zone 6,Zone 6
+2026-04-04 03:17:08,Sikkim,Gangtok,Tadong,39.9,88.0,Zone 6,Zone 6
+2026-04-04 04:00:55,Sikkim,Gangtok,Tadong,39.9,88.0,Zone 6,Zone 6
+2026-04-04 04:18:40,Sikkim,Gangtok,Tadong,39.9,88.0,Zone 6,Zone 6
+2026-04-04 05:01:47,Sikkim,Gangtok,Tadong,39.5,88.0,Zone 6,Zone 6
+2026-04-04 05:16:08,Sikkim,Gangtok,Tadong,39.7,88.0,Zone 6,Zone 6
+2026-04-04 07:24:58,Sikkim,Gangtok,Tadong,41.0,86.0,Zone 6,Zone 6
+2026-04-04 08:25:40,Sikkim,Gangtok,Tadong,,75.0,,
+2026-04-04 09:47:07,Sikkim,Gangtok,Tadong,,66.0,,
+2026-04-04 10:31:48,Sikkim,Gangtok,Tadong,,58.0,,
+2026-04-04 11:26:18,Sikkim,Gangtok,Tadong,,49.0,,
+2026-04-04 11:36:35,Sikkim,Gangtok,Tadong,,49.0,,
+2026-04-04 12:28:08,Sikkim,Gangtok,Tadong,,47.0,,
+2026-04-04 12:46:27,Sikkim,Gangtok,Tadong,,45.0,,
+2026-04-04 13:19:21,Sikkim,Gangtok,Tadong,,44.0,,
+2026-04-04 13:36:04,Sikkim,Gangtok,Tadong,,46.0,,
+2026-04-04 14:08:55,Sikkim,Gangtok,Tadong,,49.0,,
+2026-04-04 14:27:38,Sikkim,Gangtok,Tadong,,47.0,,
+2026-04-04 15:06:00,Sikkim,Gangtok,Tadong,,53.0,,
+2026-04-04 15:22:19,Sikkim,Gangtok,Tadong,,54.0,,
+2026-04-04 16:01:12,Sikkim,Gangtok,Tadong,,57.0,,
+2026-04-04 16:18:48,Sikkim,Gangtok,Tadong,,57.0,,
+2026-04-04 16:57:38,Sikkim,Gangtok,Tadong,,64.0,,
+2026-04-04 17:09:28,Sikkim,Gangtok,Tadong,,65.0,,
+2026-04-04 18:18:26,Sikkim,Gangtok,Tadong,,68.0,,
+2026-04-04 18:48:09,Sikkim,Gangtok,Tadong,,76.0,,
+2026-04-04 19:22:25,Sikkim,Gangtok,Tadong,,80.0,,
+2026-04-04 19:38:51,Sikkim,Gangtok,Tadong,,81.0,,
+2026-04-04 20:02:47,Sikkim,Gangtok,Tadong,,82.0,,
+2026-04-04 20:33:24,Sikkim,Gangtok,Tadong,,81.0,,
+2026-04-04 21:14:47,Sikkim,Gangtok,Tadong,,87.0,,
+2026-04-04 22:02:59,Sikkim,Gangtok,Tadong,,84.0,,
+2026-04-04 22:21:01,Sikkim,Gangtok,Tadong,,84.0,,
+2026-04-04 22:58:16,Sikkim,Gangtok,Tadong,41.3,87.0,Zone 6,Zone 6
+2026-04-04 23:12:37,Sikkim,Gangtok,Tadong,41.1,88.0,Zone 6,Zone 6
+2026-04-05 00:08:41,Sikkim,Gangtok,Tadong,40.6,87.0,Zone 6,Zone 6
+2026-04-05 00:29:14,Sikkim,Gangtok,Tadong,40.6,87.0,Zone 6,Zone 6
+2026-04-05 01:00:05,Sikkim,Gangtok,Tadong,41.0,87.0,Zone 6,Zone 6
+2026-04-05 01:10:39,Sikkim,Gangtok,Tadong,41.0,87.0,Zone 6,Zone 6
+2026-04-05 01:58:29,Sikkim,Gangtok,Tadong,40.4,87.0,Zone 6,Zone 6
+2026-04-05 02:17:00,Sikkim,Gangtok,Tadong,40.4,87.0,Zone 6,Zone 6
+2026-04-05 02:59:53,Sikkim,Gangtok,Tadong,40.5,87.0,Zone 6,Zone 6
+2026-04-05 03:12:40,Sikkim,Gangtok,Tadong,40.5,87.0,Zone 6,Zone 6
+2026-04-05 03:57:50,Sikkim,Gangtok,Tadong,40.0,87.0,Zone 6,Zone 6
+2026-04-05 04:12:49,Sikkim,Gangtok,Tadong,40.0,87.0,Zone 6,Zone 6
+2026-04-05 04:59:42,Sikkim,Gangtok,Tadong,39.5,87.0,Zone 6,Zone 6
+2026-04-05 05:11:54,Sikkim,Gangtok,Tadong,39.5,87.0,Zone 6,Zone 6
+2026-04-05 09:04:04,Sikkim,Gangtok,Tadong,,79.0,,
+2026-04-05 10:40:30,Sikkim,Gangtok,Tadong,,61.0,,
+2026-04-05 10:59:22,Sikkim,Gangtok,Tadong,,53.0,,
+2026-04-05 12:17:57,Sikkim,Gangtok,Tadong,,50.0,,
+2026-04-05 12:32:48,Sikkim,Gangtok,Tadong,,45.0,,
+2026-04-05 13:31:06,Sikkim,Gangtok,Tadong,,50.0,,
+2026-04-05 14:10:34,Sikkim,Gangtok,Tadong,,49.0,,
+2026-04-05 14:28:09,Sikkim,Gangtok,Tadong,,53.0,,
+2026-04-05 15:07:27,Sikkim,Gangtok,Tadong,,48.0,,
+2026-04-05 15:23:14,Sikkim,Gangtok,Tadong,,48.0,,
+2026-04-05 16:01:25,Sikkim,Gangtok,Tadong,,46.0,,
+2026-04-05 16:21:04,Sikkim,Gangtok,Tadong,,45.0,,
+2026-04-05 16:58:54,Sikkim,Gangtok,Tadong,,56.0,,
+2026-04-05 17:10:59,Sikkim,Gangtok,Tadong,,56.0,,
+2026-04-05 18:22:47,Sikkim,Gangtok,Tadong,,64.0,,
+2026-04-05 18:49:36,Sikkim,Gangtok,Tadong,,66.0,,
+2026-04-05 19:24:09,Sikkim,Gangtok,Tadong,,61.0,,
+2026-04-05 19:39:15,Sikkim,Gangtok,Tadong,,59.0,,
+2026-04-05 20:04:07,Sikkim,Gangtok,Tadong,,59.0,,
+2026-04-05 20:35:58,Sikkim,Gangtok,Tadong,,57.0,,
+2026-04-05 21:01:00,Sikkim,Gangtok,Tadong,,55.0,,
+2026-04-05 21:18:17,Sikkim,Gangtok,Tadong,,52.0,,
+2026-04-05 22:04:41,Sikkim,Gangtok,Tadong,41.0,60.0,Zone 6,Zone 6
+2026-04-05 22:21:19,Sikkim,Gangtok,Tadong,40.8,59.0,Zone 6,Zone 6
+2026-04-05 22:58:42,Sikkim,Gangtok,Tadong,39.0,71.0,Zone 6,Zone 6
+2026-04-05 23:13:51,Sikkim,Gangtok,Tadong,39.0,71.0,Zone 6,Zone 6
+2026-04-06 00:10:46,Sikkim,Gangtok,Tadong,38.7,77.0,Zone 6,Zone 6
+2026-04-06 00:31:20,Sikkim,Gangtok,Tadong,,77.0,,
+2026-04-06 01:03:27,Sikkim,Gangtok,Tadong,38.0,78.0,Zone 6,Zone 6
+2026-04-06 01:12:40,Sikkim,Gangtok,Tadong,37.8,80.0,Zone 6,Zone 6
+2026-04-06 02:00:18,Sikkim,Gangtok,Tadong,37.6,79.0,Zone 6,Zone 6
+2026-04-06 02:18:24,Sikkim,Gangtok,Tadong,37.3,82.0,Zone 6,Zone 6
+2026-04-06 02:59:58,Sikkim,Gangtok,Tadong,37.6,78.0,Zone 6,Zone 6
+2026-04-06 03:13:34,Sikkim,Gangtok,Tadong,37.0,80.0,Zone 6,Zone 6
+2026-04-06 03:59:02,Sikkim,Gangtok,Tadong,36.9,82.0,Zone 6,Zone 6
+2026-04-06 04:15:49,Sikkim,Gangtok,Tadong,36.5,82.0,Zone 6,Zone 6
+2026-04-06 05:01:45,Sikkim,Gangtok,Tadong,36.8,85.0,Zone 6,Zone 6
+2026-04-06 05:17:36,Sikkim,Gangtok,Tadong,36.6,84.0,Zone 6,Zone 6
+2026-04-06 09:06:23,Sikkim,Gangtok,Tadong,,54.0,,
+2026-04-06 11:21:19,Sikkim,Gangtok,Tadong,,42.0,,
+2026-04-06 12:56:38,Sikkim,Gangtok,Tadong,,37.0,,
+2026-04-06 13:29:47,Sikkim,Gangtok,Tadong,,41.0,,
+2026-04-06 14:36:41,Sikkim,Gangtok,Tadong,,37.0,,
+2026-04-06 14:52:03,Sikkim,Gangtok,Tadong,,38.0,,
+2026-04-06 16:11:28,Sikkim,Gangtok,Tadong,,44.0,,
+2026-04-06 16:24:45,Sikkim,Gangtok,Tadong,,44.0,,
+2026-04-06 17:16:54,Sikkim,Gangtok,Tadong,41.3,48.0,Zone 5,Zone 6
+2026-04-06 17:27:55,Sikkim,Gangtok,Tadong,40.6,49.0,Zone 5,Zone 6
+2026-04-06 18:34:12,Sikkim,Gangtok,Tadong,39.2,49.0,Zone 5,Zone 5
+2026-04-06 19:12:56,Sikkim,Gangtok,Tadong,39.0,50.0,Zone 5,Zone 5
+2026-04-06 20:15:42,Sikkim,Gangtok,Tadong,37.0,71.0,Zone 5,Zone 6
+2026-04-06 20:32:17,Sikkim,Gangtok,Tadong,36.7,70.0,Zone 5,Zone 6
+2026-04-06 21:15:15,Sikkim,Gangtok,Tadong,35.4,75.0,Zone 5,Zone 6
+2026-04-06 21:30:32,Sikkim,Gangtok,Tadong,35.4,76.0,Zone 5,Zone 6
+2026-04-06 22:14:02,Sikkim,Gangtok,Tadong,34.9,79.0,Zone 5,Zone 6
+2026-04-06 22:32:56,Sikkim,Gangtok,Tadong,34.6,80.0,Zone 5,Zone 6
+2026-04-06 23:13:21,Sikkim,Gangtok,Tadong,34.5,78.0,Zone 5,Zone 6
+2026-04-06 23:28:00,Sikkim,Gangtok,Tadong,34.6,74.0,Zone 5,Zone 5
+2026-04-07 00:26:26,Sikkim,Gangtok,Tadong,34.1,80.0,Zone 5,Zone 6
+2026-04-07 00:46:20,Sikkim,Gangtok,Tadong,34.1,,,
+2026-04-07 01:23:42,Sikkim,Gangtok,Tadong,33.7,86.0,Zone 5,Zone 6
+2026-04-07 01:38:41,Sikkim,Gangtok,Tadong,33.2,86.0,Zone 5,Zone 6
+2026-04-07 02:06:39,Sikkim,Gangtok,Tadong,33.2,86.0,Zone 5,Zone 6
+2026-04-07 02:39:58,Sikkim,Gangtok,Tadong,33.0,87.0,Zone 5,Zone 6
+2026-04-07 03:06:37,Sikkim,Gangtok,Tadong,32.6,89.0,Zone 5,Zone 6
+2026-04-07 03:34:26,Sikkim,Gangtok,Tadong,32.5,89.0,Zone 5,Zone 6
+2026-04-07 04:04:41,Sikkim,Gangtok,Tadong,33.2,85.0,Zone 5,Zone 6
+2026-04-07 04:24:26,Sikkim,Gangtok,Tadong,33.0,85.0,Zone 5,Zone 6
+2026-04-07 05:03:54,Sikkim,Gangtok,Tadong,32.3,88.0,Zone 5,Zone 6
+2026-04-07 05:20:46,Sikkim,Gangtok,Tadong,32.3,88.0,Zone 5,Zone 6
+2026-04-07 07:35:19,Sikkim,Gangtok,Tadong,35.1,72.0,Zone 5,Zone 5
+2026-04-07 08:56:43,Sikkim,Gangtok,Tadong,,48.0,,
+2026-04-07 10:38:06,Sikkim,Gangtok,Tadong,,36.0,,
+2026-04-07 11:00:18,Sikkim,Gangtok,Tadong,,34.0,,
+2026-04-07 12:27:50,Sikkim,Gangtok,Tadong,,29.0,,
+2026-04-07 12:43:09,Sikkim,Gangtok,Tadong,,27.0,,
+2026-04-07 13:49:44,Sikkim,Gangtok,Tadong,,34.0,,
+2026-04-07 14:29:45,Sikkim,Gangtok,Tadong,40.3,45.0,Zone 5,Zone 5
+2026-04-07 15:19:01,Sikkim,Gangtok,Tadong,34.8,89.0,Zone 6,Zone 6
+2026-04-07 15:41:31,Sikkim,Gangtok,Tadong,38.8,79.0,Zone 6,Zone 6
+2026-04-07 16:41:50,Sikkim,Gangtok,Tadong,38.1,85.0,Zone 6,Zone 6
+2026-04-07 17:24:23,Sikkim,Gangtok,Tadong,39.1,47.0,Zone 5,Zone 5
+2026-04-07 17:42:10,Sikkim,Gangtok,Tadong,37.4,58.0,Zone 5,Zone 5
+2026-04-07 18:43:46,Sikkim,Gangtok,Tadong,34.0,85.0,Zone 5,Zone 6
+2026-04-07 19:42:15,Sikkim,Gangtok,Tadong,34.3,85.0,Zone 5,Zone 6
+2026-04-07 20:36:23,Sikkim,Gangtok,Tadong,34.2,89.0,Zone 5,Zone 6
+2026-04-07 21:29:55,Sikkim,Gangtok,Tadong,34.4,80.0,Zone 5,Zone 6
+2026-04-07 22:25:46,Sikkim,Gangtok,Tadong,34.8,83.0,Zone 5,Zone 6
+2026-04-07 22:44:30,Sikkim,Gangtok,Tadong,35.0,82.0,Zone 5,Zone 6
+2026-04-07 23:28:13,Sikkim,Gangtok,Tadong,34.5,82.0,Zone 5,Zone 6
+2026-04-08 00:04:29,Sikkim,Gangtok,Tadong,34.5,79.0,Zone 5,Zone 6
+2026-04-08 00:33:17,Sikkim,Gangtok,Tadong,34.2,78.0,Zone 5,Zone 6
+2026-04-08 01:12:34,Sikkim,Gangtok,Tadong,33.4,83.0,Zone 5,Zone 6
+2026-04-08 02:14:27,Sikkim,Gangtok,Tadong,33.6,81.0,Zone 5,Zone 6
+2026-04-08 02:31:21,Sikkim,Gangtok,Tadong,33.3,82.0,Zone 5,Zone 6
+2026-04-08 03:11:03,Sikkim,Gangtok,Tadong,33.7,78.0,Zone 5,Zone 5
+2026-04-08 03:25:20,Sikkim,Gangtok,Tadong,33.5,81.0,Zone 5,Zone 6
+2026-04-08 04:06:35,Sikkim,Gangtok,Tadong,33.3,82.0,Zone 5,Zone 6
+2026-04-08 04:25:18,Sikkim,Gangtok,Tadong,32.8,82.0,Zone 5,Zone 5
+2026-04-08 05:06:50,Sikkim,Gangtok,Tadong,32.6,84.0,Zone 5,Zone 5
+2026-04-08 05:22:38,Sikkim,Gangtok,Tadong,32.6,84.0,Zone 5,Zone 5
+2026-04-08 08:58:52,Sikkim,Gangtok,Tadong,,46.0,,
+2026-04-08 10:40:12,Sikkim,Gangtok,Tadong,,48.0,,
+2026-04-08 11:01:39,Sikkim,Gangtok,Tadong,,48.0,,
+2026-04-08 12:29:31,Sikkim,Gangtok,Tadong,,45.0,,
+2026-04-08 13:49:30,Sikkim,Gangtok,Tadong,41.2,56.0,Zone 6,Zone 6
+2026-04-08 14:29:01,Sikkim,Gangtok,Tadong,40.7,67.0,Zone 6,Zone 6
+2026-04-08 15:20:01,Sikkim,Gangtok,Tadong,39.6,70.0,Zone 6,Zone 6
+2026-04-08 15:39:52,Sikkim,Gangtok,Tadong,40.2,62.0,Zone 6,Zone 6
+2026-04-08 16:43:44,Sikkim,Gangtok,Tadong,38.8,75.0,Zone 6,Zone 6
+2026-04-08 17:25:11,Sikkim,Gangtok,Tadong,36.9,90.0,Zone 6,Zone 6
+2026-04-08 17:42:33,Sikkim,Gangtok,Tadong,36.8,90.0,Zone 6,Zone 6
+2026-04-08 18:45:51,Sikkim,Gangtok,Tadong,36.1,90.0,Zone 6,Zone 6
+2026-04-08 19:43:18,Sikkim,Gangtok,Tadong,35.6,90.0,Zone 6,Zone 6
+2026-04-08 20:38:26,Sikkim,Gangtok,Tadong,34.2,89.0,Zone 5,Zone 6
+2026-04-08 21:33:35,Sikkim,Gangtok,Tadong,33.3,90.0,Zone 5,Zone 6
+2026-04-08 22:29:41,Sikkim,Gangtok,Tadong,32.6,89.0,Zone 5,Zone 6
+2026-04-08 22:48:55,Sikkim,Gangtok,Tadong,32.9,91.0,Zone 5,Zone 6
+2026-04-08 23:40:25,Sikkim,Gangtok,Tadong,32.6,,,
+2026-04-09 08:53:07,Sikkim,Gangtok,Tadong,36.2,85.0,Zone 6,Zone 6
+2026-04-09 10:05:39,Sikkim,Gangtok,Tadong,36.4,89.0,Zone 6,Zone 6
+2026-04-09 11:02:28,Sikkim,Gangtok,Tadong,37.8,73.0,Zone 6,Zone 6
+2026-04-09 11:52:24,Sikkim,Gangtok,Tadong,39.4,55.0,Zone 5,Zone 6
+2026-04-09 12:34:23,Sikkim,Gangtok,Tadong,38.7,78.0,Zone 6,Zone 6
+2026-04-09 13:51:29,Sikkim,Gangtok,Tadong,40.8,61.0,Zone 6,Zone 6
+2026-04-09 13:56:58,Sikkim,Gangtok,Tadong,39.9,65.0,Zone 6,Zone 6
+2026-04-09 15:26:14,Sikkim,Gangtok,Tadong,36.6,88.0,Zone 6,Zone 6
+2026-04-09 15:42:02,Sikkim,Gangtok,Tadong,36.4,84.0,Zone 6,Zone 6
+2026-04-09 16:43:22,Sikkim,Gangtok,Tadong,36.3,,,
+2026-04-09 17:25:12,Sikkim,Gangtok,Tadong,35.1,91.0,Zone 6,Zone 6
+2026-04-09 18:14:28,Sikkim,Gangtok,Tadong,34.8,90.0,Zone 6,Zone 6
+2026-04-09 18:51:32,Sikkim,Gangtok,Tadong,34.5,,,
+2026-04-10 09:09:31,Sikkim,Gangtok,Tadong,40.3,66.0,Zone 6,Zone 6
+2026-04-10 10:54:28,Sikkim,Gangtok,Tadong,,45.0,,
+2026-04-10 11:38:01,Sikkim,Gangtok,Tadong,,48.0,,
+2026-04-10 12:54:30,Sikkim,Gangtok,Tadong,,46.0,,
+2026-04-10 13:29:17,Sikkim,Gangtok,Tadong,,51.0,,
+2026-04-10 14:36:37,Sikkim,Gangtok,Tadong,,54.0,,
+2026-04-10 14:53:40,Sikkim,Gangtok,Tadong,,56.0,,
+2026-04-10 16:07:03,Sikkim,Gangtok,Tadong,40.2,72.0,Zone 6,Zone 6
+2026-04-10 16:23:18,Sikkim,Gangtok,Tadong,38.5,72.0,Zone 6,Zone 6
+2026-04-10 17:02:17,Sikkim,Gangtok,Tadong,39.2,74.0,Zone 6,Zone 6
+2026-04-10 17:16:08,Sikkim,Gangtok,Tadong,39.1,74.0,Zone 6,Zone 6
+2026-04-10 17:40:40,Sikkim,Gangtok,Tadong,37.4,82.0,Zone 6,Zone 6
+2026-04-10 18:33:47,Sikkim,Gangtok,Tadong,36.8,82.0,Zone 6,Zone 6
+2026-04-10 19:29:59,Sikkim,Gangtok,Tadong,36.6,83.0,Zone 6,Zone 6
+2026-04-10 20:15:56,Sikkim,Gangtok,Tadong,36.1,91.0,Zone 6,Zone 6
+2026-04-10 20:31:17,Sikkim,Gangtok,Tadong,35.8,92.0,Zone 6,Zone 6
+2026-04-10 21:20:48,Sikkim,Gangtok,Tadong,35.5,93.0,Zone 6,Zone 6
+2026-04-10 21:35:06,Sikkim,Gangtok,Tadong,35.7,93.0,Zone 6,Zone 6
+2026-04-10 22:18:04,Sikkim,Gangtok,Tadong,35.6,92.0,Zone 6,Zone 6
+2026-04-10 22:35:08,Sikkim,Gangtok,Tadong,35.5,92.0,Zone 6,Zone 6
+2026-04-10 23:15:56,Sikkim,Gangtok,Tadong,35.5,92.0,Zone 6,Zone 6
+2026-04-10 23:28:55,Sikkim,Gangtok,Tadong,35.4,92.0,Zone 6,Zone 6
+2026-04-11 00:18:19,Sikkim,Gangtok,Tadong,35.4,92.0,Zone 6,Zone 6
+2026-04-11 00:39:50,Sikkim,Gangtok,Tadong,35.1,92.0,Zone 6,Zone 6
+2026-04-11 01:13:08,Sikkim,Gangtok,Tadong,35.1,91.0,Zone 6,Zone 6
+2026-04-11 01:36:00,Sikkim,Gangtok,Tadong,35.2,92.0,Zone 6,Zone 6
+2026-04-11 02:04:24,Sikkim,Gangtok,Tadong,34.7,91.0,Zone 6,Zone 6
+2026-04-11 02:24:21,Sikkim,Gangtok,Tadong,34.7,91.0,Zone 6,Zone 6
+2026-04-11 03:06:46,Sikkim,Gangtok,Tadong,34.7,91.0,Zone 6,Zone 6
+2026-04-11 03:23:19,Sikkim,Gangtok,Tadong,34.6,91.0,Zone 6,Zone 6
+2026-04-11 04:05:49,Sikkim,Gangtok,Tadong,34.6,,,
+2026-04-11 08:46:17,Sikkim,Gangtok,Tadong,37.8,84.0,Zone 6,Zone 6
+2026-04-11 09:54:49,Sikkim,Gangtok,Tadong,,77.0,,
+2026-04-11 10:45:35,Sikkim,Gangtok,Tadong,,46.0,,
+2026-04-11 11:29:55,Sikkim,Gangtok,Tadong,,51.0,,
+2026-04-11 12:12:16,Sikkim,Gangtok,Tadong,,48.0,,
+2026-04-11 12:36:45,Sikkim,Gangtok,Tadong,,49.0,,
+2026-04-11 13:27:50,Sikkim,Gangtok,Tadong,,56.0,,
+2026-04-11 14:10:31,Sikkim,Gangtok,Tadong,40.9,54.0,Zone 5,Zone 6
+2026-04-11 14:28:30,Sikkim,Gangtok,Tadong,41.2,60.0,Zone 6,Zone 6
+2026-04-11 15:09:10,Sikkim,Gangtok,Tadong,39.9,62.0,Zone 6,Zone 6
+2026-04-11 15:25:38,Sikkim,Gangtok,Tadong,39.7,67.0,Zone 6,Zone 6
+2026-04-11 16:02:28,Sikkim,Gangtok,Tadong,39.0,71.0,Zone 6,Zone 6
+2026-04-11 16:20:13,Sikkim,Gangtok,Tadong,38.2,77.0,Zone 6,Zone 6
+2026-04-11 16:59:32,Sikkim,Gangtok,Tadong,37.5,82.0,Zone 6,Zone 6
+2026-04-11 17:11:16,Sikkim,Gangtok,Tadong,37.4,86.0,Zone 6,Zone 6
+2026-04-11 18:23:03,Sikkim,Gangtok,Tadong,35.9,91.0,Zone 6,Zone 6
+2026-04-11 18:50:15,Sikkim,Gangtok,Tadong,36.2,92.0,Zone 6,Zone 6
+2026-04-11 19:25:41,Sikkim,Gangtok,Tadong,36.0,92.0,Zone 6,Zone 6
+2026-04-11 19:40:57,Sikkim,Gangtok,Tadong,35.9,92.0,Zone 6,Zone 6
+2026-04-11 20:05:35,Sikkim,Gangtok,Tadong,35.8,92.0,Zone 6,Zone 6
+2026-04-11 20:37:40,Sikkim,Gangtok,Tadong,35.8,92.0,Zone 6,Zone 6
+2026-04-11 21:02:23,Sikkim,Gangtok,Tadong,35.7,92.0,Zone 6,Zone 6
+2026-04-11 21:18:31,Sikkim,Gangtok,Tadong,35.7,92.0,Zone 6,Zone 6
+2026-04-13 11:09:55,Sikkim,Gangtok,Tadong,,48.0,,
+2026-04-13 11:55:59,Sikkim,Gangtok,Tadong,,43.0,,
+2026-04-13 13:30:58,Sikkim,Gangtok,Tadong,,39.0,,
+2026-04-13 14:05:08,Sikkim,Gangtok,Tadong,,40.0,,
+2026-04-13 15:28:22,Sikkim,Gangtok,Tadong,,55.0,,
+2026-04-13 15:50:52,Sikkim,Gangtok,Tadong,,59.0,,
+2026-04-13 16:48:00,Sikkim,Gangtok,Tadong,,62.0,,
+2026-04-13 17:25:55,Sikkim,Gangtok,Tadong,,70.0,,
+2026-04-13 18:50:56,Sikkim,Gangtok,Tadong,40.5,82.0,Zone 6,Zone 6
+2026-04-13 19:35:51,Sikkim,Gangtok,Tadong,39.3,90.0,Zone 6,Zone 6
+2026-04-13 20:46:02,Sikkim,Gangtok,Tadong,39.0,93.0,Zone 6,Zone 6
+2026-04-13 21:14:21,Sikkim,Gangtok,Tadong,38.9,94.0,Zone 6,Zone 6
+2026-04-13 22:33:48,Sikkim,Gangtok,Tadong,38.6,94.0,Zone 6,Zone 6
+2026-04-13 22:47:53,Sikkim,Gangtok,Tadong,38.6,94.0,Zone 6,Zone 6
+2026-04-13 23:43:18,Sikkim,Gangtok,Tadong,38.3,94.0,Zone 6,Zone 6
+2026-04-14 00:20:51,Sikkim,Gangtok,Tadong,38.3,94.0,Zone 6,Zone 6
+2026-04-14 01:36:09,Sikkim,Gangtok,Tadong,37.9,95.0,Zone 6,Zone 6
+2026-04-14 01:43:03,Sikkim,Gangtok,Tadong,37.8,95.0,Zone 6,Zone 6
+2026-04-14 02:58:19,Sikkim,Gangtok,Tadong,37.5,95.0,Zone 6,Zone 6
+2026-04-14 03:15:55,Sikkim,Gangtok,Tadong,37.5,95.0,Zone 6,Zone 6
+2026-04-14 03:57:39,Sikkim,Gangtok,Tadong,37.6,95.0,Zone 6,Zone 6
+2026-04-14 04:12:59,Sikkim,Gangtok,Tadong,37.3,95.0,Zone 6,Zone 6
+2026-04-14 04:58:23,Sikkim,Gangtok,Tadong,37.3,95.0,Zone 6,Zone 6
+2026-04-14 05:11:23,Sikkim,Gangtok,Tadong,37.3,95.0,Zone 6,Zone 6
+2026-04-14 10:53:32,Sikkim,Gangtok,Tadong,,74.0,,
+2026-04-14 11:38:56,Sikkim,Gangtok,Tadong,,67.0,,
+2026-04-14 12:57:35,Sikkim,Gangtok,Tadong,41.1,83.0,Zone 6,Zone 6
+2026-04-14 13:45:17,Sikkim,Gangtok,Tadong,,73.0,,
+2026-04-14 14:47:25,Sikkim,Gangtok,Tadong,40.8,,,
+2026-04-14 15:30:56,Sikkim,Gangtok,Tadong,40.1,85.0,Zone 6,Zone 6
+2026-04-14 16:32:56,Sikkim,Gangtok,Tadong,39.8,85.0,Zone 6,Zone 6
+2026-04-14 16:45:39,Sikkim,Gangtok,Tadong,39.8,,,
+2026-04-15 13:33:51,Sikkim,Gangtok,Tadong,,75.0,,
+2026-04-15 14:47:47,Sikkim,Gangtok,Tadong,,77.0,,
+2026-04-15 15:18:35,Sikkim,Gangtok,Tadong,,77.0,,
+2026-04-15 16:29:22,Sikkim,Gangtok,Tadong,40.9,82.0,Zone 6,Zone 6
+2026-04-15 16:43:30,Sikkim,Gangtok,Tadong,40.9,,,
+2026-04-16 12:58:30,Sikkim,Gangtok,Tadong,,47.0,,
+2026-04-16 13:48:00,Sikkim,Gangtok,Tadong,,43.0,,
+2026-04-16 15:31:46,Sikkim,Gangtok,Tadong,,49.0,,
+2026-04-16 16:32:44,Sikkim,Gangtok,Tadong,,63.0,,
+2026-04-16 16:46:22,Sikkim,Gangtok,Tadong,,68.0,,
+2026-04-16 17:34:57,Sikkim,Gangtok,Tadong,,68.0,,
+2026-04-16 18:17:07,Sikkim,Gangtok,Tadong,,80.0,,
+2026-04-16 20:24:07,Sikkim,Gangtok,Tadong,40.4,92.0,Zone 6,Zone 6
+2026-04-16 20:35:42,Sikkim,Gangtok,Tadong,40.3,93.0,Zone 6,Zone 6
+2026-04-16 21:51:46,Sikkim,Gangtok,Tadong,40.1,,,
+2026-04-16 23:37:50,Sikkim,Gangtok,Tadong,39.1,97.0,Zone 6,Zone 6
+2026-04-17 02:26:58,Sikkim,Gangtok,Tadong,38.5,98.0,Zone 6,Zone 6
+2026-04-17 02:32:33,Sikkim,Gangtok,Tadong,,98.0,,
+2026-04-17 09:08:59,Sikkim,Gangtok,Tadong,,75.0,,
+2026-04-17 11:42:19,Sikkim,Gangtok,Tadong,,67.0,,
+2026-04-17 12:59:18,Sikkim,Gangtok,Tadong,,49.0,,
+2026-04-17 13:47:05,Sikkim,Gangtok,Tadong,,52.0,,
+2026-04-17 14:45:52,Sikkim,Gangtok,Tadong,,55.0,,
+2026-04-17 15:29:08,Sikkim,Gangtok,Tadong,,55.0,,
+2026-04-17 16:23:55,Sikkim,Gangtok,Tadong,,60.0,,
+2026-04-17 16:39:12,Sikkim,Gangtok,Tadong,,65.0,,
+2026-04-17 17:21:26,Sikkim,Gangtok,Tadong,,67.0,,
+2026-04-17 18:10:46,Sikkim,Gangtok,Tadong,,70.0,,
+2026-04-17 19:55:23,Sikkim,Gangtok,Tadong,,90.0,,
+2026-04-17 20:24:35,Sikkim,Gangtok,Tadong,41.1,91.0,Zone 6,Zone 6
+2026-04-17 21:11:56,Sikkim,Gangtok,Tadong,41.1,90.0,Zone 6,Zone 6
+2026-04-17 21:29:20,Sikkim,Gangtok,Tadong,41.2,91.0,Zone 6,Zone 6
+2026-04-17 22:27:22,Sikkim,Gangtok,Tadong,40.9,93.0,Zone 6,Zone 6
+2026-04-17 22:35:26,Sikkim,Gangtok,Tadong,40.4,93.0,Zone 6,Zone 6
+2026-04-17 23:19:15,Sikkim,Gangtok,Tadong,40.4,94.0,Zone 6,Zone 6
+2026-04-17 23:31:04,Sikkim,Gangtok,Tadong,40.1,95.0,Zone 6,Zone 6
+2026-04-18 00:47:12,Sikkim,Gangtok,Tadong,39.5,95.0,Zone 6,Zone 6
+2026-04-18 01:29:10,Sikkim,Gangtok,Tadong,39.5,95.0,Zone 6,Zone 6
+2026-04-18 10:35:47,Sikkim,Gangtok,Tadong,40.4,97.0,Zone 6,Zone 6
+2026-04-18 11:18:29,Sikkim,Gangtok,Tadong,,89.0,,
+2026-04-18 12:34:34,Sikkim,Gangtok,Tadong,,69.0,,
+2026-04-18 15:00:05,Sikkim,Gangtok,Tadong,,83.0,,
+2026-04-18 15:15:26,Sikkim,Gangtok,Tadong,,83.0,,
+2026-04-18 16:08:53,Sikkim,Gangtok,Tadong,,87.0,,
+2026-04-18 16:42:52,Sikkim,Gangtok,Tadong,,92.0,,
+2026-04-18 17:03:58,Sikkim,Gangtok,Tadong,,93.0,,
+2026-04-18 17:33:08,Sikkim,Gangtok,Tadong,41.2,94.0,Zone 6,Zone 6
+2026-04-18 18:27:20,Sikkim,Gangtok,Tadong,40.8,95.0,Zone 6,Zone 6
+2026-04-18 18:54:24,Sikkim,Gangtok,Tadong,40.8,,,
+2026-04-18 19:31:48,Sikkim,Gangtok,Tadong,39.7,95.0,Zone 6,Zone 6
+2026-04-18 19:54:00,Sikkim,Gangtok,Tadong,39.7,,,
+2026-04-19 10:57:34,Sikkim,Gangtok,Tadong,,69.0,,
+2026-04-19 11:37:24,Sikkim,Gangtok,Tadong,,70.0,,
+2026-04-19 12:46:40,Sikkim,Gangtok,Tadong,,55.0,,
+2026-04-19 13:16:06,Sikkim,Gangtok,Tadong,,55.0,,
+2026-04-19 14:22:15,Sikkim,Gangtok,Tadong,,62.0,,
+2026-04-19 14:35:27,Sikkim,Gangtok,Tadong,,62.0,,
+2026-04-19 15:15:17,Sikkim,Gangtok,Tadong,,63.0,,
+2026-04-19 15:30:41,Sikkim,Gangtok,Tadong,,61.0,,
+2026-04-19 16:08:17,Sikkim,Gangtok,Tadong,,63.0,,
+2026-04-19 16:26:07,Sikkim,Gangtok,Tadong,,63.0,,
+2026-04-19 17:04:56,Sikkim,Gangtok,Tadong,,67.0,,
+2026-04-19 17:17:54,Sikkim,Gangtok,Tadong,,69.0,,
+2026-04-19 18:26:45,Sikkim,Gangtok,Tadong,,78.0,,
+2026-04-19 19:30:50,Sikkim,Gangtok,Tadong,,90.0,,
+2026-04-19 21:07:01,Sikkim,Gangtok,Tadong,,94.0,,
+2026-04-19 21:37:04,Sikkim,Gangtok,Tadong,,95.0,,
+2026-04-19 22:08:00,Sikkim,Gangtok,Tadong,,95.0,,
+2026-04-19 22:28:25,Sikkim,Gangtok,Tadong,,95.0,,
+2026-04-19 23:20:03,Sikkim,Gangtok,Tadong,40.9,96.0,Zone 6,Zone 6
+2026-04-20 00:14:59,Sikkim,Gangtok,Tadong,40.8,96.0,Zone 6,Zone 6
+2026-04-20 00:36:16,Sikkim,Gangtok,Tadong,,96.0,,
+2026-04-20 09:18:45,Sikkim,Gangtok,Tadong,,67.0,,
+2026-04-20 11:09:22,Sikkim,Gangtok,Tadong,,53.0,,
+2026-04-20 13:33:06,Sikkim,Gangtok,Tadong,,48.0,,
+2026-04-20 14:09:18,Sikkim,Gangtok,Tadong,,50.0,,
+2026-04-20 16:16:31,Sikkim,Gangtok,Tadong,,57.0,,
+2026-04-20 16:28:13,Sikkim,Gangtok,Tadong,,57.0,,
+2026-04-20 17:33:50,Sikkim,Gangtok,Tadong,,64.0,,
+2026-04-20 19:53:52,Sikkim,Gangtok,Tadong,,91.0,,
+2026-04-20 20:18:38,Sikkim,Gangtok,Tadong,,91.0,,
+2026-04-20 21:27:05,Sikkim,Gangtok,Tadong,,93.0,,
+2026-04-20 23:26:31,Sikkim,Gangtok,Tadong,40.8,94.0,Zone 6,Zone 6
+2026-04-21 00:09:47,Sikkim,Gangtok,Tadong,40.8,,,
+2026-04-21 02:31:27,Sikkim,Gangtok,Tadong,39.9,95.0,Zone 6,Zone 6
+2026-04-21 13:16:01,Sikkim,Gangtok,Tadong,,41.0,,
+2026-04-21 15:36:43,Sikkim,Gangtok,Tadong,,54.0,,
+2026-04-21 16:35:17,Sikkim,Gangtok,Tadong,,64.0,,
+2026-04-21 16:53:24,Sikkim,Gangtok,Tadong,38.3,81.0,Zone 6,Zone 6
+2026-04-21 18:15:35,Sikkim,Gangtok,Tadong,14.9,96.0,Zone 3,Zone 4
+2026-04-21 18:50:07,Sikkim,Gangtok,Tadong,23.1,96.0,Zone 3,Zone 5
+2026-04-21 20:24:13,Sikkim,Gangtok,Tadong,37.9,96.0,Zone 6,Zone 6
+2026-04-21 20:42:31,Sikkim,Gangtok,Tadong,38.5,92.0,Zone 6,Zone 6
+2026-04-21 21:51:12,Sikkim,Gangtok,Tadong,39.0,83.0,Zone 6,Zone 6
+2026-04-21 22:29:09,Sikkim,Gangtok,Tadong,38.6,90.0,Zone 6,Zone 6
+2026-04-21 23:09:21,Sikkim,Gangtok,Tadong,39.0,87.0,Zone 6,Zone 6
+2026-04-21 23:31:19,Sikkim,Gangtok,Tadong,,87.0,,
+2026-04-22 00:51:57,Sikkim,Gangtok,Tadong,38.0,90.0,Zone 6,Zone 6
+2026-04-22 00:56:36,Sikkim,Gangtok,Tadong,38.0,90.0,Zone 6,Zone 6
+2026-04-22 09:09:44,Sikkim,Gangtok,Tadong,,59.0,,
+2026-04-22 10:54:36,Sikkim,Gangtok,Tadong,,51.0,,
+2026-04-22 11:39:34,Sikkim,Gangtok,Tadong,,45.0,,
+2026-04-22 12:59:40,Sikkim,Gangtok,Tadong,,43.0,,
+2026-04-22 14:48:49,Sikkim,Gangtok,Tadong,,46.0,,
+2026-04-22 15:36:55,Sikkim,Gangtok,Tadong,,53.0,,
+2026-04-22 16:33:54,Sikkim,Gangtok,Tadong,,59.0,,
+2026-04-22 16:51:52,Sikkim,Gangtok,Tadong,,58.0,,
+2026-04-22 18:51:36,Sikkim,Gangtok,Tadong,,82.0,,
+2026-04-22 20:24:36,Sikkim,Gangtok,Tadong,,86.0,,
+2026-04-22 20:41:20,Sikkim,Gangtok,Tadong,,86.0,,
+2026-04-22 21:49:20,Sikkim,Gangtok,Tadong,40.8,,,
+2026-04-22 23:07:53,Sikkim,Gangtok,Tadong,39.7,88.0,Zone 6,Zone 6
+2026-04-22 23:30:24,Sikkim,Gangtok,Tadong,39.7,88.0,Zone 6,Zone 6
+2026-04-23 01:45:06,Sikkim,Gangtok,Tadong,38.3,91.0,Zone 6,Zone 6
+2026-04-23 02:23:39,Sikkim,Gangtok,Tadong,37.9,92.0,Zone 6,Zone 6
+2026-04-23 03:01:46,Sikkim,Gangtok,Tadong,37.8,91.0,Zone 6,Zone 6
+2026-04-23 03:19:40,Sikkim,Gangtok,Tadong,37.8,91.0,Zone 6,Zone 6
+2026-04-23 10:09:37,Sikkim,Gangtok,Tadong,,49.0,,
+2026-04-23 12:37:14,Sikkim,Gangtok,Tadong,,45.0,,
+2026-04-23 13:17:58,Sikkim,Gangtok,Tadong,,37.0,,
+2026-04-23 14:33:27,Sikkim,Gangtok,Tadong,,43.0,,
+2026-04-23 14:56:24,Sikkim,Gangtok,Tadong,,45.0,,
+2026-04-23 16:14:06,Sikkim,Gangtok,Tadong,,48.0,,
+2026-04-23 16:37:33,Sikkim,Gangtok,Tadong,,48.0,,
+2026-04-23 17:37:44,Sikkim,Gangtok,Tadong,,53.0,,
+2026-04-23 18:52:26,Sikkim,Gangtok,Tadong,,70.0,,
+2026-04-23 19:40:01,Sikkim,Gangtok,Tadong,,71.0,,
+2026-04-23 21:21:34,Sikkim,Gangtok,Tadong,,79.0,,
+2026-04-23 21:51:22,Sikkim,Gangtok,Tadong,,84.0,,
+2026-04-24 00:35:55,Sikkim,Gangtok,Tadong,41.1,92.0,Zone 6,Zone 6
+2026-04-24 00:59:13,Sikkim,Gangtok,Tadong,41.1,,,
+2026-04-24 02:06:08,Sikkim,Gangtok,Tadong,40.8,,,
+2026-04-24 02:20:45,Sikkim,Gangtok,Tadong,41.1,91.0,Zone 6,Zone 6
+2026-04-24 02:58:47,Sikkim,Gangtok,Tadong,41.0,90.0,Zone 6,Zone 6
+2026-04-24 03:14:10,Sikkim,Gangtok,Tadong,41.0,90.0,Zone 6,Zone 6
+2026-04-24 04:59:24,Sikkim,Gangtok,Tadong,40.5,,,
+2026-04-24 05:13:23,Sikkim,Gangtok,Tadong,40.5,,,
+2026-04-24 11:04:05,Sikkim,Gangtok,Tadong,,50.0,,
+2026-04-24 13:29:30,Sikkim,Gangtok,Tadong,,42.0,,
+2026-04-24 14:06:09,Sikkim,Gangtok,Tadong,,47.0,,
+2026-04-24 15:18:08,Sikkim,Gangtok,Tadong,,46.0,,
+2026-04-24 17:14:39,Sikkim,Gangtok,Tadong,,54.0,,
+2026-04-24 19:33:59,Sikkim,Gangtok,Tadong,,78.0,,
+2026-04-24 20:37:39,Sikkim,Gangtok,Tadong,,82.0,,
+2026-04-24 22:06:51,Sikkim,Gangtok,Tadong,,90.0,,
+2026-04-24 22:24:03,Sikkim,Gangtok,Tadong,,90.0,,
+2026-04-24 23:41:37,Sikkim,Gangtok,Tadong,,99.0,,
+2026-04-25 00:16:07,Sikkim,Gangtok,Tadong,41.1,97.0,Zone 6,Zone 6
+2026-04-25 01:05:42,Sikkim,Gangtok,Tadong,39.3,96.0,Zone 6,Zone 6
+2026-04-25 01:22:01,Sikkim,Gangtok,Tadong,39.3,96.0,Zone 6,Zone 6
