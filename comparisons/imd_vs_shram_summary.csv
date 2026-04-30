@@ -1,0 +1,2 @@
+run_date,fetched_at_utc,n_imd_total,n_imd_heatwave,n_imd_severe,n_shram_total,n_shram_zone5_plus,n_shram_zone6,n_matched_within_25km,n_match_dangerous,n_match_safe,n_imd_only,n_shram_only,n_no_shram_data,recall_imd_hw,binary_agreement
+2026-04-25,2026-04-29T19:28:08.697392+00:00,267,3,0,628,336,3,142,0,68,2,72,125,0.0,0.4789
